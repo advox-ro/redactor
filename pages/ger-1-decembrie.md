@@ -49,22 +49,22 @@ tip: listă
 > „Temperaturile minime se vor încadra în general între -18 și -10 grade.” [1]
 > „În sudul, estul și, local, în centrul țării, temperaturile maxime vor fi cuprinse între -7 și 1 grad.” [2]
 
-### Duminică dimineață, deja ger
+### Cât de frig s-a simțit duminică
 tip: listă
-- Ceahlău: -21 de grade
-- Lăcăuți: -20 de grade
-- Miercurea Ciuc: -11 grade
-- București: -6 grade
-Atât de frig s-a simțit pe piele, cu vântul la un loc, duminică dimineață.
+- Vârful Ceahlău: -21 de grade resimțite
+- Lăcăuți: -20 de grade resimțite
+- Miercurea Ciuc: -11 grade resimțite
+- București: -6 grade resimțite
+Temperatura resimțită e cât de frig simte corpul, cu vântul la un loc. Așa a fost duminică dimineață.
 > „Frigul s-a făcut simțit încă de duminică dimineață, când temperatura resimțită a coborât până la -21 de grade în Ceahlău și -20 de grade la Lăcăuți.” [1]
 > „La Bisoca s-au resimțit -15 grade, la Joseni -12 grade, iar la Miercurea Ciuc -11 grade.” [1]
 > „În București, temperatura resimțită în această dimineață a fost de -6 grade Celsius.” [1]
 
 ### În București, nopți tot mai reci
 tip: listă
-- Duminică noaptea: între -8 și -5 grade
-- Luni, de Sfântul Andrei: între -9 și -6 grade
-- Noaptea de 1 spre 2 decembrie: între -10 și -7 grade
+- Noaptea spre luni: între -8 și -5 grade
+- Noaptea spre marți: între -9 și -6 grade
+- Noaptea spre miercuri: între -10 și -7 grade
 Și în Capitală e cod galben de ger până miercuri dimineață.
 > „Astăzi, temperatura maximă va fi cuprinsă între -2 și -1 grad, iar minima nocturnă va coborî între -8 și -5 grade.” [2]
 > „De Sfântul Andrei, temperaturile maxime se vor menține între -2 și -1 grad, iar cele minime vor fi cuprinse între -9 și -6 grade.” [2]
@@ -74,15 +74,15 @@ tip: listă
 ### Vânt puternic pe litoral
 tip: cifră
 - 70 km/h
-pot ajunge rafalele de vânt pe litoral, până marți, 1 decembrie, la ora 10. Duminică, până la ora 20, vântul a ridicat zăpada și în sudul Moldovei, în Dobrogea și în mare parte din Muntenia.
+pot ajunge rafalele de vânt pe litoral, cel puțin până marți, 1 decembrie, la ora 10. Radio România Actualități scrie că acolo codul galben de vânt ține până pe 2 decembrie.
 > „Din 29 noiembrie, ora 20 până în 01 decembrie, ora 10 sunt anunțate intensificări ale vântului pe litoral, unde vântul va continua să aibă intensificări cu viteze la rafală de 50...70 km/h.” [1]
 > „Pe litoral, rafale de aceeași intensitate sunt așteptate până marți, 1 decembrie, la ora 10.” [4]
-> „Până în această seară, la ora 20.00, sudul Moldovei, Dobrogea și cea mai mare parte a Munteniei se află sub atenționare cod galben de vânt puternic.” [2]
-> „Rafalele vor atinge viteze de 50-70 km/h, viscolind zăpada deja depusă și reducând vizibilitatea.” [2]
+> „Pe litoral, vântul va continua să sufle cu viteze de până la 70 km/h până în dimineața zilei de 1 decembrie, la ora 10.00.” [2]
+> „Rămâne activă și avertizarea cod galben de vânt puternic valabilă până diseară pentru sud-estul țării, de diseară și până pe 2 decembrie codul galben de vânt se va restrânge la zona de litoral a Dobrogei.” [3]
 
 ## Articol
 
-Administrația Națională de Meteorologie (ANM), instituția care face prognoza vremii, a dat duminică, 29 noiembrie, un cod galben de ger pentru cea mai mare parte a țării. Codul galben înseamnă vreme care poate fi periculoasă. Avertizarea a început duminică la ora 10 și ține până miercuri, 2 decembrie, la ora 10. Adică prinde toată minivacanța de 1 Decembrie.
+Administrația Națională de Meteorologie (ANM), instituția care face prognoza vremii, a dat duminică, 29 noiembrie, un cod galben de ger pentru cea mai mare parte a țării. Codul galben înseamnă vreme care poate fi periculoasă. Avertizarea a început duminică la ora 10 și ține până miercuri, 2 decembrie, la ora 10. Adică prinde minivacanța de 1 Decembrie.
 > „Administrația Națională de Meteorologie a emis duminică un cod galben de ger pentru cea mai mare parte a țării, valabil până miercuri, 2 decembrie, la ora 10.” [4]
 > „În minivacanța de 1 Decembrie, temperaturile pot coborî până la -18 grade în regiunile vizate.” [4]
 > „Atenționarea cod galben de ger a fost emisă pentru intervalul 29 noiembrie, ora 10 - 02 decembrie ora 10, fiind vizate Transilvania, Moldova, Maramureș, Oltenia, Muntenia și Dobrogea continentală.” [1]
@@ -112,11 +112,11 @@ Frigul se simțea deja duminică dimineață. Temperatura resimțită arată câ
 > „La Bisoca s-au resimțit -15 grade, la Joseni -12 grade, iar la Miercurea Ciuc -11 grade.” [1]
 > „În București, temperatura resimțită în această dimineață a fost de -6 grade Celsius.” [1]
 
-[card: Duminică dimineață, deja ger]
+[card: Cât de frig s-a simțit duminică]
 
 ### În București
 
-Și Capitala e sub cod galben de ger până miercuri dimineață. Duminică, ziua, au fost între -2 și -1 grad, iar noaptea vin între -8 și -5 grade. Luni, de Sfântul Andrei, noaptea vor fi între -9 și -6 grade. De 1 Decembrie, ziua, temperatura va fi între -1 și 1 grad, iar în noaptea de 1 spre 2 decembrie va coborî între -10 și -7 grade.
+Și Capitala e sub cod galben de ger până miercuri dimineață. Duminică, maxima e între -2 și -1 grad, iar noaptea minima va fi între -8 și -5 grade. Luni, de Sfântul Andrei, noaptea vor fi între -9 și -6 grade. De 1 Decembrie, ziua, temperatura va fi între -1 și 1 grad, iar în noaptea de 1 spre 2 decembrie va coborî între -10 și -7 grade.
 > „Capitala se află sub avertizare cod galben de vreme deosebit de rece și nopți geroase până miercuri dimineață, precum și sub cod galben de vânt puternic până în această seară.” [2]
 > „Astăzi, temperatura maximă va fi cuprinsă între -2 și -1 grad, iar minima nocturnă va coborî între -8 și -5 grade.” [2]
 > „De Sfântul Andrei, temperaturile maxime se vor menține între -2 și -1 grad, iar cele minime vor fi cuprinse între -9 și -6 grade.” [2]
@@ -127,12 +127,19 @@ Frigul se simțea deja duminică dimineață. Temperatura resimțită arată câ
 
 ### Vântul
 
-Duminică, până la ora 20, în sudul Moldovei, în Dobrogea și în mare parte din Muntenia a fost și cod galben de vânt. Rafalele, adică loviturile scurte și puternice de vânt, au ajuns la 50–70 de kilometri pe oră și au ridicat zăpada deja căzută, așa că se vedea greu. Pe litoral, vântul bate la fel de tare până marți, 1 decembrie, la ora 10.
+Duminică, până la ora 20, în sudul Moldovei, în Dobrogea și în mare parte din Muntenia e și cod galben de vânt. Rafalele, adică loviturile scurte și puternice de vânt, pot ajunge la 50–70 de kilometri pe oră și pot ridica zăpada deja căzută, așa că se vede greu. Pe litoral, vântul bate la fel de tare cel puțin până marți, 1 decembrie, la ora 10. Radio România Actualități scrie că acolo codul galben de vânt ține până pe 2 decembrie.
 > „Până în această seară, la ora 20.00, sudul Moldovei, Dobrogea și cea mai mare parte a Munteniei se află sub atenționare cod galben de vânt puternic.” [2]
 > „Rafalele vor atinge viteze de 50-70 km/h, viscolind zăpada deja depusă și reducând vizibilitatea.” [2]
 > „Pe litoral, rafale de aceeași intensitate sunt așteptate până marți, 1 decembrie, la ora 10.” [4]
+> „Pe litoral, vântul va continua să sufle cu viteze de până la 70 km/h până în dimineața zilei de 1 decembrie, la ora 10.00.” [2]
+> „Rămâne activă și avertizarea cod galben de vânt puternic valabilă până diseară pentru sud-estul țării, de diseară și până pe 2 decembrie codul galben de vânt se va restrânge la zona de litoral a Dobrogei.” [3]
 
 [card: Vânt puternic pe litoral]
+
+În București și Ilfov, vântul a doborât sâmbătă copaci peste mașini și pe stradă. Primăria Capitalei a anulat cele trei concerte de sâmbătă seară de la Târgul de Crăciun din Piața Constituției, la sfatul meteorologului de serviciu. Târgul a rămas deschis.
+> „Mai mulți copaci au căzut peste mașini sau pe carosabil în București și Ilfov, aflate sub atenționare cod galben de vânt puternic și ninsori.” [2]
+> „Decizia de anulare a celor trei concerte din Piața Constituției a fost luată la recomandarea meteorologului de serviciu, care a avertizat asupra rafalelor puternice de vânt și a ninsorilor.” [2]
+> „Târgul de Crăciun din Piața Constituției, inaugurat ieri, rămâne însă deschis.” [2]
 
 ## Surse
 

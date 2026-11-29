@@ -1,15 +1,14 @@
-### Gerul anunțat pentru minivacanța de 1 Decembrie îți schimbă planurile?
+### În minivacanța de 1 Decembrie, mergi la vreun eveniment în aer liber (paradă, târg, concert)?
 
-| id | planuri-1-decembrie |
+| id | evenimente-1-decembrie |
 |---|---|
 | type | single |
 | measures | experience |
 | where | romania |
-| na | Nu aveam nimic plănuit |
 
-1. Da, renunț la ce plănuisem
-2. Da, schimb doar o parte
-3. Nu
+1. Da
+2. Nu, din cauza frigului
+3. Nu, din alt motiv
 4. Încă nu știu
 
 ### Când afli că vin câteva zile de ger, ce faci? Alege tot ce se potrivește.
@@ -24,19 +23,19 @@
 2. Scot haine mai groase
 3. Dau drumul mai tare la încălzire
 4. Pregătesc mașina pentru frig
-5. Îmi fac mai puține drumuri
-6. Nimic diferit
+5. Fac mai puține drumuri
+6. Altceva
+7. Nimic diferit
 
-### Cât de îngrijorat(ă) ești de cât vei plăti la încălzire pentru zilele de ger de la începutul lui decembrie?
+### În zilele de ger de la sfârșitul lui noiembrie, cât de cald ți-a fost în locuință?
 
-| id | cost-incalzire-ger |
+| id | caldura-acasa-ger |
 |---|---|
 | type | scale |
-| measures | expectation |
+| measures | experience |
 | where | romania |
-| scale | Deloc îngrijorat(ă) … Foarte îngrijorat(ă) |
-| na | Nu plătesc eu încălzirea |
-| outlook | 1: 1, 2: 0.5, 3: 0, 4: -0.5, 5: -1 |
+| scale | Foarte frig … Destul de cald |
+| outlook | 1: -1, 2: -0.5, 3: 0, 4: 0.5, 5: 1 |
 
 ### În zilele de ger, cât de ușor îți este să ajungi unde ai nevoie (la serviciu, la școală, la cumpărături)?
 
@@ -46,19 +45,5 @@
 | measures | experience |
 | where | romania |
 | scale | Foarte greu … Foarte ușor |
-| na | Nu ies din casă în zilele de ger |
+| na | Nu am drumuri de făcut în zilele de ger |
 | outlook | 1: -1, 2: -0.5, 3: 0, 4: 0.5, 5: 1 |
-
-### În zilele de ger, cât de des verifici dacă o rudă sau un vecin în vârstă e bine?
-
-| id | grija-varstnici |
-|---|---|
-| type | single |
-| measures | experience |
-| where | romania |
-| na | Nu am rude sau vecini în vârstă |
-
-1. În fiecare zi
-2. La câteva zile
-3. Rar
-4. Niciodată
