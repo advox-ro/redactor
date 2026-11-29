@@ -1,13 +1,14 @@
 - demografie-munca-diaspora-058
 - demografie-munca-diaspora-077
 
-### Cât de greu crezi că îi este unui tânăr din județul tău să-și găsească primul loc de muncă?
+### Cât de ușor crezi că îi este unui tânăr din județul tău să-și găsească primul loc de muncă?
 
 | id | primul-job-judet |
 |---|---|
 | type | scale |
-| measures | expectation |
+| measures | opinion |
 | where | romania |
+| na | Nu știu |
 | scale | Foarte greu … Foarte ușor |
 | outlook | 1: -1, 2: -0.5, 3: 0, 4: 0.5, 5: 1 |
 
@@ -25,7 +26,7 @@
 4. Altfel
 5. Nu țin minte
 
-### I-ai recomanda unui tânăr din familia ta o școală în care învață o meserie direct la o firmă?
+### I-ai recomanda unui tânăr din familia ta o școală profesională în care elevii învață meseria și la o firmă?
 
 | id | ucenicie-recomandare |
 |---|---|
@@ -34,6 +35,5 @@
 | na | Nu am tineri în familie |
 
 1. Da
-2. Poate
-3. Nu
-4. Nu știu
+2. Nu
+3. Nu știu

@@ -1,6 +1,6 @@
 ---
 title: Tinerii și primul loc de muncă
-summary: În aprilie–iunie 2026, 30,7% dintre tinerii activi de 15–24 de ani nu aveau loc de muncă, arată datele Eurostat. Cum a fost pentru tine.
+summary: În aprilie–iunie 2026, 30,7% dintre tinerii de 15–24 de ani care lucrau sau își căutau de lucru nu aveau loc de muncă.
 tags: [muncă, educație]
 date: 2026-11-28
 stat: { value: "30,7%", label: "dintre tinerii de 15–24 de ani care lucrează sau își caută de lucru nu aveau loc de muncă în aprilie–iunie 2026", quote: "Șomajul în rândul tinerilor între 15 și 24 de ani a ajuns la 30,7% în trimestrul al doilea din 2026.", source: 1 }
@@ -16,10 +16,10 @@ quiz: somaj-tineri-europa
 
 ## Carduri
 
-### Aproape un tânăr din trei, fără loc de muncă
+### Aproape unul din trei tineri activi, fără loc de muncă
 tip: parte
 - 30,7%
-dintre tinerii de 15–24 de ani care lucrează sau își caută de lucru nu aveau loc de muncă în aprilie–iunie 2026. Cei care nu caută de lucru, de exemplu pentru că învață, nu intră în calcul.
+dintre tinerii activi de 15–24 de ani, adică cei care lucrează sau își caută activ de lucru, nu aveau loc de muncă în aprilie–iunie 2026. Tinerii care nu caută de lucru, de exemplu pentru că învață, nu intră în calcul.
 > „Aproape unul din trei tineri români activi nu are un loc de muncă.” [1]
 > „Șomajul în rândul tinerilor între 15 și 24 de ani a ajuns la 30,7% în trimestrul al doilea din 2026.” [1]
 > „Tinerii care nu lucrează și nici nu caută un loc de muncă nu sunt incluși în calcul.” [2]
@@ -28,19 +28,21 @@ dintre tinerii de 15–24 de ani care lucrează sau își caută de lucru nu ave
 tip: comparație
 - Bosnia și Herțegovina: 32,2%
 - România: 30,7%
+- Spania: 23,9%
 - Media UE: 15,6%
 - Malta: 6,8%
-Doar în Bosnia și Herțegovina șomajul tinerilor era mai mare. În Malta era cel mai mic.
+Doar în Bosnia și Herțegovina șomajul tinerilor era mai mare. Și în țări mari din UE, ca Spania, e ridicat. În Malta era cel mai mic.
 > „Șomajul în rândul tinerilor între 15 și 24 de ani a ajuns la 30,7% în trimestrul al doilea din 2026. Analiza Euronews plasează România pe locul doi din 35 de țări europene.” [1]
 > „Doar Bosnia și Herțegovina stă mai rău, cu 32,2%.” [1]
 > „Media Uniunii Europene este de 15,6%, de trei ori mai mare decât la persoanele între 25 și 74 de ani.” [1]
 > „Cele mai mici rate sunt în Malta, cu 6,8%, și în Germania, cu 7,3%.” [1]
+> „Printre marile economii ale UE, Italia are 18,2%, Franța 21,6%, iar Spania 23,9%.” [1]
 
 ### Tinerii, față de adulți
 tip: comparație
 - Tineri, 15–24 de ani: 30,7%
 - Adulți, 25–74 de ani: 5,2%
-La tineri, șomajul e de 5,9 ori mai mare decât la adulți. E cea mai mare diferență din Europa.
+La tineri, șomajul e de 5,9 ori mai mare decât la adulți. E cea mai mare diferență din Europa. La adulți, șomajul e mic.
 > „Șomajul în rândul tinerilor între 15 și 24 de ani a ajuns la 30,7% în trimestrul al doilea din 2026.” [1]
 > „Rata șomajului în rândul tinerilor din România a ajuns la 30,7%, în timp ce în grupa de vârstă 25-74 de ani a fost de numai 5,2%.” [2]
 > „Diferența față de adulți este cea mai mare din Europa: 25,5 puncte procentuale. Rata șomajului la tineri este de 5,9 ori mai mare decât la adulți.” [1]
@@ -49,10 +51,16 @@ La tineri, șomajul e de 5,9 ori mai mare decât la adulți. E cea mai mare dife
 tip: listă
 - Au mai puțină experiență
 - Încearcă mai multe joburi până îl găsesc pe cel potrivit
-- Sunt primii afectați când economia merge mai încet
-Specialiștii spun că o parte din diferența față de adulți e normală, peste tot în Europa.
+- Sunt adesea primii afectați când economia merge mai încet
+Specialiștii spun că o parte din diferența față de adulți e normală.
 > „Experții spun că o parte din diferență este normală. Tinerii au mai puțină experiență, iar angajatorii aleg adesea pe cineva mai pregătit. Mulți încearcă, în plus, mai multe joburi până îl găsesc pe cel potrivit.” [1]
 > „În plus, tinerii sunt adesea primii afectați atunci când economia încetinește: sunt angajați mai târziu și își pierd mai repede locurile de muncă în perioadele dificile.” [2]
+
+### De peste trei ori: greutăți speciale
+tip: text
+O specialistă de la Organizația Internațională a Muncii spune că un șomaj al tinerilor de două-trei ori mai mare decât al adulților e normal. Peste trei ori, tinerii au greutăți speciale când își caută de lucru. În România, e de 5,9 ori.
+> „Potrivit lui Elder, un raport între 2 și 3 poate fi considerat normal. Peste 3, el arată că tinerii se lovesc de greutăți speciale când își caută de lucru.” [1]
+> „Rata șomajului la tineri este de 5,9 ori mai mare decât la adulți.” [1]
 
 ### Unde ajută ucenicia
 tip: text
@@ -64,7 +72,7 @@ tip: text
 tip: comparație
 - România: 19,2%
 - Media UE: 11%
-dintre tinerii de 15–29 de ani nici nu lucrau, nici nu învățau în 2025. În România e cea mai mare parte din UE.
+dintre tinerii de 15–29 de ani nici nu lucrau, nici nu învățau în 2025. E cel mai mare procent din UE.
 > „România are și cea mai mare pondere din UE de tineri care nici nu muncesc, nici nu învață. În 2025, ei reprezentau 19,2% dintre tinerii între 15 și 29 de ani, potrivit Eurostat. Media europeană este de 11%.” [1]
 
 ### Nu e ceva nou
@@ -78,10 +86,10 @@ Eurostat, biroul de statistică al Uniunii Europene, a publicat cifrele despre �
 > „Aproape unul din trei tineri români activi nu are un loc de muncă. Șomajul în rândul tinerilor între 15 și 24 de ani a ajuns la 30,7% în trimestrul al doilea din 2026. Analiza Euronews plasează România pe locul doi din 35 de țări europene.” [1]
 > „România înregistrează cea mai mare diferență din Europa între rata șomajului în rândul tinerilor și cea a persoanelor adulte, potrivit datelor Eurostat pentru trimestrul al doilea din 2026.” [2]
 
-Rata șomajului arată cât de mulți dintre cei care lucrează sau își caută de lucru nu au un loc de muncă. Tinerii care învață și nu caută de lucru nu intră în calcul. Așadar, aproape unul din trei tineri care voiau să lucreze nu aveau un loc de muncă.
+Rata șomajului arată cât de mulți dintre cei care lucrează sau își caută de lucru nu au un loc de muncă. Tinerii care învață și nu caută de lucru nu intră în calcul. Așadar, aproape unul din trei tineri care lucrau sau își căutau activ de lucru nu aveau un loc de muncă.
 > „Datele includ doar persoanele active pe piața muncii, adică pe cele care au un loc de muncă sau care îl caută în mod activ. Tinerii care nu lucrează și nici nu caută un loc de muncă nu sunt incluși în calcul.” [2]
 
-[card: Aproape un tânăr din trei, fără loc de muncă]
+[card: Aproape unul din trei tineri activi, fără loc de muncă]
 
 ### România și restul Europei
 
@@ -105,15 +113,20 @@ La adulții de 25–74 de ani, șomajul a fost în România de 5,2%. La tineri e
 
 ### De ce
 
-Specialiștii spun că, peste tot, tinerii au un șomaj mai mare decât adulții. Au mai puțină experiență, iar angajatorii aleg adesea pe cineva mai pregătit. Mulți încearcă mai multe joburi până îl găsesc pe cel potrivit. Când economia merge mai încet, tinerii sunt angajați mai târziu și își pierd mai repede locul de muncă.
+Specialiștii spun că o parte din diferența dintre tineri și adulți e normală. Tinerii au mai puțină experiență, iar angajatorii aleg adesea pe cineva mai pregătit. Mulți încearcă mai multe joburi până îl găsesc pe cel potrivit. Când economia merge mai încet, tinerii sunt angajați mai târziu și își pierd mai repede locul de muncă.
 > „Experții spun că o parte din diferență este normală. Tinerii au mai puțină experiență, iar angajatorii aleg adesea pe cineva mai pregătit. Mulți încearcă, în plus, mai multe joburi până îl găsesc pe cel potrivit.” [1]
 > „În plus, tinerii sunt adesea primii afectați atunci când economia încetinește: sunt angajați mai târziu și își pierd mai repede locurile de muncă în perioadele dificile.” [2]
 
 [card: De ce le e mai greu tinerilor]
 
-Sara Elder, de la Organizația Internațională a Muncii, spune că un șomaj al tinerilor de două sau trei ori mai mare decât al adulților poate fi considerat normal. Când e de peste trei ori mai mare, tinerii se lovesc de greutăți speciale când își caută de lucru. Raportul e mai mare acolo unde tinerii încep să lucreze mai ales cu contracte scurte, pe o perioadă limitată.
+Sara Elder lucrează la Organizația Internațională a Muncii, o agenție a ONU. Ea spune că un șomaj al tinerilor de două sau trei ori mai mare decât al adulților poate fi considerat normal. Când e de peste trei ori mai mare, tinerii se lovesc de greutăți speciale când își caută de lucru. În România, e de 5,9 ori mai mare.
+> „Rata șomajului la tineri este de 5,9 ori mai mare decât la adulți.” [1]
 > „Potrivit lui Elder, un raport între 2 și 3 poate fi considerat normal. Peste 3, el arată că tinerii se lovesc de greutăți speciale când își caută de lucru.” [1]
-> „Raportul este mai mare în țările unde tinerii intră pe piața muncii mai ales prin contracte scurte, temporare.” [1]
+
+[card: De peste trei ori: greutăți speciale]
+
+Diferența dintre tineri și adulți e mai mare în țările unde tinerii încep să lucreze mai ales cu contracte scurte, pe o perioadă limitată. Un profesor spaniol, Juan J. Dolado, spune că concedierile și contractele foarte scurte pot lăsa „cicatrici” în cariera tinerilor.
+> „Raportul este mai mare în țările unde tinerii intră pe piața muncii mai ales prin contracte scurte, temporare. Concedierile și contractele foarte scurte pot lăsa „cicatrici” în cariera tinerilor, avertizează Dolado.” [1]
 
 ### Ce fac țările cu șomaj mic
 
@@ -126,13 +139,13 @@ Sara Elder, de la Organizația Internațională a Muncii, spune că un șomaj al
 
 ### Tinerii care nici nu muncesc, nici nu învață
 
-România are și cea mai mare parte din UE de tineri care nici nu lucrează, nici nu învață. În 2025, ei erau 19,2% dintre tinerii de 15–29 de ani. Media europeană e de 11%. OCDE, o organizație a țărilor dezvoltate, vede în rezultatele slabe de la școală una dintre principalele cauze.
+România are și cel mai mare procent din UE de tineri care nici nu lucrează, nici nu învață. În 2025, ei erau 19,2% dintre tinerii de 15–29 de ani. Media europeană e de 11%. OCDE, o organizație a țărilor dezvoltate, vede în rezultatele slabe de la școală una dintre principalele cauze.
 > „România are și cea mai mare pondere din UE de tineri care nici nu muncesc, nici nu învață. În 2025, ei reprezentau 19,2% dintre tinerii între 15 și 29 de ani, potrivit Eurostat. Media europeană este de 11%.” [1]
 > „Organizația pentru Cooperare și Dezvoltare Economică (OCDE) vede în rezultatele slabe de la școală una dintre principalele cauze.” [1]
 
 [card: Nici la muncă, nici la școală]
 
-Problema nu e nouă. Șomajul tinerilor din România e peste media UE din 2007, anul în care România a intrat în Uniunea Europeană, arată Fundația Friedrich Ebert.
+Problema nu e nouă. Șomajul tinerilor din România e peste media UE din 2007, anul în care România a intrat în Uniunea Europeană, arată Fundația Friedrich Ebert, o fundație germană.
 > „Problema nu este nouă. Șomajul în rândul tinerilor din România este peste media UE din 2007, anul aderării, arată Fundația Friedrich Ebert.” [1]
 
 ## Surse
