@@ -58,7 +58,7 @@ Specialiștii spun că o parte din diferența față de adulți e normală.
 
 ### De peste trei ori: greutăți speciale
 tip: text
-O specialistă de la Organizația Internațională a Muncii spune că un șomaj al tinerilor de două-trei ori mai mare decât al adulților e normal. Peste trei ori, tinerii au greutăți speciale când își caută de lucru. În România, e de 5,9 ori.
+O specialistă de la Organizația Internațională a Muncii spune că un șomaj al tinerilor de două-trei ori mai mare decât al adulților e normal. Când e de peste trei ori mai mare, tinerii au greutăți speciale când își caută de lucru. În România, e de 5,9 ori.
 > „Potrivit lui Elder, un raport între 2 și 3 poate fi considerat normal. Peste 3, el arată că tinerii se lovesc de greutăți speciale când își caută de lucru.” [1]
 > „Rata șomajului la tineri este de 5,9 ori mai mare decât la adulți.” [1]
 
