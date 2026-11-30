@@ -8,8 +8,9 @@
 
 1. Da, una nouă
 2. Da, una la mâna a doua
-3. Nu
-4. Nu știu
+3. Da, dar încă nu știu dacă nouă sau la mâna a doua
+4. Nu
+5. Nu știu
 
 ### Dacă ți-ai cumpăra acum o mașină nouă, cu ce ar merge?
 
@@ -17,7 +18,6 @@
 |---|---|
 | type | single |
 | measures | priority |
-| where | romania |
 | na | Nu mi-aș cumpăra o mașină nouă |
 
 1. Benzină
@@ -28,28 +28,28 @@
 6. GPL
 7. Nu știu
 
-### Cât în plus ai fi dispus(ă) să plătești pe o mașină nouă care face mai puțin praf din frâne și anvelope?
+### Cât în plus ai fi dispus(ă) să plătești pe o mașină nouă ale cărei frâne lasă mai puțin praf?
 
 | id | plata-in-plus |
 |---|---|
 | type | single |
 | measures | tradeoff |
-| where | romania |
 | na | Nu mi-aș cumpăra o mașină nouă |
 
 1. Nimic în plus
-2. Puțin în plus
-3. Mult în plus
-4. Nu știu
+2. Sub 2% din preț
+3. 2–5% din preț
+4. Peste 5% din preț
+5. Nu știu
 
-### Cât de util ți-ar fi să vezi pe telefon consumul, poluarea și starea bateriei unei mașini înainte s-o cumperi?
+### Cât de util ți-ar fi ca, la cumpărarea unei mașini noi, să poți vedea pe telefon cât consumă ea?
 
 | id | pasaport-mediu |
 |---|---|
 | type | scale |
 | measures | opinion |
-| where | romania |
 | scale | Deloc util … Foarte util |
+| na | Nu plănuiesc să cumpăr o mașină |
 
 ### În ultimele 12 luni, cât de des ai simțit că aerul de pe străzile pe unde umbli e poluat de mașini?
 
@@ -60,7 +60,7 @@
 | where | romania |
 
 1. Niciodată
-2. Rar
+2. Mai rar de o dată pe lună
 3. Lunar
 4. Săptămânal
 5. Zilnic

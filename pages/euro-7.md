@@ -17,9 +17,10 @@ quiz: euro-7
 
 ### O regulă nouă pentru mașinile noi
 tip: text
-Din 29 noiembrie 2026, un model nou de mașină sau de dubă mică trebuie să respecte norma Euro 7 a Uniunii Europene ca să fie aprobat pentru vânzare. Pentru prima dată, regula privește și frânele, anvelopele și bateriile, nu doar țeava de eșapament.
+Din 29 noiembrie 2026, un model nou de mașină sau de dubă mică trebuie să respecte norma Euro 7 a Uniunii Europene ca să fie aprobat pentru vânzare. Pentru prima dată, regula privește și frânele, anvelopele (din 2028) și bateriile, nu doar țeava de eșapament.
 > „Norma Euro 7 se aplică de duminică, 29 noiembrie 2026, la omologarea noilor tipuri de autoturisme și autoutilitare ușoare în Uniunea Europeană, inclusiv în România.” [2]
-> „Pentru prima dată, legea europeană nu mai privește doar țeava de eșapament, ci și frânele, anvelopele și bateriile, relatează Mediafax.” [5]
+> „Frânele, anvelopele și durabilitatea bateriilor intră, de asemenea, în sfera regulilor, inclusiv în cazul mașinilor complet electrice.” [4]
+> „În cazul anvelopelor, prima dată din calendar este 1 iulie 2028, când cerințele privind uzura se vor aplica noilor tipuri de anvelope din clasa C1, folosite în principal la autoturisme.” [2]
 
 ### Mașina ta rămâne cum e
 tip: text
@@ -30,10 +31,10 @@ Mașinile deja înmatriculate nu trebuie schimbate sau adaptate. Mașinile Euro 
 ### Pe etape
 tip: cronologie
 - 29 noiembrie 2026: modelele noi
-- 29 noiembrie 2027: toate mașinile noi înmatriculate
+- 29 noiembrie 2027: toate mașinile noi, la prima înmatriculare
 - 1 iulie 2028: tipurile noi de anvelope
-- 1 ianuarie 2035: aceeași limită la frâne pentru toate
-Până pe 28 noiembrie 2027 se mai pot vinde și înmatricula mașini noi aprobate după vechea normă, Euro 6.
+- 1 ianuarie 2035: aceeași limită de praf la frâne pentru toate mașinile
+Până atunci se mai pot vinde mașini noi aprobate după vechea normă, Euro 6.
 > „Norma Euro 7 se aplică de duminică, 29 noiembrie 2026, la omologarea noilor tipuri de autoturisme și autoutilitare ușoare în Uniunea Europeană, inclusiv în România.” [2]
 > „De la 29 noiembrie 2027, cerințele se extind, ca regulă generală, la toate autoturismele și autoutilitarele ușoare noi, inclusiv la exemplarele unor modele omologate anterior.” [2]
 > „În cazul anvelopelor, prima dată din calendar este 1 iulie 2028, când cerințele privind uzura se vor aplica noilor tipuri de anvelope din clasa C1, folosite în principal la autoturisme.” [2]
@@ -42,15 +43,17 @@ Până pe 28 noiembrie 2027 se mai pot vinde și înmatricula mașini noi aproba
 
 ### Cât praf pot face frânele
 tip: comparație
-- Mașini electrice: 3 mg/km
+- Mașini complet electrice: 3 mg/km
 - Celelalte mașini, inclusiv hibride: 7 mg/km
-Atâtea miligrame de praf fin pe kilometru au voie să lase frânele. Mașinile electrice au o limită mai mică pentru că frânează mai des cu motorul și mai rar cu discurile.
+Atâtea miligrame de praf fin pe kilometru au voie să lase frânele. Mașinile electrice au o limită mai mică pentru că frânează mai des cu motorul și mai rar cu discurile. Din 2035, limita de 3 mg/km e pentru toate.
+> „De la 1 ianuarie 2035, regulamentul prevede o limită de 3 mg/km pentru toate tipurile de propulsie din aceste două categorii de vehicule.” [2]
 > „Pentru autoturisme și majoritatea autoutilitarelor ușoare, limita inițială este de 3 mg de particule PM10 pe kilometru la vehiculele complet electrice și de 7 mg/km la celelalte tipuri de propulsie, inclusiv la hibride.” [2]
 > „Pentru mașinile complet electrice, care frânează mai puțin cu discurile datorită recuperării energiei, limita este de 3 mg/km.” [1]
 
 ### De ce frânele și anvelopele
 tip: text
-Praful fin din frâne și anvelope ar putea ajunge curând, după estimări, cea mai mare parte din praful pe care îl face traficul. Pentru gazele de eșapament, limitele rămân cele de la Euro 6.
+După estimări, praful fin din frâne și anvelope ar putea ajunge curând până la 90% din praful pe care îl lasă traficul. Pentru gazele de eșapament, limitele rămân cele de la Euro 6, dar testele numără și particule mai mici.
+> „Testele devin însă mai stricte, deoarece iau în calcul și particule mai mici eliminate prin eșapament.” [3]
 > „Noutatea este că norma Euro 7 reglementează particulele fine eliberate prin uzura frânelor și a anvelopelor. Potrivit estimărilor, acestea ar urma să reprezinte în curând până la 90% din toate particulele emise de transportul rutier.” [1]
 > „Limitele pentru gazele de eșapament rămân cele din Euro 6, scrie Euronews .” [1]
 
@@ -58,7 +61,7 @@ Praful fin din frâne și anvelope ar putea ajunge curând, după estimări, cea
 tip: comparație
 - După 5 ani sau 100.000 km: 80%
 - După 8 ani sau 160.000 km: 72%
-Atât trebuie să păstreze cel puțin bateria unei mașini electrice sau hibride care se încarcă la priză, din cât ținea la început. Contează pragul atins primul.
+Atât trebuie să mai țină, cel puțin, bateria unei mașini electrice sau hibride cu priză, față de cât ținea când era nouă. Se ia în calcul ce vine întâi: anii sau kilometrii.
 > „La autoturismele complet electrice și la hibridele plug-in, bateria trebuie să păstreze cel puțin 80% din capacitatea energetică inițială până la cinci ani sau 100.000 km și cel puțin 72% în etapa următoare, până la opt ani sau 160.000 km.” [2]
 > „Acum, bateria trebuie să păstreze 80% din performanța inițială până la 5 ani sau 100.000 de kilometri, și 72% până la 8 ani sau 160.000 de kilometri.” [1]
 > „În fiecare caz se ia în calcul pragul atins primul, fie vechimea, fie kilometrajul.” [2]
@@ -66,16 +69,16 @@ Atât trebuie să păstreze cel puțin bateria unei mașini electrice sau hibrid
 ### Datele mașinii, pe telefon
 tip: listă
 - Consumul de carburant sau de curent
-- Cât poluează
+- Emisiile de dioxid de carbon
 - Cât merge pe baterie
 - Cât rezistă bateria
 Cine cumpără o mașină Euro 7 primește un „pașaport de mediu”: scanează un cod QR și vede pe telefon aceste date.
 > „Cumpărătorul unei mașini Euro 7 va primi și un pașaport digital de mediu. Prin scanarea unui cod QR, va putea vedea pe telefon consumul și emisiile declarate pentru mașina respectivă, precum și autonomia, în cazul unui model electric.” [3]
 > „Regulamentul introduce și un pașaport de mediu al vehiculului, care va pune la dispoziția cumpărătorilor date precum emisiile de CO₂, consumul de carburant sau de electricitate, autonomia electrică și durabilitatea bateriei, după caz.” [2]
 
-### Mașini noi mai scumpe?
+### Mașinile noi s-ar putea scumpi
 tip: text
-Mediafax scrie că noile cerințe ar putea scumpi mașinile noi. Producătorii lucrează la plăcuțe de frână mai ușoare și mai rezistente și încearcă filtre care să prindă praful.
+Mediafax scrie că noile cerințe ar putea scumpi mașinile noi. Articolele nu spun cu cât. Producătorii lucrează la plăcuțe de frână mai ușoare și mai rezistente și încearcă filtre care să prindă praful.
 > „Noile cerințe ar putea scumpi mașinile noi.” [1]
 > „Pentru a se încadra, producătorii lucrează la plăcuțe de frână mai ușoare și mai rezistente, din compozite organice, și testează filtre speciale de particule.” [1]
 
@@ -103,7 +106,7 @@ Regulile vin treptat. Din 29 noiembrie 2027, noua normă devine obligatorie pent
 > „Modelele omologate după Euro 6 pot fi vândute și înmatriculate până pe 28 noiembrie 2027.” [1]
 > „Pentru producătorii de serie mică, termenul este 1 iulie 2030.” [2]
 
-Pentru anvelope, primele reguli despre cât de repede se tocesc vin de la 1 iulie 2028, pentru tipurile noi de anvelope de mașină. Adevărul, citând o analiză a ICCT, o organizație de cercetare în transport, scrie că din iulie 2030 vor fi vizate anvelopele montate pe mașinile noi, iar din iulie 2032 toate anvelopele noi vândute.
+Pentru anvelope, primele reguli despre cât de repede se tocesc vin de la 1 iulie 2028, pentru tipurile noi de anvelope de mașină. Adevărul, citând Euronews și o analiză a ICCT, o organizație de cercetare în transport, scrie că din iulie 2030 vor fi vizate anvelopele montate pe mașinile noi, iar din iulie 2032 toate anvelopele noi vândute.
 > „În cazul anvelopelor, prima dată din calendar este 1 iulie 2028, când cerințele privind uzura se vor aplica noilor tipuri de anvelope din clasa C1, folosite în principal la autoturisme.” [2]
 > „Etapele următoare vizează anvelopele montate pe vehiculele noi, din iulie 2030, și toate anvelopele noi introduse pe piață, din iulie 2032.” [4]
 
@@ -127,7 +130,7 @@ La mașini și la cele mai multe dube mici, frânele au voie să lase cel mult 3
 
 ### Bateriile
 
-Până acum, mașinile electrice nu intrau sub normele Euro. Acum, bateria unei mașini electrice sau a unei hibride care se încarcă la priză trebuie să păstreze cel puțin 80% din cât ținea la început după 5 ani sau 100.000 de kilometri și cel puțin 72% după 8 ani sau 160.000 de kilometri. Contează pragul atins primul. La dubele mici electrice, pragurile sunt 75% și 67%.
+Până acum, mașinile electrice nu intrau sub normele Euro. Acum, bateria unei mașini electrice sau a unei hibride care se încarcă la priză trebuie să păstreze cel puțin 80% din cât ținea la început după 5 ani sau 100.000 de kilometri și cel puțin 72% după 8 ani sau 160.000 de kilometri. Contează pragul atins primul. La dubele mici electrice sau hibride cu priză, pragurile sunt 75% și 67%.
 > „Până acum, mașinile electrice, considerate „fără emisii”, nu intrau sub normele Euro.” [1]
 > „Acum, bateria trebuie să păstreze 80% din performanța inițială până la 5 ani sau 100.000 de kilometri, și 72% până la 8 ani sau 160.000 de kilometri.” [1]
 > „În fiecare caz se ia în calcul pragul atins primul, fie vechimea, fie kilometrajul.” [2]
@@ -149,7 +152,7 @@ Ca să se încadreze în limite, producătorii lucrează la plăcuțe de frână
 > „Pentru a se încadra, producătorii lucrează la plăcuțe de frână mai ușoare și mai rezistente, din compozite organice, și testează filtre speciale de particule.” [1]
 > „Noile cerințe ar putea scumpi mașinile noi.” [1]
 
-[card: Mașini noi mai scumpe?]
+[card: Mașinile noi s-ar putea scumpi]
 
 ## Surse
 
@@ -157,4 +160,3 @@ Ca să se încadreze în limite, producătorii lucrează la plăcuțe de frână
 2. Euro 7 se aplică de astăzi noilor omologări auto în UE / Limite pentru particulele de la frâne și cerințe pentru baterii — G4Media. https://www.g4media.ro/euro-7-se-aplica-de-astazi-noilor-omologari-auto-in-ue-limite-pentru-particulele-de-la-frane-si-cerinte-pentru-bateriile-masinilor-electrice-si-hibride-plug-in.html
 3. Norma de poluare Euro 7 se aplică de duminică și în România. Ce reguli noi trebuie să respecte mașinile — Bihoreanul. https://www.ebihoreanul.ro/stiri/norma-de-poluare-euro-7-se-aplica-de-duminica-si-in-romania-ce-reguli-noi-trebuie-sa-respecte-masinile-206967.html
 4. Obligații noi în industria auto din UE: ce trebuie să schimbe producătorii — Adevărul. https://adevarul.ro/stiri-interne/societate/obligatii-noi-in-industria-auto-din-ue-ce-trebuie-2575393.html
-5. Schimbare majoră pentru șoferi: ce înseamnă noua normă Euro 7 — Știri pe surse. https://www.stiripesurse.ro/sferi-obligatie-europa_3940805
