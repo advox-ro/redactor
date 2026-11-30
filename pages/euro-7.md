@@ -34,7 +34,7 @@ tip: cronologie
 - 29 noiembrie 2027: toate mașinile noi, la prima înmatriculare
 - 1 iulie 2028: tipurile noi de anvelope
 - 1 ianuarie 2035: aceeași limită de praf la frâne pentru toate mașinile
-Până atunci se mai pot vinde mașini noi aprobate după vechea normă, Euro 6.
+Până în noiembrie 2027 se mai pot vinde mașini noi aprobate după vechea normă, Euro 6.
 > „Norma Euro 7 se aplică de duminică, 29 noiembrie 2026, la omologarea noilor tipuri de autoturisme și autoutilitare ușoare în Uniunea Europeană, inclusiv în România.” [2]
 > „De la 29 noiembrie 2027, cerințele se extind, ca regulă generală, la toate autoturismele și autoutilitarele ușoare noi, inclusiv la exemplarele unor modele omologate anterior.” [2]
 > „În cazul anvelopelor, prima dată din calendar este 1 iulie 2028, când cerințele privind uzura se vor aplica noilor tipuri de anvelope din clasa C1, folosite în principal la autoturisme.” [2]
