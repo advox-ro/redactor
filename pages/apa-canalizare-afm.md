@@ -16,11 +16,11 @@ quiz: apa-canalizare-afm
 
 ## Carduri
 
-### Primăriile au două săptămâni să se înscrie
+### Înscrieri între 15 și 30 decembrie
 tip: cronologie
 - 15 decembrie, ora 10:00: începe înscrierea
 - 30 decembrie, ora 23:59: se încheie
-Cererile se fac doar pe internet, pe site-ul AFM, iar fiecare primărie poate trimite o singură cerere.
+Cererile se fac doar pe internet, pe site-ul AFM. Fiecare comună, oraș sau județ poate trimite o singură cerere.
 > „Sesiunea de înscrieri se va deschide marți, 15 decembrie, la ora 10:00, și se va încheia pe 30 decembrie, la ora 23:59.” [1]
 > „Întregul proces de aplicare se va desfășura exclusiv online, prin intermediul aplicației informatice disponibile pe site-ul www.afm.ro.” [1]
 > „Un solicitant poate depune o singură cerere de finanțare în cadrul aceleiași sesiuni de înscriere.” [2]
@@ -30,7 +30,7 @@ tip: listă
 - Rețele noi de apă și canalizare
 - Extinderea celor care există
 - Modernizarea celor vechi
-Banii vin de la Administrația Fondului pentru Mediu (AFM), o instituție a statului care plătește proiecte pentru mediu. Îi pot cere comunele, orașele, județele și sectoarele Bucureștiului.
+Banii vin de la Administrația Fondului pentru Mediu (AFM), o instituție a statului care plătește proiecte pentru mediu. Îi pot cere comunele, orașele, municipiile, județele și sectoarele Bucureștiului.
 > „Autoritățile locale care doresc să înființeze, să extindă sau să modernizeze rețelele de canalizare și apă vor putea depune proiecte începând de marți, 15 decembrie, transmite Agerpres.” [1]
 > „Programul se adresează unităților administrativ-teritoriale la nivel de comună, oraș, municipiu și județ, precum și subdiviziunilor administrativ-teritoriale ale municipiului București.” [1]
 
@@ -53,12 +53,13 @@ Cel mai mult pe care îl poate primi o singură comună, un oraș sau un județ,
 ### Statul plătește aproape tot
 tip: parte
 - 97%
-din costul unui proiect îl poate plăti statul. Primăria pune restul, cel puțin 3%.
+din cheltuielile acceptate de program le poate plăti statul. Primăria pune cel puțin 3%, din bugetul ei. La unele proiecte, statul plătește cel mult 92%.
 > „Finanțarea nerambursabilă se acordă în procent de maximum 97% din valoarea cheltuielilor eligibile, ceea ce înseamnă că autoritățile locale trebuie să asigure o contribuție proprie de minimum 3%.” [1]
+> „Pentru proiectele care contribuie la conformarea aglomerărilor vizate de Cauza C-668/25, procentul maxim de finanțare este de 92%, iar contribuția minimă este de 8%.” [2]
 
 ### Ce e nou: o listă de rezervă
 tip: text
-Proiectele bune care nu mai încap în buget nu sunt respinse. Ele așteaptă pe o listă și primesc bani, în ordinea punctajului, când se eliberează fonduri.
+Proiectele care îndeplinesc condițiile, dar nu mai încap în buget, intră pe o listă. Pot primi bani mai târziu, în ordinea punctajului, dacă se eliberează fonduri. Lista e valabilă cel mult 36 de luni.
 > „O noutate pentru sesiunea din acest an este introducerea listei de rezervă, pe care vor fi incluse proiectele eligibile care nu pot fi selectate inițial în limita bugetului disponibil.” [2]
 > „Noutatea acestei sesiuni este introducerea unei liste de rezervă, cu o valabilitate de maximum 36 de luni, care va permite finanțarea proiectelor eligibile, în ordinea punctajului obținut, pe măsură ce vor fi disponibilizate fonduri” [4]
 
@@ -70,7 +71,7 @@ are o primărie ca să termine lucrarea, de la semnarea contractului. Termenul s
 
 ## Articol
 
-Primăriile din toată țara pot cere bani de la stat ca să aducă apa de la rețea și canalizarea la mai multe case. Banii vin de la Administrația Fondului pentru Mediu (AFM), o instituție a statului care plătește proiecte pentru mediu. Pentru această rundă sunt 2,27 miliarde de lei.
+Primăriile și consiliile județene din toată țara pot cere bani de la stat ca să facă, să extindă sau să modernizeze rețelele de apă și canalizare. Banii vin de la Administrația Fondului pentru Mediu (AFM), o instituție a statului care plătește proiecte pentru mediu. Pentru această rundă sunt 2,27 miliarde de lei.
 > „Administrația Fondului pentru Mediu (AFM) lansează o nouă sesiune de finanțare pentru dezvoltarea infrastructurii de apă și canalizare din România, cu un buget total de 2,27 miliarde de lei.” [1]
 > „Bugetul alocat acestui program este de 2,27 miliarde de lei.” [2]
 
@@ -86,12 +87,12 @@ Pot cere bani comunele, orașele, municipiile, județele și sectoarele Bucureș
 > „Programul se adresează unităților administrativ-teritoriale la nivel de comună, oraș, municipiu și județ, precum și subdiviziunilor administrativ-teritoriale ale municipiului București.” [1]
 > „De asemenea, pot aplica asocierile fără personalitate juridică, încheiate între solicitanți din cadrul aceleiași regiuni.” [1]
 
-Înscrierea începe pe 15 decembrie, la ora 10:00, și se încheie pe 30 decembrie, la ora 23:59. Cererea se face doar pe internet, pe site-ul AFM, și fiecare primărie poate trimite una singură.
+Înscrierea începe pe 15 decembrie, la ora 10:00, și se încheie pe 30 decembrie, la ora 23:59. Cererea se face doar pe internet, pe site-ul AFM, și fiecare solicitant poate trimite una singură.
 > „Sesiunea de înscrieri se va deschide marți, 15 decembrie, la ora 10:00, și se va încheia pe 30 decembrie, la ora 23:59.” [1]
 > „Întregul proces de aplicare se va desfășura exclusiv online, prin intermediul aplicației informatice disponibile pe site-ul www.afm.ro.” [1]
 > „Un solicitant poate depune o singură cerere de finanțare în cadrul aceleiași sesiuni de înscriere.” [2]
 
-[card: Primăriile au două săptămâni să se înscrie]
+[card: Înscrieri între 15 și 30 decembrie]
 
 ### Cum se împart banii
 
@@ -105,7 +106,7 @@ Fiecare localitate are și o limită. Una cu mai puțin de 5.000 de locuitori po
 
 [card: Cât poate primi o localitate]
 
-Statul plătește cel mult 97% din costul unui proiect, iar primăria pune cel puțin 3% din bugetul ei. La proiectele legate de cauza C-668/25, statul plătește cel mult 92%, iar primăria cel puțin 8%. Articolele nu explică ce este această cauză.
+Statul plătește cel mult 97% din cheltuielile pe care programul le acceptă, iar primăria pune cel puțin 3% din bugetul ei. La unele proiecte, statul plătește cel mult 92%, iar primăria cel puțin 8%. Acestea sunt proiectele legate de un dosar numit în documente „Cauza C-668/25”.
 > „Finanțarea nerambursabilă se acordă în procent de maximum 97% din valoarea cheltuielilor eligibile, ceea ce înseamnă că autoritățile locale trebuie să asigure o contribuție proprie de minimum 3%.” [1]
 > „Există însă o excepție notabilă: pentru proiectele care contribuie la conformarea aglomerărilor vizate de Cauza C-668/25, procentul maxim de finanțare scade la 92%, iar contribuția minimă a beneficiarului crește la 8%.” [1]
 
@@ -113,7 +114,7 @@ Statul plătește cel mult 97% din costul unui proiect, iar primăria pune cel p
 
 ### Ce e nou și ce urmează
 
-Noutatea acestei runde e o listă de rezervă. Proiectele care îndeplinesc toate condițiile, dar pentru care nu mai sunt bani la început, intră pe această listă. Ele primesc bani mai târziu, în ordinea punctajului, pe măsură ce se eliberează fonduri. Lista e valabilă cel mult 36 de luni.
+Noutatea acestei runde e o listă de rezervă. Proiectele care îndeplinesc toate condițiile, dar pentru care nu mai sunt bani la început, intră pe această listă. Ele pot primi bani mai târziu, în ordinea punctajului, dacă se eliberează fonduri. Lista e valabilă cel mult 36 de luni.
 > „O noutate importantă a acestei sesiuni este introducerea listei de rezervă.” [1]
 > „Pe aceasta vor fi incluse proiectele care îndeplinesc toate condițiile de eligibilitate, dar care nu pot fi selectate inițial din cauza epuizării bugetului disponibil.” [1]
 > „Noutatea acestei sesiuni este introducerea unei liste de rezervă, cu o valabilitate de maximum 36 de luni, care va permite finanțarea proiectelor eligibile, în ordinea punctajului obținut, pe măsură ce vor fi disponibilizate fonduri” [4]
