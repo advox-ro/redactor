@@ -26,12 +26,14 @@ Consiliul Local Constanța a aprobat joi, 26 noiembrie 2026, reguli noi pentru c
 tip: comparație
 - Amenda cea mai mică: 150 lei
 - Amenda cea mai mare: 500 lei
-Cine e deranjat de alți călători poate anunța Poliția Locală.
-> „Amenzile pentru încălcarea noilor reguli sunt cuprinse între 150 și 500 de lei. Pasagerii care se confruntă cu astfel de situații pot sesiza Poliția Locală.” [2]
+Între aceste sume e amenda pentru fiecare dintre regulile noi.
+> „Amenzile pentru încălcarea noilor reguli sunt cuprinse între 150 și 500 de lei.” [2]
 
-### Cu căști, e voie
+### Cu căști, nu riști amendă
 tip: text
-Nu se pedepsește telefonul, ci sunetul care îi deranjează pe cei din jur. Cine vrea să asculte muzică sau să vadă un film cu sonor trebuie să poarte căști.
+Realitatea scrie, după regulament, că amenda se dă doar când sunetul îi deranjează pe ceilalți. Adevărul scrie că muzica și filmele cu sonor se ascultă obligatoriu cu căști. Cine e deranjat poate anunța Poliția Locală.
+> „Regulamentul precizează că sunt vizate situațiile în care volumul sau modul de desfășurare a acestor activități este „de natură să deranjeze ceilalți călători”.” [1]
+> „Pasagerii care se confruntă cu astfel de situații pot sesiza Poliția Locală.” [2]
 > „Astfel, folosirea funcției speaker în autobuz poate atrage o sancțiune dacă modul în care este purtată conversația afectează confortul celor din jur.” [1]
 > „Cei care vor să asculte melodii ori să urmărească videoclipuri cu sonor vor trebui să folosească obligatoriu căști.” [2]
 
@@ -39,8 +41,8 @@ Nu se pedepsește telefonul, ci sunetul care îi deranjează pe cei din jur. Cin
 tip: listă
 - Ocupi mai multe locuri
 - Îți pui picioarele pe scaune
-- Lipsa de igienă îi deranjează mult pe ceilalți
-Cine miroase puternic a alcool nu are voie să urce.
+- Ai o igienă care îi deranjează mult pe ceilalți
+Cine miroase neplăcut a alcool nu are voie să urce.
 > „De asemenea, printre comportamentele care pot atrage sancțiuni se numără ocuparea mai multor locuri, sprijinirea picioarelor pe scaune și situațiile în care lipsa igienei personale afectează semnificativ confortul celorlalți călători.” [2]
 > „Autoritățile au introdus și alte reguli de conduită, inclusiv interdicția accesului în mijloacele de transport în comun pentru persoanele care generează mirosuri neplăcute prin consumul de alcool.” [2]
 
@@ -60,6 +62,7 @@ Călătorii din autobuzele din Constanța au reguli noi. Consiliul Local, adică
 ### Ce nu mai e voie
 
 Nu mai e voie să asculți muzică, să vezi filme sau să vorbești la telefon pe difuzor atunci când volumul îi deranjează pe ceilalți călători. Amenda e între 150 și 500 de lei. Mai multe publicații scriu că e primul oraș din România cu astfel de amenzi.
+> „Un mare oraș devine primul din România care introduce sancțiuni pentru călătorii care ascultă muzică fără căști sau vorbesc la telefon pe difuzor în mijloacele de transport în comun.” [2]
 > „Potrivit documentului adoptat de Consiliul Local , călătorii nu mai au voie să asculte muzică sau să redea materiale audio și video prin difuzoarele dispozitivelor electronice atunci când volumul îi deranjează pe ceilalți pasageri.” [1]
 > „Aceeași regulă se aplică și convorbirilor telefonice purtate cu difuzorul activat.” [1]
 > „Sancțiunile prevăzute pentru aceste comportamente sunt cuprinse între 150 și 500 de lei.” [1]
@@ -67,16 +70,16 @@ Nu mai e voie să asculți muzică, să vezi filme sau să vorbești la telefon 
 
 [card: Cât poate costa]
 
-Nu orice folosire a telefonului aduce amendă, ci doar cea care îi deranjează pe cei din jur. Cine vrea să asculte muzică sau să vadă un film cu sonor trebuie să folosească căști. Călătorii deranjați pot anunța Poliția Locală.
+Publicațiile o spun puțin diferit. Realitatea, care citează regulamentul, scrie că amenda se dă doar când felul în care folosești telefonul îi deranjează pe cei din jur. Adevărul scrie că cine vrea să asculte muzică sau să vadă un film cu sonor trebuie să folosească obligatoriu căști. Călătorii deranjați pot anunța Poliția Locală. Articolele nu spun de când se aplică regulile și cine dă, de fapt, amenzile.
 > „Astfel, folosirea funcției speaker în autobuz poate atrage o sancțiune dacă modul în care este purtată conversația afectează confortul celor din jur.” [1]
 > „Cei care vor să asculte melodii ori să urmărească videoclipuri cu sonor vor trebui să folosească obligatoriu căști.” [2]
 > „Pasagerii care se confruntă cu astfel de situații pot sesiza Poliția Locală.” [2]
 
-[card: Cu căști, e voie]
+[card: Cu căști, nu riști amendă]
 
 ### Alte reguli
 
-Pot fi amendați și cei care ocupă mai multe locuri, își pun picioarele pe scaune sau a căror lipsă de igienă îi deranjează mult pe ceilalți călători. Cei care miros puternic a alcool nu au voie să urce. Măsurile vor să facă drumul cu autobuzul mai plăcut, iar autoritățile speră ca mai mulți localnici să aleagă transportul public.
+Pot fi amendați și cei care ocupă mai multe locuri, își pun picioarele pe scaune sau a căror lipsă de igienă îi deranjează mult pe ceilalți călători. Cei care miros neplăcut a alcool nu au voie să urce. Măsurile vor să facă drumul cu autobuzul mai plăcut. Observator News scrie că autoritățile speră ca transportul public să devină o variantă mai avantajoasă, pe care localnicii s-o aleagă.
 > „De asemenea, printre comportamentele care pot atrage sancțiuni se numără ocuparea mai multor locuri, sprijinirea picioarelor pe scaune și situațiile în care lipsa igienei personale afectează semnificativ confortul celorlalți călători.” [2]
 > „Autoritățile au introdus și alte reguli de conduită, inclusiv interdicția accesului în mijloacele de transport în comun pentru persoanele care generează mirosuri neplăcute prin consumul de alcool.” [2]
 > „Măsurile urmăresc să limiteze comportamentele care pot transforma o călătorie cu autobuzul într-o experiență neplăcută pentru ceilalți pasageri.” [2]
@@ -84,9 +87,10 @@ Pot fi amendați și cei care ocupă mai multe locuri, își pun picioarele pe s
 
 [card: Și alte amenzi]
 
-### Și în alte părți
+### Și în București
 
-Și Societatea de Transport București (STB) vrea să descurajeze vorbitul pe difuzor și muzica fără căști. Ideea a pornit de la petiția mamei unui tânăr cu autism, care spunea că zgomotul poate face o călătorie copleșitoare pentru cei sensibili la sunete. STB pregătește o campanie de informare și ia în calcul mai multe controale, dar nu a spus când ar începe.
+Și Societatea de Transport București (STB) vrea să descurajeze vorbitul pe difuzor și muzica fără căști. Ideea a pornit de la petiția mamei unui tânăr cu autism, care spunea că zgomotul poate face o călătorie copleșitoare pentru cei sensibili la sunete. STB pregătește o campanie de informare și ia în calcul mai multe controale, dar nu a spus când ar începe. Directorul companiei spune că regulamentul de acolo permite deja amenzi pentru cei care tulbură ordinea și liniștea.
+> „Potrivit directorului companiei, regulamentul permite aplicarea unor amenzi persoanelor care tulbură ordinea și liniștea publică.” [3]
 > „Inițiativa a pornit de la mama unui tânăr cu autism, care a lansat o petiție prin care le-a cerut autorităților să încurajeze folosirea căștilor în transportul public.” [3]
 > „Ea a atras atenția că zgomotul excesiv poate transforma o călătorie obișnuită într-o experiență copleșitoare pentru persoanele sensibile la sunete.” [3]
 > „Societatea de Transport București pregătește o campanie de informare și ia în calcul intensificarea controalelor.” [3]
