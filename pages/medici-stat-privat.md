@@ -1,6 +1,6 @@
 ---
 title: Medicii de la stat și privatul
-summary: Ministrul Sănătății propune ca spitalul de stat să poată limita, pentru o vreme, munca la privat a unui medic. Un fost șef CNAS se opune.
+summary: Ministrul Sănătății vrea ca spitalul de stat să poată limita o vreme munca la privat a medicilor. Un fost șef al Casei de Sănătate se opune.
 tags: [sănătate, servicii publice]
 date: 2026-11-29
 image:
@@ -23,7 +23,7 @@ Ministrul Sănătății, Alexandru Rogobete, propune ca un spital de stat să po
 
 ### Când ar putea spitalul să limiteze
 tip: listă
-- Spitalul are mult prea puțini oameni
+- Spitalului îi lipsește mult personal
 - Nu poate acoperi gărzile
 - Vin foarte mulți pacienți
 - Listele de așteptare întârzie tratamentul
@@ -45,15 +45,15 @@ tip: text
 ### Ce spun regulile de azi
 tip: listă
 - Legea: medicul poate lucra și la stat, și la privat
-- Codul medicilor: nu-și poate muta pacienții la clinica lui, amânând fără motiv tratamentul de la spital
+- Codul medicilor: nu-și poate trimite pacienții la o clinică unde are un interes, refuzând sau amânând fără motiv tratamentul de la spital
 Codul de deontologie e setul de reguli al Colegiului Medicilor, organizația tuturor medicilor din țară.
 > „În România, medicul poate lucra simultan într-un spital public și într-o unitate medicală privată.” [3]
 > „Dacă medicul lucrează la stat și la o clinică privată, unde are un interes financiar, nu poate folosi poziția din spitalul public pentru a-și transfera pacienții în clinica respectivă, prin refuzarea sau amânarea nejustificată a serviciilor disponibile în spital.” [3]
 
 ### Cine ce spune
 tip: voci
-- Alexandru Rogobete, ministrul Sănătății: spitalul să poată limita, pentru o vreme, munca la privat
-- Horațiu Moldovan, fost șef al CNAS: propunerea e „șocantă și profund discriminatorie” și poate grăbi plecarea medicilor
+- Alexandru Rogobete, ministrul Sănătății: spitalul să poată limita o vreme munca la privat a unui medic, când îi lipsesc oameni sau pacienții așteaptă prea mult
+- Horațiu Moldovan, fost șef al CNAS: propunerea e „șocantă și profund discriminatorie” și poate face ca mai mulți medici să plece
 CNAS e Casa Națională de Asigurări de Sănătate. Moldovan spune că, dacă statul vrea ca un medic să lucreze doar la stat, trebuie să-l plătească pentru asta.
 > „Ministrul Sănătății, Alexandru Rogobete, a propus, duminică, ca spitalele publice să poată limita temporar activitatea în privat a medicilor pe care îi angajează.” [4]
 > „Potrivit lui Moldovan, această propunere riscă să producă exact efectul opus celui declarat: plecarea medicilor din spitalele publice și, mai grav, din România.” [6]
@@ -68,7 +68,7 @@ Ministrul a lansat ideea spre discuție. Nu a spus de când s-ar aplica și nici
 
 ## Articol
 
-Mulți medici din România lucrează în două locuri: la un spital de stat și la o clinică sau un cabinet privat. Legea le permite asta. Ministrul Sănătății, Alexandru Rogobete, spune acum că e nevoie de reguli mai clare pentru ei.
+Medicii din România pot lucra în două locuri: la un spital de stat și la o clinică sau un cabinet privat. Legea le permite asta. Ministrul Sănătății, Alexandru Rogobete, spune acum că e nevoie de reguli mai clare pentru ei.
 > „În România, medicul poate lucra simultan într-un spital public și într-o unitate medicală privată.” [3]
 > „Ministrul Alexandru Rogobete a declarat că își dorește „reguli mai clare pentru medicii care lucrează simultan în sistemul public și în cel privat”.” [1]
 
@@ -92,8 +92,9 @@ Rogobete spune că nu vrea să interzică munca la privat și nici să lovească
 
 ### Nu e prima dată
 
-Ministrul a mai vorbit despre acest subiect. În februarie 2026 a anunțat un control în toată țara, ca să afle care medici pleacă de la spitalul de stat în timpul programului ca să lucreze la privat. În noiembrie 2026 a spus că le-ar putea fi desfăcut contractul de muncă celor care pleacă de la spital înainte de sfârșitul programului, după a treia abatere.
+Ministrul a mai vorbit despre acest subiect. În februarie 2026 a anunțat un control în toată țara, ca să afle care medici pleacă de la spitalul de stat în timpul programului ca să lucreze la privat. Controlul a venit după un videoclip cu un medic de la un spital din București care opera la privat în timpul zilei. În noiembrie 2026 a spus că le-ar putea fi desfăcut contractul de muncă celor care pleacă de la spital înainte de sfârșitul programului, după a treia abatere.
 > „În februarie 2026, ministrul a anunțat un control național pentru identificarea medicilor care părăsesc spitalele publice în timpul programului pentru a lucra în sistemul privat.” [2]
+> „Decizia a venit după apariția unui videoclip în care un medic angajat la Spitalul Elias din București se pregătea, la ora prânzului, pentru o a doua intervenție chirurgicală într-o unitate privată.” [2]
 > „În noiembrie 2026, ministrul a mers mai departe și a vorbit despre posibilitatea desfacerii contractelor de muncă ale medicilor care părăsesc spitalele publice înainte de terminarea programului.” [2]
 > „El a precizat că o asemenea sancțiune ar putea interveni după a treia abatere, dacă medicii nu respectă obligațiile de serviciu.” [2]
 
@@ -103,7 +104,7 @@ Legea sănătății îi lasă pe medici să lucreze și la stat, și la privat. 
 > „Legea permite medicului să lucreze și la stat, și la privat, dar nu instituie un mecanism unic și automat prin care statul să verifice dacă medicul își respectă obligațiile față de spitalul public sau dacă își direcționează pacienții către propria activitate privată.” [3]
 > „Există mai multe mecanisme de control, dar sunt împărțite între conducerea spitalului, Ministerul Sănătății, casele de asigurări și Colegiul Medicilor.” [3]
 
-Codul de deontologie al Colegiului Medicilor, setul lui de reguli, spune că un medic care lucrează și la o clinică privată la care are un interes nu își poate muta acolo pacienții de la spital, refuzând sau amânând fără motiv îngrijirea pe care spitalul o poate da. Cotidianul adaugă că nu orice trimitere la privat e ilegală: pot exista motive medicale sau spitalul poate să nu aibă aparatura necesară.
+Codul de deontologie al Colegiului Medicilor, setul lui de reguli, spune că un medic care lucrează și la o clinică privată la care are un interes nu își poate trimite acolo pacienții de la spital, refuzând sau amânând fără motiv îngrijirea pe care spitalul o poate da. Cotidianul adaugă că nu orice trimitere la privat e ilegală: pot exista motive medicale sau spitalul poate să nu aibă aparatura necesară.
 > „Dacă medicul lucrează la stat și la o clinică privată, unde are un interes financiar, nu poate folosi poziția din spitalul public pentru a-și transfera pacienții în clinica respectivă, prin refuzarea sau amânarea nejustificată a serviciilor disponibile în spital.” [3]
 > „Pot exista motive medicale reale, lipsa unei dotări sau necesitatea unui serviciu pe care spitalul nu îl poate asigura.” [3]
 
@@ -111,10 +112,13 @@ Codul de deontologie al Colegiului Medicilor, setul lui de reguli, spune că un 
 
 ### Cine se opune
 
-Horațiu Moldovan, fost președinte al Casei Naționale de Asigurări de Sănătate (CNAS), instituția care plătește din banii asigurărilor serviciile medicale, spune că propunerea e „șocantă și profund discriminatorie”. După el, ea poate face ca mai mulți medici să plece din spitalele de stat și chiar din țară.
+Horațiu Moldovan, fost președinte al Casei Naționale de Asigurări de Sănătate (CNAS), spune că propunerea e „șocantă și profund discriminatorie”. După el, ea poate face ca mai mulți medici să plece din spitalele de stat și chiar din țară.
 > „Fostul președinte al Casei Naționale de Asigurări de Sănătate (CNAS) Horațiu Moldovan afirmă că România trebuie să fie țara în care medicii își doresc să rămână, nu țara din care caută să plece, considerând „șocantă și profund discriminatorie” propunerea ministrului Sănătății, Alexandru Rogobete, de a permite spitalelor publice să limiteze temporar activitatea medicilor în sistemul privat.” [6]
 > „Potrivit lui Moldovan, această propunere riscă să producă exact efectul opus celui declarat: plecarea medicilor din spitalele publice și, mai grav, din România.” [6]
-> „El a spus că verificările ar putea fi făcute inclusiv prin intermediul sistemelor informatice ale Casei Naționale de Asigurări de Sănătate, care permit urmărirea serviciilor medicale decontate.” [2]
+
+El spune că propunerea arată „o profundă neîncredere față de corpul medical” și că un sistem de sănătate nu se poate construi pe ideea că medicii sunt vinovați dinainte. Mai spune că Germania nu doar reglementează munca în plus a medicilor, ci o și plătește în plus.
+> „În opinia sa, această abordare reflectă „o profundă neîncredere față de corpul medical, manifestată în special în relația cu medicii din ambulatoriul de specialitate”, apreciind că un sistem sanitar „nu poate fi construit pe prezumția de vinovăție a medicilor”.” [7]
+> „Germania reglementează activitatea profesională suplimentară, dar permite și mecanisme de remunerare suplimentară.” [7]
 
 Moldovan spune că medicii care nu-și respectă contractul trebuie sancționați, dar că statul trebuie să plătească dacă vrea ca un medic să lucreze doar la el. El dă exemplul Franței, unde medicii pot avea consultații private chiar în spitalele de stat, cel mult 20% din timpul lor de lucru pe săptămână, și al Italiei, care îi plătește în plus pe medicii care lucrează doar la stat.
 > „Medicii trebuie să își respecte integral obligațiile contractuale. Abaterile trebuie sancționate.” [7]
@@ -126,10 +130,11 @@ Moldovan spune că medicii care nu-și respectă contractul trebuie sancționaț
 
 ### Ce urmează
 
-Propunerea e deocamdată o discuție deschisă. Ministrul nu a spus de când s-ar aplica și nici cum ar hotărî spitalul să limiteze munca la privat a unui medic. Cotidianul scrie că l-a întrebat pe ministru cum s-ar evita ca medicii să aleagă doar privatul, dar nu a primit răspuns până la publicarea articolului.
+Propunerea e deocamdată o discuție deschisă. Ministrul nu a spus de când s-ar aplica și nici cum ar hotărî spitalul să limiteze munca la privat a unui medic. Cotidianul scrie că l-a întrebat pe ministru cum s-ar evita ca medicii să aleagă doar privatul, dar nu a primit răspuns până la publicarea articolului. Nici la întrebarea de ce nu sunt verificați și sancționați mai des cei care încalcă regulile de azi, în loc să apară reguli noi pentru toți.
 > „Propunerea a fost lansată spre discuție.” [4]
 > „Ministrul nu a precizat termene pentru a aplica o asemenea limitare sau cum ar decide spitalul să o aplice.” [4]
 > „Am încercat să aflăm de la ministru cum anume se va asigura că noile reguli nu vor perturba activitatea de la privat a medicului și că acesta nu va opta, în consecința acestei perturbări, doar pentru activitatea la privat, dar nu am primit niciun răspuns până la ora publicării acestei știri.” [3]
+> „Tot așa cum nu am aflat de ce nu încearcă să sporească verificările și sancționarea celor care încalcă legea și regulile existente în prezent în loc să facă exces de reglementări pedepsindu-i și pe cei care le respectă.” [3]
 
 [card: Deocamdată, o discuție]
 

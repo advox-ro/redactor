@@ -1,6 +1,6 @@
 - sanatate-007
 
-### În ultimele 12 luni, un medic de la un spital sau o policlinică de stat ți-a recomandat să mergi la cabinetul lui privat?
+### În ultimele 12 luni, un medic de stat (de la spital sau policlinică) ți-a recomandat să mergi la el sau ea la privat?
 
 | id | trimis-la-cabinetul-lui |
 |---|---|
@@ -12,9 +12,9 @@
 1. Nu
 2. Da, o dată
 3. Da, de mai multe ori
-4. Nu țin minte
+4. Nu știu
 
-### Ultima dată când ai fost la un medic specialist de stat, în ultimii 2 ani, cât de mulțumit(ă) ai fost de timpul pe care ți l-a acordat?
+### Gândește-te la ultima ta consultație la un specialist de stat din ultimii 2 ani. Cât de mulțumit(ă) ai fost de timpul pe care ți l-a acordat?
 
 | id | timp-acordat |
 |---|---|
@@ -23,6 +23,7 @@
 | where | romania |
 | scale | Deloc mulțumit(ă) … Foarte mulțumit(ă) |
 | na | Nu am fost la un specialist de stat în ultimii 2 ani |
+| outlook | 1: -1, 2: -0.5, 3: 0, 4: 0.5, 5: 1 |
 
 ### Ce ți se pare mai potrivit pentru un medic angajat la un spital de stat?
 
@@ -32,12 +33,12 @@
 | measures | tradeoff |
 | where | romania |
 
-1. Să poată lucra și la privat, după program, fără limite puse de spital
-2. Să poată lucra și la privat, dar spitalul să-l poată opri o vreme, când are nevoie de el
-3. Să lucreze doar la stat, cu un salariu mai mare
+1. Să lucreze și la privat, după program, fără aprobarea spitalului
+2. Să lucreze și la privat, dar spitalul să poată limita asta o vreme, când îi lipsesc oameni
+3. Să aleagă: doar la stat, plătit(ă) în plus, sau și la privat
 4. Nu știu
 
-### Dacă spitalele de stat ar putea limita o vreme munca la privat a medicilor lor, cum crezi că s-ar schimba așteptarea ta pentru o consultație la stat?
+### Dacă spitalele de stat ar putea limita o vreme munca la privat a medicilor lor, cum crezi că s-ar schimba timpul cât aștepți o consultație la stat?
 
 | id | asteptare-consultatie |
 |---|---|
@@ -59,3 +60,4 @@
 | measures | expectation |
 | where | romania |
 | scale | Deloc probabil … Foarte probabil |
+| na | Nu știu |
