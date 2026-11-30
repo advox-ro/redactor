@@ -19,7 +19,7 @@ quiz: medici-stat-privat
 tip: text
 Ministrul Sănătății, Alexandru Rogobete, propune ca un spital de stat să poată limita, pentru o vreme, munca la privat a unui medic pe care îl angajează. A scris asta duminică, pe Facebook, și a cerut părerea medicilor și a pacienților.
 > „Ministrul Sănătății, Alexandru Rogobete, a propus, duminică, ca spitalele publice să poată limita temporar activitatea în privat a medicilor pe care îi angajează.” [4]
-> „„Vreau să vă întreb direct: considerați că o asemenea măsură ar fi corectă și aplicabilă în România? Sunt interesat atât de opinia pacienților, cât și de cea a medicilor”, mai spune Alexandru Rogobete.” [5]
+> „„Sunt interesat atât de opinia pacienților, cât și de cea a medicilor”, a încheiat Rogobete.” [3]
 
 ### Când ar putea spitalul să limiteze
 tip: listă
@@ -34,7 +34,7 @@ Acestea sunt cele patru situații date de ministru. Gărzile sunt turele în car
 ### Nu o interdicție, spune ministrul
 tip: text
 Ministrul spune că nu vrea să interzică munca la privat și nici clinicile private care respectă regulile. Vrea să oprească situații ca medicul care pleacă la ora 10:00 de la spital la cabinetul lui sau pacientul trimis de la stat la un cabinet privat.
-> „„Vreau să fie foarte clar: nu discutăm despre interzicerea activității în privat și nici despre spitalele private care funcționează corect și respectă regulile”, subliniază Rogobete.” [5]
+> „„Vreau să fie foarte clar: nu discutăm despre interzicerea activității în privat și nici despre spitalele private care funcționează corect și respectă regulile”, spune Rogobete.” [3]
 > „„Discutăm despre acele situații pe care le cunoaștem cu toții: medicul care pleacă la ora 10:00 din spitalul public pentru a-și continua activitatea în propriul cabinet, pacientul care este direcționat din sistemul public către cabinetul privat sau situațiile în care activitatea din privat ajunge să afecteze serviciul public”, a mai declarat Rogobete.” [1]
 
 ### Exemplul din Germania
@@ -56,9 +56,9 @@ tip: voci
 - Horațiu Moldovan, fost șef al CNAS: propunerea e „șocantă și profund discriminatorie” și poate face ca mai mulți medici să plece
 CNAS e Casa Națională de Asigurări de Sănătate. Moldovan spune că, dacă statul vrea ca un medic să lucreze doar la stat, trebuie să-l plătească pentru asta.
 > „Ministrul Sănătății, Alexandru Rogobete, a propus, duminică, ca spitalele publice să poată limita temporar activitatea în privat a medicilor pe care îi angajează.” [4]
-> „Potrivit lui Moldovan, această propunere riscă să producă exact efectul opus celui declarat: plecarea medicilor din spitalele publice și, mai grav, din România.” [6]
-> „Fostul președinte al Casei Naționale de Asigurări de Sănătate (CNAS) Horațiu Moldovan afirmă că România trebuie să fie țara în care medicii își doresc să rămână, nu țara din care caută să plece, considerând „șocantă și profund discriminatorie” propunerea ministrului Sănătății, Alexandru Rogobete, de a permite spitalelor publice să limiteze temporar activitatea medicilor în sistemul privat.” [6]
-> „Dacă dorește exclusivitate, trebuie să ofere o compensație financiară adecvată”, susține Moldovan.” [7]
+> „Potrivit lui Moldovan, această propunere riscă să producă exact efectul opus celui declarat: plecarea medicilor din spitalele publice și, mai grav, din România.” [5]
+> „Fostul președinte al Casei Naționale de Asigurări de Sănătate (CNAS) Horațiu Moldovan afirmă că România trebuie să fie țara în care medicii își doresc să rămână, nu țara din care caută să plece, considerând „șocantă și profund discriminatorie” propunerea ministrului Sănătății, Alexandru Rogobete, de a permite spitalelor publice să limiteze temporar activitatea medicilor în sistemul privat.” [5]
+> „Dacă dorește exclusivitate, trebuie să ofere o compensație financiară adecvată”, susține Moldovan.” [5]
 
 ### Deocamdată, o discuție
 tip: text
@@ -84,7 +84,7 @@ Ministrul spune că a pornit de la Germania. Acolo, în unele spitale, medicul t
 > „Potrivit ministrului, în unele spitale din Germania, activitatea profesională suplimentară, în sistem privat, trebuie declarată și poate necesita aprobarea scrisă a angajatorului.” [1]
 
 Rogobete spune că nu vrea să interzică munca la privat și nici să lovească în clinicile private care respectă regulile. După el, problema sunt cazuri ca medicul care pleacă de la spital la ora 10:00 ca să lucreze în cabinetul lui sau pacientul trimis de la stat la un cabinet privat. Tot el scrie că mulți medici își fac treaba cu responsabilitate în ambele locuri.
-> „„Vreau să fie foarte clar: nu discutăm despre interzicerea activității în privat și nici despre spitalele private care funcționează corect și respectă regulile”, subliniază Rogobete.” [5]
+> „„Vreau să fie foarte clar: nu discutăm despre interzicerea activității în privat și nici despre spitalele private care funcționează corect și respectă regulile”, spune Rogobete.” [3]
 > „„Discutăm despre acele situații pe care le cunoaștem cu toții: medicul care pleacă la ora 10:00 din spitalul public pentru a-și continua activitatea în propriul cabinet, pacientul care este direcționat din sistemul public către cabinetul privat sau situațiile în care activitatea din privat ajunge să afecteze serviciul public”, a mai declarat Rogobete.” [1]
 > „Oficialul a subliniat că nu dorește să generalizeze, amintind că numeroși medici își desfășoară activitatea cu responsabilitate în ambele sisteme.” [2]
 
@@ -113,18 +113,18 @@ Codul de deontologie al Colegiului Medicilor, setul lui de reguli, spune că un 
 ### Cine se opune
 
 Horațiu Moldovan, fost președinte al Casei Naționale de Asigurări de Sănătate (CNAS), spune că propunerea e „șocantă și profund discriminatorie”. După el, ea poate face ca mai mulți medici să plece din spitalele de stat și chiar din țară.
-> „Fostul președinte al Casei Naționale de Asigurări de Sănătate (CNAS) Horațiu Moldovan afirmă că România trebuie să fie țara în care medicii își doresc să rămână, nu țara din care caută să plece, considerând „șocantă și profund discriminatorie” propunerea ministrului Sănătății, Alexandru Rogobete, de a permite spitalelor publice să limiteze temporar activitatea medicilor în sistemul privat.” [6]
-> „Potrivit lui Moldovan, această propunere riscă să producă exact efectul opus celui declarat: plecarea medicilor din spitalele publice și, mai grav, din România.” [6]
+> „Fostul președinte al Casei Naționale de Asigurări de Sănătate (CNAS) Horațiu Moldovan afirmă că România trebuie să fie țara în care medicii își doresc să rămână, nu țara din care caută să plece, considerând „șocantă și profund discriminatorie” propunerea ministrului Sănătății, Alexandru Rogobete, de a permite spitalelor publice să limiteze temporar activitatea medicilor în sistemul privat.” [5]
+> „Potrivit lui Moldovan, această propunere riscă să producă exact efectul opus celui declarat: plecarea medicilor din spitalele publice și, mai grav, din România.” [5]
 
 El spune că propunerea arată „o profundă neîncredere față de corpul medical” și că un sistem de sănătate nu se poate construi pe ideea că medicii sunt vinovați dinainte. Mai spune că Germania nu doar reglementează munca în plus a medicilor, ci o și plătește în plus.
-> „În opinia sa, această abordare reflectă „o profundă neîncredere față de corpul medical, manifestată în special în relația cu medicii din ambulatoriul de specialitate”, apreciind că un sistem sanitar „nu poate fi construit pe prezumția de vinovăție a medicilor”.” [7]
-> „Germania reglementează activitatea profesională suplimentară, dar permite și mecanisme de remunerare suplimentară.” [7]
+> „În opinia sa, această abordare reflectă „o profundă neîncredere față de corpul medical, manifestată în special în relația cu medicii din ambulatoriul de specialitate”, apreciind că un sistem sanitar „nu poate fi construit pe prezumția de vinovăție a medicilor”.” [5]
+> „Germania reglementează activitatea profesională suplimentară, dar permite și mecanisme de remunerare suplimentară.” [5]
 
 Moldovan spune că medicii care nu-și respectă contractul trebuie sancționați, dar că statul trebuie să plătească dacă vrea ca un medic să lucreze doar la el. El dă exemplul Franței, unde medicii pot avea consultații private chiar în spitalele de stat, cel mult 20% din timpul lor de lucru pe săptămână, și al Italiei, care îi plătește în plus pe medicii care lucrează doar la stat.
-> „Medicii trebuie să își respecte integral obligațiile contractuale. Abaterile trebuie sancționate.” [7]
-> „Dacă dorește exclusivitate, trebuie să ofere o compensație financiară adecvată”, susține Moldovan.” [7]
-> „Franța permite medicilor să desfășoare activitate medicală liberală chiar în spitalele publice, în limita a 20% din timpul de serviciu săptămânal (Activité Libérale Intra-Hospitalière, cunoscută curent drept consultations privées à l'hôpital public).” [7]
-> „Italia remunerează exclusivitatea profesională a medicilor și permite practica medicală privată în infrastructura spitalelor publice, prin sistemul intramoenia sau ALPI – Attività Libero-Professionale Intramuraria.” [7]
+> „Medicii trebuie să își respecte integral obligațiile contractuale. Abaterile trebuie sancționate.” [5]
+> „Dacă dorește exclusivitate, trebuie să ofere o compensație financiară adecvată”, susține Moldovan.” [5]
+> „Franța permite medicilor să desfășoare activitate medicală liberală chiar în spitalele publice, în limita a 20% din timpul de serviciu săptămânal (Activité Libérale Intra-Hospitalière, cunoscută curent drept consultations privées à l'hôpital public).” [5]
+> „Italia remunerează exclusivitatea profesională a medicilor și permite practica medicală privată în infrastructura spitalelor publice, prin sistemul intramoenia sau ALPI – Attività Libero-Professionale Intramuraria.” [5]
 
 [card: Cine ce spune]
 
@@ -144,6 +144,4 @@ Propunerea e deocamdată o discuție deschisă. Ministrul nu a spus de când s-a
 2. Rogobete vrea reguli mai stricte pentru medicii care lucrează și la stat, și la privat. În ce condiții ar putea fi limitată activitatea în cabinetele private — Spotmedia. https://spotmedia.ro/stiri/eveniment/rogobete-vrea-reguli-mai-stricte-pentru-medicii-care-lucreaza-si-la-stat-si-la-privat-in-ce-conditii-ar-putea-fi-limitata-activitatea-in-cabinetele-private
 3. Ministrul Alexandru Rogobete vrea să schimbe regulile pentru medicii care lucrează simultan la stat și la privat — Cotidianul. https://www.cotidianul.ro/ministrul-alexandru-rogobete-vrea-sa-schimbe-regulile-pentru-medicii-care-lucreaza-simultan-la-stat-si-la-privat-spitalul-public-sa-i-poata-limita-temporar-activitatea-privata-cand-exista-mo/
 4. Rogobete propune ca spitalele publice să poată limita temporar activitatea medicilor în cabinetele private — G4Media. https://www.g4media.ro/rogobete-limitare-temporara-activitate-medici-privat.html
-5. Rogobete: Ar trebui să existe reguli mai clare pentru medicii care lucrează simultan în sistemul public și în cel privat — News.ro. https://www.news.ro/social/rogobete-ar-trebui-existe-reguli-clare-medicii-lucreaza-simultan-sistemul-public-cel-privat-vreau-fie-foarte-clar-discutam-interzicerea-activitatii-privat-exemplu-da-ministrul-sanatatii-1922402729002026111923018607
-6. Horațiu Moldovan: România trebuie să fie țara în care medicii își doresc să rămână, nu țara din care caută să plece — News.ro. https://www.news.ro/social/horatiu-moldovan-romania-fie-tara-medicii-isi-doresc-ramana-tara-cauta-plece-propunerea-ministrului-sanatatii-permite-limitarea-activitatii-medicilor-sistemul-privat-e-socanta-profund-1922401929452026112023018703
-7. Critici dure la adresa lui Rogobete, după propunerea „șocantă și profund discriminatorie” privind medicii din privat — Știri pe surse. https://www.stiripesurse.ro/critici-dure-la-adresa-lui-rogobete-dupa-propunerea-socanta-si-profund-discriminatorie-privind-medicii-din-privat-avertismentul-fostului-sef-al-cnas-riscam-un-nou-exod-al-medicilor-romani_3940833
+5. Horațiu Moldovan, atac la Rogobete: Propunerea de a limita activitatea medicilor din privat e șocantă și profund discriminatorie — Digi24. https://www.digi24.ro/stiri/actualitate/politica/horatiu-moldovan-atac-la-rogobete-propunerea-de-a-limita-activitatea-medicilor-din-privat-e-socanta-si-profund-discriminatorie-4058013
