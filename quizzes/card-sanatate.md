@@ -53,16 +53,18 @@
 3. Mi-e indiferent
 4. Nu știu
 
-### În ultimele 12 luni, ți s-a întâmplat să lași cardul de sănătate la medic după consultație?
+### În ultimele 12 luni, cardul tău de sănătate a rămas la cabinetul medical după o consultație?
 
 | id | card-lasat |
 |---|---|
 | type | single |
 | measures | experience |
 | where | romania |
-| na | Nu am card de sănătate |
+| na | Nu am folosit cardul de sănătate în ultimele 12 luni |
 
-1. Da, l-am lăsat eu
-2. Da, mi s-a cerut să-l las
-3. Nu
-4. Nu țin minte
+1. Nu
+2. Da, l-am uitat acolo
+3. Da, l-am lăsat de bunăvoie
+4. Da, mi s-a cerut să-l las
+5. Da, cardul meu stă de obicei la medicul de familie
+6. Nu țin minte

@@ -1,6 +1,6 @@
 ---
-title: Cardul de sănătate merge din nou
-summary: Din 1 decembrie, cardul de sănătate merge din nou la medic. Cine are buletin electronic îl poate folosi în locul lui.
+title: Cardul de sănătate revine
+summary: CNAS spune că din 1 decembrie cardul de sănătate merge din nou la medic. Cine are buletin electronic îl poate folosi în locul lui.
 tags: [sănătate, servicii publice]
 date: 2026-11-30
 image:
@@ -15,9 +15,9 @@ quiz: card-sanatate
 
 ## Carduri
 
-### Cardul merge din nou la medic
+### Cardul revine la medic
 tip: text
-De marți, 1 decembrie, cardul de sănătate se poate folosi din nou ca să confirmi consultația la medic. Casa Națională de Asigurări de Sănătate (CNAS), instituția care plătește îngrijirile celor asigurați, a anunțat asta luni, 30 noiembrie.
+De marți, 1 decembrie, cardul de sănătate se poate folosi din nou la medic. Cu el confirmi că ai primit consultația. Casa Națională de Asigurări de Sănătate (CNAS), instituția care plătește îngrijirile celor asigurați, a anunțat asta luni, 30 noiembrie.
 > „Cardul național de sănătate va putea fi folosit din nou pentru semnarea serviciilor medicale începând cu 1 decembrie 2026.” [5]
 > „Potrivit unui comunicat transmis luni, 30 noiembrie, de CNAS, utilizarea cardului național de sănătate pentru semnarea serviciilor medicale va fi reluată de la începutul lunii decembrie.” [6]
 
@@ -31,33 +31,36 @@ Cine are buletin electronic îl poate folosi în locul cardului. Le poți schimb
 
 ### Cardul nu rămâne la cabinet
 tip: text
-Cardul de sănătate e al tău. Îl arăți la medic când e nevoie, apoi îl iei înapoi. CNAS spune că așa nu îl poate folosi altcineva fără știrea ta.
+Cardul de sănătate e al tău. Îl arăți la medic când e nevoie, apoi îl iei înapoi. CNAS spune că regula e ca altcineva să nu-l poată folosi în locul tău.
 > „Acesta trebuie prezentat furnizorului medical atunci când este necesar pentru acordarea unui serviciu, dar nu trebuie lăsat în posesia cabinetului sau a unității medicale după încheierea consultației.” [7]
 > „Măsura are ca scop protejarea drepturilor asiguraților și prevenirea utilizării neautorizate a cardului de sănătate.” [5]
 
 ### De ce merg amândouă
 tip: text
-CNAS vrea ca trecerea la buletin să se facă treptat. Pacienții pot alege, iar cabinetele au timp să-și schimbe programele. CNAS spune că va anunța dacă se schimbă ceva.
+CNAS spune că vrea o trecere treptată: oamenii să nu aibă greutăți la medic, iar cabinetele, laboratoarele și spitalele să aibă timp să se adapteze. CNAS va anunța dacă se schimbă ceva.
+> „Ne dorim ca această tranziție să se desfășoare gradual, fără a afecta accesurile la serviciile medicale, a transmis într-un comunicat Larisa Mezinu-Bălan, care conduce interimar Casa Națională de Asigurări de Sănătate.” [8]
 > „Potrivit CNAS, menținerea ambelor variante de semnare are rolul de a evita dificultățile în accesarea serviciilor medicale și de a le oferi furnizorilor de servicii medicale timp pentru adaptarea la noul sistem.” [7]
 > „CNAS precizează că va urmări funcționarea celor două sisteme și va anunța eventualele schimbări privind utilizarea lor.” [7]
 
-### O săptămână cu probleme
+### Ce s-a întâmplat în noiembrie
 tip: cronologie
+- Începutul lui noiembrie: consultațiile se pot confirma și fără card
 - 27 noiembrie: CNAS anunță probleme la card
 - 30 noiembrie: CNAS anunță că revine cardul
-- 1 decembrie: merg cardul și buletinul
-Problemele cardului nu au oprit consultațiile, spunea CNAS pe 27 noiembrie.
+- 1 decembrie: se pot folosi cardul și buletinul
+CNAS spunea pe 27 noiembrie că oamenii pot merge în continuare la medic, chiar dacă sistemul cardului are probleme.
+> „La începutul lunii noiembrie, CNAS a anunțat că serviciile medicale puteau fi validate în continuare, până la sfârșitul lunii, chiar și în lipsa semnării cu cardul de sănătate.” [6]
 > „Problemele informatice ale cardului național de sănătate nu împiedică accesul pacienților la consultații și servicii medicale, iar măsurile pentru acordarea și decontarea acestora rămân în vigoare, a anunțat vineri, 27 noiembrie, Casa Națională de Asigurări de Sănătate (CNAS), care lucrează la remedierea defecțiunilor.” [1]
 > „Potrivit unui comunicat transmis luni, 30 noiembrie, de CNAS, utilizarea cardului național de sănătate pentru semnarea serviciilor medicale va fi reluată de la începutul lunii decembrie.” [6]
 > „Românii care dețin o carte electronică de identitate vor putea utiliza acest document pentru semnarea serviciilor medicale, începând cu 1 decembrie 2026.” [6]
 
 ## Articol
 
-Cardul de sănătate e cardul cu cip pe care cei asigurați îl folosesc la medic. Cu el confirmi că ai primit o consultație sau un alt serviciu medical. De marți, 1 decembrie, cardul se poate folosi din nou pentru asta, după câteva zile cu probleme. Anunțul l-a făcut luni, 30 noiembrie, Casa Națională de Asigurări de Sănătate (CNAS), instituția care plătește consultațiile și tratamentele celor asigurați.
+Cardul de sănătate e cardul cu cip pe care cei asigurați îl folosesc la medic. Cu el confirmi că ai primit o consultație sau un alt serviciu medical. De marți, 1 decembrie, cardul se poate folosi din nou pentru asta, după o perioadă cu probleme. Anunțul l-a făcut luni, 30 noiembrie, Casa Națională de Asigurări de Sănătate (CNAS), instituția care plătește consultațiile și tratamentele celor asigurați.
 > „Cardul național de sănătate va putea fi folosit din nou pentru semnarea serviciilor medicale începând cu 1 decembrie 2026.” [5]
 > „Potrivit unui comunicat transmis luni, 30 noiembrie, de CNAS, utilizarea cardului național de sănătate pentru semnarea serviciilor medicale va fi reluată de la începutul lunii decembrie.” [6]
 
-[card: Cardul merge din nou la medic]
+[card: Cardul revine la medic]
 
 ### Buletinul electronic la medic
 
@@ -77,7 +80,7 @@ CNAS spune că a păstrat ambele variante ca oamenii să nu aibă greutăți la 
 
 ### Cardul rămâne la tine
 
-CNAS le amintește oamenilor că cardul de sănătate e personal. Îl arăți la medic când e nevoie, dar nu îl lași la cabinet după consultație. Regula are rost: nimeni să nu-l poată folosi în locul tău.
+CNAS le amintește oamenilor că cardul de sănătate e personal. Îl arăți la medic când e nevoie, dar nu îl lași la cabinet după consultație. CNAS spune că regula îi apără pe asigurați: nimeni să nu-l poată folosi în locul lor.
 > „CNAS precizează că documentul național de sănătate este personal și trebuie păstrat de titular.” [5]
 > „Acesta trebuie prezentat furnizorului medical atunci când este necesar pentru acordarea unui serviciu, dar nu trebuie lăsat în posesia cabinetului sau a unității medicale după încheierea consultației.” [7]
 > „Măsura are ca scop protejarea drepturilor asiguraților și prevenirea utilizării neautorizate a cardului de sănătate.” [5]
@@ -91,11 +94,12 @@ Vineri, 27 noiembrie, CNAS a anunțat că partea informatică a cardului de săn
 > „Casa Națională de Asigurări de Sănătate (CNAS) informează că efectuează acțiuni tehnice de soluționare a disfuncționalităților care afectează componenta informatică a cardului național de asigurări sociale de sănătate (CEAS), în vederea restabilirii funcționării acesteia în condiții de stabilitate și siguranță.” [2]
 > „Casa Națională de Asigurări de Sănătate anunță că lucrează la remedierea problemelor din sistemul informatic al cardului național de sănătate.” [4]
 
-Anunțul a venit după ce platforma informatică a CNAS a fost oprită, cum se anunțase dinainte, în noaptea de joi spre vineri, între ora 21:00 și ora 03:00, pentru lucrări de întreținere. Articolele nu spun dacă problemele cardului au pornit de la aceste lucrări.
+Anunțul a venit după ce platforma informatică a CNAS a fost oprită, cum se anunțase dinainte, în noaptea de joi spre vineri, între ora 21:00 și ora 03:00, pentru lucrări de întreținere. Articolele nu spun dacă problemele cardului au pornit de la aceste lucrări. CNAS a spus că lucrările la sistemul cardului includ și pregătirea lui pentru buletinul electronic.
+> „Lucrările vizează și adaptarea sistemului pentru a permite utilizarea cărții electronice de identitate în locul cardului de sănătate.” [4]
 > „Potrivit instituției, sistemul urma să fie indisponibil în intervalul 26 noiembrie 2026, ora 21:00 – 27 noiembrie 2026, ora 03:00.” [3]
 > „Anunțul vine după întreruperea programată a Platformei Informatice a Asigurărilor Sociale de Sănătate (PIAS), din noaptea de joi spre vineri, pentru lucrări de mentenanță și optimizare.” [1]
 
-În acele zile, CNAS a spus că problemele tehnice nu îi împiedică pe oameni să primească îngrijirile de care au nevoie. Regulile care permit medicului să te consulte și să fie plătit pentru asta au rămas valabile. Cotidianul notează că problemele sistemului nu înseamnă că serviciile medicale s-au oprit sau că nu mai sunt plătite.
+În acele zile, CNAS a spus că problemele tehnice nu îi împiedică pe oameni să primească îngrijirile de care au nevoie. Regulile care îi permit medicului să te consulte și să fie plătit au rămas valabile, a spus CNAS. Cotidianul notează că problemele sistemului nu înseamnă că serviciile medicale s-au oprit sau că nu mai sunt plătite.
 > „Potrivit CNAS, dificultățile de natură tehnică nu constituie un impediment în accesul asiguraților la serviciile medicale de care au nevoie.” [2]
 > „Practic, asta înseamnă că problemele sistemului informatic nu trebuie confundate cu suspendarea serviciilor medicale sau cu oprirea decontării acestora.” [1]
 
@@ -105,9 +109,9 @@ Anunțul de vineri nu spunea ce trebuie să facă un pacient când cardul lui nu
 > „Până la un nou anunț, nu există un termen precis comunicat pentru finalizarea lucrărilor.” [1]
 > „Pacienții care întâmpină dificultăți trebuie să ceară lămuriri medicului prescriptor sau farmaciei, iar eventualele reguli suplimentare trebuie confirmate de CNAS .” [1]
 
-[card: O săptămână cu probleme]
+[card: Ce s-a întâmplat în noiembrie]
 
-Trecerea la buletin se pregătea de câteva luni. La începutul lui noiembrie, CNAS anunțase că serviciile medicale vor fi acceptate până la sfârșitul lunii chiar și fără să fie confirmate cu cardul.
+Trecerea la buletin se pregătea de câteva luni. La începutul lui noiembrie, CNAS anunțase că până la sfârșitul lunii puteai merge la medic și fără să-ți fie citit cardul.
 > „Pregătirile pentru integrarea noului buletin în sistemul informatic al asigurărilor de sănătate au început cu câteva luni înainte.” [6]
 > „La începutul lunii noiembrie, CNAS a anunțat că serviciile medicale puteau fi validate în continuare, până la sfârșitul lunii, chiar și în lipsa semnării cu cardul de sănătate.” [6]
 
