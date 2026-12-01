@@ -52,3 +52,17 @@
 2. Cardul de sănătate
 3. Mi-e indiferent
 4. Nu știu
+
+### În ultimele 12 luni, ți s-a întâmplat să lași cardul de sănătate la medic după consultație?
+
+| id | card-lasat |
+|---|---|
+| type | single |
+| measures | experience |
+| where | romania |
+| na | Nu am card de sănătate |
+
+1. Da, l-am lăsat eu
+2. Da, mi s-a cerut să-l las
+3. Nu
+4. Nu țin minte
