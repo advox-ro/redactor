@@ -1,7 +1,7 @@
 ---
-title: Date furate de la un magazin
-summary: Hackerii au văzut datele unor clienți care au cumpărat online de la Deichmann. Firma avertizează că pot urma mesaje false.
-tags: [securitate, bani]
+title: Atac informatic la Deichmann
+summary: Atacatorii au ajuns la datele unor clienți online Deichmann. Nu se știe dacă și din România. Pot urma mesaje false.
+tags: [securitate]
 date: 2026-11-30
 image:
   src: /photos/date-clienti-deichmann.jpg
@@ -19,7 +19,7 @@ quiz: date-clienti-deichmann
 tip: text
 Deichmann, firma de încălțăminte care are 120 de magazine în România, anunță că a fost ținta unui atac informatic. Atacatorii au ajuns la datele unor clienți care au cumpărat de pe magazinul ei online.
 > „Un atac cibernetic a vizat Deichmann, retailerul de încălțăminte care operează 120 de magazine în România.” [2]
-> „Atacul informatic a vizat datele persoanelor care au plasat comenzi prin intermediul magazinului online.” [2]
+> „Potrivit comunicatului transmis de Deichmann, persoane neautorizate au obținut acces la anumite date ale clienților care au făcut achiziții prin intermediul magazinului online Deichmann SE.” [3]
 
 ### Ce au putut vedea atacatorii
 tip: listă
@@ -28,28 +28,32 @@ tip: listă
 - Adresa de e-mail
 - Numărul de telefon
 - Facturile
-- Cum ai ales să plătești
+- Felul de plată ales
 Sunt datele lăsate la o comandă pe internet.
 > „Informațiile care ar fi ajuns la persoane neautorizate includ numele și prenumele clienților, adresele de domiciliu, adresele de e-mail, numerele de telefon, facturile și metoda de plată selectată la efectuarea cumpărăturilor.” [2]
 
-### Ce nu au luat
+### Ce spune firma că nu a fost atins
 tip: listă
-- Parolele conturilor
+- Parolele conturilor de client
 - Datele cardurilor bancare
-- Datele de intrare în serviciile de plată
+- Datele contului PayPal
 Așa spune firma. Ea mai spune că nu are semne că datele au fost folosite.
 > „Compania precizează că parolele conturilor, datele cardurilor bancare și informațiile de autentificare pentru serviciile de plată nu au fost afectate.” [2]
 > „Reprezentanții retailerului susțin că, până în acest moment, nu au identificat indicii privind folosirea abuzivă a datelor clienților.” [2]
+> „De asemenea, numerele cardurilor bancare și datele de acces la conturile PayPal nu au fost compromise.” [3]
 
 ### Ce nu se știe încă
 tip: listă
-- Câți clienți sunt atinși
+- Câți clienți sunt afectați
 - Cât timp au avut atacatorii acces
 - Dacă sunt și clienți din România
-Clienții ale căror date pot fi atinse primesc un e-mail de la firmă.
+- Cine sunt atacatorii și cum au intrat
+Firma îi anunță prin e-mail pe clienții afectați. Ea spune că nu cere niciodată parole sau date bancare.
 > „Deocamdată, retailerul nu a făcut public numărul persoanelor vizate și nici perioada în care atacatorii au avut acces la informațiile respective.” [2]
 > „Deichmann nu a precizat câți clienți sunt afectați și nici dacă incidentul vizează anumite țări.” [3]
 > „Clienții ale căror date ar putea fi afectate sunt informați direct prin e-mail.” [3]
+> „Investigația este în desfășurare, iar compania nu a oferit, deocamdată, detalii despre identitatea atacatorilor sau despre modul exact în care aceștia au reușit să obțină acces la informații.” [3]
+> „Compania subliniază că nu cere niciodată parole sau date bancare prin e-mail, SMS ori telefon.” [2]
 
 ### Atenție la mesajele false
 tip: text
@@ -63,47 +67,52 @@ tip: listă
 - Verifică cine îți scrie
 - Nu deschide linkuri necunoscute
 - Nu da parole sau date bancare
-- Facturile adevărate sunt în contul de client
+- Nu plăti într-un cont bancar nou
+- Verifică facturile în contul tău de client
 Firma spune că nu cere niciodată parole sau date bancare prin e-mail, telefon sau SMS.
 > „Compania recomandă clienților să fie atenți la mesajele neașteptate și să verifice cu atenție identitatea expeditorului.” [3]
 > „De asemenea, aceștia sunt sfătuiți să nu acceseze linkuri suspecte și să nu ofere informații personale sau bancare dacă solicitarea pare neobișnuită.” [3]
+> „Deichmann precizează că datele sale bancare nu au fost schimbate, astfel că orice solicitare de plată care indică alte coordonate bancare trebuie verificată cu atenție.” [3]
 > „Facturile originale pot fi consultate în continuare prin intermediul contului de client.” [3]
 > „Compania subliniază că nu cere niciodată parole sau date bancare prin e-mail, SMS ori telefon.” [2]
 
 ## Articol
 
-Deichmann, firma germană de încălțăminte care are 120 de magazine în România, a anunțat luni că a fost ținta unui atac informatic. Atacatorii au ajuns la datele unor clienți care au făcut comenzi pe magazinul ei online.
+Deichmann, firma germană de încălțăminte care are 120 de magazine în România, a anunțat că a fost ținta unui atac informatic. Atacatorii au ajuns la datele unor clienți care au făcut comenzi pe magazinul ei online.
 > „Un atac cibernetic a vizat Deichmann, retailerul de încălțăminte care operează 120 de magazine în România.” [2]
 > „Potrivit comunicatului transmis de Deichmann, persoane neautorizate au obținut acces la anumite date ale clienților care au făcut achiziții prin intermediul magazinului online Deichmann SE.” [3]
+> „Avertismentul este important și pentru clienții din România, unde brandul german deține aproximativ 120 de magazine de încălțăminte și accesorii.” [3]
 
 [card: Un atac la un magazin online]
 
-### Ce date au fost atinse
+### Ce date au fost afectate
 
-Atacatorii au putut vedea numele, adresa de acasă, adresa de e-mail, numărul de telefon, facturile și felul în care clientul a ales să plătească. Firma spune că parolele, datele cardurilor bancare și datele de intrare în serviciile de plată nu au fost atinse.
+Atacatorii au putut vedea numele, adresa de acasă, adresa de e-mail, numărul de telefon, facturile și felul în care clientul a ales să plătească. Firma spune că parolele, datele cardurilor bancare și datele conturilor PayPal nu au fost afectate.
 > „Informațiile care ar fi ajuns la persoane neautorizate includ numele și prenumele clienților, adresele de domiciliu, adresele de e-mail, numerele de telefon, facturile și metoda de plată selectată la efectuarea cumpărăturilor.” [2]
 > „Compania precizează că parolele conturilor, datele cardurilor bancare și informațiile de autentificare pentru serviciile de plată nu au fost afectate.” [2]
 
 [card: Ce au putut vedea atacatorii]
 
-Firma nu a spus câți clienți sunt atinși, cât timp au avut atacatorii acces și dacă atacul privește anumite țări. O televiziune notează că nu există o confirmare publică despre clienți din România. Clienții ale căror date pot fi atinse sunt anunțați prin e-mail.
+Toate aceste informații vin de la firmă. Ea nu a spus câți clienți sunt afectați, cât timp au avut atacatorii acces, cum au intrat și dacă atacul privește anumite țări. Un post de televiziune scrie că avertismentul e important și pentru clienții din România, dar că nu există o confirmare publică despre ei. Clienții ale căror date pot fi afectate sunt anunțați prin e-mail.
 > „Deocamdată, retailerul nu a făcut public numărul persoanelor vizate și nici perioada în care atacatorii au avut acces la informațiile respective.” [2]
 > „Deichmann nu a precizat câți clienți sunt afectați și nici dacă incidentul vizează anumite țări.” [3]
 > „Prin urmare, nu există o confirmare publică potrivit căreia datele clienților din România au fost compromise.” [3]
 > „Clienții ale căror date ar putea fi afectate sunt informați direct prin e-mail.” [3]
-> „Compania a sesizat autoritățile și a depus plângere penală după atacul cibernetic.” [1]
+> „Investigația este în desfășurare, iar compania nu a oferit, deocamdată, detalii despre identitatea atacatorilor sau despre modul exact în care aceștia au reușit să obțină acces la informații.” [3]
 
 [card: Ce nu se știe încă]
 
 ### Ce a făcut firma
 
-Deichmann spune că a oprit accesul atacatorilor și a reparat punctul slab prin care au intrat. A anunțat autoritățile și a făcut plângere penală. Ancheta continuă, cu ajutorul unor specialiști din afara firmei. Firma spune că, deocamdată, nu are semne că datele au fost folosite.
+Deichmann spune că a oprit accesul atacatorilor și a reparat punctul slab prin care au intrat. A anunțat autoritățile și a făcut plângere penală. Articolele nu spun ce autorități. Firma își continuă propria verificare, cu ajutorul unor specialiști în securitate din afara ei, și spune că va lua măsuri noi pentru protecția datelor. Deocamdată, nu are semne că datele au fost folosite.
 > „Retailerul anunță că a reușit să blocheze accesul neautorizat la informații și să remedieze vulnerabilitatea exploatată de atacatori.” [2]
 > „În urma incidentului, compania a notificat autoritățile competente și a formulat o plângere penală.” [2]
+> „Compania a sesizat autoritățile și a depus plângere penală după atacul cibernetic.” [1]
+> „Reprezentanții retailerului au mai anunțat că vor continua să dezvolte și să implementeze măsuri tehnice și organizatorice pentru a îmbunătăți protecția datelor clienților.” [3]
 > „Investigația nu este însă încheiată, compania apelând și la specialiști externi în securitate cibernetică pentru a stabili toate circumstanțele incidentului.” [2]
 > „Reprezentanții retailerului susțin că, până în acest moment, nu au identificat indicii privind folosirea abuzivă a datelor clienților.” [2]
 
-[card: Ce nu au luat]
+[card: Ce spune firma că nu a fost atins]
 
 ### De ce contează pentru tine
 

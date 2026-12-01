@@ -1,4 +1,4 @@
-### În ultimele 12 luni, ai primit un mesaj de la o firmă care te anunța că datele tale au ajuns la persoane străine?
+### În ultimele 12 luni, ai primit un mesaj de la o firmă care te anunța că datele tale au ajuns la cineva care nu avea voie să le vadă?
 
 | id | anunt-date |
 |---|---|
@@ -11,7 +11,7 @@
 3. De mai multe ori
 4. Nu știu
 
-### Cât de îngrijorat(ă) ești că datele lăsate de tine la magazinele online pot ajunge la hoți?
+### Cât de îngrijorat(ă) ești că datele lăsate de tine la magazinele online pot ajunge la persoane care nu au voie să le vadă?
 
 | id | ingrijorare-date |
 |---|---|
@@ -22,22 +22,22 @@
 | na | Nu cumpăr de pe internet |
 | outlook | 1: 1, 2: 0.5, 3: 0, 4: -0.5, 5: -1 |
 
-### Când primești un mesaj neașteptat despre o livrare, ce faci de obicei?
+### În ultimele 12 luni, cât de des ai primit mesaje despre o livrare pe care nu o așteptai?
 
 | id | mesaj-livrare |
 |---|---|
 | type | single |
 | measures | experience |
 | where | romania |
-| na | Nu am primit astfel de mesaje |
 
-1. Îl ignor
-2. Verific în contul meu de client
-3. Sun la firmă
-4. Deschid linkul din mesaj
-5. Altceva
+1. Niciodată
+2. O dată
+3. De câteva ori
+4. Lunar
+5. Mai des de o dată pe lună
+6. Nu știu
 
-### Dacă un magazin de la care cumperi ar anunța că datele clienților au fost furate, ai mai cumpăra de acolo?
+### Dacă un magazin online de la care cumperi ar anunța că datele clienților au fost furate, ai mai cumpăra de acolo?
 
 | id | cumparat-dupa |
 |---|---|
@@ -51,13 +51,14 @@
 3. Nu
 4. Nu știu
 
-### Câtă încredere ai că magazinele online de la care cumperi îți păstrează datele în siguranță?
+### În ultimele 12 luni, ai schimbat parola sau ai șters contul de la un magazin online din grijă pentru datele tale?
 
-| id | incredere-magazine |
+| id | parola-cont |
 |---|---|
-| type | scale |
-| measures | trust |
+| type | single |
+| measures | experience |
 | where | romania |
-| scale | Nicio încredere … Foarte multă încredere |
-| na | Nu cumpăr de pe internet |
-| outlook | 1: -1, 2: -0.5, 3: 0, 4: 0.5, 5: 1 |
+| na | Nu am cont la magazine online |
+
+1. Da
+2. Nu
