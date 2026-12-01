@@ -10,8 +10,9 @@
 | na | Nu plătesc eu factura la curent |
 
 1. Serviciul Universal, contractul standard
-2. O ofertă aleasă de mine
-3. Nu știu
+2. O ofertă de pe piața liberă
+3. Altceva
+4. Nu știu
 
 ### Cât curent consumă locuința ta într-o lună obișnuită?
 
@@ -28,14 +29,14 @@
 4. 300 kWh sau mai mult
 5. Nu știu
 
-### Cât de îngrijorat(ă) ești de factura ta la curent din primele luni ale lui 2027?
+### Dacă rămâi pe contractul de curent pe care îl ai acum, cât de greu îți va fi să plătești factura din ianuarie 2027?
 
-| id | ingrijorare-2027 |
+| id | greu-ianuarie |
 |---|---|
 | type | scale |
 | measures | expectation |
 | where | romania |
-| scale | Deloc îngrijorat(ă) … Foarte îngrijorat(ă) |
+| scale | Deloc greu … Foarte greu |
 | na | Nu plătesc eu factura la curent |
 | outlook | 1: 1, 2: 0.5, 3: 0, 4: -0.5, 5: -1 |
 
