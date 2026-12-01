@@ -1,6 +1,6 @@
 - economie-076
 
-### În ultimii 3 ani, s-a făcut în localitatea ta vreo lucrare cu bani europeni din PNRR?
+### În ultimii 3 ani, s-a făcut în localitatea ta vreo lucrare plătită cu bani europeni din PNRR, de exemplu o școală sau un drum?
 
 | id | lucrare-localitate |
 |---|---|
@@ -13,7 +13,7 @@
 3. Nu
 4. Nu știu
 
-### Câtă încredere ai că lucrările făcute cu bani din PNRR în localitatea ta vor fi folosite bine în anii următori?
+### Câtă încredere ai că lucrările făcute cu bani din PNRR în localitatea ta vor fi folosite așa cum s-a promis?
 
 | id | incredere-lucrari |
 |---|---|
@@ -37,7 +37,7 @@
 2. Da, dar nu i-am primit încă
 3. Da, dar cererea a fost respinsă
 4. Nu
-5. Nu țin minte
+5. Nu știu
 
 ### Dacă România primește mai puțini bani din PNRR, ce ar trebui să se întâmple cu lucrările începute?
 
@@ -47,7 +47,7 @@
 | measures | tradeoff |
 | where | romania |
 
-1. Să fie terminate din bugetul țării
+1. Să fie terminate toate din banii statului, chiar dacă rămân mai puțini bani pentru altele
 2. Să fie terminate doar cele mai importante
 3. Să fie oprite
 4. Nu știu
