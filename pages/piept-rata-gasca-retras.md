@@ -1,5 +1,5 @@
 ---
-title: Piept de rață și de gâscă, retrase
+title: Piept de rață și gâscă, retrase
 summary: Două produse din carne afumată de pasăre, vândute la Lidl, sunt retrase. Ar putea avea Salmonella. Banii se dau înapoi și fără bon.
 tags: [sănătate, siguranță]
 date: 2026-12-01
