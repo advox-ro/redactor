@@ -1,6 +1,6 @@
 ---
 title: Un plan pentru refacerea naturii
-summary: Ministerul Mediului caută cine să scrie planul prin care România își reface pădurile, râurile și solurile degradate până în 2050.
+summary: Ministerul Mediului caută cine să scrie planul pentru refacerea pădurilor, râurilor și solurilor degradate, cu ținte europene până în 2050.
 tags: [mediu]
 date: 2026-12-02
 stat: { value: "17 mil.", label: "de lei, valoarea estimată a contractului pentru scrierea planului, din fonduri europene", quote: "Valoarea estimată a contractului este de aproximativ 17 milioane de lei, inclusiv TVA, iar finanțarea va fi asigurată din fonduri europene.", source: 2 }
@@ -36,9 +36,9 @@ Locuri din natură care s-au stricat sunt aduse înapoi într-o stare în care �
 tip: listă
 - Unde: zonele care au nevoie de refacere
 - Cum: măsurile, alese pe baze științifice
-- Cât costă: și de unde vin banii
+- Banii: cât costă măsurile și de unde ar putea veni
 - Urmărirea: cum se verifică dacă măsurile se aplică
-Înainte de forma finală vor fi și consultări publice.
+Înainte de forma finală vor fi consultări publice, în care oricine își poate spune părerea.
 > „Documentul va include o evaluare a stării actuale a ecosistemelor din România și identificarea zonelor în care intervențiile de restaurare sunt prioritare.” [2]
 > „Specialiștii care vor elabora planul vor trebui să stabilească, pe baze științifice, măsurile necesare pentru refacerea ecosistemelor degradate, precum și costurile estimate pentru aplicarea acestora.” [2]
 > „Totodată, planul va identifica posibilele surse de finanțare și va defini mecanismele prin care autoritățile vor putea monitoriza implementarea măsurilor propuse.” [2]
@@ -47,15 +47,16 @@ tip: listă
 ### Cât costă scrierea planului
 tip: cifră
 - 17 milioane de lei
-Este valoarea estimată a contractului, cu TVA, plătită din fonduri europene. Lucrările din teren vin abia după plan.
+Este valoarea estimată a contractului, aproximativ 17 milioane de lei cu TVA, din fonduri europene. Suma e doar pentru plan.
 > „Valoarea estimată a contractului este de aproximativ 17 milioane de lei, inclusiv TVA, iar finanțarea va fi asigurată din fonduri europene.” [2]
 > „Documentul va trebui să contribuie la atingerea obiectivelor europene stabilite pentru anul 2050, însă măsurile concrete de intervenție și prioritățile naționale vor fi definite în urma elaborării sale.” [2]
 
 ### De ce spune ministerul că contează
-tip: voci
-- Ministerul Mediului: de păduri, râuri și soluri depind apa, agricultura și felul în care facem față secetei și inundațiilor
-- Ministerul Mediului: natura refăcută poate reduce pagubele din inundații și costul tratării apei
-Sunt așteptările ministerului de la plan. Măsurile concrete se stabilesc abia când e scris.
+tip: listă
+- Apa
+- Agricultura
+- Apărarea de secetă și inundații
+Ministerul Mediului spune că acestea depind de păduri, râuri și soluri. Măsurile concrete se stabilesc după ce planul e scris.
 > „„De sănătatea pădurilor, a râurilor și a solurilor depind resursele de apă, agricultura și capacitatea noastră de a face față secetei și inundațiilor”, a declarat Natalia-Elena Intotero, ministrul Mediului, Apelor și Pădurilor.” [2]
 > „În plus, refacerea ecosistemelor poate reduce pagubele provocate de inundații, poate diminua costurile pentru tratarea apei și poate susține turismul și locurile de muncă din domeniul protecției mediului.” [4]
 > „Documentul va trebui să contribuie la atingerea obiectivelor europene stabilite pentru anul 2050, însă măsurile concrete de intervenție și prioritățile naționale vor fi definite în urma elaborării sale.” [2]
@@ -64,7 +65,7 @@ Sunt așteptările ministerului de la plan. Măsurile concrete se stabilesc abia
 tip: cronologie
 - 16 decembrie 2026: termenul pentru oferte
 - 2050: termenul pentru obiectivele europene
-Planul e o obligație a României după legislația europeană.
+Planul e o obligație a României după legislația europeană. Articolele nu spun când trebuie să fie gata.
 > „Termenul-limită pentru depunerea ofertelor este 16 decembrie 2026.” [1]
 > „„Elaborarea acestui plan reprezintă o obligație a României în conformitate cu legislația europeană în domeniul restaurării naturii. Documentul va stabili prioritățile și măsurile necesare pentru refacerea ecosistemelor degradate și atingerea obiectivelor europene până în anul 2050”, anunță, miercuri, Ministerul Mediului, într-un comunicat de presă, citat de News.ro.” [1]
 
@@ -102,7 +103,7 @@ Contractul pentru scrierea planului are o valoare estimată de aproximativ 17 mi
 
 ### De ce face România acest plan
 
-Ministerul spune că planul este o obligație a României după legislația europeană despre refacerea naturii. Țintele europene sunt pentru anul 2050. Ministrul Mediului, Natalia-Elena Intotero, spune că de sănătatea pădurilor, a râurilor și a solurilor depind apa, agricultura și felul în care țara face față secetei și inundațiilor. Ministerul mai spune că natura refăcută poate reduce pagubele din inundații și costul tratării apei și poate ajuta turismul.
+Ministerul spune că planul este o obligație a României după legislația europeană despre refacerea naturii. Țintele europene sunt pentru anul 2050. Ministrul Mediului, Natalia-Elena Intotero, spune că de sănătatea pădurilor, a râurilor și a solurilor depind apa, agricultura și felul în care țara face față secetei și inundațiilor. Realitatea, pornind de la comunicatul ministerului, scrie că natura refăcută poate reduce pagubele din inundații și costul tratării apei și poate ajuta turismul.
 > „„Elaborarea acestui plan reprezintă o obligație a României în conformitate cu legislația europeană în domeniul restaurării naturii. Documentul va stabili prioritățile și măsurile necesare pentru refacerea ecosistemelor degradate și atingerea obiectivelor europene până în anul 2050”, anunță, miercuri, Ministerul Mediului, într-un comunicat de presă, citat de News.ro.” [1]
 > „„De sănătatea pădurilor, a râurilor și a solurilor depind resursele de apă, agricultura și capacitatea noastră de a face față secetei și inundațiilor”, a declarat Natalia-Elena Intotero, ministrul Mediului, Apelor și Pădurilor.” [2]
 > „Ministerul Mediului arată că un astfel de plan poate contribui la reducerea efectelor schimbărilor climatice și la protejarea resurselor necesare agriculturii și alimentației.” [4]
@@ -110,12 +111,12 @@ Ministerul spune că planul este o obligație a României după legislația euro
 
 [card: De ce spune ministerul că contează]
 
-Ce spune ministerul despre efectele planului sunt așteptări, nu rezultate. Măsurile concrete se stabilesc abia după ce planul e scris.
+Efectele de care vorbește ministerul sunt așteptări, nu rezultate. Măsurile concrete se stabilesc abia după ce planul e scris. Articolele redau doar punctul de vedere al ministerului.
 > „Documentul va trebui să contribuie la atingerea obiectivelor europene stabilite pentru anul 2050, însă măsurile concrete de intervenție și prioritățile naționale vor fi definite în urma elaborării sale.” [2]
 
 ### Ce urmează
 
-Ofertele se pot depune până pe 16 decembrie 2026. Ministerul a chemat institutele de cercetare, universitățile și firmele de consultanță să participe.
+Ofertele se pot depune până pe 16 decembrie 2026. Ministra Natalia-Elena Intotero a chemat institutele de cercetare, universitățile și firmele de consultanță să participe.
 > „Termenul-limită pentru depunerea ofertelor este 16 decembrie 2026.” [1]
 > „Invit institutele de cercetare, universitățile și firmele de consultanță cu experiență în domeniu să participe la această procedură.” [1]
 

@@ -25,41 +25,26 @@
 
 1. Pădurile
 2. Râurile
-3. Solurile de pe câmp
-4. Bălțile și mlaștinile
-5. Pajiștile
-6. Altceva
-7. Nu știu
+3. Solurile
+4. Altceva
+5. Nu știu
 
-### Ai fi de acord ca unele terenuri de lângă un râu din zona ta să fie lăsate să se inunde, dacă asta ar feri casele de apă?
+### Cât de probabil crezi că este ca, în următorii zece ani, natura degradată din zona ta să fie refăcută?
 
-| id | lunca-inundabila |
-|---|---|
-| type | single |
-| measures | tradeoff |
-| where | romania |
-| na | Nu e niciun râu în zona mea |
-
-1. Da
-2. Nu
-3. Nu știu
-
-### Câtă încredere ai că refacerea naturii va ajunge să se facă și în zona ta în următorii zece ani?
-
-| id | incredere-refacere |
-|---|---|
-| type | scale |
-| measures | trust |
-| where | romania |
-| scale | Nicio încredere … Foarte multă încredere |
-| na | Nu știu |
-| outlook | 1: -1, 2: -0.5, 3: 0, 4: 0.5, 5: 1 |
-
-### Dacă ar fi o consultare publică despre refacerea naturii din județul tău, cât de probabil este să participi?
-
-| id | consultare-publica |
+| id | refacere-zona-ta |
 |---|---|
 | type | scale |
 | measures | expectation |
 | where | romania |
 | scale | Deloc probabil … Foarte probabil |
+| na | Nu e natură degradată în zona mea |
+| outlook | 1: -1, 2: -0.5, 3: 0, 4: 0.5, 5: 1 |
+
+### Dacă ai putea să-ți spui părerea, online, despre planul de refacere a naturii, cât de probabil este să o faci?
+
+| id | parere-plan |
+|---|---|
+| type | scale |
+| measures | expectation |
+| scale | Deloc probabil … Foarte probabil |
+| na | Nu știu |
