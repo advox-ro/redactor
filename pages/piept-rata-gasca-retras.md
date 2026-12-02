@@ -20,14 +20,14 @@ tip: listă
 - Deluxe Piept de gâscă
 - Deluxe Piept de rață
 Sunt vândute în magazinele Lidl din România: carne maturată, afumată și feliată, în pachete de 80 de grame, de la firma Berschneider GmbH.
-> „Produsele sunt furnizate de Berschneider GmbH și poartă marca de identificare DE EV 1279 EU, indiferent de data expirării sau de numărul lotului.” [3]
+> „Produsele sunt furnizate de Berschneider GmbH și poartă marca de identificare DE EV 1279 EU, indiferent de data expirării sau de numărul lotului” [1]
 > „Este vorba despre „Deluxe Piept de gâscă” și „Deluxe Piept de rață”, ambele maturate, afumate și feliate, comercializate în ambalaje de 80 de grame.” [2]
 > „Produsele „Deluxe Piept de gâscă” și „Deluxe Piept de rață”, vândute în supermarketurile Lidl din România, fac obiectul unei acțiuni de retragere de la comercializare și rechemare de la consumatori, întrucât nu poate fi exclusă contaminarea acestora cu bacteria Salmonella, a transmis Autoritatea Națională Sanitară Veterinară și pentru Siguranța Alimentelor.” [1]
 
 ### Ce să cauți pe ambalaj
 tip: text
 Uită-te după codul tipărit pe pachet: DE EV 1279 EU. Toate pachetele cu acest cod sunt retrase, oricare ar fi data de expirare sau lotul.
-> „Produsele sunt furnizate de Berschneider GmbH și poartă marca de identificare DE EV 1279 EU, indiferent de data expirării sau de numărul lotului.” [3]
+> „Produsele sunt furnizate de Berschneider GmbH și poartă marca de identificare DE EV 1279 EU, indiferent de data expirării sau de numărul lotului” [1]
 > „Măsura anunțată marți, 1 decembrie, vizează toate loturile celor două produse care poartă marca de identificare DE EV 1279 EU, indiferent de data expirării.” [2]
 > „Românii care au cumpărat piept de gâscă sau piept de rață din gama Deluxe trebuie să verifice marca de identificare înscrisă pe ambalaj.” [2]
 > „Recomandarea de a nu consuma produsele este valabilă inclusiv pentru cele aflate încă în termenul de valabilitate, dacă pe ambalaj apare marca de identificare DE EV 1279 EU.” [2]
@@ -58,7 +58,7 @@ Sunt aceleași două produse, de la aceeași firmă, Berschneider GmbH.
 ## Articol
 
 Marți, 1 decembrie, Autoritatea Națională Sanitară Veterinară și pentru Siguranța Alimentelor (ANSVSA), instituția statului care verifică alimentele, a anunțat că două produse vândute în magazinele Lidl din România sunt retrase de la vânzare. Cei care le-au cumpărat deja sunt rugați să le aducă înapoi. Este vorba despre „Deluxe Piept de gâscă” și „Deluxe Piept de rață”: carne maturată, afumată și feliată, în pachete de 80 de grame, de la firma Berschneider GmbH.
-> „Produsele sunt furnizate de Berschneider GmbH și poartă marca de identificare DE EV 1279 EU, indiferent de data expirării sau de numărul lotului.” [3]
+> „Produsele sunt furnizate de Berschneider GmbH și poartă marca de identificare DE EV 1279 EU, indiferent de data expirării sau de numărul lotului” [1]
 > „ANSVSA a anunțat marți că a fost iniţiată procedura de retragere de la comercializare a două produse din magazinele Lidl.” [1]
 > „Măsura anunțată marți, 1 decembrie, vizează toate loturile celor două produse care poartă marca de identificare DE EV 1279 EU, indiferent de data expirării.” [2]
 > „Este vorba despre „Deluxe Piept de gâscă” și „Deluxe Piept de rață”, ambele maturate, afumate și feliate, comercializate în ambalaje de 80 de grame.” [2]
@@ -77,7 +77,7 @@ ANSVSA spune că nu se poate exclude ca produsele să aibă Salmonella. E o bact
 ### Cum le recunoști
 
 Produsele vin de la firma Berschneider GmbH. Pe ambalaj e tipărit un cod, numit marcă de identificare: DE EV 1279 EU. Sunt retrase toate pachetele cu acest cod, oricare ar fi lotul sau data de expirare, chiar și cele care nu au expirat. ANSVSA a pus pe pagina ei de Facebook fotografii cu cele două produse, ca oamenii să le recunoască mai ușor.
-> „Produsele sunt furnizate de Berschneider GmbH și poartă marca de identificare DE EV 1279 EU, indiferent de data expirării sau de numărul lotului.” [3]
+> „Produsele sunt furnizate de Berschneider GmbH și poartă marca de identificare DE EV 1279 EU, indiferent de data expirării sau de numărul lotului” [1]
 > „Recomandarea de a nu consuma produsele este valabilă inclusiv pentru cele aflate încă în termenul de valabilitate, dacă pe ambalaj apare marca de identificare DE EV 1279 EU.” [2]
 > „Autoritatea a publicat pe pagina oficială de Facebook și fotografii ale celor două produse, pentru a facilita identificarea acestora.” [2]
 
@@ -105,4 +105,3 @@ Cu o zi înainte, pe 30 noiembrie, aceleași două produse au fost retrase și �
 
 1. Alertă alimentară pentru magazinele Lidl România. Două produse au fost retrase de la vânzare. Ce trebuie să facă clienții — HotNews. https://hotnews.ro/ansvsa-doua-produse-din-carne-de-pasare-retrase-din-magazinele-lidl-romania-suspiciune-de-contaminare-cu-bacteria-salmonella-2419317
 2. Alertă alimentară în România: Lidl retrage două produse din magazine. Ar putea fi contaminate cu bacteria Salmonella — Ziarul Unirea. https://ziarulunirea.ro/alerta-alimentara-in-romania-lidl-retrage-doua-produse-din-magazine-ar-putea-fi-contaminate-cu-bacteria-salmonella-cum-isi-pot-recupera-clientii-banii-1022046/
-3. ANSVSA: Două produse din carne de pasăre, retrase din magazinele Lidl; suspiciune de contaminare cu Salmonella — Monitorul de Vrancea. https://www.monitoruldevrancea.ro/2026/12/02/ansvsa-doua-produse-din-carne-de-pasare-retrase-din-magazinele-lidl-suspiciune-de-contaminare-cu-salmonella/
