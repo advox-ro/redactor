@@ -13,20 +13,21 @@
 4. De 4 ori sau mai mult
 5. Nu știu
 
-### Dacă ai afla că un aliment pe care l-ai cumpărat a fost retras, ce ai face întâi?
+### Ultima dată când ai aflat că un aliment cumpărat de tine fusese retras, ce ai făcut cu el?
 
-| id | ce-ai-face |
+| id | ce-ai-facut |
 |---|---|
 | type | single |
-| measures | opinion |
+| measures | experience |
 | where | romania |
-| na | Nu cumpăr eu alimentele |
+| na | Nu mi s-a întâmplat |
 
-1. L-aș duce înapoi la magazin, ca să-mi primesc banii
-2. L-aș arunca
-3. L-aș mânca, dacă arată bine
-4. Altceva
-5. Nu știu
+1. L-am dus înapoi la magazin
+2. L-am aruncat
+3. L-am mâncat
+4. Nu mai aveam alimentul
+5. Altceva
+6. Nu-mi amintesc
 
 ### De unde afli, de obicei, că un aliment a fost retras de la vânzare?
 
@@ -41,10 +42,11 @@
 3. De pe rețelele sociale
 4. De la magazin (afiș, aplicație)
 5. De la cunoscuți
-6. Altfel
-7. Nu aflu
+6. De la autorități (site, pagina de Facebook)
+7. Altfel
+8. De obicei, nu aflu
 
-### Câtă încredere ai că alimentele care pot îmbolnăvi sunt scoase la timp din magazine?
+### Câtă încredere ai că un aliment periculos e scos repede de la vânzare?
 
 | id | incredere-retragere |
 |---|---|
@@ -54,7 +56,7 @@
 | scale | Nicio încredere … Foarte multă încredere |
 | outlook | 1: -1, 2: -0.5, 3: 0, 4: 0.5, 5: 1 |
 
-### Cât de des citești eticheta unui aliment înainte să-l cumperi?
+### Cât de des te uiți pe ambalajul unui aliment înainte să-l cumperi?
 
 | id | citesti-eticheta |
 |---|---|
