@@ -1,8 +1,8 @@
 ---
 title: Primul tunel forat de autostradă
-summary: Tunelul Momaia, de pe autostrada Sibiu–Pitești, ar urma să se deschidă pe 3 decembrie. Ce reguli are și cum te-ai simți în el.
+summary: Tunelul Momaia, de pe autostrada Sibiu–Pitești, se deschide pe 3 decembrie, la ora 14:00. Ce reguli are și cum te-ai simți în el.
 tags: [transport, siguranță]
-date: 2026-11-23
+date: 2026-12-03
 stat: { value: "1.350 m", label: "lungimea tunelului Momaia, de pe autostrada Sibiu–Pitești", quote: "Tunelul are o lungime de 1.350 de metri și este format din două galerii unidirecționale separate.", source: 5 }
 image:
   src: /photos/tunel-momaia.jpg
@@ -16,11 +16,19 @@ quiz: tunel-momaia
 
 ## Carduri
 
-### Programat pe 3 decembrie
+### Deschis din 3 decembrie, de la ora 14:00
 tip: text
-Pe autostrada Sibiu–Pitești, lângă Curtea de Argeș, ar urma să se deschidă primul tunel de autostradă săpat pe sub un deal din România. Compania de drumuri a statului (CNAIR) a publicat regulile de circulație prin el.
-> „CNAIR a publicat două videoclipuri în care explică modul de traversare și măsurile care trebuie luate în cazul unei pene, al unui accident sau al unui incendiu. Deschiderea circulației este programată pentru 3 decembrie.” [3]
+Pe autostrada Sibiu–Pitești, lângă Curtea de Argeș, se deschide primul tunel de autostradă săpat pe sub un deal din România. Compania de drumuri a statului (CNAIR) spune că testele și exercițiul pentru urgențe s-au încheiat.
+> „Primul tunel de autostradă din România forat în versant va fi deschis traficului începând de joi, 3 decembrie, de la ora 14:00.” [6]
+> „Testele sistemelor și exercițiul pentru situații de urgență s-au încheiat, iar echipa de operare este pregătită”, a anunțat directorul general al Companiei Naționale de Administrare a Infrastructurii Rutiere (CNAIR), Cristian Pistol, pe Facebook .” [6]
 > „Tunelul Momaia face parte din Autostrada Sibiu – Pitești și este construit pe sub dealul cu același nume, în zona Curtea de Argeș.” [3]
+
+### Autostradă fără întrerupere până la Tigveni
+tip: cifră
+- 150 km
+de autostradă, de la București până la Tigveni, se pot parcurge fără să ieși de pe ea, odată cu tunelul și cu bucata nouă de lângă el.
+> „Astfel, șoferii vor putea circula neîntrerupt pe autostradă de la București până la Tigveni, pe o distanță de aproximativ 150 de kilometri.” [7]
+> „Odată cu deschiderea tunelului Curtea de Argeș (Momaia), șoferii vor putea circula pe autostradă de la București până la Tigveni, pe o distanță de aproximativ 150 de kilometri.” [6]
 
 ### Câte un tunel pe fiecare sens
 tip: listă
@@ -92,14 +100,18 @@ angajați, în ture, vor avea grijă ca tunelul să funcționeze, în fiecare mo
 
 ## Articol
 
-Pe 3 decembrie e programată deschiderea circulației prin Tunelul Momaia, de pe autostrada Sibiu–Pitești, în zona Curtea de Argeș. Este primul tunel de autostradă din România săpat (forat) pe sub un deal.
-> „CNAIR a publicat două videoclipuri în care explică modul de traversare și măsurile care trebuie luate în cazul unei pene, al unui accident sau al unui incendiu. Deschiderea circulației este programată pentru 3 decembrie.” [3]
+Pe 3 decembrie, de la ora 14:00, se deschide circulația prin Tunelul Momaia, de pe autostrada Sibiu–Pitești, în zona Curtea de Argeș. Este primul tunel de autostradă din România săpat (forat) pe sub un deal. Directorul CNAIR spune că testele și exercițiul pentru situații de urgență s-au încheiat.
+> „Primul tunel de autostradă din România forat în versant va fi deschis traficului începând de joi, 3 decembrie, de la ora 14:00.” [6]
 > „Tunelul Momaia face parte din Autostrada Sibiu – Pitești și este construit pe sub dealul cu același nume, în zona Curtea de Argeș. Este primul tunel de autostradă forat din România prin Noua Metodă Austriacă (NATM).” [3]
+> „Testele sistemelor și exercițiul pentru situații de urgență s-au încheiat, iar echipa de operare este pregătită”, a anunțat directorul general al Companiei Naționale de Administrare a Infrastructurii Rutiere (CNAIR), Cristian Pistol, pe Facebook .” [6]
 
-Tunelul face parte din secțiunea 4 a autostrăzii, o bucată de aproximativ 10 kilometri între Curtea de Argeș și Tigveni.
-> „Tunelul Momaia face parte din Secțiunea 4 a Autostrăzii Sibiu–Pitești, un tronson de aproximativ 10 kilometri care asigură legătura dintre Curtea de Argeș și Tigveni.” [2]
+Odată cu tunelul se deschide toată secțiunea 4 a autostrăzii, de aproape 10 kilometri, între Tigveni și Curtea de Argeș. Astfel, de la București până la Tigveni se poate merge pe autostradă fără întrerupere, pe aproximativ 150 de kilometri.
+> „Odată cu inaugurarea Tunelului Momaia va fi deschisă și Secțiunea 4 a autostrăzii, dintre Tigveni și Curtea de Argeș, cu o lungime de aproape 10 kilometri.” [7]
+> „Astfel, șoferii vor putea circula neîntrerupt pe autostradă de la București până la Tigveni, pe o distanță de aproximativ 150 de kilometri.” [7]
 
-[card: Programat pe 3 decembrie]
+[card: Deschis din 3 decembrie, de la ora 14:00]
+
+[card: Autostradă fără întrerupere până la Tigveni]
 
 ### Cum e construit
 
@@ -164,3 +176,5 @@ Dacă vezi fum sau foc în fața ta, nu întorci și nu mergi cu spatele. Opreș
 3. Primul tunel de autostradă din România se deschide în decembrie. Ce reguli trebuie să respecte șoferii — Știrile ProTV. https://stirileprotv.ro/stiri/actualitate/primul-tunel-de-autostrada-din-romania-se-deschide-in-decembrie-ce-reguli-trebuie-sa-respecte-soferii.html
 4. Se deschide primul tunel de autostradă din România: CNAIR arată regulile de circulație prin Tunelul Momaia, lung de 1.350 de metri — Antena 3 CNN. https://www.antena3.ro/actualitate/locale/se-deschide-primul-tunel-de-autostrada-din-romania-cnair-arata-regulile-de-circulatie-prin-tunelul-momaia-lung-de-1-350-de-metri-812217.html
 5. Primul tunel forat de autostradă din România. Unde se află și ce trebuie să știi ca să conduci prin el? — Mediafax. https://www.mediafax.ro/social/primul-tunel-forat-de-autostrada-din-romania-unde-se-afla-si-ce-trebuie-sa-stii-ca-sa-conduci-prin-el-23847766
+6. Se deschide circulația prin tunelul Momaia și pe un nou tronson din Autostrada Sibiu – Pitești — Spotmedia. https://spotmedia.ro/stiri/eveniment/se-deschide-circulatia-prin-tunelul-momaia-si-pe-un-nou-tronson-din-autostrada-sibiu-pitesti
+7. Se deschide Tunelul Momaia, iar șoferii vor avea 150 de kilometri de autostradă neîntrerupți pe A1 — Gândul. https://www.gandul.ro/actualitate/tunelul-momaia-autostrada-sibiu-pitesti-deschidere-circulatie-21080180
