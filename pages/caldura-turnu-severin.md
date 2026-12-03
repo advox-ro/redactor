@@ -20,7 +20,7 @@ quiz: caldura-turnu-severin
 ### Fără căldură în 40% din apartamente
 tip: parte
 - 40%
-din apartamentele orașului sunt legate la căldura de la oraș și au rămas în frig, spune primarul. Celelalte se încălzesc altfel, mai ales cu centrale pe gaz.
+din apartamentele orașului, după estimarea primarului, sunt legate la termoficare, căldura care vine prin țevi de la termocentrala orașului. Ele au rămas în frig. Celelalte se încălzesc altfel, mai ales cu centrale pe gaz.
 > „Potrivit estimărilor edilului, aproximativ 40% dintre apartamentele din municipiu sunt afectate, restul beneficiind de sisteme alternative de încălzire, preponderent pe gaze naturale.” [4]
 
 ### Bani de păcură pentru zece zile
@@ -37,15 +37,15 @@ Păcura e combustibilul pe care îl ard cazanele termocentralei. Banii dați de 
 tip: comparație
 - Cheltuieli: 90 milioane lei
 - Bani încasați: 50 milioane lei
-Atât a cheltuit și atât a încasat orașul pe căldură anul trecut, spune primarul. Diferența a plătit-o primăria din bugetul ei.
+Atât a cheltuit și atât a încasat orașul pe căldură anul trecut, spune primarul. El spune că diferența a plătit-o primăria.
 > „Vă dau un exemplu: anul trecut am avut cheltuieli de 90 de milioane de lei și am recuperat 50 de milioane de lei.” [4]
 > „Deci 40 de milioane au trebuit cumva suportate de Primărie” [4]
 
 ### Pacienți mutați, ore mai scurte
 tip: listă
 - Spitalul județean: pacienți mutați în altă clădire
-- Școli: ore scurtate la 40 de minute
-- Unele școli: ore online
+- Unele școli: ore scurtate la 40 de minute
+- Altele: ore online
 Părinților li s-a recomandat să-și trimită copiii la școală în haine groase, chiar cu mănuși.
 > „În aceste condiții, s-a decis transferarea tuturor pacienților internați în cele patru secții într-o altă clădire a spitalului, care dispune de centrală termică proprie.” [1]
 > „Școlile au scurtat cursurile la 40 de minute, în timp ce într-un liceu, elevii învață online din cauza frigului.” [3]
@@ -59,8 +59,10 @@ Orașul are datorii la furnizorii de păcură din anii trecuți. De aceea, furni
 ### Un împrumut de 25 de milioane de lei
 tip: cronologie
 - 12 noiembrie: consilierii aprobă împrumutul
-- 4 decembrie: primarul speră să vină banii
-Banii vin de la Trezoreria Statului, adică de la stat. Ar aduce căldura înapoi, dar doar pentru o vreme.
+- 1 decembrie: termocentrala se oprește, banii încă nu au venit
+Banii vin de la Trezoreria Statului, adică de la stat. Primarul speră să ajungă vineri. Ar aduce căldura înapoi, dar doar pentru o vreme.
+> „Banii nu ajunseseră însă în conturile municipalității la momentul opririi termocentralei.” [1]
+> „cazanele au fost oprite după exact zece zile, marți, 1 decembrie, la prânz” [1]
 > „Consilierii locali aprobaseră încă din 12 noiembrie contractarea unui împrumut de 25 de milioane de lei de la Trezoreria Statului.” [1]
 > „Primarul speră ca banii din noul împrumut să fie disponibili vineri, 4 decembrie.” [1]
 > „Aceștia ar permite însă reluarea furnizării căldurii doar pentru o perioadă limitată.” [1]
@@ -84,7 +86,7 @@ Primarul vrea ca orașul să renunțe la căldura de la oraș. Banii pentru reț
 > „Zeci de mii de locuitori din Drobeta-Turnu Severin au rămas fără căldură în case, în condițiile în care temperaturile au coborât la -8 grade Celsius.” [1]
 > „Zeci de mii de locuitori din Drobeta-Turnu Severin au rămas fără căldură și apă caldă la temperaturi care au coborât noaptea trecută până la minus 7 grade Celsius.” [3]
 
-Primarul spune că sunt afectate aproximativ 14.000 de apartamente, adică circa 40% din apartamentele orașului. Celelalte au alte feluri de încălzire, mai ales pe gaze. Fără căldură de la oraș au rămas și apa caldă, unele școli și grădinițe și o parte din spitalul județean.
+Primarul spune că sunt afectate aproximativ 14.000 de apartamente, adică circa 40% din apartamentele orașului. Ele sunt legate la termoficare, adică primesc căldura prin țevi de la termocentrala orașului. Celelalte au alte feluri de încălzire, mai ales pe gaze. Fără căldură de la oraș au rămas și apa caldă, unele școli și grădinițe și o parte din spitalul județean.
 > „Primarul municipiului Drobeta-Turnu Severin, Marius Screciu, a anunțat miercuri, 2 decembrie, că aproximativ 14.000 de apartamente au rămas fără căldură, după ce Primăria nu a mai putut achiziționa păcură pentru funcționarea sistemului centralizat de termoficare.” [2]
 > „Potrivit estimărilor edilului, aproximativ 40% dintre apartamentele din municipiu sunt afectate, restul beneficiind de sisteme alternative de încălzire, preponderent pe gaze naturale.” [4]
 > „Sunt afectate aproximativ 14 mii de apartmente, patru școli, două grădinițe și două secții ale spitalului județean.” [3]
@@ -93,7 +95,7 @@ Primarul spune că sunt afectate aproximativ 14.000 de apartamente, adică circa
 
 ### De ce s-a oprit căldura
 
-Consiliul local, adică aleșii orașului, a dat pe 17 noiembrie 4 milioane de lei pentru păcură. Termocentrala, aflată la Halânga, a pornit pe 21 noiembrie. Încă de atunci, primarul spunea că banii ar putea ajunge doar pentru două săptămâni. Cazanele s-au oprit după zece zile, pe 1 decembrie, la prânz. Pentru unii locuitori, nici aceste zile nu au adus căldură tot timpul: pe 23 noiembrie s-a spart o conductă veche de 40 de ani.
+Consiliul local, adică aleșii orașului, a dat pe 17 noiembrie 4 milioane de lei pentru păcură. Termocentrala, aflată la Halânga, a pornit pe 21 noiembrie. Încă de atunci, primarul spunea că banii ar putea ajunge doar pentru două săptămâni. Cazanele s-au oprit după zece zile, pe 1 decembrie, la prânz. Pentru unii locuitori, nici aceste zile nu au adus căldură tot timpul: pe 23 noiembrie s-a defectat o conductă veche de 40 de ani.
 > „Conform publicației locale Actual Mehedinți, Consiliul Local Drobeta-Turnu Severin a alocat, pe 17 noiembrie, 4 milioane de lei pentru cumpărarea păcurii.” [5]
 > „Termocentrala care asigură încălzirea municipiului Drobeta-Turnu Severin, situată în localitatea Halânga, a fost pornită abia pe 21 noiembrie, după ce Consiliul Local a alocat patru milioane de lei pentru achiziționarea păcurii.” [1]
 > „Încă de atunci, primarul Marius Screciu avertiza că suma ar putea acoperi doar două săptămâni de funcționare.” [1]
@@ -143,7 +145,8 @@ La spitalul județean, personalul a încercat să încălzească saloanele cu ae
 
 ### Ce urmează
 
-Pe 12 noiembrie, consilierii au aprobat un împrumut de 25 de milioane de lei de la Trezoreria Statului, adică de la stat. Banii nu ajunseseră când s-a oprit termocentrala. Primarul speră să vină vineri, 4 decembrie, și ca termocentrala să repornească până la sfârșitul săptămânii. Spotmedia scrie că acești bani ar aduce căldura înapoi doar pentru o vreme.
+Primăria a cerut ajutorul Guvernului. Pe 12 noiembrie, consilierii au aprobat un împrumut de 25 de milioane de lei de la Trezoreria Statului, adică de la stat. Banii nu ajunseseră când s-a oprit termocentrala. Primarul speră să vină vineri, 4 decembrie, și ca termocentrala să repornească până la sfârșitul săptămânii. Spotmedia scrie că acești bani ar aduce căldura înapoi doar pentru o vreme.
+> „Primăria a solicitat sprijin guvernamental și ar urma să primească bani printr-un împrumut de la Trezorerie.” [2]
 > „Consilierii locali aprobaseră încă din 12 noiembrie contractarea unui împrumut de 25 de milioane de lei de la Trezoreria Statului.” [1]
 > „Banii nu ajunseseră însă în conturile municipalității la momentul opririi termocentralei.” [1]
 > „Primarul speră ca banii din noul împrumut să fie disponibili vineri, 4 decembrie.” [1]
@@ -158,11 +161,12 @@ Pe termen lung, primarul vrea ca orașul să renunțe la căldura de la oraș. E
 > „Poate orașele mari mai reușesc să susțină financiar, dar noi, orașele mici, nu putem să susținem, fiindcă ele sunt producătoare de mari pierderi” [2]
 > „Construcția unei centrale noi ar necesita o investiție estimată la 60 de milioane de euro, pentru care autoritățile locale nu au găsit finanțare.” [1]
 
-Primăria vrea ca școlile să fie legate la gaze și să aibă centrale proprii din anul viitor. Vrea și să mărească rețeaua de gaze din oraș, ca oamenii să-și poată monta centrale în apartamente. Lucrarea ar costa 60-70 de milioane de lei, iar licitația a început. Primăria așteaptă banii de la programul „Anghel Saligny”, un program de investiții al statului, și spune că lucrările ar putea fi gata anul viitor, dacă vin banii. Primăria ar vrea să dea și vouchere familiilor sărace, ca să-și cumpere centrale, dar asta depinde de o lege aflată încă în Parlament.
+Primăria vrea ca școlile să fie legate la gaze și să aibă centrale proprii din anul viitor. Vrea și să mărească rețeaua de gaze din oraș, ca oamenii să-și poată monta centrale în apartamente. Lucrarea ar costa 60-70 de milioane de lei, iar licitația a început. Primăria așteaptă banii de la programul „Anghel Saligny”, un program de investiții al statului, și spune că lucrările ar putea fi gata anul viitor, dacă vin banii. Spotmedia scrie că, potrivit primarului, aceste lucrări sunt deocamdată blocate, pentru că banii din program nu au venit. Primăria ar vrea să dea și vouchere familiilor sărace, ca să-și cumpere centrale, dar asta depinde de o lege aflată încă în Parlament.
 > „Primăria vrea să racordeze toate școlile la rețeaua de gaze naturale și să le doteze cu centrale termice, astfel încât acestea să nu mai depindă de sistemul centralizat de termoficare începând de anul viitor.” [2]
 > „Necesarul de finanțare pentru extinderea rețelei de gaze este estimat la 60-70 de milioane de lei, în condițiile în care procedura de licitație a fost deja demarată.” [4]
 > „Primarul Marius Screciu a subliniat că extinderea rețelei de gaze naturale reprezintă soluția prioritară a administrației locale pentru rezolvarea pe termen lung a problemei termoficării, municipalitatea așteptând finanțare prin Programul Național de Investiții "Anghel Saligny".” [4]
 > „Potrivit primarului, lucrările ar putea fi realizate în cursul anului viitor, dacă fondurile necesare vor fi alocate.” [4]
+> „Primarul susține însă că și aceste lucrări sunt blocate din cauza lipsei finanțării prin programul Anghel Saligny.” [1]
 > „Primăria intenționează să acorde vouchere familiilor vulnerabile pentru achiziționarea centralelor termice, însă măsura depinde de adoptarea unei legi aflate în dezbaterea Parlamentului.” [2]
 
 [card: Ce vrea primăria pe termen lung]
