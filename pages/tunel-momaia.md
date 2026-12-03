@@ -26,7 +26,7 @@ Pe autostrada Sibiu–Pitești, lângă Curtea de Argeș, se deschide primul tun
 ### Autostradă fără întrerupere până la Tigveni
 tip: cifră
 - 150 km
-de autostradă, de la București până la Tigveni, se pot parcurge fără să ieși de pe ea, odată cu tunelul și cu bucata nouă de lângă el.
+de autostradă, aproximativ, se pot parcurge fără întrerupere de la București până la Tigveni, spune CNAIR, odată cu secțiunea nouă dintre Curtea de Argeș și Tigveni.
 > „Astfel, șoferii vor putea circula neîntrerupt pe autostradă de la București până la Tigveni, pe o distanță de aproximativ 150 de kilometri.” [7]
 > „Odată cu deschiderea tunelului Curtea de Argeș (Momaia), șoferii vor putea circula pe autostradă de la București până la Tigveni, pe o distanță de aproximativ 150 de kilometri.” [6]
 
@@ -100,7 +100,7 @@ angajați, în ture, vor avea grijă ca tunelul să funcționeze, în fiecare mo
 
 ## Articol
 
-Pe 3 decembrie, de la ora 14:00, se deschide circulația prin Tunelul Momaia, de pe autostrada Sibiu–Pitești, în zona Curtea de Argeș. Este primul tunel de autostradă din România săpat (forat) pe sub un deal. Directorul CNAIR spune că testele și exercițiul pentru situații de urgență s-au încheiat.
+Pe 3 decembrie, de la ora 14:00, se deschide circulația prin Tunelul Momaia, de pe autostrada Sibiu–Pitești, în zona Curtea de Argeș. Este primul tunel de autostradă din România săpat (forat) pe sub un deal. Directorul Companiei Naționale de Administrare a Infrastructurii Rutiere (CNAIR), care se ocupă de autostrăzi, spune că testele și exercițiul pentru situații de urgență s-au încheiat.
 > „Primul tunel de autostradă din România forat în versant va fi deschis traficului începând de joi, 3 decembrie, de la ora 14:00.” [6]
 > „Tunelul Momaia face parte din Autostrada Sibiu – Pitești și este construit pe sub dealul cu același nume, în zona Curtea de Argeș. Este primul tunel de autostradă forat din România prin Noua Metodă Austriacă (NATM).” [3]
 > „Testele sistemelor și exercițiul pentru situații de urgență s-au încheiat, iar echipa de operare este pregătită”, a anunțat directorul general al Companiei Naționale de Administrare a Infrastructurii Rutiere (CNAIR), Cristian Pistol, pe Facebook .” [6]
@@ -123,12 +123,11 @@ Tunelul are 1.350 de metri. De fapt, sunt două tuneluri separate, câte unul pe
 [card: Câte un tunel pe fiecare sens]
 
 Compania Națională de Administrare a Infrastructurii Rutiere (CNAIR), care se ocupă de autostrăzile și drumurile naționale, spune că tunelul are peste 2.500 de puncte de supraveghere: senzori de fum și de incendiu, ventilație, iluminat și camere video. Camerele pot vedea un obiect căzut pe drum și pot porni închiderea unei benzi sau a întregului tunel de pe acel sens.
-> „Compania Națională de Administrare a Infrastructurii Rutiere (CNAIR) a publicat regulile de circulație pentru Tunelul Momaia, de pe Autostrada Sibiu - Pitești, care urmează să fie deschis circulației la decembrie.” [4]
 > „Obiectivul este echipat cu peste 2.500 de puncte de monitorizare, care includ senzori de fum și incendiu, sisteme de ventilație și iluminat, precum și camere video inteligente. Acestea pot identifica obiectele de pe carosabil și pot declanșa închiderea uneia dintre benzi sau chiar a întregii galerii, în funcție de situație.” [4]
 
 [card: Peste 2.500 de echipamente]
 
-Tunelul va fi urmărit de 14 angajați, care lucrează în ture de câte 8 ore, astfel încât cineva să fie mereu de serviciu.
+Tunelul este urmărit de 14 angajați, care lucrează în ture de câte 8 ore, astfel încât cineva să fie mereu de serviciu.
 > „Un colectiv de 14 angajați va asigura în fiecare moment funcționarea tunelului, în ture de câte 8 ore.” [5]
 
 [card: Oameni de serviciu la orice oră]
