@@ -42,36 +42,40 @@ Aplicațiile folosesc programe care organizează și urmăresc munca. Regulile U
 
 ### Proiectul Ministerului Muncii
 tip: cronologie
-- 23 octombrie 2024: UE adoptă regulile
-- 27 noiembrie 2026: Ministerul Muncii publică proiectul
-- 2 decembrie 2026: termenul din regulile UE
-- 4 decembrie 2026: ultima zi pentru păreri
-Termenul a trecut, iar proiectul României este încă în dezbatere. Proiectul este o ordonanță de urgență, un act cu putere de lege adoptat de Guvern.
-> „Directiva (UE) 2024/2831 a Parlamentului European și a Consiliului din 23 octombrie 2024 privind îmbunătățirea condițiilor de muncă în cadrul muncii pe platforme în legislația națională reprezintă o obligație care decurge din calitatea României de stat membru al Uniunii Europene” [1]
-> „Ministerul Muncii a publicat, pe 27 noiembrie, un proiect de ordonanță de urgență (OUG) privind transpunerea noilor norme, pentru care primește propuneri, sugestii și opinii până pe 4 decembrie, inclusiv.” [1]
-> „Termenul-limită pentru aplicarea noilor reguli a fost 2 decembrie 2026.” [3]
+- 2 decembrie 2026: expiră termenul din regulile UE
+- 4 decembrie 2026: ultima zi pentru păreri la proiect
+Ministerul Muncii a scris un proiect de ordonanță de urgență, un act cu putere de lege adoptat de Guvern. Termenul a trecut, iar proiectul este încă în dezbatere.
+> „Măsurile sunt prevăzute într-un proiect de ordonanță de urgență publicat în dezbatere de Ministerul Muncii , în vederea transpunerii Directivei europene 2024/2831 privind îmbunătățirea condițiilor de muncă în cadrul muncii pe platforme digitale.” [1]
+> „Termenul de transpunere în legislația națională a directivei europene a expirat miercuri, 2 decembrie 2026.” [1]
+> „Propunerile, sugestiile și opiniile privind noile reglementări pot fi transmise până vineri, 4 decembrie 2026, la adresa de e-mail dezbateri@mmuncii.gov.ro .” [1]
 
-### Ce scrie în proiect
+### Trei semne din șase
+tip: text
+Proiectul are șase semne că aplicația îți conduce munca, de exemplu un program impus sau interdicția de a lucra pentru alte aplicații. Dacă sunt cel puțin trei, munca poate fi socotită ca a unui angajat.
+> „Potrivit proiectului, existența unui raport juridic de muncă va putea fi stabilită dacă sunt îndeplinite cel puțin trei dintre cele șase criterii care indică o relație de subordonare și control .” [1]
+> „Printre acestea se numără impunerea unor instrucțiuni obligatorii în relația cu clienții, stabilirea unui timp minim de muncă sau a programului de lucru, interdicția de a presta servicii pentru alte platforme, utilizarea geolocalizării în alte scopuri decât cele necesare funcționării serviciului și monitorizarea ori evaluarea performanțelor profesionale prin sisteme automatizate.” [1]
+
+### Ce mai scrie în proiect
 tip: listă
 - Cine lucrează pe cont propriu poate refuza o comandă, înainte s-o accepte, fără să fie penalizat
 - Cine lucrează pe cont propriu, cel mult 8 ore pe zi
 - Cei cu contract de muncă: așteptarea obligatorie și drumul impus între comenzi intră în timpul de lucru
 Pe cont propriu înseamnă ca persoană fizică autorizată (PFA), întreprindere individuală sau familială. Proiectul se mai poate schimba.
-> „(9) Persoana fizică autorizată, întreprinderea familială, precum și întreprinderea individuală, care prestează activitate prin intermediul platformelor digitale de muncă au dreptul de a accepta sau refuza sarcinile de lucru oferite, fără ca refuzul unei sarcini anterior acceptării acesteia să poată determina aplicarea unor sancțiuni sau a altor măsuri nefavorabile” [1]
-> „(11) Persoana fizică autorizată, întreprinderea familială, precum și întreprinderea individuală pot presta activitate pe platforme digitale de muncă pentru o durată de maximum 8 ore/zi.” [1]
-> „(5) În cazul lucrătorilor pe platforme, care prestează activitatea în baza unui contract individual de muncă, timpul de lucru include: a) timpul de prestare efectivă a activității; b) timpul de așteptare cu disponibilitate obligatorie; c) timpul de deplasare între două sarcini consecutive, când este impus de platforma digitală de muncă sau de intermediar, după caz.” [1]
+> „Aceștia vor avea dreptul să refuze comenzile înainte de acceptarea lor, fără ca platformele să îi sancționeze prin limitarea accesului la aplicație, reducerea numărului de comenzi viitoare sau modificarea nefavorabilă a condițiilor contractuale.” [1]
+> „Persoanele fizice autorizate, întreprinderile individuale și întreprinderile familiale vor putea continua să desfășoare activități prin intermediul platformelor digitale, însă proiectul introduce o limită de maximum 8 ore pe zi pentru aceste activități.” [1]
+> „Totodată, în calcularea timpului de muncă al salariaților vor fi incluse nu doar perioadele în care aceștia prestează efectiv serviciile, ci și timpul de așteptare cu disponibilitate obligatorie și deplasările între două sarcini consecutive, atunci când acestea sunt impuse de platformă sau de intermediar.” [1]
 
 ### Amenzi pentru platforme
 tip: listă
-- Nu își informează oamenii: 10.000–20.000 de lei
-- Nu dau date Inspecției Muncii sau ANAF: 80.000–100.000 de lei
-Sunt două dintre amenzile din proiect. Inspecția Muncii controlează angajatorii, iar ANAF strânge taxele.
-> „Proiectul de ordonanță prevede și o serie de sancțiuni pentru nerespectarea normelor, cu amenzi pornind cuprinse între 10.000 și 20.000 de lei pentru nerespectarea obligațiilor de informare a persoanelor care prestează muncă pe platforme și 80.000 și 100.000 de lei pentru refuzul de a furniza informații către Inspecția Muncii sau ANAF.” [1]
+- Fără registrul celor care lucrează prin ea: 80.000–100.000 de lei
+- Pedepsește un PFA care refuză comenzi: 10.000–20.000 de lei de persoană
+Sunt două dintre amenzile din proiect. Fiecare platformă ar ține un registru electronic cu cei care lucrează prin ea.
+> „Neînființarea registrului sau completarea incompletă a acestuia va putea fi sancționată cu amenzi cuprinse între 80.000 și 100.000 de lei.” [1]
+> „Pentru sancționarea nelegală a PFA care refuză comenzi sunt prevăzute amenzi între 10.000 și 20.000 de lei pentru fiecare persoană afectată, în limita unui cuantum cumulat de 200.000 de lei.” [1]
 
 ## Articol
 
-Pentru livratorii de mâncare, șoferii care iau clienți prin aplicații și alții care lucrează prin telefon există reguli europene noi, dar în România ele nu sunt încă trecute în lege. Uniunea Europeană le-a adoptat pe 23 octombrie 2024 într-o directivă, adică o lege pe care fiecare stat trebuie să o treacă în legile lui. Comisia Europeană, care conduce Uniunea zi de zi, cere tuturor statelor, inclusiv României, să facă asta repede. Termenul a fost 2 decembrie 2026.
-> „Directiva (UE) 2024/2831 a Parlamentului European și a Consiliului din 23 octombrie 2024 privind îmbunătățirea condițiilor de muncă în cadrul muncii pe platforme în legislația națională reprezintă o obligație care decurge din calitatea României de stat membru al Uniunii Europene” [1]
+Pentru livratorii de mâncare, șoferii care iau clienți prin aplicații și alții care lucrează prin telefon există reguli europene noi, dar în România ele nu sunt încă trecute în lege. Uniunea Europeană le-a adoptat într-o directivă, adică o lege pe care fiecare stat trebuie să o treacă în legile lui. Comisia Europeană, care conduce Uniunea zi de zi, cere tuturor statelor, inclusiv României, să facă asta repede. Termenul a fost 2 decembrie 2026.
 > „Comisia Europeană solicită statelor membre, inclusiv României, să transpună în legislația națională directiva privind munca prin intermediul platformelor digitale.” [3]
 > „Termenul-limită pentru aplicarea noilor reguli a fost 2 decembrie 2026.” [3]
 > „Noile prevederi vizează activități precum livrările și transportul de persoane prin platforme digitale, dar și alte servicii intermediate de aplicații, potrivit Comisiei Europene.” [3]
@@ -93,7 +97,6 @@ Prima schimbare privește statutul. Regulile ajută să se vadă când cineva ca
 
 A doua privește programele care organizează și urmăresc munca în aplicații. Cine lucrează prin ele va afla cum îi afectează aceste programe. Când programul ia singur o decizie importantă, cel care lucrează poate cere ca o persoană să o verifice și o poate contesta.
 > „Astfel, persoanele care lucrează prin intermediul acestora vor beneficia de drepturi sporite la informare privind sistemele algoritmice care le influențează condițiile de muncă.” [2]
-> „Directiva introduce și reguli privind utilizarea sistemelor automatizate prin care platformele organizează și monitorizează activitatea lucrătorilor.” [3]
 > „În cazul unor decizii importante luate cu ajutorul sistemelor automatizate, lucrătorii vor avea dreptul să solicite o revizuire realizată de o persoană, nu exclusiv de un algoritm.” [2]
 > „De asemenea, aceștia vor putea contesta deciziile care le afectează condițiile de lucru.” [2]
 
@@ -105,47 +108,59 @@ A treia privește controalele. Platformele trebuie să declare munca oamenilor �
 
 ### Ce face România
 
-Ministerul Muncii a publicat pe 27 noiembrie un proiect de ordonanță de urgență, un act cu putere de lege pe care îl adoptă Guvernul, fără să treacă întâi prin Parlament. Ministerul primește propuneri și păreri despre proiect până pe 4 decembrie. Termenul din regulile UE a trecut, iar proiectul este încă în dezbatere.
-> „Ministerul Muncii a publicat, pe 27 noiembrie, un proiect de ordonanță de urgență (OUG) privind transpunerea noilor norme, pentru care primește propuneri, sugestii și opinii până pe 4 decembrie, inclusiv.” [1]
+Ministerul Muncii a publicat un proiect de ordonanță de urgență, un act cu putere de lege pe care îl adoptă Guvernul, ca să treacă regulile europene în legea românească. Ministerul primește propuneri și păreri despre proiect până vineri, 4 decembrie 2026. Termenul din regulile UE a expirat pe 2 decembrie, iar proiectul este încă în dezbatere.
+> „Măsurile sunt prevăzute într-un proiect de ordonanță de urgență publicat în dezbatere de Ministerul Muncii , în vederea transpunerii Directivei europene 2024/2831 privind îmbunătățirea condițiilor de muncă în cadrul muncii pe platforme digitale.” [1]
+> „Propunerile, sugestiile și opiniile privind noile reglementări pot fi transmise până vineri, 4 decembrie 2026, la adresa de e-mail dezbateri@mmuncii.gov.ro .” [1]
+> „Termenul de transpunere în legislația națională a directivei europene a expirat miercuri, 2 decembrie 2026.” [1]
 
 [card: Proiectul Ministerului Muncii]
 
-Ministerul explică de ce a ales o ordonanță de urgență: între 5 mai și 20 octombrie 2026, Guvernul a fost interimar, adică a condus țara provizoriu, și nu putea adopta astfel de legi. Tot ministerul scrie că, dacă regulile nu sunt adoptate în termen, Comisia Europeană poate începe o procedură pentru încălcarea regulilor UE, care se poate încheia cu amenzi.
-> „Potrivit ministerului, OUG era necesară întrucât, “începând cu data de 5 mai 2026 și până la data de 20 octombrie 2026, Guvernul României a avut un statut interimar, fiind în imposibilitatea constituțională și legală de a promova acte normative de nivel primar”.” [1]
-> „În plus, neadoptarea măsurilor în termenul de transpunere atrage riscul declanșării de către Comisia Europeană a procedurii de infrigement, cu consecința unor potențiale sancțiuni financiare și a unei presiuni suplimentare asupra bugetului de stat.” [1]
-
-În documentul care însoțește proiectul, ministerul scrie că în România lipsesc reguli pentru platformele de muncă, cum sunt cele de livrări, de transport sau de servicii la domiciliu. El spune că proiectul vrea mai multă transparență și controale mai puternice.
-> „Adoptarea prezentului proiect de ordonanță de urgență va contribui la stabilirea unui cadru normativ pentru desfășurarea activității prin intermediul platformelor digitale de muncă, creșterea transparenței pe piața muncii, la prevenirea și combaterea discriminării salariale, la întărirea mecanismelor de control și sancționare” [1]
-> „Proiectul ia în considerare că în legislația națională “persistă un vid de reglementare semnificativ” în materia funcționării platformelor digitale de muncă (livrări, transport ridesharing, servicii la domiciliu etc.) și a protecției lucrătorilor pe platforme” [1]
+În documentele care însoțesc proiectul, ministerul spune că inspectorii au găsit muncă nedeclarată sau declarată mai puțin, contribuții și impozite neplătite, firme-paravan și contracte fictive. Ministerul crede că regulile noi vor reduce evaziunea fiscală și îi vor proteja mai bine pe cei care lucrează prin aplicații. StartupCafe scrie că documentele nu estimează cât vor costa regulile platformele, firmele intermediare sau pe cei care lucrează pe cont propriu.
+> „În documentele care însoțesc proiectul de ordonanță, Ministerul Muncii invocă neregulile constatate de inspectorii de muncă și de autoritățile fiscale, printre care munca nedeclarată sau subdeclarată, neplata contribuțiilor și impozitelor, utilizarea firmelor-paravan și a contractelor fictive.” [1]
+> „Autoritățile estimează că noile reglementări vor contribui la reducerea evaziunii fiscale și la îmbunătățirea protecției sociale a persoanelor care lucrează prin intermediul platformelor.” [1]
+> „Nota de fundamentare nu conține însă estimări privind impactul economic al măsurilor asupra operatorilor platformelor, firmelor intermediare sau micilor antreprenori care își desfășoară activitatea prin intermediul acestora .” [1]
 
 ### Ce scrie în proiect
 
-Regulile s-ar aplica tuturor platformelor care organizează muncă în România, oriunde și-ar avea sediul, și tuturor celor care lucrează prin ele, chiar și fără contract de muncă. Fiecare platformă ar ține un registru electronic cu cei care lucrează prin ea.
-> „Ordonanță de urgență se aplică tuturor relațiilor de muncă desfășurate prin platforme digitale de muncă sau prin intermediari și care organizează munca și prestează servicii în România, indiferent:” [1]
-> „a) de locul în care se află sediul social sau indiferent dacă sunt înregistrate și de legislația aplicabilă;” [1]
-> „inclusiv acelora care nu sunt încadrați cu un contract individual de muncă” [1]
-> „Registrul se întocmește în formă electronică” [1]
-> „Pentru desfășurarea muncii prin intermediul platformelor digitale de muncă, fiecare platformă digitală este obligată să înființeze un Registru de evidență al muncii pe platforme digitale, denumit REMPD.” [1]
+Proiectul are șase semne că o aplicație conduce munca cuiva: de exemplu, îi impune un program sau un timp minim de lucru, îi interzice să lucreze și pentru alte aplicații sau îi urmărește munca prin programe automate. Dacă se adună cel puțin trei, se poate stabili că omul lucrează de fapt ca angajat. Atunci platforma sau firma intermediară trebuie să arate că el lucrează, în realitate, pe cont propriu. Inspecția Muncii, instituția care controlează angajatorii, poate verifica.
+> „Potrivit proiectului, existența unui raport juridic de muncă va putea fi stabilită dacă sunt îndeplinite cel puțin trei dintre cele șase criterii care indică o relație de subordonare și control .” [1]
+> „Printre acestea se numără impunerea unor instrucțiuni obligatorii în relația cu clienții, stabilirea unui timp minim de muncă sau a programului de lucru, interdicția de a presta servicii pentru alte platforme, utilizarea geolocalizării în alte scopuri decât cele necesare funcționării serviciului și monitorizarea ori evaluarea performanțelor profesionale prin sisteme automatizate.” [1]
+> „În cazul în care sunt constatate elemente specifice unei relații de muncă, platforma digitală sau firma intermediară va trebui să demonstreze că persoana respectivă desfășoară, în realitate, o activitate independentă.” [1]
+> „Inspecția Muncii va putea efectua verificări din oficiu sau în urma sesizărilor.” [1]
 
-Cine lucrează pe cont propriu, ca persoană fizică autorizată (PFA) sau ca întreprindere individuală ori familială, ar putea refuza o comandă, înainte s-o accepte, fără să fie penalizat de aplicație și ar putea lucra prin platforme cel mult 8 ore pe zi. Pentru cei cu contract de muncă, timpul de lucru ar include și așteptarea obligatorie și drumul dintre două comenzi, când îl impune platforma.
-> „(9) Persoana fizică autorizată, întreprinderea familială, precum și întreprinderea individuală, care prestează activitate prin intermediul platformelor digitale de muncă au dreptul de a accepta sau refuza sarcinile de lucru oferite, fără ca refuzul unei sarcini anterior acceptării acesteia să poată determina aplicarea unor sancțiuni sau a altor măsuri nefavorabile” [1]
-> „(11) Persoana fizică autorizată, întreprinderea familială, precum și întreprinderea individuală pot presta activitate pe platforme digitale de muncă pentru o durată de maximum 8 ore/zi.” [1]
-> „(5) În cazul lucrătorilor pe platforme, care prestează activitatea în baza unui contract individual de muncă, timpul de lucru include: a) timpul de prestare efectivă a activității; b) timpul de așteptare cu disponibilitate obligatorie; c) timpul de deplasare între două sarcini consecutive, când este impus de platforma digitală de muncă sau de intermediar, după caz.” [1]
+[card: Trei semne din șase]
 
-[card: Ce scrie în proiect]
+Firmele intermediare, de exemplu cele care au flote de mașini sau echipe de livratori, ar trebui să le dea oamenilor contract de muncă. Dacă nu îi plătesc în 15 zile de la scadență, oamenii pot cere banii direct de la platformă.
+> „Proiectul prevede că firmele intermediare, precum cele care administrează flote pentru transport alternativ sau echipe de livratori, vor trebui să încheie contracte individuale de muncă cu lucrătorii prin care își desfășoară activitatea .” [1]
+> „În cazul în care firma intermediară nu își plătește angajații în termen de 15 zile calendaristice de la scadența obligației de plată, lucrătorii vor putea solicita plata remunerației direct de la platforma digitală.” [1]
 
-Printre sancțiunile din proiect: platformele care nu își informează oamenii ar putea primi amenzi între 10.000 și 20.000 de lei. Cele care refuză să dea informații Inspecției Muncii, instituția care controlează angajatorii, sau ANAF, agenția care strânge taxele, ar putea primi amenzi între 80.000 și 100.000 de lei.
-> „Proiectul de ordonanță prevede și o serie de sancțiuni pentru nerespectarea normelor, cu amenzi pornind cuprinse între 10.000 și 20.000 de lei pentru nerespectarea obligațiilor de informare a persoanelor care prestează muncă pe platforme și 80.000 și 100.000 de lei pentru refuzul de a furniza informații către Inspecția Muncii sau ANAF.” [1]
+Cine lucrează pe cont propriu, ca persoană fizică autorizată (PFA) sau ca întreprindere individuală ori familială, ar putea lucra prin platforme cel mult 8 ore pe zi. Ar putea refuza o comandă înainte s-o accepte, fără să fie penalizat de aplicație. Pentru cei cu contract de muncă, timpul de lucru ar include și așteptarea obligatorie și drumul dintre două comenzi, când le impune platforma.
+> „Persoanele fizice autorizate, întreprinderile individuale și întreprinderile familiale vor putea continua să desfășoare activități prin intermediul platformelor digitale, însă proiectul introduce o limită de maximum 8 ore pe zi pentru aceste activități.” [1]
+> „Aceștia vor avea dreptul să refuze comenzile înainte de acceptarea lor, fără ca platformele să îi sancționeze prin limitarea accesului la aplicație, reducerea numărului de comenzi viitoare sau modificarea nefavorabilă a condițiilor contractuale.” [1]
+> „Totodată, în calcularea timpului de muncă al salariaților vor fi incluse nu doar perioadele în care aceștia prestează efectiv serviciile, ci și timpul de așteptare cu disponibilitate obligatorie și deplasările între două sarcini consecutive, atunci când acestea sunt impuse de platformă sau de intermediar.” [1]
+
+[card: Ce mai scrie în proiect]
+
+Deciziile de a suspenda, limita sau închide contul cuiva ar putea fi luate doar de oameni, nu de programe. Fiecare platformă ar ține un registru electronic cu cei care lucrează prin ea. Platformele fără sediu în România, dar care lucrează aici, ar trebui să plătească impozitele în România.
+> „Deciziile de suspendare, restricționare sau închidere a conturilor vor putea fi luate numai de persoane fizice care au atribuții în acest sens.” [1]
+> „Fiecare platformă va trebui să înființeze un Registru de evidență al muncii pe platforme digitale (REMPD), în format electronic, care va cuprinde datele de identificare ale persoanelor care desfășoară activități, statutul lor contractual, informații privind firmele intermediare și condițiile generale aplicabile relațiilor contractuale.” [1]
+> „Platformele digitale de muncă care nu au sediul social în România, dar desfășoară activitate economică în România, au obligația să-și stabilească rezidența fiscală în România” [1]
+
+Printre amenzi: între 80.000 și 100.000 de lei pentru o platformă fără registru sau cu registrul incomplet și între 10.000 și 20.000 de lei pentru fiecare PFA pedepsit pe nedrept pentru că a refuzat comenzi. Amenzile se dublează dacă abaterea se repetă în șase luni. Criteriile, registrul și amenzile s-ar aplica după șase luni de la publicarea ordonanței.
+> „Neînființarea registrului sau completarea incompletă a acestuia va putea fi sancționată cu amenzi cuprinse între 80.000 și 100.000 de lei.” [1]
+> „Pentru sancționarea nelegală a PFA care refuză comenzi sunt prevăzute amenzi între 10.000 și 20.000 de lei pentru fiecare persoană afectată, în limita unui cuantum cumulat de 200.000 de lei.” [1]
+> „Amenzile se vor dubla dacă inspectorii de muncă vor constata, în urma unui nou control efectuat în termen de șase luni, repetarea contravențiilor, în condițiile prevăzute de proiect.” [1]
+> „Potrivit proiectului, ordonanța ar urma să intre în vigoare la data publicării în Monitorul Oficial, cu excepția prevederilor privind criteriile de stabilire a statutului profesional, prezumția existenței unui raport de muncă, registrul electronic și sancțiunile, care ar urma să fie aplicate după șase luni.” [1]
 
 [card: Amenzi pentru platforme]
 
 ### Ce nu spun articolele
 
-Articolele nu spun câți oameni lucrează prin aplicații în România și nu citează nicio platformă despre proiect. Proiectul nu este încă adoptat și se poate schimba după păreri.
-> „Ministerul Muncii a publicat, pe 27 noiembrie, un proiect de ordonanță de urgență (OUG) privind transpunerea noilor norme, pentru care primește propuneri, sugestii și opinii până pe 4 decembrie, inclusiv.” [1]
+Articolele nu spun câți oameni lucrează prin aplicații în România și nu citează nicio platformă sau niciun sindicat despre proiect. Proiectul nu este încă adoptat și se poate schimba după păreri.
+> „Propunerile, sugestiile și opiniile privind noile reglementări pot fi transmise până vineri, 4 decembrie 2026, la adresa de e-mail dezbateri@mmuncii.gov.ro .” [1]
 
 ## Surse
 
-1. Bruxelles-ul cere statelor UE să transpună „rapid” Directiva privind munca pe platformele digitale — Profit.ro. https://www.profit.ro/perspective/schimbari-legislative-pentru-firme/bruxelles-ul-cere-statelor-ue-sa-transpuna-rapid-directiva-privind-munca-pe-platformele-digitale-23024933
+1. România schimbă regulile de business pentru platforme precum Uber, Bolt, Glovo și Wolt. Noi obligații pentru firmele intermediare și restricții pentru PFA — StartupCafe. https://startupcafe.ro/romania-schimba-regulile-de-business-pentru-platforme-precum-uber-bolt-glovo-si-wolt-noi-obligatii-pentru-firmele-intermediare-si-restrictii-pentru-pfa-111230
 2. Comisia Europeană solicită noi reglementări pentru curierii și șoferii care lucrează prin aplicații, inclusiv în România. Care sunt acestea — Realitatea. https://www.realitatea.net/stiri/social/comisia-europeana-solicita-noi-reglementari-pentru-curierii-si-soferii-care-lucreaza-prin-aplicatii-inclusiv-in-romania-care-sunt-acestea-rqn3pf
 3. Curierii și șoferii care lucrează prin aplicații, vizați de noi reguli europene. Ce trebuie să schimbe România — Economedia. https://economedia.ro/curierii-si-soferii-care-lucreaza-prin-aplicatii-vizati-de-noi-reguli-europene-ce-trebuie-sa-schimbe-romania.html
