@@ -11,26 +11,30 @@
 | na | Nu primesc tichetul de energie |
 | outlook | 1: -1, 2: -0.5, 3: 0, 4: 0.5, 5: 1 |
 
-### Cât de greu îți este să afli la ce ajutoare de la stat pentru energie ai dreptul?
+### În ultimele 12 luni, cât de ușor ți-a fost să afli la ce ajutoare de la stat pentru energie ai dreptul?
 
-| id | greu-de-aflat |
+| id | usor-de-aflat |
 |---|---|
 | type | scale |
 | measures | experience |
 | where | romania |
-| scale | Deloc greu … Foarte greu |
-| outlook | 1: 1, 2: 0.5, 3: 0, 4: -0.5, 5: -1 |
+| scale | Foarte greu … Foarte ușor |
+| na | Nu am încercat să aflu |
+| outlook | 1: -1, 2: -0.5, 3: 0, 4: 0.5, 5: 1 |
 
-### Cum ți se pare ideea ca oamenii săraci de la sate să primească curent din parcuri solare făcute de stat, în loc de bani lunar?
+### Dacă ai primi ajutor pentru energie, ce ai prefera?
 
-| id | parcuri-solare |
+| id | bani-sau-curent |
 |---|---|
-| type | scale |
-| measures | opinion |
+| type | single |
+| measures | tradeoff |
 | where | romania |
-| scale | Foarte proastă … Foarte bună |
 
-### Față de 2026, cum crezi că îți va fi în 2027 să plătești facturile la energie?
+1. Bani în fiecare lună
+2. Curent de la un parc solar de lângă localitate
+3. Nu știu
+
+### Cum crezi că îți va fi să plătești facturile la energie în 2027, față de 2026?
 
 | id | facturi-2027 |
 |---|---|

@@ -16,7 +16,7 @@ quiz: tichete-energie-2027
 
 ## Carduri
 
-### Tichetul continuă și în 2027
+### Ministrul: tichetul continuă
 tip: cifră
 - 50 de lei
 pe lună primesc acum oamenii cu venituri mici, ca ajutor la facturile la energie. Ministrul Muncii spune că ajutorul va continua și anul viitor.
@@ -31,23 +31,25 @@ Acestea sunt pragurile de venit, după ministru. România TV scrie că, într-o 
 > „Ministrul a amintit că pragurile de venit pentru acordarea acestui sprijin sunt de 1.940 de lei în cazul persoanelor care locuiesc singure și de 1.760 de lei în cazul celor care locuiesc în gospodării cu mai mulți membri.” [1]
 > „Potrivit ministrului Muncii, pragurile luate în calcul sunt de 1.940 de lei pentru persoanele care locuiesc singure și de 1.760 de lei pentru fiecare persoană din gospodăriile cu mai mulți membri, potrivit criteriilor programului.” [4]
 
-### Câte case îl primesc
+### Câte gospodării îl primesc
 tip: cifră
 - 700.000
-de gospodării primesc tichetul acum. În ele trăiesc peste două milioane de oameni.
+de gospodării, după Adevărul, primesc tichetul acum. Digi24 scrie peste 700.000. În ele trăiesc peste două milioane de oameni.
 > „Potrivit acestuia, peste 700.000 de gospodării, reprezentând peste două milioane de cetățeni, beneficiază de tichetele de energie în valoare de 50 de lei.” [1]
 > „Potrivit ministrului, ajutorul este acordat pentru 700.000 de gospodării, în care trăiesc peste două milioane de persoane.” [2]
 
 ### Aceeași sumă, propune ministrul
 tip: text
-Ministrul Muncii vrea ca suma și pragurile să rămână la fel, ca să nu crească cheltuielile statului, care are de plătit și majorarea pensiilor. În Guvern s-a discutat și despre mai mulți beneficiari sau sume mai mari. Regulile pentru anul viitor le stabilește Guvernul.
+Ministrul Muncii vrea ca suma și pragurile să rămână la fel, ca să nu crească cheltuielile statului, în timp ce se discută creșterea pensiilor. În Guvern s-a discutat și despre mai mulți beneficiari sau sume mai mari. Regulile pentru anul viitor le stabilește Guvernul.
+> „În interiorul Guvernului au existat însă și discuții privind majorarea sumei sau extinderea numărului de beneficiari.” [3]
+> „În contextul discuțiilor privind indexarea cu 7,3% a părții contributive a tuturor pensiilor aflate în plată, ministrul Muncii a explicat că sprijinul suplimentar pentru pensionarii cu venituri mici poate fi acordat prin măsuri țintite, precum tichetele de energie.” [1]
 > „Opinia mea este că trebuie să rămână 50 de lei, cu aceleași criterii și cu aceleași praguri.” [5]
 > „Nu vă ascund că au fost discuții despre eventuale creșteri de praguri pentru a avea mai mulți beneficiari sau creșteri de cuantumuri” [1]
 > „Condițiile de acordare pentru anul viitor urmează să fie stabilite oficial de Guvern.” [3]
 
 ### Parcuri solare lângă sate
 tip: text
-Guvernul vrea să construiască parcuri cu panouri solare lângă localități, mai ales sate, unde trăiesc mulți oameni cu venituri mici. Curentul de acolo ar ajunge la ei, în loc de bani în fiecare lună. Proiectul ar începe în 2027, iar discuțiile abia au început.
+Ministerele Muncii, Energiei și Mediului discută parcuri cu panouri solare lângă localități, mai ales sate, unde trăiesc mulți oameni cu venituri mici. Curentul de acolo ar ajunge la ei și, în timp, ar putea înlocui o parte din ajutorul dat lunar în bani. Ministrul spune că proiectul începe în 2027, dar discuțiile abia au început.
 > „Proiectul vizează amenajarea unor parcuri fotovoltaice la marginea localităților cu mulți consumatori vulnerabili, în special în mediul rural.” [2]
 > „Energia produsă ar urma să fie livrată comunității locale, ca alternativă pe termen mediu la acordarea lunară a sprijinului financiar.” [2]
 > „În 2027 vom începe proiectul. Suntem încă la începutul discuției despre acest lucru.” [1]
@@ -56,8 +58,8 @@ Guvernul vrea să construiască parcuri cu panouri solare lângă localități, 
 tip: listă
 - Tichetul de energie
 - Ajutorul pentru încălzirea locuinței
-- Plafonarea prețului la gaze
-Acum fiecare are alte praguri și alte reguli. Guvernul vrea să le pună într-o singură lege, adoptată înainte de jumătatea lui 2027.
+- Prețul maxim la gaze, stabilit de stat
+Acum fiecare are alte praguri și alte reguli. Ministerele vor să le pună într-o singură lege, adoptată înainte de jumătatea lui 2027.
 > „În cadrul grupului de lucru, din care fac parte Ministerul Energiei, Ministerul Mediului și Ministerul Muncii, sunt analizate atât tichetele de energie, cât și ajutoarele pentru încălzirea locuințelor și politica de plafonare a prețurilor la gaze naturale.” [1]
 > „Potrivit ministrului, actualele mecanisme de sprijin funcționează după criterii diferite, atât în ceea ce privește pragurile de venit, cât și valoarea beneficiilor și modalitățile de acordare, obiectivul autorităților fiind adoptarea unui nou cadru legislativ înainte de jumătatea anului 2027.” [1]
 
@@ -68,7 +70,7 @@ Tichetul de energie este un ajutor de la stat pentru oamenii cu venituri mici, c
 > „Ministrul a declarat miercuri seară, la Digi24 , că va propune premierului și ministrului Finanțelor păstrarea cuantumului actual al ajutorului.” [3]
 > „Va continua și în 2027.” [1]
 
-[card: Tichetul continuă și în 2027]
+[card: Ministrul: tichetul continuă]
 
 Ajutorul de acum se termină la sfârșitul lui 2026. Regulile pentru anul viitor nu sunt încă stabilite: le hotărăște Guvernul.
 > „Schemă de ajutor este valabilă până la 31 decembrie 2026.” [3]
@@ -76,7 +78,7 @@ Ajutorul de acum se termină la sfârșitul lui 2026. Regulile pentru anul viito
 
 ### Cine primește tichetul
 
-Tichetul se dă după venit. Ministrul a spus că pragul este de 1.940 de lei pentru cine locuiește singur și de 1.760 de lei pentru cine locuiește într-o casă cu mai mulți oameni. Digi24 scrie pragul așa. România TV scrie că 1.760 de lei este pragul pentru fiecare persoană din familie.
+Tichetul se dă după venit. Ministrul a spus că pragul este de 1.940 de lei pentru cine locuiește singur și de 1.760 de lei pentru cine locuiește într-o casă cu mai mulți oameni. Digi24 nu spune dacă 1.760 de lei este venitul fiecărui om sau al întregii familii. România TV scrie că este pragul pentru fiecare persoană din familie.
 > „Ministrul a amintit că pragurile de venit pentru acordarea acestui sprijin sunt de 1.940 de lei în cazul persoanelor care locuiesc singure și de 1.760 de lei în cazul celor care locuiesc în gospodării cu mai mulți membri.” [1]
 > „Potrivit ministrului Muncii, pragurile luate în calcul sunt de 1.940 de lei pentru persoanele care locuiesc singure și de 1.760 de lei pentru fiecare persoană din gospodăriile cu mai mulți membri, potrivit criteriilor programului.” [4]
 
@@ -85,30 +87,34 @@ Tichetul se dă după venit. Ministrul a spus că pragul este de 1.940 de lei pe
 După ministru, tichetul ajunge acum la peste 700.000 de gospodării, adică la peste două milioane de oameni.
 > „Potrivit acestuia, peste 700.000 de gospodării, reprezentând peste două milioane de cetățeni, beneficiază de tichetele de energie în valoare de 50 de lei.” [1]
 
-[card: Câte case îl primesc]
+[card: Câte gospodării îl primesc]
 
 ### Ce propune ministrul
 
-Florin Manole vrea ca tichetul să rămână de 50 de lei, cu aceleași praguri. El spune că statul are de plătit majorarea pensiilor și că alte cheltuieli nu ar trebui să crească. Propunerea o va face premierului și ministrului Finanțelor.
+Florin Manole vrea ca tichetul să rămână de 50 de lei, cu aceleași praguri. Guvernul discută acum creșterea pensiilor cu 7,3%, pentru partea din pensie care vine din contribuții. Ministrul spune că, din cauza acestui efort, alte cheltuieli nu ar trebui să crească, iar tichetul este „un exemplu de cheltuială” care trebuie „temperată”. Propunerea o va face premierului și ministrului Finanțelor.
 > „Opinia mea este că trebuie să rămână 50 de lei, cu aceleași criterii și cu aceleași praguri.” [5]
 > „Înțeleg efortul pentru majorarea pensiilor și cred că trebuie să venim toți, măcar dacă nu cu reduceri de cheltuieli, cu proiecte care să nu crească alte categorii de cheltuieli” [1]
+> „În contextul discuțiilor privind indexarea cu 7,3% a părții contributive a tuturor pensiilor aflate în plată, ministrul Muncii a explicat că sprijinul suplimentar pentru pensionarii cu venituri mici poate fi acordat prin măsuri țintite, precum tichetele de energie.” [1]
+> „Iată un exemplu de cheltuială care cred că trebuie temperată.” [1]
 > „Este o propunere pe care o voi face și premierului, și ministrului de Finanțe.” [1]
 
 Ministrul a spus și că în Guvern s-a discutat despre praguri mai mari, ca să primească mai mulți oameni, sau despre sume mai mari.
 > „Nu vă ascund că au fost discuții despre eventuale creșteri de praguri pentru a avea mai mulți beneficiari sau creșteri de cuantumuri” [1]
+> „În interiorul Guvernului au existat însă și discuții privind majorarea sumei sau extinderea numărului de beneficiari.” [3]
 
 El spune că pensionarii cu pensii mici pot fi ajutați prin măsuri ca tichetul, care nu se dă tuturor, ci doar celor cu venituri sub un anumit prag.
 > „Dar pentru așa ceva putem să avem și avem măsuri precum tichetul de energie, care nu se acordă tuturor pensionarilor sau tuturor cetățenilor, ci doar acelor cetățeni care sunt sub anumite praguri de venituri” [1]
 
 [card: Aceeași sumă, propune ministrul]
 
-### Parcuri solare pentru satele sărace
+### Curent din parcuri solare
 
-Pe termen mai lung, Guvernul vrea să facă „comunități solidare de energie”. Asta înseamnă parcuri cu panouri solare la marginea localităților, mai ales la sate, unde trăiesc mulți oameni cu venituri mici. Curentul produs acolo ar merge la oamenii din localitate, în loc de ajutorul în bani dat lună de lună.
+Pe termen mai lung, ministrul vorbește despre „comunități solidare de energie”, o măsură din programul de guvernare, după modele din alte țări europene. Asta înseamnă parcuri cu panouri solare la marginea localităților, mai ales la sate, unde trăiesc mulți oameni cu venituri mici. Curentul produs acolo ar merge la oamenii din localitate, ca alternativă pe termen mediu la ajutorul în bani dat lună de lună.
 > „Proiectul vizează amenajarea unor parcuri fotovoltaice la marginea localităților cu mulți consumatori vulnerabili, în special în mediul rural.” [2]
 > „Energia produsă ar urma să fie livrată comunității locale, ca alternativă pe termen mediu la acordarea lunară a sprijinului financiar.” [2]
+> „Ministrul Muncii a explicat că, în cadrul unui grup de lucru din care fac parte și Ministerul Energiei și Ministerul Mediului, sunt purtate discuții privind dezvoltarea comunităților solidare de energie, o măsură prevăzută în programul de guvernare și pentru care există deja modele în alte state europene.” [1]
 
-Ministrul spune că primăriile nu ar plăti aceste parcuri, pentru că localitățile cu mulți oameni săraci au de obicei puțini bani. Proiectul ar începe în 2027, dar discuțiile sunt abia la început.
+Ministrul spune că primăriile nu ar plăti aceste parcuri, pentru că localitățile cu mulți oameni săraci au de obicei puțini bani. El spune că proiectul ar începe în 2027, dar discuțiile sunt abia la început.
 > „Manole a precizat că investițiile nu ar urma să fie suportate de autoritățile locale, întrucât comunitățile cu numeroși consumatori vulnerabili dispun, de regulă, de resurse reduse.” [2]
 > „În 2027 vom începe proiectul. Suntem încă la începutul discuției despre acest lucru.” [1]
 
