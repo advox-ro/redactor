@@ -15,27 +15,27 @@ quiz: reclame-inselatoare-meta
 
 ## Carduri
 
-### Milioane de reclame care mint
+### Milioane de reclame înșelătoare
 tip: text
-Comisia Europeană a găsit pe Facebook și Instagram milioane de reclame înșelătoare, văzute de miliarde de ori în Uniunea Europeană. Cine le crede poate pierde bani.
+Comisia Europeană spune că a găsit pe Facebook și Instagram milioane de reclame înșelătoare, văzute de miliarde de ori în Uniunea Europeană. Cine le crede poate pierde bani.
 > „Investigaţia Bruxelles-ului a scos la iveală milioane de astfel de reclame, care au strâns miliarde de afişări în UE şi i-au expus pe utilizatori riscului unor pierderi financiare grave.” [1]
 
-### Cum arată o astfel de reclamă
+### Cum arată multe dintre ele
 tip: listă
 - O persoană cunoscută, imitată cu inteligența artificială
 - Promite câștiguri dintr-o investiție
 - Un clic duce pe o pagină falsă
-- Acolo ți se cer datele cardului
-Persoana din reclamă nu a spus niciodată ce apare acolo. Imaginea sau vocea ei sunt făcute de un program.
+- Acolo ți se pot cere datele de plată
+Persoana din reclamă nu a spus ce apare acolo. Imaginea ei e creată sau modificată cu un program.
 > „Acestea includ reclame care prezintă conţinut generat sau manipulat de inteligenţa artificială care se preface a fi persoane publice, cu mesaje care sugerează în mod fals că aceste persoane au profitat de oportunităţi de investiţii.” [2]
 > „Când utilizatorii dau clic pe reclamele escrocilor, aceştia sunt de obicei redirecţionaţi către o pagină web frauduloasă, unde pot fi încurajaţi să introducă detaliile lor de plată ca parte a unei escrocherii” [2]
 
 ### Ce îi reproșează Comisia lui Meta
 tip: listă
-- N-a cântărit cât de des apar și cât rău fac
-- N-a oprit conturile false care le publică
+- N-a cântărit destul cât de des apar și cât rău fac
+- N-a luat măsuri bune să găsească conturile false care le publică
 - N-a dat oamenilor un mod bun de a le semnala
-Riscul era cunoscut de ani buni, din rapoartele făcute chiar de Meta.
+Comisia spune că riscul apărea deja în primele patru rapoarte anuale ale Meta.
 > „Meta nu a analizat adecvat nici riscul răspândirii acestor reclame, nici gravitatea şi probabilitatea lui.” [1]
 > „Meta nu a introdus şi nici nu a adaptat măsuri de depistare a conturilor false create pentru a publica, adesea automat, volume mari de reclame înşelătoare.” [1]
 > „Chiar şi când utilizatorii identificau astfel de reclame, Meta nu le-a dat instrumente adecvate ca să le raporteze, a constatat Comisia.” [1]
@@ -52,9 +52,9 @@ Meta mai spune că a închis 16 milioane de conturi legate de grupuri care fac �
 ### Ce îi cere Comisia
 tip: listă
 - Să afle cine plătește fiecare reclamă
-- Să poți semnala ușor reclamele suspecte
+- Să lase oamenii să semnaleze ușor reclamele suspecte
 - Să schimbe informații cu băncile
-- Oameni pregătiți să verifice reclamele
+- Să aibă oameni pregătiți să verifice reclamele
 Sunt exemple de măsuri pe care Comisia le așteaptă de la Meta.
 > „Comisia a dat şi exemple de măsuri pe care Meta trebuie să le ia: să afle cine stă în spatele reclamelor, de exemplu prin verificarea advertiserilor, să le permită utilizatorilor să raporteze uşor volume mari de reclame suspecte, să facă schimb preventiv de semnale despre conţinutul suspect cu terţi de încredere, inclusiv cu băncile, şi să le dea persoanelor care verifică reclamele instruire şi resurse adecvate.” [1]
 
@@ -77,7 +77,7 @@ Comisia Europeană, instituția care propune și aplică regulile Uniunii Europe
 Investigația a găsit milioane de reclame de acest fel, văzute de miliarde de ori în Uniunea Europeană. Cine le crede riscă să piardă bani.
 > „Investigaţia Bruxelles-ului a scos la iveală milioane de astfel de reclame, care au strâns miliarde de afişări în UE şi i-au expus pe utilizatori riscului unor pierderi financiare grave.” [1]
 
-[card: Milioane de reclame care mint]
+[card: Milioane de reclame înșelătoare]
 
 ### Cum funcționează înșelătoria
 
@@ -85,15 +85,15 @@ Multe dintre reclame folosesc imaginea unor persoane cunoscute, imitate cu ajuto
 > „Printre ele se numără reclamele cu conţinut generat sau manipulat cu inteligenţă artificială, care imită persoane publice şi sugerează în mod fals că acestea au câştigat bani din investiţii.” [1]
 > „Cine dă clic ajunge de regulă pe o pagină frauduloasă, unde poate fi îndemnat să-şi introducă datele de plată.” [1]
 
-[card: Cum arată o astfel de reclamă]
+[card: Cum arată multe dintre ele]
 
 ### Ce îi reproșează Comisia
 
-Uniunea Europeană are o lege pentru marile platforme de pe internet, Regulamentul privind serviciile digitale (pe scurt, DSA). Ea le cere să cântărească riscurile pentru utilizatori și să ia măsuri împotriva lor. Comisia spune că Meta nu a făcut asta pentru reclamele înșelătoare: nu a cântărit cât de des apar și cât rău pot face.
+Uniunea Europeană are o lege pentru marile platforme de pe internet, Regulamentul privind serviciile digitale (pe scurt, DSA). Ea le cere să cântărească riscurile pentru utilizatori și să ia măsuri împotriva lor. Comisia spune că Meta nu a făcut asta destul pentru reclamele înșelătoare: nu a cântărit destul cât de des apar și cât rău pot face.
 > „Comisia Europeană consideră că este necesar ca Meta să analizeze şi să evalueze riscurile asociate reclamelor frauduloase pe platformele sale.” [2]
 > „Meta nu a analizat adecvat nici riscul răspândirii acestor reclame, nici gravitatea şi probabilitatea lui.” [1]
 
-Riscul apărea deja în primele patru rapoarte anuale făcute de Meta despre Facebook și Instagram și a rămas în mare parte același. Comisia spune că Meta nu a oprit conturile false care publică, adesea automat, multe reclame înșelătoare. Iar oamenii care vedeau o asemenea reclamă nu aveau un mod bun de a o semnala.
+Legea cere marilor platforme să scrie în fiecare an un raport despre riscurile pentru utilizatori. Comisia spune că acest risc apărea deja în primele patru rapoarte ale Meta despre Facebook și Instagram și că s-a schimbat puțin de la un an la altul. Comisia mai spune că Meta nu a avut măsuri potrivite ca să găsească conturile false care publică, adesea automat, multe reclame înșelătoare. Iar oamenii care vedeau o asemenea reclamă nu aveau un mod bun de a o semnala.
 > „Riscul era cunoscut şi a rămas în mare parte neschimbat în primele patru rapoarte anuale de evaluare a riscurilor făcute de Meta pentru Instagram şi Facebook.” [1]
 > „Meta nu a introdus şi nici nu a adaptat măsuri de depistare a conturilor false create pentru a publica, adesea automat, volume mari de reclame înşelătoare.” [1]
 > „Chiar şi când utilizatorii identificau astfel de reclame, Meta nu le-a dat instrumente adecvate ca să le raporteze, a constatat Comisia.” [1]
