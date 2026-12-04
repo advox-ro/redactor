@@ -6,7 +6,7 @@ counties: [BV]
 date: 2026-12-03
 image:
   src: /photos/parcare-brasov.jpg
-  alt: Un sens giratoriu cu flori pe Bulevardul Eroilor din Brașov, cu mașini parcate în fața unor clădiri vechi
+  alt: Clădiri vechi pe Bulevardul Eroilor, în centrul Brașovului
   credit: Mister No
   license: CC BY 3.0
   url: https://commons.wikimedia.org/wiki/File:Bulevardul_Eroilor_-_panoramio_(2).jpg
@@ -25,16 +25,18 @@ costă o oră de parcare în zona 0, centrul orașului, de luni până vineri.
 > „Pentru o oră de parcare în zona 0 (centrul oraşului), proprietarii de autoturisme vor plăti 5 lei de luni până vineri şi 10 lei sâmbăta şi duminica.” [2]
 
 ### În centru, în weekend
-tip: cifră
-- 10 lei
-pe oră plătești acum în zona 0 sâmbăta și duminica. Până acum, sâmbăta o oră costa 3 lei, iar duminica parcarea era gratis.
+tip: comparație
+- Sâmbăta, până acum: 3 lei
+- Duminica, până acum: 0 lei
+- Sâmbăta și duminica, de pe 3 decembrie: 10 lei
+costă o oră de parcare în zona 0 în weekend. Duminica parcarea nu mai e gratis.
 > „Pentru o oră de parcare în zona 0 (centrul oraşului), proprietarii de autoturisme vor plăti 5 lei de luni până vineri şi 10 lei sâmbăta şi duminica.” [2]
 > „Duminică, parcarea era gratuită, iar sâmbăta o oră costa 3 lei.” [2]
 
 ### Și în afara centrului
 tip: listă
-- Zona 1: 3 lei pe oră, de la 2 lei
-- Zona 2: 2 lei pe oră, de la 1,50 lei
+- Zona 1: 3 lei pe oră (înainte, 2 lei)
+- Zona 2: 2 lei pe oră (înainte, 1,50 lei)
 Zonele mai depărtate de centru s-au scumpit și ele, dar mai puțin.
 > „În zona 1, prețul unei ore de parcare a crescut de la 2 la 3 lei, în timp ce în zona 2, unde se practică cele mai mici tarife, șoferii vor plăti 2 lei pe oră, față de 1,50 lei până acum.” [1]
 
@@ -52,13 +54,13 @@ Primăria spune că vrea mai puțin trafic în centrul istoric și în celelalte
 
 ## Articol
 
-Parcările publice cu plată din municipiul Brașov s-au scumpit de joi, 3 decembrie. Primăria Brașov a schimbat tarifele în toate cele trei zone de parcare ale orașului. Cele mai mari creșteri sunt în centru, mai ales la sfârșit de săptămână.
+Parcările publice cu plată din municipiul Brașov s-au scumpit de joi, 3 decembrie. Administrația locală a schimbat tarifele în toate cele trei zone de parcare ale orașului. Cele mai mari creșteri sunt în centru, mai ales la sfârșit de săptămână.
 > „Noile tarife au intrat în vigoare joi, 3 decembrie, iar cele mai mari diferențe de preț se vor resimți în centrul orașului, în special la sfârșit de săptămână.” [1]
 > „Decizia administrației locale vizează toate cele trei zone de parcare ale orașului, însă cele mai mari scumpiri sunt în zona centrală, potrivit News.ro.” [1]
 
 ### În centru
 
-Centrul orașului este zona 0. Până acum, o oră de parcare aici costa 3 lei de luni până sâmbătă, iar duminica era gratis. De acum, o oră costă 5 lei de luni până vineri și 10 lei sâmbăta și duminica.
+Centrul orașului este zona 0. Până acum, o oră de parcare aici costa 3 lei de luni până sâmbătă, iar duminica era gratis. De pe 3 decembrie, o oră costă 5 lei de luni până vineri și 10 lei sâmbăta și duminica.
 > „Până săptămâna aceasta, ora de parcare în zona zero din Braşov costa 3 lei de luni până sâmbătă, iar duminica era gratis.” [2]
 > „Pentru o oră de parcare în zona 0 (centrul oraşului), proprietarii de autoturisme vor plăti 5 lei de luni până vineri şi 10 lei sâmbăta şi duminica.” [2]
 
@@ -83,7 +85,7 @@ Adevărul dă un exemplu: o familie care stă trei ore în centru într-o dumini
 Primăria a explicat, când proiectul a fost pus în dezbatere publică, că vrea să reducă traficul din centrul istoric și din celelalte zone aglomerate ale orașului.
 > „Municipalitatea a anunţat, la punerea în dezbatere a proiectului prin care tarifele de parcare au fost majorate, că principiul noului regulament de parcare se axează pe reducerea traficului din centrul istoric şi din celelalte zone aglomerate.” [2]
 
-Primăria are în plan și o parcare subterană, cu aproximativ 440 de locuri, în zona Parcului Nicolae Titulescu. Proiectul prevede ca unele parcări de pe Bulevardul Eroilor și din apropiere să dispară, ca locul să fie dat pietonilor și spațiilor verzi. Costurile le-ar suporta o firmă privată, care ar primi parcarea în administrare.
+În septembrie a fost aprobată documentația pentru o parcare subterană, cu aproximativ 440 de locuri, în zona Parcului Nicolae Titulescu. Proiectul prevede ca unele parcări de pe Bulevardul Eroilor și din apropiere să dispară, ca locul să fie dat pietonilor și spațiilor verzi. Costurile ar urma să fie suportate de o firmă privată, care ar primi parcarea în concesiune.
 > „o parcare subterană cu aproximativ 440 de locuri în zona Parcului Nicolae Titulescu” [1]
 > „Proiectul prevede desființarea unor parcări supraterane de pe Bulevardul Eroilor și din apropiere, pentru a reda spațiile pietonilor și a extinde zonele verzi.” [1]
 > „Costurile de proiectare, avizare, construire și exploatare ar urma să fie suportate de un concesionar privat.” [1]
