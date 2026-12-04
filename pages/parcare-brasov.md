@@ -28,7 +28,7 @@ costă o oră de parcare în zona 0, centrul orașului, de luni până vineri.
 tip: comparație
 - Sâmbăta, până acum: 3 lei
 - Duminica, până acum: 0 lei
-- Sâmbăta și duminica, de pe 3 decembrie: 10 lei
+- De pe 3 decembrie: 10 lei
 costă o oră de parcare în zona 0 în weekend. Duminica parcarea nu mai e gratis.
 > „Pentru o oră de parcare în zona 0 (centrul oraşului), proprietarii de autoturisme vor plăti 5 lei de luni până vineri şi 10 lei sâmbăta şi duminica.” [2]
 > „Duminică, parcarea era gratuită, iar sâmbăta o oră costa 3 lei.” [2]
