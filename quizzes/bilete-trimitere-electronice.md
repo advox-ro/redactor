@@ -13,20 +13,19 @@
 2. O dată
 3. De mai multe ori
 
-### Dacă ai putea alege, cum ai vrea să primești biletul de trimitere de la medic?
+### Dacă ai putea alege, ai prefera ca biletul de trimitere de la medic să fie…
 
 | id | hartie-sau-electronic |
 |---|---|
 | type | single |
 | measures | tradeoff |
 | where | romania |
-| na | Nu merg la medic |
 
 1. Pe hârtie
 2. Electronic
 3. Nu contează
 
-### Cum crezi că îți va fi drumul la specialist cu biletul de trimitere electronic, față de cel pe hârtie?
+### Dacă biletul de trimitere ar deveni electronic, crezi că ți-ar fi mai ușor sau mai greu să ajungi la un medic specialist?
 
 | id | mai-usor |
 |---|---|
