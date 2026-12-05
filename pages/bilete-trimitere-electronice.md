@@ -30,7 +30,7 @@ tip: listă
 - Recomandarea pentru dispozitive medicale
 - Recomandarea pentru îngrijiri acasă
 Pe lista proiectului sunt și planurile de îngrijiri paliative acasă și cele de recuperare medicală.
-> „biletele de trimitere pentru specialități clinice în ambulatoriu; * biletele de trimitere pentru internare în spital; * biletele de trimitere pentru investigații paraclinice; * scrisorile medicale; * recomandările pentru dispozitive medicale; * recomandările pentru îngrijiri medicale la domiciliu;” [4]
+> „Biletele de trimitere către specialiști, pentru internare sau investigații medicale, scrisorile medicale și recomandările pentru dispozitive medicale și îngrijiri la domiciliu vor putea fi emise și gestionate electronic” [1]
 > „Proiectul prevede digitalizarea biletelor de trimitere, a scrisorilor medicale, a recomandărilor pentru dispozitive medicale și îngrijiri la domiciliu, precum și a planurilor de îngrijiri paliative și de recuperare medicală.” [2]
 
 ### Hârtia mai merge șase luni
@@ -77,7 +77,6 @@ Documentele ar trece prin Platforma Informatică din Asigurările de Sănătate 
 
 Pe lângă biletele de trimitere, proiectul cuprinde scrisorile medicale, adică documentele în care medicul scrie ce a constatat și ce tratament recomandă. Mai cuprinde recomandările pentru dispozitive medicale și pentru îngrijiri acasă, planurile de îngrijiri paliative, adică pentru bolnavii grav care stau acasă, și planurile de recuperare medicală.
 > „Proiectul prevede digitalizarea biletelor de trimitere, a scrisorilor medicale, a recomandărilor pentru dispozitive medicale și îngrijiri la domiciliu, precum și a planurilor de îngrijiri paliative și de recuperare medicală.” [2]
-> „recomandările pentru îngrijiri paliative la domiciliu; * planurile de îngrijiri paliative la domiciliu; * planurile de proceduri specifice de medicină fizică și de reabilitare.” [4]
 
 [card: Ce documente se schimbă]
 
@@ -87,15 +86,13 @@ Acum, biletele de trimitere sunt formulare tipărite, cu serie și număr, pe ca
 > „În prezent, anumite documente, precum biletele de trimitere, sunt formulare cu regim special, tipărite, înseriate și numerotate, pe care medicii și furnizorii trebuie să le achiziționeze, să le gestioneze și să le evidențieze pe suport de hârtie.” [1]
 > „Prin digitalizare, furnizorii nu vor mai trebui să cumpere, să depoziteze și să țină evidența acestor formulare, iar riscul de erori administrative va fi redus.” [1]
 
-Pentru pacienți, fiecare document ar avea un număr unic și ar putea fi verificat pe loc. Asta ar trebui să scadă riscul ca documentele să se piardă sau să se strice. CNAS spune și că medicii își vor trimite mai ușor informațiile unii altora.
+Pentru pacienți, fiecare document ar avea un număr unic și ar putea fi verificat pe loc. Asta ar trebui să scadă riscul ca documentele să se piardă sau să se strice.
 > „Pentru pacienți, documentele vor putea fi verificate în timp real și vor avea numere unice de identificare, ceea ce ar trebui să reducă riscul pierderii sau deteriorării acestora.” [1]
-> „Utilizarea documentelor medicale în format electronic va contribui la facilitarea schimbului de informații între furnizorii de servicii medicale, reducerea riscului de pierdere sau deteriorare a documentelor medicale și eficientizarea activității furnizorilor prin reducerea utilizării formularelor tipărite.” [4]
 
 [card: Ce se schimbă pentru pacient]
 
-Documentele electronice au valoare legală doar dacă sunt respectate regulile pentru siguranța și confidențialitatea datelor. Președinta interimară a CNAS a spus că datele medicale nu sunt scrise pe cardul de sănătate sau pe buletinul electronic, ci stau în platforma Casei, și că le pot vedea doar medicii conectați la ea. Cum arată un bilet electronic și cum ajunge la pacient nu e încă stabilit: regulile vin printr-un ordin separat, descris mai jos.
+Documentele electronice au valoare legală doar dacă sunt respectate regulile pentru siguranța și confidențialitatea datelor. Cum arată un bilet electronic și cum ajunge la pacient nu e încă stabilit: regulile vin printr-un ordin separat, descris mai jos.
 > „Acestea vor avea valoare juridică, cu condiția respectării cerințelor privind autenticitatea, integritatea, securitatea și confidențialitatea datelor.” [1]
-> „Ele există în Platforma Informatică din Asigurările de Sănătate și numai medicii care introduc cardul acesta sau cartea electronică de identitate în propriul cititor și sunt conectați în platformă, în baza unui token, sunt autentificați în platforma de Asigurări de Sănătate, numai ei au acces să vadă o serie de informații relevante pentru cetățean.” [4]
 > „Modelele documentelor electronice, instrucțiunile de completare și regulile privind emiterea, semnarea, transmiterea, înregistrarea, consultarea, modificarea și anularea acestora vor fi stabilite printr-un ordin comun al ministrului Sănătății și al președintelui Casei Naționale de Asigurări de Sănătate (CNAS).” [1]
 
 
@@ -144,4 +141,3 @@ Pentru că sistemul trebuie să meargă de la 1 ianuarie, proiectul nu trece pri
 1. Biletele de trimitere, scrisorile medicale și recomandările medicilor vor putea fi emise electronic de la 1 ianuarie 2027. Formularele pe hârtie mai pot fi folosite până la 30 iunie — Economedia. https://economedia.ro/biletele-de-trimitere-scrisorile-medicale-si-recomandarile-medicilor-vor-putea-fi-emise-electronic-de-la-1-ianuarie-2027-formularele-pe-hartie-mai-pot-fi-folosite-pana-la-30-iunie.html
 2. CNAS vrea să digitalizeze biletele de trimitere și scrisorile medicale. Când ar urma să intre în vigoare măsura — Adevărul. https://adevarul.ro/stiri-interne/sanatate/cnas-vrea-sa-digitalizeze-biletele-de-trimitere-si-2576567.html
 3. Schimbări pentru pacienți de la 1 ianuarie 2027. CNAS anunță ce documente medicale vor putea fi emise electronic — Digi24. https://www.digi24.ro/stiri/actualitate/sanatate/schimbari-pentru-pacienti-de-la-1-ianuarie-2027-cnas-anunta-ce-documente-medicale-vor-putea-fi-emise-electronic-4065693
-4. Bilet de trimitere la medic în format electronic. CNAS reglementează emiterea și utilizarea în format electronic a documentelor — Profit.ro. https://www.profit.ro/stiri/social/bilet-de-trimitere-la-medic-in-format-electronic-cnas-reglementeaza-emiterea-si-utilizarea-in-format-electronic-a-documentelor-23029329
