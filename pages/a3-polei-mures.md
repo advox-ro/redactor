@@ -53,11 +53,9 @@ tip: listă
 - Află dacă drumul s-a redeschis
 - Ia în calcul ocolul pe DN15
 - Mergi mai încet unde e alunecos
-- Pregătește mașina pentru iarnă
-Primele trei sunt sfaturile Poliției. Al patrulea apare în știrile despre drumuri.
+Așa recomandă Poliția.
 > „Șoferii care se deplasează în zonă trebuie să urmărească actualizările privind starea traficului și să ia în calcul ruta alternativă pe DN15 până la redeschiderea sectorului.” [3]
 > „Poliția le recomandă conducătorilor auto să adapteze viteza la condițiile de drum și să circule cu prudență, în special pe sectoarele unde carosabilul este alunecos.” [3]
-> „Șoferii sunt sfătuiți să circule cu prudență și să aibă autovehiculele echipate corespunzător pentru condițiile de iarnă.” [4]
 
 ## Articol
 
