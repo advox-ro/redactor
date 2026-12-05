@@ -1,14 +1,3 @@
-### Cât de greu îți va fi să plătești impozitele locale în 2027, dacă sumele cresc cu inflația?
-
-| id | greu-de-platit |
-|---|---|
-| type | scale |
-| measures | expectation |
-| where | romania |
-| scale | Deloc greu … Foarte greu |
-| na | Nu plătesc impozite locale |
-| outlook | 1: 1, 2: 0.5, 3: 0, 4: -0.5, 5: -1 |
-
 ### Câtă încredere ai că primăria ta folosește bine banii din impozitele locale?
 
 | id | bani-folositi-bine |
@@ -19,19 +8,16 @@
 | scale | Deloc … Foarte multă |
 | outlook | 1: -1, 2: -0.5, 3: 0, 4: 0.5, 5: 1 |
 
-### Dacă ar fi după tine, cum ar trebui să se schimbe de la un an la altul impozitele locale din localitatea ta?
+### Câtă încredere ai că primăria îți calculează corect impozitele locale?
 
-| id | cum-sa-se-schimbe |
+| id | calcul-corect |
 |---|---|
-| type | single |
-| measures | tradeoff |
+| type | scale |
+| measures | trust |
 | where | romania |
-
-1. Să rămână la fel
-2. Să crească cu cât cresc prețurile
-3. Să crească după nevoile localității
-4. Să scadă
-5. Nu știu
+| scale | Deloc … Foarte multă |
+| na | Nu plătesc impozite locale |
+| outlook | 1: -1, 2: -0.5, 3: 0, 4: 0.5, 5: 1 |
 
 ### Cât de bine înțelegi cum se calculează impozitul pe locuința ta?
 
@@ -42,3 +28,17 @@
 | where | romania |
 | scale | Deloc … Foarte bine |
 | na | Nu plătesc impozit pe locuință |
+
+### În 2026, cum ți-ai plătit cel mai des impozitele locale?
+
+| id | cum-ai-platit |
+|---|---|
+| type | single |
+| measures | experience |
+| where | romania |
+| na | Nu am plătit impozite locale în 2026 |
+
+1. Online
+2. La ghișeul primăriei
+3. Le-a plătit altcineva pentru mine
+4. Altfel

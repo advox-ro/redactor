@@ -1,6 +1,6 @@
 ---
-title: Impozitele locale cresc cu 7,3%
-summary: Din 2027, impozitele pe casă, teren și mașină se actualizează cu inflația. Calculul după valoarea de piață nu se aplică anul viitor.
+title: Impozite locale, după inflație
+summary: Din 2027, impozitele pe casă, teren și mașină se actualizează cu inflația. Valoarea de piață nu se aplică în 2027.
 tags: [bani, servicii publice]
 date: 2026-12-04
 stat: { value: "13,9 mld.", label: "de lei s-au încasat din impozitele pe clădiri, terenuri și mașini în primele 11 luni din 2026", quote: "În primele 11 luni din 2026, încasările din impozitele pe clădiri, terenuri și mijloace de transport au ajuns la 13,9 miliarde de lei", source: 1 }
@@ -27,12 +27,12 @@ De la 1 ianuarie 2027, impozitele și taxele locale stabilite în lei se actuali
 tip: comparație
 - Taxa de acum: 100 lei
 - Aceeași taxă, actualizată: 107,3 lei
-Un exemplu pentru o taxă locală de 100 de lei. Primăria nu o mai poate lăsa la nivelul de acum.
+Exemplul dat de România TV pentru o taxă locală de 100 de lei, actualizată cu 7,3%.
 > „De exemplu, în cazul unei taxe locale de 100 de lei, o rată de indexare de 7,3% ar determina majorarea acesteia la 107,3 lei. Autoritățile locale nu vor putea decide menținerea sumei la nivelul anterior.” [4]
 
 ### Casa, terenul și mașina
 tip: text
-Și impozitele calculate ca procent dintr-o sumă în lei pot crește. Procentul poate rămâne același, dar suma la care se aplică crește cu inflația.
+Și impozitele calculate pornind de la o sumă în lei pot crește, chiar dacă procentul folosit de primărie rămâne același.
 > „În această categorie intră și impozitele pe locuințe, terenuri și mijloace de transport.” [1]
 > „Astfel, chiar dacă procentul folosit de o primărie la calcularea impozitului rămâne neschimbat, suma finală poate crește deoarece valoarea în lei la care se aplică procentul va fi indexată cu 7,3%.” [1]
 
@@ -52,10 +52,10 @@ tip: text
 Impozitul pe locuință nu se va calcula anul viitor după cât valorează casa pe piață. Guvernul spune că acel calcul ar fi putut dubla sau tripla impozitul unor locuințe.
 > „Guvernul a renunțat pentru 2027 la trecerea la impozitarea proprietăților în funcție de valoarea de piață. Executivul susține că acel sistem ar fi putut conduce, potrivit simulărilor realizate, la dublarea sau chiar triplarea impozitelor pentru unele locuințe.” [1]
 
-### Ce spune ministerul
+### Creștere sau nu?
 tip: voci
 - Ministerul Finanțelor: nu e un impozit nou, e regula de dinainte de 2026
-- Digi24: proprietarii pot avea de plătit sume mai mari în 2027
+- Digi24, despre efectul în practică: proprietarii pot avea de plătit sume mai mari în 2027
 Ministerul spune că actualizarea cu inflația se făcea în fiecare an înainte de 2026.
 > „Ministerul Finanțelor susține că măsura nu reprezintă o nouă majorare, deoarece nu sunt introduse taxe noi și nu este schimbat mecanismul de calcul. Instituția a arătat că indexarea anuală cu rata inflației a fost aplicată și înainte de 2026.” [1]
 > „În practică, însă, actualizarea valorilor cu inflația înseamnă că proprietarii pot avea de achitat sume mai mari în 2027.” [1]
@@ -70,12 +70,13 @@ Guvernul a adoptat vineri o ordonanță de urgență, adică o lege făcută dir
 
 ### Ce se schimbă
 
-Taxele stabilite ca sumă fixă în lei cresc cu inflația. O taxă de 100 de lei ar ajunge la 107,3 lei. Primăria nu o mai poate păstra la nivelul de acum.
+Taxele stabilite ca sumă fixă în lei se actualizează cu inflația. În exemplul dat de România TV, o taxă de 100 de lei ar ajunge la 107,3 lei, iar autoritățile locale nu ar putea păstra suma de acum. Digi24 scrie că, pentru proprietari, asta ar putea însemna zeci de lei în plus pentru aceleași bunuri.
 > „De exemplu, în cazul unei taxe locale de 100 de lei, o rată de indexare de 7,3% ar determina majorarea acesteia la 107,3 lei. Autoritățile locale nu vor putea decide menținerea sumei la nivelul anterior.” [4]
+> „Pentru proprietari, asta ar putea însemna zeci de lei în plus pentru aceleași bunuri.” [1]
 
 [card: Ce înseamnă în lei]
 
-Regula se aplică și impozitelor calculate ca procent dintr-o sumă în lei, cum sunt cele pe locuințe, terenuri și mașini. Chiar dacă procentul rămâne același, suma în lei la care se aplică crește cu 7,3%, așa că impozitul final poate crește și el.
+Regula se aplică și impozitelor calculate pornind de la o sumă în lei, cum sunt cele pe locuințe, terenuri și mașini. Chiar dacă procentul rămâne același, suma în lei la care se aplică crește cu 7,3%, așa că impozitul final poate crește și el.
 > „Actul normativ prevede indexarea cu rata inflației a impozitelor și taxelor stabilite într-o anumită sumă în lei sau calculate pe baza unei astfel de sume. În această categorie intră și impozitele pe locuințe, terenuri și mijloace de transport.” [1]
 > „Astfel, chiar dacă procentul folosit de o primărie la calcularea impozitului rămâne neschimbat, suma finală poate crește deoarece valoarea în lei la care se aplică procentul va fi indexată cu 7,3%.” [1]
 
@@ -93,7 +94,8 @@ Consiliile locale, adică aleșii din fiecare localitate, și Consiliul General 
 > „Consiliile locale și CGMB trebuie să adopte până la 31 decembrie 2026 hotărârile privind impozitele și taxele aplicabile în anul următor.” [1]
 > „Ca regulă generală, hotărârea de indexare se adoptă până la 30 aprilie a anului fiscal anterior, însă, prin excepție, pentru anul fiscal 2027, hotărârile consiliilor locale și ale CGMB se adoptă până la data de 31 decembrie 2026 (art. 491)” [3]
 
-Mediafax scrie că rămâne la alegerea autorităților locale dacă actualizează sau nu impozitele cu inflația. Dar dacă un consiliu nu votează, primăria aplică automat cele mai mari valori permise de Codul fiscal, legea impozitelor, plus inflația.
+Publicațiile spun lucruri diferite despre cât de obligatorie e actualizarea. România TV scrie că autoritățile locale nu pot păstra sumele fixe la nivelul de acum. Mediafax scrie că rămâne la alegerea lor dacă actualizează sau nu impozitele cu inflația. Amândouă scriu că, dacă un consiliu nu votează, primăria aplică automat cele mai mari valori permise de Codul fiscal, legea impozitelor, plus inflația.
+> „Autoritățile locale nu vor putea decide menținerea sumei la nivelul anterior.” [4]
 > „Rămâne la latitudinea autorităților locale să decidă dacă vor indexa sau nu taxele și impozitele cu rata inflației pentru anul următor.” [2]
 > „Dacă o autoritate locală nu adoptă hotărârea de indexare, compartimentele de specialitate ale primăriei vor aplica automat nivelurile maxime prevăzute de Codul fiscal, indexate la rândul lor cu rata inflației.” [1]
 
@@ -111,7 +113,7 @@ Guvernul a renunțat pentru 2027 la calculul impozitului pe locuință după val
 
 ### Ce spun Guvernul și ministerul
 
-Ministerul Finanțelor spune că nu e o nouă creștere de impozite: nu apar taxe noi, iar actualizarea cu inflația se făcea și înainte de 2026. Regulile de până acum erau scrise doar pentru 2026, iar fără o lege nouă primăriile nu ar fi avut baza legală să stabilească impozitele pentru anul viitor, explică ministerul.
+Ministerul Finanțelor spune că nu e o nouă creștere de impozite: nu apar taxe noi, iar actualizarea cu inflația se făcea și înainte de 2026. Regulile de până acum erau scrise doar pentru 2026, iar fără o lege nouă primăriile nu ar fi avut baza legală să stabilească impozitele pentru anul viitor, explică ministerul. Tot fără ea, spune ministerul, procentele ar fi putut fi stabilite mai jos decât în 2026, iar sumele în lei nu s-ar fi actualizat.
 > „Ministerul Finanțelor susține că măsura nu reprezintă o nouă majorare, deoarece nu sunt introduse taxe noi și nu este schimbat mecanismul de calcul. Instituția a arătat că indexarea anuală cu rata inflației a fost aplicată și înainte de 2026.” [1]
 > „În lipsa reglementării, autoritățile administrației publice locale nu ar fi dispus de baza legală necesară adoptării acestor hotărâri, cotele ar fi putut fi stabilite sub nivelul din anul 2026, iar sumele stabilite în lei nu ar fi fost actualizate.” [2]
 
@@ -119,7 +121,7 @@ Purtătorul de cuvânt al Guvernului a spus același lucru: procentele rămân c
 > „„Nu avem o nouă majorare a impozitelor locale, ci menținerea cotelor la nivelul acestui an, la care să se adauge actualizarea sumelor fixe cu rata inflației”, a declarat purtătorul de cuvânt al Guvernului, Dan Cărbunaru.” [1]
 > „În practică, însă, actualizarea valorilor cu inflația înseamnă că proprietarii pot avea de achitat sume mai mari în 2027.” [1]
 
-[card: Ce spune ministerul]
+[card: Creștere sau nu?]
 
 ### Cât se strânge din impozite
 
