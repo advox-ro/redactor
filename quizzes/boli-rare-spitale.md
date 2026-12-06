@@ -1,4 +1,4 @@
-### Tu sau cineva din familia ta trăiește cu o boală rară?
+### Tu sau cineva din familia ta trăiește cu o boală rară, adică una pe care o au foarte puțini oameni?
 
 | id | boala-rara-familie |
 |---|---|
@@ -12,13 +12,14 @@
 4. Nu
 5. Nu știu
 
-### Dacă ai avea o boală gravă, unde ai prefera să te tratezi?
+### Dacă ai avea o boală rară, unde ai prefera să te tratezi?
 
 | id | unde-te-tratezi |
 |---|---|
 | type | single |
 | measures | tradeoff |
 | where | romania |
+| na | Spitalul cu cea mai multă experiență e chiar în județul meu |
 
 1. La un spital din județul meu, chiar dacă are mai puțină experiență cu boala mea
 2. La spitalul cu cea mai multă experiență, chiar dacă e departe de casă
@@ -32,6 +33,7 @@
 | measures | trust |
 | where | romania |
 | scale | Deloc … Foarte multă |
+| na | Nu știu |
 | outlook | 1: -1, 2: -0.5, 3: 0, 4: 0.5, 5: 1 |
 
 ### Dacă ar trebui să mergi în fiecare lună la un spital din alt oraș pentru un tratament, cât de greu ți-ar fi?
@@ -44,14 +46,6 @@
 | scale | Foarte greu … Deloc greu |
 | outlook | 1: -1, 2: -0.5, 3: 0, 4: 0.5, 5: 1 |
 
-### Cât de mult ești de acord ca fondul de sănătate să plătească tratamente scumpe pentru boli rare, chiar dacă rămân mai puțini bani pentru alte tratamente?
-
-| id | bani-boli-rare |
-|---|---|
-| type | scale |
-| measures | tradeoff |
-| scale | Deloc de acord … Total de acord |
-
 ### Cât de sigur(ă) ești că medicamentele noi pentru boli rare vor fi compensate până la sfârșitul anului?
 
 | id | compensate-la-timp |
@@ -59,4 +53,5 @@
 | type | scale |
 | measures | expectation |
 | scale | Deloc sigur(ă) … Foarte sigur(ă) |
+| na | Nu știu |
 | outlook | 1: -1, 2: -0.5, 3: 0, 4: 0.5, 5: 1 |

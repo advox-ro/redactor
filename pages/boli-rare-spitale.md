@@ -36,27 +36,27 @@ tip: listă
 - Brașov: hemoglobinuria, miastenia, neuromielita
 - Miercurea-Ciuc: boala Fabry
 - București, Fundeni: alfa-manozidoza
-Nu toate spitalele tratează toate bolile rare. Fiecare primește câteva, cu numele lor.
+Sunt boli foarte rare, cu nume medicale greu de reținut. Nu toate spitalele le tratează pe toate: fiecare primește una sau câteva.
 > „Concret, Spitalul Clinic de Urgență pentru Copii din Cluj va putea diagnostica și trata hemoglobinuria paroxistică nocturnă. La Spitalul Clinic Județean de Urgență din Timișoara vor fi incluse miastenia gravis generalizată și neuromielita optică.” [2]
 > „Spitalul Clinic de Neuropsihiatrie din Craiova și Spitalul Județean de Urgență din Zalău vor putea trata boli neurologice rare, degenerative și inflamatorii. La Spitalul Clinic Județean de Urgență din Brașov vor fi introduse hemoglobinuria paroxistică nocturnă, miastenia gravis și neuromielita optică.” [2]
 > „De asemenea, Spitalul Județean de Urgență din Miercurea-Ciuc va putea trata boala Fabry, iar Institutul Clinic Fundeni din București va include în activitatea sa alfa-manozidoza.” [2]
 
 ### Mai aproape de casă
 tip: text
-Scopul anunțat: bolnavii să nu mai facă drumuri lungi pentru analize și îngrijire, și să fie urmăriți mai aproape de casă.
+Scopul anunțat: bolnavii să nu mai facă drumuri lungi pentru analize și îngrijire, și să existe mai multe spitale care îi pot urmări pe termen lung.
 > „Potrivit ministrului, obiectivul este ca pacienții să aibă acces mai ușor la serviciile medicale de care au nevoie, fără să fie nevoiți să parcurgă distanțe mari pentru investigații și îngrijire.” [4]
 > „Prin această extindere, autoritățile urmăresc să crească numărul centrelor în care pacienții pot beneficia de servicii medicale specializate și de monitorizare pe termen lung.” [4]
 
-### Medicamente noi, compensate
+### Plan: medicamente noi compensate
 tip: text
-Ministerul Sănătății pregătește și medicamente noi pentru boli rare. Regula e deocamdată în dezbatere publică. Ministerul vrea ca ele să intre pe lista compensatelor până la sfârșitul anului.
+Ministerul Sănătății pregătește și medicamente noi pentru boli rare. Proiectul e deocamdată în dezbatere publică. Ministerul își propune ca ele să intre pe lista compensatelor până la sfârșitul anului.
 > „Pe lângă extinderea rețelei de spitale, Ministerul Sănătății pregătește și introducerea unor noi medicamente pentru persoanele diagnosticate cu boli rare.” [2]
 > „Actul normativ se află în transparență decizională, iar până la finalul acestui an Ministerul își propune ca aceste medicamente să intre în lista celor compensate.” [1]
 
 ### Ce urmează
 tip: cronologie
 - 5 decembrie: ministrul Sănătății anunță schimbările
-- Până la sfârșitul lui 2026: medicamentele noi, pe lista compensatelor
+- Plan, până la sfârșitul lui 2026: medicamentele noi, pe lista compensatelor
 A doua dată e doar ce își propune ministerul. Articolele nu spun de când primesc spitalele primii pacienți.
 > „Ministrul Sănătății, Alexandru Rogobete, a anunțat sâmbătă 5 decembrie, pe Facebook , extinderea rețelei de spitale pentru pacienții cu boli rare, prin includerea a șapte unități medicale din țară pentru diagnosticarea și tratarea unor afecțiuni noi.” [2]
 > „Planul autorităților este ca, până la sfârșitul anului 2026, aceste medicamente să fie incluse în lista tratamentelor compensate.” [4]
@@ -78,7 +78,7 @@ Nu fiecare spital primește toate bolile. La Cluj, Spitalul Clinic de Urgență 
 > „Concret, Spitalul Clinic de Urgență pentru Copii din Cluj va putea diagnostica și trata hemoglobinuria paroxistică nocturnă. La Spitalul Clinic Județean de Urgență din Timișoara vor fi incluse miastenia gravis generalizată și neuromielita optică.” [2]
 > „La Spitalul Clinic Județean de Urgență din Brașov vor fi introduse hemoglobinuria paroxistică nocturnă, miastenia gravis și neuromielita optică.” [2]
 
-Spitalul de Neuropsihiatrie din Craiova și spitalul județean din Zalău vor trata boli rare ale sistemului nervos, cele care se agravează în timp și cele cu inflamații. Spitalul județean din Miercurea-Ciuc primește boala Fabry, iar Institutul Clinic Fundeni din București, alfa-manozidoza.
+Spitalul de Neuropsihiatrie din Craiova și spitalul județean din Zalău vor trata boli rare ale sistemului nervos, cele care se agravează în timp și cele cauzate de inflamații. Spitalul județean din Miercurea-Ciuc primește boala Fabry, iar Institutul Clinic Fundeni din București, alfa-manozidoza.
 > „Spitalul Clinic de Neuropsihiatrie din Craiova și Spitalul Județean de Urgență din Zalău vor putea trata boli neurologice rare, degenerative și inflamatorii.” [2]
 > „De asemenea, Spitalul Județean de Urgență din Miercurea-Ciuc va putea trata boala Fabry, iar Institutul Clinic Fundeni din București va include în activitatea sa alfa-manozidoza.” [2]
 
@@ -86,7 +86,7 @@ Spitalul de Neuropsihiatrie din Craiova și spitalul județean din Zalău vor tr
 
 ### De ce contează
 
-Pentru cine are o boală rară, drumul până la diagnostic și până la tratament poate fi lung și greu, spune ministrul. Scopul schimbării este ca bolnavii să nu mai parcurgă distanțe mari pentru analize și îngrijire, iar mai multe spitale să-i poată urmări pe termen lung.
+Pentru cine are o boală rară, drumul până la diagnostic și până la tratament poate fi greu, spune ministrul. Scopul schimbării este ca bolnavii să nu mai parcurgă distanțe mari pentru analize și îngrijire, iar mai multe spitale să-i poată urmări pe termen lung.
 > „Știu cât de dificil este parcursul acestor pacienți, de la stabilirea diagnosticului până la accesul la tratament.” [2]
 > „Potrivit ministrului, obiectivul este ca pacienții să aibă acces mai ușor la serviciile medicale de care au nevoie, fără să fie nevoiți să parcurgă distanțe mari pentru investigații și îngrijire.” [4]
 > „Prin această extindere, autoritățile urmăresc să crească numărul centrelor în care pacienții pot beneficia de servicii medicale specializate și de monitorizare pe termen lung.” [4]
@@ -95,16 +95,16 @@ Pentru cine are o boală rară, drumul până la diagnostic și până la tratam
 
 ### Medicamente noi
 
-Ministerul pregătește și medicamente noi pentru boli rare. Regula care le aduce este în dezbatere publică, adică textul ei e publicat înainte să fie aprobat. Ministerul își propune ca aceste medicamente să intre pe lista celor compensate până la sfârșitul anului 2026. Pentru un medicament compensat, pacientul nu plătește singur tot prețul.
+Ministerul pregătește și medicamente noi pentru boli rare. Proiectul care le aduce este în dezbatere publică, adică textul lui e publicat înainte să fie aprobat. Ministerul își propune ca aceste medicamente să intre pe lista celor compensate până la sfârșitul anului 2026.
 > „Pe lângă extinderea rețelei de spitale, Ministerul Sănătății pregătește și introducerea unor noi medicamente pentru persoanele diagnosticate cu boli rare.” [2]
 > „Actul normativ se află în transparență decizională, iar până la finalul acestui an Ministerul își propune ca aceste medicamente să intre în lista celor compensate.” [1]
 > „Planul autorităților este ca, până la sfârșitul anului 2026, aceste medicamente să fie incluse în lista tratamentelor compensate.” [4]
 
-[card: Medicamente noi, compensate]
+[card: Plan: medicamente noi compensate]
 
 ### Ce nu se știe încă
 
-Termenul de la sfârșitul anului este un plan, nu o decizie luată. Articolele nu spun de când vor primi cele șapte spitale primii pacienți cu bolile noi și nici câți bolnavi ar putea fi tratați acolo.
+Termenul de la sfârșitul anului este un plan, nu o decizie luată. Articolele relatează anunțul ministrului; ele nu dau reacția medicilor sau a pacienților. Nu spun nici de când vor primi cele șapte spitale primii pacienți cu bolile noi și câți bolnavi ar putea fi tratați acolo.
 > „Obiectivul ministerului este ca, „până la finalul acestui an, aceste medicamente să intre în lista celor compensate”.” [2]
 
 [card: Ce urmează]
