@@ -1,6 +1,6 @@
 ---
 title: Zilele libere din 2027
-summary: În 2027 sunt 17 sărbători legale, dar 8 cad sâmbăta sau duminica. Pentru angajații de la stat sunt anunțate trei zile libere în plus.
+summary: În 2027 sunt 17 sărbători legale, iar 8 dintre ele cad sâmbăta sau duminica. Angajații de la stat ar putea avea trei zile libere în plus.
 tags: [muncă]
 date: 2026-12-06
 stat: { value: "17", label: "zile de sărbătoare legală sunt în calendarul anului 2027", quote: "Potrivit Codului muncii, anul viitor vor fi 17 zile libere legale, însă aproape jumătate dintre ele vor cădea în weekend.", source: 1 }
@@ -33,7 +33,8 @@ tip: listă
 - 20 iunie: prima zi de Rusalii
 - 15 august: Sfânta Maria
 - 25 și 26 decembrie: Crăciunul
-Aceste zile nu se mută în timpul săptămânii.
+Pentru cine lucrează de luni până vineri, aceste zile nu aduc o zi liberă în plus.
+> „Celelalte 8 vor fi în weekend, așa că pentru cine lucrează de luni până vineri nu aduc o zi liberă în plus.” [2]
 > „Astfel, a doua zi de Anul Nou, 2 ianuarie, și Ziua Unirii, 24 ianuarie, vor cădea în weekend, sâmbătă, respectiv duminică.” [1]
 > „Zilele de 1 și 2 mai de asemenea vor cădea la sfârșit de săptămână, la fel și prima zi de Rusalii și Ziua de Sfânta Maria, 15 august.” [1]
 > „în 2027, Paștele cade pe 2 mai, una dintre cele mai târzii date posibile, iar Rusaliile pe 20 iunie” [2]
@@ -60,7 +61,7 @@ Cine lucrează de luni până vineri și cere trei zile de concediu stă acasă 
 > „Prima minivacanță a anului va fi la începutul lunii ianuarie, când zilele de 1 și 2 ianuarie se vor lega de sărbătorile de Bobotează și Sfântul Ioan Botezătorul .” [4]
 > „• 1 ianuarie (vineri): Anul Nou • 2 ianuarie (sâmbătă): A doua zi de Anul Nou • 6 ianuarie (miercuri): Boboteaza • 7 ianuarie (joi): Sfântul Ioan Botezătorul” [3]
 
-### Trei zile în plus la stat
+### Trei zile în plus, la stat
 tip: listă
 - Vineri, 8 ianuarie
 - Luni, 31 mai
@@ -82,7 +83,7 @@ Publicațiile nu spun la fel dacă zilele libere pentru angajații de la stat su
 
 ## Articol
 
-Anul 2027 are 17 zile de sărbătoare legală, adică zile în care, după Codul muncii, nu se lucrează. Codul muncii este legea care stabilește drepturile angajaților. Aproape jumătate dintre aceste sărbători cad însă sâmbăta sau duminica.
+Anul 2027 are 17 zile de sărbătoare legală, adică zile în care angajații au, de regulă, liber. Codul muncii este legea care stabilește drepturile angajaților. Aproape jumătate dintre aceste sărbători cad însă sâmbăta sau duminica.
 > „În 2027, România are prevăzute 17 zile de sărbătoare legală, din care 9 cad în timpul săptămânii (luni-vineri) și 8 în weekend, iar pentru bugetari se propun și zile libere suplimentare (8 ianuarie, 31 mai și 29 noiembrie).” [3]
 > „Potrivit Codului muncii, anul viitor vor fi 17 zile libere legale, însă aproape jumătate dintre ele vor cădea în weekend.” [1]
 > „Sărbătorile legale sunt stabilite de art. 139 din Codul muncii.” [2]
@@ -95,7 +96,7 @@ Nouă sărbători cad de luni până vineri: 1, 6 și 7 ianuarie, 30 aprilie, 3 
 
 ### Ce sărbători se pierd în weekend
 
-A doua zi de Anul Nou, 2 ianuarie, cade sâmbătă, iar Ziua Unirii, 24 ianuarie, duminică. Tot în weekend cad 1 mai, prima zi de Paște, 2 mai, prima zi de Rusalii, 20 iunie, Sfânta Maria, 15 august, și ambele zile de Crăciun, 25 și 26 decembrie. Aceste zile nu se recuperează în timpul săptămânii.
+A doua zi de Anul Nou, 2 ianuarie, cade sâmbătă, iar Ziua Unirii, 24 ianuarie, duminică. Tot în weekend cad 1 mai, prima zi de Paște, 2 mai, prima zi de Rusalii, 20 iunie, Sfânta Maria, 15 august, și ambele zile de Crăciun, 25 și 26 decembrie. Pentru cine lucrează de luni până vineri, aceste zile nu se mută în timpul săptămânii.
 > „Astfel, a doua zi de Anul Nou, 2 ianuarie, și Ziua Unirii, 24 ianuarie, vor cădea în weekend, sâmbătă, respectiv duminică.” [1]
 > „Zilele de 1 și 2 mai de asemenea vor cădea la sfârșit de săptămână, la fel și prima zi de Rusalii și Ziua de Sfânta Maria, 15 august.” [1]
 > „în 2027, Paștele cade pe 2 mai, una dintre cele mai târzii date posibile, iar Rusaliile pe 20 iunie” [2]
@@ -125,16 +126,20 @@ La începutul lui ianuarie, cine își ia trei zile de concediu, pe 4, 5 și 8 i
 
 ### Trei zile libere în plus pentru angajații de la stat
 
-Pentru angajații din instituțiile statului sunt anunțate trei zile libere în plus: 8 ianuarie, 31 mai și 29 noiembrie. Fiecare leagă o sărbătoare de weekend. Pe 29 noiembrie, de exemplu, ar rezulta cinci zile libere la rând, de sâmbătă până miercuri, 1 decembrie.
+Angajații din instituțiile statului ar putea avea trei zile libere în plus: 8 ianuarie, 31 mai și 29 noiembrie. Fiecare leagă o sărbătoare de weekend, ca să iasă mai multe zile libere la rând. Cu 8 ianuarie liberă, ei ar avea cinci zile libere la rând, între 6 și 10 ianuarie. Cu 29 noiembrie, tot cinci, de sâmbătă până miercuri, 1 decembrie. Zilele nu sunt date și angajaților din firmele private.
+> „Dacă ziua de 8 ianuarie va fi declarată liberă, angajații de la stat vor avea cinci zile libere consecutive în perioada 6–10 ianuarie.” [1]
+> „Guvernul a aprobat trei noi zile libere pentru angajații din sistemul bugetar în 2027.” [4]
 > „Este vorba despre 8 ianuarie, 31 mai și 29 noiembrie , date care vor permite formarea unor minivacanțe în jurul sărbătorilor legale.” [4]
 > „Guvernul a stabilit și data de luni, 29 noiembrie, ca zi liberă legală, așa că angajații vor avea parte de o punte și de o minivacanță de cinci zile libere consecutive, de sâmbătă până miercuri.” [4]
 > „• 30 noiembrie (marți): Sfântul Andrei • 1 decembrie (miercuri): Ziua Națională a României” [3]
 
-[card: Trei zile în plus la stat]
+[card: Trei zile în plus, la stat]
 
-Zilele acestea nu sunt cadou: orele nelucrate se recuperează mai târziu, cu program mai lung, stabilit de fiecare instituție. Măsura nu îi privește pe cei care lucrează în locuri unde munca nu se poate opri și nici pe judecătorii care au procese în acele zile.
+Digi24 și Știrile ProTV scriu că orele nelucrate în aceste zile se recuperează mai târziu. Potrivit Știrilor ProTV, hotărârea prevede că fiecare instituție stabilește cum se lucrează mai mult, iar pentru aceste ore nu se dă timp liber în schimb. Măsura nu îi privește pe cei care lucrează în locuri unde munca nu se poate opri și nici pe magistrații și angajații instanțelor care au dosare cu termen în acele zile.
 > „Potrivit hotărârii adoptate de Executiv, zilele libere vor fi acordate personalului din instituțiile și autoritățile publice, însă orele nelucrate vor trebui recuperate ulterior.” [4]
+> „Deocamdată însă, este doar un proiect propus de guvern, iar cele trei zile libere suplimentare trebuie recuperate ulterior.” [1]
 > „Programul de recuperare va fi stabilit de fiecare instituție în parte, prin prelungirea corespunzătoare a timpului de lucru.” [4]
+> „Pentru aceste ore suplimentare nu se va acorda timp liber în schimb.” [4]
 > „Măsura nu se aplică angajaților care își desfășoară activitatea în unități în care procesul de producție sau specificul muncii nu permite întreruperea activității.” [4]
 > „De asemenea, sunt exceptați magistrații și celelalte categorii de personal din instanțele judecătorești care participă la soluționarea dosarelor cu termene stabilite în zilele respective.” [4]
 

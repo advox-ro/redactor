@@ -14,7 +14,7 @@
 5. Între 16 și 20
 6. Peste 20
 
-### În 2027, îți vei lua zile de concediu ca să legi o sărbătoare legală de weekend?
+### În 2027, îți vei lua zile de concediu lângă o sărbătoare legală, ca să ai mai multe zile libere la rând?
 
 | id | vei-lega |
 |---|---|
@@ -29,21 +29,6 @@
 4. Sigur nu
 5. Nu știu încă
 
-### Cu cât timp înainte îți stabilești de obicei concediul de odihnă?
-
-| id | cand-planifici |
-|---|---|
-| type | single |
-| measures | experience |
-| where | romania |
-| na | Nu am un loc de muncă cu concediu de odihnă |
-
-1. De la începutul anului
-2. Cu câteva luni înainte
-3. Cu câteva săptămâni înainte
-4. Cu câteva zile înainte
-5. Nu îl stabilesc dinainte
-
 ### Când o sărbătoare legală cade în weekend, ce ți se pare mai potrivit?
 
 | id | sarbatoare-weekend |
@@ -51,11 +36,12 @@
 | type | single |
 | measures | tradeoff |
 
-1. Să rămână așa, fără o zi liberă în plus
-2. Să se dea o zi liberă în timpul săptămânii
-3. Nu știu
+1. Să rămână liberă doar ziua din weekend
+2. Să se dea în schimb o zi liberă în timpul săptămânii
+3. Mi-e indiferent
+4. Nu știu
 
-### Ți-ar plăcea ca la locul tău de muncă să primești o zi liberă între o sărbătoare și weekend, pe care s-o recuperezi apoi lucrând mai multe ore?
+### Dacă la locul tău de muncă s-ar da o zi liberă între o sărbătoare și weekend, recuperată apoi prin ore în plus, ce ai alege?
 
 | id | punte-recuperata |
 |---|---|
@@ -64,7 +50,7 @@
 | where | romania |
 | na | Nu am un loc de muncă |
 
-1. Da
-2. Nu
+1. Ziua liberă, recuperată apoi
+2. Să lucrez normal în ziua aceea
 3. Mi-e indiferent
 4. Nu știu
