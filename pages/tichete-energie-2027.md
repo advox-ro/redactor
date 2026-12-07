@@ -16,7 +16,7 @@ quiz: tichete-energie-2027
 
 ## Carduri
 
-### Ministrul: tichetul continuă
+### Ministrul propune: până în iunie
 tip: cifră
 - 50 de lei
 pe lună primesc acum oamenii cu venituri mici, ca ajutor la facturile la energie. Ministrul Muncii propune ca ajutorul să continue până la sfârșitul lui iunie 2027.
@@ -25,23 +25,22 @@ pe lună primesc acum oamenii cu venituri mici, ca ajutor la facturile la energi
 
 ### Ce urmează
 tip: cronologie
-- Decembrie 2026: Guvernul ar urma să decidă prelungirea
-- Iunie 2027: ultima lună cu tichet, după propunere
-- Jumătatea lui 2027: termenul pentru o lege nouă a ajutoarelor la energie
-Fără prelungire, ajutorul s-ar opri la 31 decembrie 2026. Ce urmează după iunie nu s-a spus încă.
+- Decembrie 2026: ministrul spune că Guvernul va adopta prelungirea
+- Iunie 2027: până atunci s-ar plăti tichetul, potrivit propunerii
+Fără o hotărâre nouă, ajutorul de acum se termină la 31 decembrie 2026. Ce urmează după iunie nu s-a spus încă.
 > „Schemă de ajutor este valabilă până la 31 decembrie 2026.” [3]
 > „Potrivit acestuia, măsura va fi adoptată chiar de luna aceasta, înainte de bugetul din 2027.” [5]
 > „Propunerea Ministerului Muncii este să prelungim, până la finalul lunii iunie a anului viitor, plata acestor tichete în valoare de 50 de lei” [6]
-> „Potrivit ministrului, actualele mecanisme de sprijin funcționează după criterii diferite, atât în ceea ce privește pragurile de venit, cât și valoarea beneficiilor și modalitățile de acordare, obiectivul autorităților fiind adoptarea unui nou cadru legislativ înainte de jumătatea anului 2027.” [1]
 
 ### Cine îl primește acum
 tip: listă
-- Cine locuiește singur: venit sub 1.940 de lei
-- Cine locuiește cu alții: venit sub 1.760 sau 1.784 de lei de persoană
-Acestea sunt pragurile de venit, după ministru. Pentru familii, primele articole au scris 1.760 de lei, iar cele mai noi, 1.784 de lei pe membru.
+- Cine locuiește singur: venit net de cel mult 1.940 de lei
+- Cine locuiește cu alții: venit net pe membru sub 1.784 de lei
+Acestea sunt pragurile de venit, după ministru. Pentru familii, miercuri s-a scris 1.760 de lei de persoană, iar duminică, 1.784 de lei. Diferența nu a fost explicată.
 > „Ministrul a amintit că pragurile de venit pentru acordarea acestui sprijin sunt de 1.940 de lei în cazul persoanelor care locuiesc singure și de 1.760 de lei în cazul celor care locuiesc în gospodării cu mai mulți membri.” [1]
 > „Potrivit ministrului Muncii, pragurile luate în calcul sunt de 1.940 de lei pentru persoanele care locuiesc singure și de 1.760 de lei pentru fiecare persoană din gospodăriile cu mai mulți membri, potrivit criteriilor programului.” [4]
 > „De acest sprijin beneficiază persoanele singure care au un venit net lunar de până la 1.940 de lei, dar și familiile care au un venit net pe membru de sub 1.784 de lei.” [5]
+> „De acest sprijin beneficiază persoanele singure care au un venit net lunar de până la 1.940 de lei, dar și familiile care au un venit net pe membru de sub 1.784 de lei.” [7]
 
 ### Câte gospodării îl primesc
 tip: cifră
@@ -77,20 +76,21 @@ Acum fiecare are alte praguri și alte reguli. Ministerele vor să le pună înt
 
 ## Articol
 
-Tichetul de energie este un ajutor de la stat pentru oamenii cu venituri mici, ca să-și poată plăti facturile la energie. Acum este de 50 de lei pe lună. Ministrul Muncii, Florin Manole, a spus miercuri seară, la Digi24, că ajutorul va continua și în 2027.
+Tichetul de energie este un ajutor de la stat pentru oamenii cu venituri mici, ca să-și poată plăti facturile la energie. Acum este de 50 de lei pe lună. Ministrul Muncii, Florin Manole, a spus miercuri seara, cu patru zile înainte, la Digi24, că ajutorul va continua și în 2027.
 > „Florin Manole propune menținerea ajutorului la 50 de lei pe lună.” [3]
 > „Ministrul a declarat miercuri seară, la Digi24 , că va propune premierului și ministrului Finanțelor păstrarea cuantumului actual al ajutorului.” [3]
 > „Va continua și în 2027.” [1]
 
-[card: Ministrul: tichetul continuă]
+[card: Ministrul propune: până în iunie]
 
 ### Până la sfârșitul lui iunie 2027
 
-Duminică, 6 decembrie, ministrul a spus mai precis cât ar dura: Ministerul Muncii propune ca tichetul de 50 de lei să fie plătit până la sfârșitul lui iunie 2027. Ajutorul de acum s-ar fi terminat la sfârșitul acestui an.
+Duminică, 6 decembrie, în podcastul său, ministrul a spus până când ar dura: Ministerul Muncii propune ca tichetul de 50 de lei să fie plătit până la sfârșitul lui iunie 2027. El spune că oamenii au nevoie de ajutor, pentru că facturile sunt tot mai mari. Fără o hotărâre nouă, ajutorul de acum se termină la 31 decembrie 2026.
 > „Ministrul Muncii, Florin Manole, a anunțat duminică, 6 decembrie, acordarea unui ajutor financiar pentru văduvele și veteranii de război, precum și prelungirea programului de acordare a tichetelor pentru plata facturilor la energia electrică.” [6]
 > „Oficialul a propus prelungirea până la finalul lunii iunie 2027, cu aplicare chiar din această lună.” [6]
 > „Propunerea Ministerului Muncii este să prelungim, până la finalul lunii iunie a anului viitor, plata acestor tichete în valoare de 50 de lei” [6]
 > „Actualul mecanism de sprijin ar fi expirat la finalul acestui an.” [7]
+> „Facturile sunt tot mai mari, iar oamenii au nevoie ca acest sprijin să continue” [7]
 > „Schemă de ajutor este valabilă până la 31 decembrie 2026.” [3]
 
 Ministrul spune că măsura va fi adoptată încă din decembrie, înainte de bugetul pe 2027. Decizia este a Guvernului, iar ce se întâmplă cu tichetul după iunie nu s-a spus.
@@ -105,8 +105,9 @@ Tichetul se dă după venit. La început, ministrul a spus că pragul este de 1.
 > „Ministrul a amintit că pragurile de venit pentru acordarea acestui sprijin sunt de 1.940 de lei în cazul persoanelor care locuiesc singure și de 1.760 de lei în cazul celor care locuiesc în gospodării cu mai mulți membri.” [1]
 > „Potrivit ministrului Muncii, pragurile luate în calcul sunt de 1.940 de lei pentru persoanele care locuiesc singure și de 1.760 de lei pentru fiecare persoană din gospodăriile cu mai mulți membri, potrivit criteriilor programului.” [4]
 
-În articolele de duminică, Digi24 și Adevărul au scris un alt prag pentru familii: venit net sub 1.784 de lei pe membru. Pentru cine locuiește singur, pragul a rămas 1.940 de lei.
+Duminică, ministrul a dat un alt prag pentru familii: venit net sub 1.784 de lei pe membru. Diferența față de pragul spus miercuri nu a fost explicată. Pentru cine locuiește singur, pragul a rămas de cel mult 1.940 de lei, venit net.
 > „De acest sprijin beneficiază persoanele singure care au un venit net lunar de până la 1.940 de lei, dar și familiile care au un venit net pe membru de sub 1.784 de lei.” [5]
+> „De acest sprijin beneficiază persoanele singure care au un venit net lunar de până la 1.940 de lei, dar și familiile care au un venit net pe membru de sub 1.784 de lei.” [7]
 > „Sprijinul se adresează persoanelor singure cu venituri nete lunare de cel mult 1.940 de lei și familiilor cu venituri nete de sub 1.784 de lei pe membru.” [6]
 
 [card: Cine îl primește acum]
