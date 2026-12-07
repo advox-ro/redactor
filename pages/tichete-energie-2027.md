@@ -1,8 +1,8 @@
 ---
 title: Tichetul de energie în 2027
-summary: Ministrul Muncii propune ca tichetul de energie de 50 de lei să continue în 2027, cu aceleași praguri de venit. Decizia e a Guvernului.
+summary: Ministrul Muncii propune ca tichetul de energie de 50 de lei să continue până la sfârșitul lui iunie 2027. Decizia e a Guvernului.
 tags: [energie, bani]
-date: 2026-12-02
+date: 2026-12-06
 stat: { value: "700.000", label: "de gospodării primesc acum tichetul de energie", quote: "Potrivit ministrului, ajutorul este acordat pentru 700.000 de gospodării, în care trăiesc peste două milioane de persoane.", source: 2 }
 image:
   src: /photos/tichete-energie-2027.jpg
@@ -16,20 +16,30 @@ quiz: tichete-energie-2027
 
 ## Carduri
 
-### Ministrul: tichetul continuă
+### Ministrul propune: până în iunie
 tip: cifră
 - 50 de lei
-pe lună primesc acum oamenii cu venituri mici, ca ajutor la facturile la energie. Ministrul Muncii spune că ajutorul va continua și anul viitor.
+pe lună primesc acum oamenii cu venituri mici, ca ajutor la facturile la energie. Ministrul Muncii propune ca ajutorul să continue până la sfârșitul lui iunie 2027.
 > „Florin Manole propune menținerea ajutorului la 50 de lei pe lună.” [3]
-> „Va continua și în 2027.” [1]
+> „Oficialul a propus prelungirea până la finalul lunii iunie 2027, cu aplicare chiar din această lună.” [6]
+
+### Ce urmează
+tip: cronologie
+- Decembrie 2026: ministrul spune că Guvernul va adopta prelungirea
+- Iunie 2027: până atunci s-ar plăti tichetul, potrivit propunerii
+Fără o hotărâre nouă, ajutorul de acum se termină la 31 decembrie 2026. Ce urmează după iunie nu s-a spus încă.
+> „Schemă de ajutor este valabilă până la 31 decembrie 2026.” [3]
+> „Potrivit acestuia, măsura va fi adoptată chiar de luna aceasta, înainte de bugetul din 2027.” [5]
+> „Propunerea Ministerului Muncii este să prelungim, până la finalul lunii iunie a anului viitor, plata acestor tichete în valoare de 50 de lei” [6]
 
 ### Cine îl primește acum
 tip: listă
-- Cine locuiește singur: venit sub 1.940 de lei
-- Cine locuiește cu alții: venit sub 1.760 de lei
-Acestea sunt pragurile de venit, după ministru. România TV scrie că, într-o familie, pragul de 1.760 de lei se socotește pentru fiecare persoană.
+- Cine locuiește singur: venit net de cel mult 1.940 de lei
+- Cine locuiește cu alții: venit net pe membru sub 1.784 de lei
+Acestea sunt pragurile de venit, după ministru. Pentru familii, miercuri s-a scris 1.760 de lei de persoană, iar duminică, 1.784 de lei. Diferența nu a fost explicată.
 > „Ministrul a amintit că pragurile de venit pentru acordarea acestui sprijin sunt de 1.940 de lei în cazul persoanelor care locuiesc singure și de 1.760 de lei în cazul celor care locuiesc în gospodării cu mai mulți membri.” [1]
 > „Potrivit ministrului Muncii, pragurile luate în calcul sunt de 1.940 de lei pentru persoanele care locuiesc singure și de 1.760 de lei pentru fiecare persoană din gospodăriile cu mai mulți membri, potrivit criteriilor programului.” [4]
+> „De acest sprijin beneficiază persoanele singure care au un venit net lunar de până la 1.940 de lei, dar și familiile care au un venit net pe membru de sub 1.784 de lei.” [5]
 
 ### Câte gospodării îl primesc
 tip: cifră
@@ -40,10 +50,10 @@ de gospodării, după Adevărul, primesc tichetul acum. Digi24 scrie peste 700.0
 
 ### Aceeași sumă, propune ministrul
 tip: text
-Ministrul Muncii vrea ca suma și pragurile să rămână la fel, ca să nu crească cheltuielile statului, în timp ce se discută creșterea pensiilor. În Guvern s-a discutat și despre mai mulți beneficiari sau sume mai mari. Regulile pentru anul viitor le stabilește Guvernul.
+Ministrul Muncii vrea ca suma să rămână la fel, ca să nu crească cheltuielile statului, în timp ce se discută creșterea pensiilor. În Guvern s-a discutat și despre mai mulți beneficiari sau sume mai mari. Regulile pentru anul viitor le stabilește Guvernul.
 > „În interiorul Guvernului au existat însă și discuții privind majorarea sumei sau extinderea numărului de beneficiari.” [3]
 > „În contextul discuțiilor privind indexarea cu 7,3% a părții contributive a tuturor pensiilor aflate în plată, ministrul Muncii a explicat că sprijinul suplimentar pentru pensionarii cu venituri mici poate fi acordat prin măsuri țintite, precum tichetele de energie.” [1]
-> „Opinia mea este că trebuie să rămână 50 de lei, cu aceleași criterii și cu aceleași praguri.” [5]
+> „Opinia mea este că trebuie să rămână 50 de lei.” [1]
 > „Nu vă ascund că au fost discuții despre eventuale creșteri de praguri pentru a avea mai mulți beneficiari sau creșteri de cuantumuri” [1]
 > „Condițiile de acordare pentru anul viitor urmează să fie stabilite oficial de Guvern.” [3]
 
@@ -65,22 +75,37 @@ Acum fiecare are alte praguri și alte reguli. Ministerele vor să le pună înt
 
 ## Articol
 
-Tichetul de energie este un ajutor de la stat pentru oamenii cu venituri mici, ca să-și poată plăti facturile la energie. Acum este de 50 de lei pe lună. Ministrul Muncii, Florin Manole, a spus miercuri seară, la Digi24, că ajutorul va continua și în 2027.
+Tichetul de energie este un ajutor de la stat pentru oamenii cu venituri mici, ca să-și poată plăti facturile la energie. Acum este de 50 de lei pe lună. Ministrul Muncii, Florin Manole, a spus miercuri seara, cu patru zile înainte, la Digi24, că ajutorul va continua și în 2027.
 > „Florin Manole propune menținerea ajutorului la 50 de lei pe lună.” [3]
 > „Ministrul a declarat miercuri seară, la Digi24 , că va propune premierului și ministrului Finanțelor păstrarea cuantumului actual al ajutorului.” [3]
 > „Va continua și în 2027.” [1]
 
-[card: Ministrul: tichetul continuă]
+[card: Ministrul propune: până în iunie]
 
-Ajutorul de acum se termină la sfârșitul lui 2026. Regulile pentru anul viitor nu sunt încă stabilite: le hotărăște Guvernul.
+### Până la sfârșitul lui iunie 2027
+
+Duminică, 6 decembrie, în podcastul său, ministrul a spus până când ar dura: Ministerul Muncii propune ca tichetul de 50 de lei să fie plătit până la sfârșitul lui iunie 2027. El spune că măsura este pentru consumatorii vulnerabili, adică oamenii cu venituri mici. Fără o hotărâre nouă, ajutorul de acum se termină la 31 decembrie 2026.
+> „Ministrul Muncii, Florin Manole, a anunțat duminică, 6 decembrie, acordarea unui ajutor financiar pentru văduvele și veteranii de război, precum și prelungirea programului de acordare a tichetelor pentru plata facturilor la energia electrică.” [6]
+> „Oficialul a propus prelungirea până la finalul lunii iunie 2027, cu aplicare chiar din această lună.” [6]
+> „Propunerea Ministerului Muncii este să prelungim, până la finalul lunii iunie a anului viitor, plata acestor tichete în valoare de 50 de lei” [6]
+> „Venim cu această măsură în sprijinul consumatorilor vulnerabili.” [5]
 > „Schemă de ajutor este valabilă până la 31 decembrie 2026.” [3]
+
+Ministrul spune că măsura va fi adoptată încă din decembrie, înainte de bugetul pe 2027. Decizia este a Guvernului, iar ce se întâmplă cu tichetul după iunie nu s-a spus.
+> „Potrivit acestuia, măsura va fi adoptată chiar de luna aceasta, înainte de bugetul din 2027.” [5]
 > „Condițiile de acordare pentru anul viitor urmează să fie stabilite oficial de Guvern.” [3]
+
+[card: Ce urmează]
 
 ### Cine primește tichetul
 
-Tichetul se dă după venit. Ministrul a spus că pragul este de 1.940 de lei pentru cine locuiește singur și de 1.760 de lei pentru cine locuiește într-o casă cu mai mulți oameni. Digi24 nu spune dacă 1.760 de lei este venitul fiecărui om sau al întregii familii. România TV scrie că este pragul pentru fiecare persoană din familie.
+Tichetul se dă după venit. La început, ministrul a spus că pragul este de 1.940 de lei pentru cine locuiește singur și de 1.760 de lei pentru cine locuiește într-o casă cu mai mulți oameni. Digi24 nu spune dacă 1.760 de lei este venitul fiecărui om sau al întregii familii. România TV scrie că este pragul pentru fiecare persoană din familie.
 > „Ministrul a amintit că pragurile de venit pentru acordarea acestui sprijin sunt de 1.940 de lei în cazul persoanelor care locuiesc singure și de 1.760 de lei în cazul celor care locuiesc în gospodării cu mai mulți membri.” [1]
 > „Potrivit ministrului Muncii, pragurile luate în calcul sunt de 1.940 de lei pentru persoanele care locuiesc singure și de 1.760 de lei pentru fiecare persoană din gospodăriile cu mai mulți membri, potrivit criteriilor programului.” [4]
+
+Duminică, ministrul a dat un alt prag pentru familii: venit net sub 1.784 de lei pe membru. Diferența față de pragul spus miercuri nu a fost explicată. Pentru cine locuiește singur, pragul a rămas de cel mult 1.940 de lei, venit net.
+> „De acest sprijin beneficiază persoanele singure care au un venit net lunar de până la 1.940 de lei, dar și familiile care au un venit net pe membru de sub 1.784 de lei.” [5]
+> „Sprijinul se adresează persoanelor singure cu venituri nete lunare de cel mult 1.940 de lei și familiilor cu venituri nete de sub 1.784 de lei pe membru.” [6]
 
 [card: Cine îl primește acum]
 
@@ -91,8 +116,8 @@ După ministru, tichetul ajunge acum la peste 700.000 de gospodării, adică la 
 
 ### Ce propune ministrul
 
-Florin Manole vrea ca tichetul să rămână de 50 de lei, cu aceleași praguri. Guvernul discută acum creșterea pensiilor cu 7,3%, pentru partea din pensie care vine din contribuții. Ministrul spune că, din cauza acestui efort, alte cheltuieli nu ar trebui să crească, iar tichetul este „un exemplu de cheltuială” care trebuie „temperată”. Propunerea o va face premierului și ministrului Finanțelor.
-> „Opinia mea este că trebuie să rămână 50 de lei, cu aceleași criterii și cu aceleași praguri.” [5]
+Florin Manole vrea ca tichetul să rămână de 50 de lei. Guvernul discută acum creșterea pensiilor cu 7,3%, pentru partea din pensie care vine din contribuții. Ministrul spune că, din cauza acestui efort, alte cheltuieli nu ar trebui să crească, iar tichetul este „un exemplu de cheltuială” care trebuie „temperată”. Propunerea o va face premierului și ministrului Finanțelor.
+> „Opinia mea este că trebuie să rămână 50 de lei.” [1]
 > „Înțeleg efortul pentru majorarea pensiilor și cred că trebuie să venim toți, măcar dacă nu cu reduceri de cheltuieli, cu proiecte care să nu crească alte categorii de cheltuieli” [1]
 > „În contextul discuțiilor privind indexarea cu 7,3% a părții contributive a tuturor pensiilor aflate în plată, ministrul Muncii a explicat că sprijinul suplimentar pentru pensionarii cu venituri mici poate fi acordat prin măsuri țintite, precum tichetele de energie.” [1]
 > „Iată un exemplu de cheltuială care cred că trebuie temperată.” [1]
@@ -135,4 +160,5 @@ Acum, statul ajută la plata energiei în mai multe feluri: tichetul de energie,
 2. Ministrul Muncii propune păstrarea tichetelor de energie de 50 de lei în 2027. Planuri pentru parcuri fotovoltaice destinate comunităților vulnerabile — Adevărul. https://adevarul.ro/politica/ministrul-muncii-propune-pastrarea-tichetelor-de-2576176.html
 3. Tichetele de energie în 2027. Ce planuri are Guvernul pentru românii cu venituri mici — Cotidianul. https://www.cotidianul.ro/tichetele-de-energie-in-2027-ce-planuri-are-guvernul-pentru-romanii-cu-venituri-mici/
 4. Tichete de energie în 2027. Ce ajutor vor primi românii vulnerabili și ce schimbări pregătește Guvernul — România TV. https://www.romaniatv.net/tichete-de-energie-2027_9955918.html
-5. Florin Manole anunță că tichetele de energie vor fi acordate și în 2027. Ministrul Muncii vrea menținerea ajutorului la 50 de lei — NewsBV. https://newsbv.ro/florin-manole-tichetele-de-energie-acordate-in-2027/
+5. Ajutor anual pentru văduvele și veteranii de război. Ministerul Muncii propune și prelungirea tichetelor pentru energie — Digi24. https://www.digi24.ro/stiri/actualitate/social/ajutor-anual-pentru-vaduvele-si-veteranii-de-razboi-ministerul-muncii-propune-si-prelungirea-tichetelor-pentru-energie-4067837
+6. Ajutoare pentru văduvele și veteranii de război. Ministrul Muncii propune și prelungirea tichetelor de energie — Adevărul. https://adevarul.ro/stiri-interne/societate/ajutoare-pentru-vaduvele-si-veteranii-de-razboi-2576981.html
