@@ -57,8 +57,8 @@ Cine avea cont primește pe e-mail un link de unde începe. Autentificarea în d
 ### Atenție la intermediari
 tip: comparație
 - MyEterra, pentru cine nu e proprietar: 20 lei
-- Unii intermediari, chiar și: 200 lei
-Cât timp platforma a fost oprită, unii intermediari au vândut extrase mult mai scump. Pentru proprietari, extrasul de pe MyEterra e gratuit. Conducerea ANCPI cere oamenilor să folosească site-ul oficial.
+- La unii intermediari: 200 lei
+Cât timp platforma a fost oprită, unii intermediari au cerut chiar și 200 de lei pe un extras. Pentru proprietari, extrasul de pe MyEterra e gratuit. Conducerea ANCPI cere oamenilor să folosească site-ul oficial.
 > „Directorul ANCPI a atras atenția, săptămâna trecută, că unii intermediari au profitat de această situație. Aceștia au ajuns să vândă extrase de carte funciară chiar și cu 200 de lei, de zece ori mai mult decât tariful online practicat de instituție.” [3]
 > „Serviciul este disponibil gratuit pentru proprietari, în cazul imobilelor pe care le dețin aceștia și costă 20 de lei/extras pentru ceilalți solicitanți.” [1]
 > „Îi încurajez pe cetățeni să utilizeze platforma oficială MyEterra și să evite site-urile intermediare, care comercializează aceste documente la prețuri mult mai mari.” [1]
