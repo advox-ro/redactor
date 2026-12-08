@@ -37,8 +37,8 @@ tip: cronologie
 - Vineri: ELCEN promite încă o turbină la București Sud, spune Primăria
 - Luni seara: turbina nu pornise, spune Primăria
 Turbina ar fi mărit căldura produsă la București Sud. Primăria spune că nu ar fi ajuns, dar ar fi ajutat. Articolele nu redau un răspuns al ELCEN despre turbină.
-> „Primăria Capitalei susține că reprezentanții ELCEN și-au asumat vineri, în fața primarului general și a viceprimarului general, angajamentul de a pune în funcțiune, începând de luni, o turbină suplimentară la CET Sud.” [13]
-> „Municipalitatea afirmă însă că, până luni, la ora 22.00, acest angajament nu fusese respectat.” [13]
+> „Potrivit unei postări publicate luni seara pe pagina de Facebook a Primăriei Capitalei, ELCEN își asumase vineri, în fața primarului și a viceprimarului general, că va porni, începând de luni, o turbină suplimentară la CET Sud” [13]
+> „Ora 22.00 și nimic! Lipsă crasă de responsabilitate!”, a transmis Primăria Capitalei, care susține că turbina nu a fost pornită.” [13]
 > „Potrivit municipalității, pornirea turbinei ar fi adus un aport suplimentar de 55 de gigacalorii, insuficient pentru a acoperi necesarul, dar care ar fi contribuit la ameliorarea situației.” [12]
 
 ### Trei spitale mari, cu prea puțină căldură
@@ -70,8 +70,8 @@ tip: voci
 Primarul general cere ca producția și transportul căldurii să treacă la o singură companie.
 > „Municipalitatea susține că ELCEN livrează agent termic mult sub parametrii solicitați și că reprezentanții companiei nu mai răspund nici măcar la telefoanele celor de la Termoenergetica.” [12]
 > „ELCEN a respins acuzațiile municipalității și a invocat starea precară a rețelei de termoficare, precum și datoriile de 1,4 miliarde de lei acumulate de Termoenergetica.” [12]
-> „ELCEN a susținut că Termoenergetica, societate al cărei acționar majoritar este Consiliul General al Municipiului București, gestionează rețeaua de termoficare, în care continuă să se înregistreze pierderi majore de agent termic.” [13]
-> „Rogobete acuză Primăria că nu și-a făcut treaba la timp, susținând că, în timpul verii, în loc să pregătească Bucureștiul pentru sezonul rece, reprezentanții administrației Capitalei ”au preferat să se ocupe de campanii politice”.” [14]
+> „ELCEN a invocat faptul că Termoenergetica, societate al cărei acționar majoritar este Consiliul General al Municipiului București, gestionează rețeaua de termoficare, în care se înregistrează în continuare pierderi majore de agent termic.” [13]
+> „Rogobete acuză Primăria că nu și-a făcut treaba la timp, susținând că, în timpul verii, în loc să pregătească Bucureștiul pentru sezonul rece, reprezentanții administrației Capitalei ”au preferat să se ocupe de campanii politice”.” [11]
 > „Edilul cere crearea unui sistem unificat de termoficare, în care producția și distribuția agentului termic să fie gestionate de o singură companie.” [11]
 
 ### Cine face căldura și cine o aduce
@@ -84,12 +84,12 @@ Când căldura nu ajunge, fiecare companie spune că problema e la cealaltă, di
 > „ELCEN este responsabilă de producerea energiei termice, în timp ce Compania Municipală Termoenergetica București asigură transportul, distribuția și furnizarea acesteia către consumatori.” [3]
 > „Potrivit Termoenergetica, problemele cu apa caldă și căldura din București sunt cauzate de defecțiunile și dificultățile de funcționare ale centralelor care alimentează orașul.” [2]
 > „Pe perioada în care CET București Vest a fost oprită pentru reparații, necesarul de energie termică la nivelul producției a fost acoperit integral de CET Grozăvești, susține ELCEN.” [7]
-> „Duminică, Electrocentrale București a acuzat municipalitatea că încearcă să transfere asupra companiei responsabilitatea pentru lipsa căldurii din apartamentele bucureștenilor.” [13]
+> „Electrocentrale București a acuzat duminică Primăria Capitalei că încearcă să transfere asupra companiei responsabilitatea pentru lipsa căldurii din apartamente.” [13]
 
 ### Ce urmează
 tip: text
 Ministrul Sănătății spune că are săptămâna aceasta o nouă întâlnire cu instituțiile implicate. Managerul de la „C.C. Iliescu” spune că spitalele au primit promisiuni de lucrări, cum ar fi generatoare proprii. Ele ar începe în primăvară, ca să ajute iarna viitoare.
-> „El a adăugat că, în cursul acestei săptămâni, va avea o nouă întâlnire tehnică cu reprezentanții instituțiilor implicate, pentru a găsi soluții cât mai rapide.” [14]
+> „Ministrul a anunțat că în cursul acestei săptămâni va avea loc o nouă întâlnire tehnică, la care vor participa reprezentanții instituțiilor implicate, pentru identificarea unor soluții rapide.” [14]
 > „Potrivit acestuia, conducerile celor trei spitale afectate au discutat situația cu Ministerul Sănătății și cu autoritățile locale și au primit promisiuni privind realizarea unor lucrări.” [15]
 > „Printre soluțiile avute în vedere se numără instalarea unor generatoare care să reducă dependența spitalelor de sistemul centralizat de termoficare.” [15]
 > „Proiectele ar urma însă să fie demarate în primăvară, astfel încât să poată produce efecte în următorul sezon rece.” [15]
@@ -124,7 +124,7 @@ Vineri, primarul general a chemat la o ședință de urgență conducerile ELCEN
 > „La acel moment, aproximativ 900 de blocuri din Capitală aveau probleme cu încălzirea.” [12]
 > „În cadrul discuțiilor de vineri, desfășurate în prezența primarului general și a viceprimarului general, reprezentanții ELCEN au comunicat că, începând de ieri, 7 decembrie, urma să fie pusă în funcțiune o turbină suplimentară la CET Sud, care ar fi permis creșterea capacității de producție cu aproximativ 55 Gcal/h.” [11]
 > „Potrivit municipalității, pornirea turbinei ar fi adus un aport suplimentar de 55 de gigacalorii, insuficient pentru a acoperi necesarul, dar care ar fi contribuit la ameliorarea situației.” [12]
-> „Municipalitatea afirmă însă că, până luni, la ora 22.00, acest angajament nu fusese respectat.” [13]
+> „Ora 22.00 și nimic! Lipsă crasă de responsabilitate!”, a transmis Primăria Capitalei, care susține că turbina nu a fost pornită.” [13]
 
 [card: Turbina promisă]
 
@@ -132,7 +132,7 @@ Vineri, primarul general a chemat la o ședință de urgență conducerile ELCEN
 
 Pe Platforma Fundeni sunt trei spitale mari, unde se tratează oameni cu cancer, boli de sânge și boli de inimă: Institutul Clinic Fundeni, Institutul de Boli Cardiovasculare „C.C. Iliescu” și Institutul Oncologic București. Conducerile celor trei spitale i-au semnalat probleme ministrului Sănătății. El spune că temperatura din saloane nu e potrivită pentru tratament.
 > „Alianța Pacienților Cronici din România (APCR) acuză autoritățile că nu au reușit să rezolve problemele legate de furnizarea căldurii și a apei calde pe Platforma Medicală Fundeni, unde sunt tratați pacienți cu afecțiuni grave, inclusiv oncologice, hematologice și cardiovasculare.” [10]
-> „Probleme importante au fost semnalate de conducerile celor trei institute medicale de pe platforma Fundeni: Institutul de Urgență pentru Boli Cardiovasculare «Prof. Dr. C.C. Iliescu», Institutul Clinic Fundeni și Institutul Oncologic București.” [14]
+> „Probleme importante au fost semnalate de conducerile celor trei institute medicale de pe platforma Fundeni: Institutul de Urgență pentru Boli Cardiovasculare Prof. Dr. C.C. Iliescu, Institutul Clinic Fundeni și Institutul Oncologic București.” [11]
 > „În aceste unități sanitare, temperatura din saloane este improprie desfășurării actului medical în condiții corespunzătoare.” [14]
 
 [card: Trei spitale mari, cu prea puțină căldură]
@@ -158,12 +158,12 @@ Managerii a două dintre spitale recunosc că vine mai puțină căldură decât
 Primăria Capitalei spune că ELCEN trimite mult mai puțină căldură decât i se cere și că nici nu mai răspunde la telefon celor de la Termoenergetica. Vineri, într-un comunicat, ELCEN a respins acuzațiile Primăriei. Compania spune că rețeaua de țevi a orașului e într-o stare proastă și pierde multă căldură și că Termoenergetica îi datorează 1,4 miliarde de lei. Primarul general spune că pierderile din rețea au scăzut după investițiile orașului. Articolele nu redau un răspuns al ELCEN la acuzațiile de luni.
 > „Municipalitatea susține că ELCEN livrează agent termic mult sub parametrii solicitați și că reprezentanții companiei nu mai răspund nici măcar la telefoanele celor de la Termoenergetica.” [12]
 > „ELCEN a respins acuzațiile municipalității și a invocat starea precară a rețelei de termoficare, precum și datoriile de 1,4 miliarde de lei acumulate de Termoenergetica.” [12]
-> „ELCEN a susținut că Termoenergetica, societate al cărei acționar majoritar este Consiliul General al Municipiului București, gestionează rețeaua de termoficare, în care continuă să se înregistreze pierderi majore de agent termic.” [13]
+> „ELCEN a invocat faptul că Termoenergetica, societate al cărei acționar majoritar este Consiliul General al Municipiului București, gestionează rețeaua de termoficare, în care se înregistrează în continuare pierderi majore de agent termic.” [13]
 > „De cealaltă parte, Ciprian Ciucu susține că pierderile din rețea s-au redus în urma investițiilor realizate de municipalitate și cere Ministerului Energiei să accelereze transferul ELCEN în subordinea Primăriei Capitalei, pentru a unifica producția și distribuția agentului termic.” [12]
 
 Marți, ministrul Sănătății a cerut Primăriei să intervină de urgență. El spune că, vara, oamenii Primăriei s-au ocupat de campanii politice în loc să pregătească orașul pentru iarnă. Primarul general spune că îi displace felul în care ELCEN și Termoenergetica își aruncă una alteia vina în fiecare an. El vrea ca o singură companie să producă și să ducă căldura, iar pentru asta cere ca ELCEN să treacă de la Ministerul Energiei la Primărie.
-> „Ministrul Sănătății, Alexandru Rogobete, cere Primăriei Capitalei să intervină și să rezolve situația de pe platforma Fundeni, unde trei institute medicale nu beneficiază de încălzire.” [14]
-> „Rogobete acuză Primăria că nu și-a făcut treaba la timp, susținând că, în timpul verii, în loc să pregătească Bucureștiul pentru sezonul rece, reprezentanții administrației Capitalei ”au preferat să se ocupe de campanii politice”.” [14]
+> „Ministrul Sănătății, Alexandru Rogobete, cere Primăriei Capitalei să intervină și să rezolve situația de pe platforma Fundeni, unde trei institute medicale nu beneficiază de încălzire.” [11]
+> „Rogobete acuză Primăria că nu și-a făcut treaba la timp, susținând că, în timpul verii, în loc să pregătească Bucureștiul pentru sezonul rece, reprezentanții administrației Capitalei ”au preferat să se ocupe de campanii politice”.” [11]
 > „Primarul general al Capitalei, Ciprian Ciucu, a declarat recent la Antena 3 CNN, că s-a săturat de ping-pong-ul declarațiilor dintre ELCEN și Termoenergetica și pasarea responsabilităților, în timp ce bucureștenii stau în frig și așteaptă să aibă căldură în case.” [11]
 > „Edilul cere crearea unui sistem unificat de termoficare, în care producția și distribuția agentului termic să fie gestionate de o singură companie.” [11]
 > „De cealaltă parte, Ciprian Ciucu susține că pierderile din rețea s-au redus în urma investițiilor realizate de municipalitate și cere Ministerului Energiei să accelereze transferul ELCEN în subordinea Primăriei Capitalei, pentru a unifica producția și distribuția agentului termic.” [12]
@@ -175,7 +175,7 @@ Marți, ministrul Sănătății a cerut Primăriei să intervină de urgență. 
 ### Ce urmează
 
 Ministrul Sănătății spune că va avea săptămâna aceasta o nouă întâlnire cu reprezentanții instituțiilor implicate. Managerul de la „C.C. Iliescu” spune că spitalele au primit promisiuni de lucrări. Printre ele sunt generatoare proprii, ca spitalele să depindă mai puțin de rețeaua orașului. Aceste lucrări ar începe abia în primăvară, ca să ajute în iarna următoare.
-> „El a adăugat că, în cursul acestei săptămâni, va avea o nouă întâlnire tehnică cu reprezentanții instituțiilor implicate, pentru a găsi soluții cât mai rapide.” [14]
+> „Ministrul a anunțat că în cursul acestei săptămâni va avea loc o nouă întâlnire tehnică, la care vor participa reprezentanții instituțiilor implicate, pentru identificarea unor soluții rapide.” [14]
 > „Potrivit acestuia, conducerile celor trei spitale afectate au discutat situația cu Ministerul Sănătății și cu autoritățile locale și au primit promisiuni privind realizarea unor lucrări.” [15]
 > „Printre soluțiile avute în vedere se numără instalarea unor generatoare care să reducă dependența spitalelor de sistemul centralizat de termoficare.” [15]
 > „Proiectele ar urma însă să fie demarate în primăvară, astfel încât să poată produce efecte în următorul sezon rece.” [15]
@@ -220,6 +220,6 @@ ELCEN spunea că lucrări atât de grele ar fi durat, în mod obișnuit, aproxim
 10. Situație revoltătoare la Fundeni: pacienți lăsați în frig și fără apă caldă — Adevărul. https://adevarul.ro/stiri-interne/sanatate/situatie-revoltatoare-la-fundeni-pacienti-lasati-2577210.html
 11. Sectoarele 2 și 3, în continuare fără căldură. Termoenergetica acuză ELCEN că nu și-a respectat promisiunea — Observator. https://observatornews.ro/eveniment/sectoarele-2-si-3-in-continuare-fara-caldura-termoenergetica-acuza-elcen-ca-nu-sia-respectat-promisiunea-674820.html
 12. Bolnavii din trei spitale din București stau în frig. Primăria Capitalei: Este inimaginabil! — Spotmedia. https://spotmedia.ro/stiri/social/bolnavii-din-trei-spitale-din-bucuresti-stau-in-frig-primaria-capitalei-este-inimaginabil
-13. Pacienții din trei spitale din București, ținuți în frig. Primăria Capitalei acuză ELCEN — Știri pe surse. https://www.stiripesurse.ro/primaria-capitalei-elcen-acuzatii-turbina-cet-sud-spitale-fundeni-frig_3942809
-14. Rogobete cere Primăriei Capitalei să intervină și să rezolve situația de pe platforma Fundeni — News.ro. https://www.news.ro/social/rogobete-cere-primariei-capitalei-intervina-rezolve-situatia-platforma-fundeni-unde-trei-institute-medicale-beneficiaza-incalzire-temperatura-saloane-improprie-desfasurarii-actului-medical-conditii-1922401208462026121023038485
+13. Primăria Capitalei, un nou atac la adresa ELCEN. Acuză societatea că nu a pornit o turbină suplimentară — Gândul. https://www.gandul.ro/actualitate/primaria-capitalei-un-nou-atac-la-adresa-elcen-turbina-suplimentara-bolnavii-sunt-tinuti-in-frig-21084393
+14. Rogobete acuză Primăria Capitalei că nu a pregătit sistemul de termoficare: „Pacienții nu au nicio vină” — Digi24. https://www.digi24.ro/stiri/actualitate/social/rogobete-acuza-primaria-capitalei-ca-nu-a-pregatit-sistemul-de-termoficare-pacientii-nu-au-nicio-vina-4070195
 15. Spitalul Fundeni a rămas fără apă caldă și căldură — România TV. https://www.romaniatv.net/spitalul-fundeni-a-ramas-fara-apa-calda-si-caldura-situatie-revoltatoare-pacientii-cu-afectiuni-grave-vor-sa-plece-acasa-din-cauza-frigului-este-inadmisibil_9964585.html
