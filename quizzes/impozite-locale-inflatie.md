@@ -42,3 +42,15 @@
 2. La ghișeul primăriei
 3. Le-a plătit altcineva pentru mine
 4. Altfel
+
+### Cine crezi că ar trebui să decidă dacă impozitele locale cresc cu inflația?
+
+| id | cine-decide-indexarea |
+|---|---|
+| type | single |
+| measures | opinion |
+
+1. Statul, prin lege, pentru toată țara
+2. Consiliul local, pentru localitatea lui
+3. Altcineva
+4. Nu știu
