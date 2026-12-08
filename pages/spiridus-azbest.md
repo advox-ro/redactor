@@ -21,8 +21,8 @@ tip: listă
 - Numărul de articol 6112251
 - Vândut între 1 septembrie 2024 și 30 noiembrie 2026
 Numărul se găsește pe eticheta produsului sau pe un autocolant de la baza lui.
-> „JYSK își informează clienții că retrage de la comercializare spiridușul LARVIKIT, cu numărul de articol 6112251, vândut în perioada 01.09.2024 - 30.11.2026.” [4]
-> „Acest număr de articol se poate găsi pe eticheta produsului sau pe un sticker la baza produsului.” [4]
+> „JYSK își informează clienții că retrage de la comercializare spiridușul LARVIKIT, cu numărul de articol 6112251, vândut în perioada 01.09.2024 - 30.11.2026.” [2]
+> „Acest număr de articol se poate găsi pe eticheta produsului sau pe un sticker la baza produsului, notează News.ro.” [2]
 > „JYSK România anunță că retrage de la comercializare spiridușul LARVIKIT, o decorațiune de Crăciun, vândută în perioada 1 septembrie 2024 – 30 noiembrie 2026, după ce în nisipul din interiorul acesteia a fost găsit crisotil (azbest alb), o substanță cancerigenă care poate provoca boli grave chiar și la mulți ani de la expunere.” [1]
 
 ### De ce
@@ -54,7 +54,7 @@ tip: listă
 Firma spune că varianta nouă a fost făcută în altă fabrică, din alte materiale, și că s-a confirmat că e sigură.
 > „Oficialii JYSK anunță că o versiune nouă din 2026, cu număr de articol 6112322, a fost produsă în altă fabrică, folosind alte materiale.” [1]
 > „A fost confirmat că această versiune nouă este sigură.” [1]
-> „JYSK își informează clienții că retrage de la comercializare spiridușul LARVIKIT, cu numărul de articol 6112251, vândut în perioada 01.09.2024 - 30.11.2026.” [4]
+> „JYSK își informează clienții că retrage de la comercializare spiridușul LARVIKIT, cu numărul de articol 6112251, vândut în perioada 01.09.2024 - 30.11.2026.” [2]
 
 ## Articol
 
@@ -64,8 +64,8 @@ JYSK, un lanț de magazine de mobilă și obiecte pentru casă, retrage de la v�
 ### Ce produs e
 
 Este vorba de spiridușul cu numărul de articol 6112251, vândut între 1 septembrie 2024 și 30 noiembrie 2026. Numărul se găsește pe eticheta produsului sau pe un autocolant de la baza lui.
-> „JYSK își informează clienții că retrage de la comercializare spiridușul LARVIKIT, cu numărul de articol 6112251, vândut în perioada 01.09.2024 - 30.11.2026.” [4]
-> „Acest număr de articol se poate găsi pe eticheta produsului sau pe un sticker la baza produsului.” [4]
+> „JYSK își informează clienții că retrage de la comercializare spiridușul LARVIKIT, cu numărul de articol 6112251, vândut în perioada 01.09.2024 - 30.11.2026.” [2]
+> „Acest număr de articol se poate găsi pe eticheta produsului sau pe un sticker la baza produsului, notează News.ro.” [2]
 > „JYSK România anunță că retrage de la comercializare spiridușul LARVIKIT, o decorațiune de Crăciun, vândută în perioada 1 septembrie 2024 – 30 noiembrie 2026, după ce în nisipul din interiorul acesteia a fost găsit crisotil (azbest alb), o substanță cancerigenă care poate provoca boli grave chiar și la mulți ani de la expunere.” [1]
 
 [card: Ce produs e retras]
@@ -99,12 +99,11 @@ Există și o variantă nouă a spiridușului, din 2026, cu numărul de articol 
 [card: Varianta nouă]
 
 Toate aceste informații vin de la firmă. Articolele nu spun cine a făcut testele și nici câte bucăți s-au vândut în România.
-> „Crisotil natural, cunoscut și ca azbest alb, a fost găsit în nisipul din spiridușul LARVIKIT cu numărul de articol: 6112251.” [5]
+> „Crisotil natural, cunoscut și ca azbest alb, a fost găsit în nisipul din spiridușul LARVIKIT cu numărul de articol: 6112251.” [4]
 
 ## Surse
 
 1. Decorațiune de Crăciun retrasă de un mare retailer de mobilă din România. Conține o substanță cancerigenă — Spotmedia. https://spotmedia.ro/stiri/social/decoratiune-de-craciun-retrasa-de-un-mare-retailer-de-mobila-din-romania-contine-o-substanta-cancerigena
 2. Un mare magazin de mobilă retrage un ornament de Crăciun pentru că ar conține azbest alb, care e cancerigen. Sfaturi pentru clienți — Digi24. https://www.digi24.ro/stiri/economie/consumatori/un-mare-magazin-de-mobila-retrage-un-ornament-de-craciun-pentru-ca-ar-contine-azbest-alb-care-e-cancerigen-sfaturi-pentru-clienti-4069581
 3. Ați cumpărat acest spiriduș de la JYSK? Trebuie returnat pentru că are azbest în interior — Tion. https://www.tion.ro/stirile-judetului-timis/ati-cumparat-acest-spiridus-de-la-jysk-trebuie-returnat-pentru-ca-are-azbest-in-interior-2402328/
-4. JYSK România retrage de la comercializare o decorațiune de Crăciun care conține azbest alb, o substanță cancerigenă — News.ro. https://www.news.ro/social/jysk-romania-retrage-comercializare-decoratiune-craciun-contine-azbest-alb-substanta-cancerigena-reprezentantii-magazinelor-solicita-cumparatorilor-returneze-spiridusul-larvikit-urmand-primeasca-1922404107002026121923037343
-5. Decorațiunea de Crăciun retrasă de un mare retailer din magazinele din România, după ce s-a detectat azbest — Observator. https://observatornews.ro/eveniment/decoratiunea-de-craciun-retrasa-de-un-mare-retailer-din-magazinele-din-romania-dupa-ce-sa-detectat-azbest-674714.html
+4. Decorațiunea de Crăciun retrasă de un mare retailer din magazinele din România, după ce s-a detectat azbest — Observator. https://observatornews.ro/eveniment/decoratiunea-de-craciun-retrasa-de-un-mare-retailer-din-magazinele-din-romania-dupa-ce-sa-detectat-azbest-674714.html
