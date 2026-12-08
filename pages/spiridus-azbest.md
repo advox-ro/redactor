@@ -6,7 +6,7 @@ date: 2026-12-07
 image:
   src: /photos/spiridus-azbest.jpg
   alt: Două globuri roșii de Crăciun într-un copac cu luminițe
-  credit: 0x010C
+  credit: "0x010C"
   license: CC BY-SA 4.0
   url: https://commons.wikimedia.org/wiki/File:Boules_de_no%C3%ABl.JPG
   illustrative: true
