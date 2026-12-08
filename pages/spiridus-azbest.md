@@ -22,7 +22,7 @@ tip: listă
 - Vândut între 1 septembrie 2024 și 30 noiembrie 2026
 Numărul se găsește pe eticheta produsului sau pe un autocolant de la baza lui.
 > „JYSK își informează clienții că retrage de la comercializare spiridușul LARVIKIT, cu numărul de articol 6112251, vândut în perioada 01.09.2024 - 30.11.2026.” [4]
-> „Numărul de identificare al articolului poate fi găsit pe eticheta produsului sau pe un autocolant amplasat la baza acestuia.” [3]
+> „Acest număr de articol se poate găsi pe eticheta produsului sau pe un sticker la baza produsului.” [4]
 > „JYSK România anunță că retrage de la comercializare spiridușul LARVIKIT, o decorațiune de Crăciun, vândută în perioada 1 septembrie 2024 – 30 noiembrie 2026, după ce în nisipul din interiorul acesteia a fost găsit crisotil (azbest alb), o substanță cancerigenă care poate provoca boli grave chiar și la mulți ani de la expunere.” [1]
 
 ### De ce
@@ -38,14 +38,14 @@ tip: listă
 - Du-l la orice magazin JYSK
 Așa cere firma. Le cere clienților să le spună și celor care ar putea avea un astfel de spiriduș.
 > „Aceștia îi roagă pe cumpărători să nu mai folosească produsul și să îl pună în pungi duble de plastic, ambele sigilate cu un nod, iar produsul sigilat trebuie returnat la orice magazin JYSK.” [1]
-> „Compania le solicită cumpărătorilor să îi informeze și pe cei care ar putea deține această decorațiune.” [3]
+> „Vă rugăm să răspândiți vestea despre această retragere a produsului, mai ales dacă cunoașteți pe altcineva care a cumpărat sau folosește produsul” [2]
 
 ### Banii înapoi, fără bon
 tip: text
-Primești banii înapoi chiar dacă nu mai ai bonul și chiar dacă eticheta cu numărul lipsește.
+Primești banii înapoi chiar dacă nu mai ai bonul și chiar dacă numărul de articol nu se mai poate citi.
 > „Reprezentanții magazinelor JYSK solicită cumpărătorilor să pună spiridușul LARVIKIT în două pungi de plastic, ambele sigilate cu un nod, și să îl returneze cât mai repede, urmând să primească banii înapoi, chiar dacă nu mai au bonul fiscal.” [2]
 > „Chiar dacă nu mai este posibilă identificarea numărului de produs, clienții vor primi rambursarea banilor pentru orice spiriduș LARVIKIT” [1]
-> „Mai mult, clienții vor putea returna produsul chiar dacă eticheta acestuia lipsește sau dacă numărul articolului nu mai poate fi identificat.” [3]
+> „Rambursarea este posibilă chiar și în situația în care numărul articolului nu mai poate fi identificat.” [3]
 
 ### Varianta nouă
 tip: listă
@@ -65,14 +65,14 @@ JYSK, un lanț de magazine de mobilă și obiecte pentru casă, retrage de la v�
 
 Este vorba de spiridușul cu numărul de articol 6112251, vândut între 1 septembrie 2024 și 30 noiembrie 2026. Numărul se găsește pe eticheta produsului sau pe un autocolant de la baza lui.
 > „JYSK își informează clienții că retrage de la comercializare spiridușul LARVIKIT, cu numărul de articol 6112251, vândut în perioada 01.09.2024 - 30.11.2026.” [4]
-> „Numărul de identificare al articolului poate fi găsit pe eticheta produsului sau pe un autocolant amplasat la baza acestuia.” [3]
+> „Acest număr de articol se poate găsi pe eticheta produsului sau pe un sticker la baza produsului.” [4]
 > „JYSK România anunță că retrage de la comercializare spiridușul LARVIKIT, o decorațiune de Crăciun, vândută în perioada 1 septembrie 2024 – 30 noiembrie 2026, după ce în nisipul din interiorul acesteia a fost găsit crisotil (azbest alb), o substanță cancerigenă care poate provoca boli grave chiar și la mulți ani de la expunere.” [1]
 
 [card: Ce produs e retras]
 
 Nisipul este închis într-o pungă de plastic, în interiorul spiridușului. Firma spune că riscul apare dacă produsul se strică.
 > „Nisipul este încapsulat într-o pungă de plastic în interiorul LARVIKIT, însă dacă produsul este deteriorat există un risc de expunere” [1]
-> „Riscul de expunere apare în cazul în care produsul este deteriorat.” [3]
+> „Potrivit informării JYSK, cât timp produsul rămâne intact, nisipul este încapsulat, însă dacă spiridușul se deteriorează există riscul de expunere la substanța periculoasă.” [3]
 
 [card: De ce]
 
@@ -80,22 +80,21 @@ Nisipul este închis într-o pungă de plastic, în interiorul spiridușului. Fi
 
 Cine are spiridușul nu ar trebui să-l mai folosească. Firma cere să fie pus în două pungi de plastic, fiecare legată cu un nod, și dus la orice magazin JYSK. Îi roagă pe clienți să le spună și altora care l-au cumpărat sau îl folosesc.
 > „Aceștia îi roagă pe cumpărători să nu mai folosească produsul și să îl pună în pungi duble de plastic, ambele sigilate cu un nod, iar produsul sigilat trebuie returnat la orice magazin JYSK.” [1]
-> „Vă rugăm să răspândiți vestea despre această retragere a produsului, mai ales dacă cunoașteți pe altcineva care a cumpărat sau folosește produsul” [3]
+> „Vă rugăm să răspândiți vestea despre această retragere a produsului, mai ales dacă cunoașteți pe altcineva care a cumpărat sau folosește produsul” [2]
 
 [card: Dacă îl ai acasă]
 
 Banii se dau înapoi și fără bon. Se dau înapoi pentru orice spiriduș LARVIKIT, chiar dacă numărul de articol nu se mai poate citi.
-> „Reprezentanții companiei precizează că persoanele care returnează decorațiunea vor beneficia de rambursarea contravalorii produsului, fără să fie necesară prezentarea bonului fiscal.” [3]
-> „Mai mult, clienții vor putea returna produsul chiar dacă eticheta acestuia lipsește sau dacă numărul articolului nu mai poate fi identificat.” [3]
+> „Compania va restitui integral banii, fără să fie necesară prezentarea bonului fiscal.” [3]
+> „Rambursarea este posibilă chiar și în situația în care numărul articolului nu mai poate fi identificat.” [3]
 
 [card: Banii înapoi, fără bon]
 
-### Varianta nouă și alte țări
+### Varianta nouă
 
-Există și o variantă nouă a spiridușului, din 2026, cu numărul de articol 6112322. Firma spune că a fost făcută în altă fabrică, din alte materiale, și că s-a confirmat că e sigură. Spiridușul a fost retras și de JYSK în Ucraina.
+Există și o variantă nouă a spiridușului, din 2026, cu numărul de articol 6112322. Firma spune că a fost făcută în altă fabrică, din alte materiale, și că s-a confirmat că e sigură.
 > „Oficialii JYSK anunță că o versiune nouă din 2026, cu număr de articol 6112322, a fost produsă în altă fabrică, folosind alte materiale.” [1]
 > „A fost confirmat că această versiune nouă este sigură.” [1]
-> „Retragerea decorațiunii de Crăciun nu vizează doar piața din România. JYSK Ucraina a anunțat, de asemenea, retragerea spiridușului LARVIKIT din cauza prezenței azbestului în nisipul din interiorul produsului.” [3]
 
 [card: Varianta nouă]
 
@@ -106,6 +105,6 @@ Toate aceste informații vin de la firmă. Articolele nu spun cine a făcut test
 
 1. Decorațiune de Crăciun retrasă de un mare retailer de mobilă din România. Conține o substanță cancerigenă — Spotmedia. https://spotmedia.ro/stiri/social/decoratiune-de-craciun-retrasa-de-un-mare-retailer-de-mobila-din-romania-contine-o-substanta-cancerigena
 2. Un mare magazin de mobilă retrage un ornament de Crăciun pentru că ar conține azbest alb, care e cancerigen. Sfaturi pentru clienți — Digi24. https://www.digi24.ro/stiri/economie/consumatori/un-mare-magazin-de-mobila-retrage-un-ornament-de-craciun-pentru-ca-ar-contine-azbest-alb-care-e-cancerigen-sfaturi-pentru-clienti-4069581
-3. Alerta de la JYSK se extinde și în România: O decorațiune de Crăciun care conține o substanță cancerigenă este retrasă / Ce trebuie să facă urgent cumpărătorii — Știri pe surse. https://www.stiripesurse.ro/alerta-jysk-romania-decoratiune-craciun-azbest-spiridus-larvikit-retragere-produs_3942776
+3. Ați cumpărat acest spiriduș de la JYSK? Trebuie returnat pentru că are azbest în interior — Tion. https://www.tion.ro/stirile-judetului-timis/ati-cumparat-acest-spiridus-de-la-jysk-trebuie-returnat-pentru-ca-are-azbest-in-interior-2402328/
 4. JYSK România retrage de la comercializare o decorațiune de Crăciun care conține azbest alb, o substanță cancerigenă — News.ro. https://www.news.ro/social/jysk-romania-retrage-comercializare-decoratiune-craciun-contine-azbest-alb-substanta-cancerigena-reprezentantii-magazinelor-solicita-cumparatorilor-returneze-spiridusul-larvikit-urmand-primeasca-1922404107002026121923037343
 5. Decorațiunea de Crăciun retrasă de un mare retailer din magazinele din România, după ce s-a detectat azbest — Observator. https://observatornews.ro/eveniment/decoratiunea-de-craciun-retrasa-de-un-mare-retailer-din-magazinele-din-romania-dupa-ce-sa-detectat-azbest-674714.html
