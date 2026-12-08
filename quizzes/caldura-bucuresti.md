@@ -85,3 +85,23 @@
 2. Au rămas la fel
 3. Sunt mai reci
 4. Nu știu
+
+### În ultima săptămână, a trebuit să folosești altceva decât caloriferele ca să-ți fie cald în locuință?
+
+| id | alta-sursa-caldura |
+|---|---|
+| type | yesno |
+| measures | experience |
+| where | romania |
+| na | Locuința mea nu e legată la termoficare |
+| outlook | da: -1, nu: 1 |
+
+### Dacă ar trebui să fii internat(ă) în spital în această iarnă, cât de îngrijorat(ă) ai fi că va fi frig în salon?
+
+| id | frig-spital |
+|---|---|
+| type | scale |
+| measures | expectation |
+| where | romania |
+| scale | Deloc îngrijorat(ă) … Foarte îngrijorat(ă) |
+| outlook | 1: 1, 2: 0.5, 3: 0, 4: -0.5, 5: -1 |

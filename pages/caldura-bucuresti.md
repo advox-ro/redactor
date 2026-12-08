@@ -1,8 +1,8 @@
 ---
-title: Căldura vine greu în București
-summary: Centrala București Vest a repornit pe 15 noiembrie. Căldura și apa caldă depind și de rețeaua Termoenergetica, compania orașului.
+title: Frig în Sectoarele 2 și 3
+summary: În Sectoarele 2 și 3 din București lipsesc căldura și apa caldă. Primăria și ELCEN se acuză, iar trei spitale mari sunt afectate.
 tags: [energie, servicii publice, județ]
-date: 2026-11-15
+date: 2026-12-08
 counties: [B]
 image:
   src: /photos/caldura-bucuresti.jpg
@@ -16,166 +16,194 @@ quiz: caldura-bucuresti
 
 ## Carduri
 
-### București Vest a pornit din nou
+### Frig în Sectoarele 2 și 3
 tip: text
-ELCEN, compania care produce cea mai mare parte a căldurii din București, a repornit pe 15 noiembrie centrala București Vest, cum promisese din vară. Centrala încălzește Sectorul 6 și stătea oprită din primăvară.
-> „Compania își respectă astfel angajamentul ferm asumat încă din vara acestui an privind pornirea centralei la data de 15 noiembrie 2026.” [6]
-> „Readucerea în funcțiune a CET București Vest, după avariile majore provocate de incendiile din primăvara acestui an (aprilie–mai 2026), a reprezentat o provocare inginerească și logistică fără precedent.” [6]
+Oamenii din Sectoarele 2 și 3 nu au destulă căldură și apă caldă, spun Primăria Capitalei și Termoenergetica, compania orașului. Zona e încălzită de centrala București Sud a ELCEN, compania Ministerului Energiei.
+> „Locuitorii din sectoarele 2 și 3 se confruntă în continuare cu lipsa apei calde și a căldurii, însă cea mai gravă situație este în trei spitale din București, inclusiv la Institutul Oncologic.” [12]
+> „Această diferență afectează furnizarea apei calde și a căldurii în sectoarele 2 și 3 ale Capitalei.” [11]
+> „În cazul CTE București Sud, care deservește Sectoarele 2, 3 și parțial 4, temperatura agentului termic livrat „nu a corespuns nivelului solicitat” de CMTEB prin nota de comandă, în care au fost precizați parametrii necesari de debit, presiune și temperatură.” [1]
 > „ELCEN, companie aflată în subordinea Ministerului Energiei, deține patru centrale electrotermice care asigură cea mai mare parte a energiei termice necesare Capitalei.” [2]
-> „În ce privește CTE București Vest, care deservește Sectorul 6, aceasta nu este în prezent în funcțiune.” [1]
 
-### Căldura vine treptat, spune ELCEN
-tip: text
-ELCEN dă căldura până la gardul centralei. De acolo o duce Termoenergetica, prin țevile orașului. ELCEN spune că locuințele încălzite de centrală simt diferența treptat, cel târziu până la miezul nopții de 15 noiembrie.
-> „Compania își respectă astfel angajamentul ferm asumat încă din vara acestui an privind pornirea centralei la data de 15 noiembrie 2026.” [6]
-> „Odată cu pornirea centralei, ELCEN livrează energie termică până la limita de proprietate (gardul centralei).” [6]
-> „Pentru ca apa caldă și căldura să ajungă la consumatori, este însă necesară preluarea și distribuirea agentului termic prin rețeaua municipală, operată de Termoenergetica.” [8]
-> „Îmbunătățirea parametrilor de furnizare a apei calde și căldurii se va resimți treptat, din cauza inerției sistemului centralizat de termoficare, până la ultimul consumator, cel târziu la miezul nopții.” [8]
+### Mai puțin decât s-a cerut, spune Primăria
+tip: comparație
+- Cerut luni, cel puțin: 7.500 tone pe oră
+- Primit luni: 5.450 tone pe oră
+Atâta apă fierbinte a cerut Termoenergetica de la București Sud și atâta spune Primăria că a primit. Apa a venit și mai puțin fierbinte decât s-a cerut. Articolele nu dau cifrele ELCEN pentru aceeași zi.
+> „Conform datelor prezentate de municipalitate, luni, Termoenergetica a solicitat CET Sud un debit de 7.500–8.000 de tone pe oră și o temperatură de 94 de grade Celsius.” [12]
+> „ELCEN a livrat însă un debit de numai 5.450 de tone pe oră, la o temperatură de 84 de grade.” [12]
 
-### Cele două companii spun lucruri diferite
+### Turbina promisă
+tip: cronologie
+- Vineri: ELCEN promite încă o turbină la București Sud
+- Luni seara: Primăria spune că turbina nu a pornit
+- Marți: ministrul Sănătății cere Primăriei să intervină
+Turbina ar fi mărit căldura produsă la București Sud. Primăria spune că nu ar fi ajuns pentru tot orașul, dar ar fi ajutat.
+> „Primăria Capitalei susține că reprezentanții ELCEN și-au asumat vineri, în fața primarului general și a viceprimarului general, angajamentul de a pune în funcțiune, începând de luni, o turbină suplimentară la CET Sud.” [13]
+> „Municipalitatea afirmă însă că, până luni, la ora 22.00, acest angajament nu fusese respectat.” [13]
+> „Potrivit municipalității, pornirea turbinei ar fi adus un aport suplimentar de 55 de gigacalorii, insuficient pentru a acoperi necesarul, dar care ar fi contribuit la ameliorarea situației.” [12]
+> „Pacienții nu au nicio vină că Primăria Capitalei nu și-a făcut treaba la timp!”, a susținut Alexandru Rogobete, marți, într-o postare pe Facebook.” [14]
+
+### Trei spitale mari, cu saloane reci
+tip: listă
+- Institutul Clinic Fundeni
+- Institutul de Boli Cardiovasculare „C.C. Iliescu”
+- Institutul Oncologic București
+Sunt pe Platforma Fundeni, în zona afectată. Ministrul Sănătății spune că temperatura din saloane nu e potrivită pentru tratament. Spitalele folosesc aparate de aer condiționat, pături și boilere.
+> „La Institutul Clinic Fundeni, Institutul Clinic CC Iliescu și Institutul Oncologic București, bolnavii sunt ținuți în frig!” [12]
+> „În aceste unități sanitare, temperatura din saloane este improprie desfășurării actului medical în condiții corespunzătoare.” [14]
+> „Pentru a compensa deficitul de agent termic, unitatea folosește aparate de aer condiționat, pături, pilote și boilere instalate în anumite secții.” [15]
+> „Lipsa agentului termic a lovit întreaga platformă medicală, inclusiv Institutul de Boli Cardiovasculare „Prof. C.C. Iliescu” și Institutul Oncologic „Al. Trestioreanu”, potrivit HotNews” [10]
+
+### Pacienții și managerul spun lucruri diferite
 tip: voci
-- Termoenergetica, la începutul lui noiembrie: Grozăvești nu face față pentru Sectoarele 1, 5 și 6
-- ELCEN, pe 15 noiembrie: Cât a stat oprită București Vest, Grozăvești a produs toată căldura necesară
-Articolele nu redau un răspuns al Termoenergetica după 15 noiembrie.
-> „În ce privește CTE Grozăvești, în condițiile actuale, sarcina termică și hidraulică preluată de această centrală "nu permite alimentarea corespunzătoare" a Sectoarelor 1, 5 și 6.” [1]
-> „Pe perioada în care CET București Vest a fost oprită pentru reparații, necesarul de energie termică la nivelul producției a fost acoperit integral de CET Grozăvești, susține ELCEN.” [7]
-> „Compania își respectă astfel angajamentul ferm asumat încă din vara acestui an privind pornirea centralei la data de 15 noiembrie 2026.” [6]
+- Alianța Pacienților Cronici: operații amânate, pacienți care cer să plece acasă
+- Managerul Institutului Clinic Fundeni: nicio operație amânată din cauza frigului
+Managerul spune că sălile de operații și terapia intensivă primesc aer cald prin ventilație. El recunoaște că în spital nu e la fel de confortabil ca de obicei.
+> „Organizația susține că au fost semnalate deja consecințe grave: intervenții chirurgicale și proceduri amânate, pacienți care solicită externarea înainte de finalizarea tratamentului, dificultăți în respectarea normelor de igienă și condiții improprii pentru desfășurarea activității personalului medical.” [15]
+> „Laurențiu Micu, managerul Institutului Clinic Fundeni, a declarat pentru HotNews că spitalul nu a amânat intervenții chirurgicale din cauza situației.” [15]
+> „Acesta a explicat că blocul operator și secția ATI dispun de un sistem centralizat de ventilație care poate asigura aer cald atunci când este necesar.” [15]
+> „Managerul afirmă că nu a fost informat despre pacienți care să fi solicitat externarea din cauza frigului, dar admite că nivelul de confort din spital nu este cel normal.” [15]
 
-### Aproape trei din zece asociații aveau probleme
-tip: parte
-- 29%
-dintre asociațiile de proprietari din București nu aveau căldură și apă caldă la parametri corespunzători la începutul lui noiembrie, spunea Termoenergetica. Celelalte 71% le aveau.
-> „În prezent, 71% dintre asociațiile de proprietari au apă caldă și căldură la parametri corespunzători, în timp ce restul de 29% nu, pe fondul situației actuale a capacităților de producție a energiei termice", transmite Termoenergetica, luni, pe pagina sa de Facebook.” [1]
+### Fiecare spune că problema e în altă parte
+tip: voci
+- Primăria Capitalei: ELCEN trimite prea puțină căldură
+- ELCEN: rețeaua orașului pierde multă căldură, iar Termoenergetica are datorii
+- Ministrul Sănătății: Primăria nu a pregătit iarna la timp
+Primarul general cere ca producția și transportul căldurii să treacă la o singură companie.
+> „Municipalitatea susține că ELCEN livrează agent termic mult sub parametrii solicitați și că reprezentanții companiei nu mai răspund nici măcar la telefoanele celor de la Termoenergetica.” [12]
+> „ELCEN a respins acuzațiile municipalității și a invocat starea precară a rețelei de termoficare, precum și datoriile de 1,4 miliarde de lei acumulate de Termoenergetica.” [12]
+> „ELCEN a susținut că Termoenergetica, societate al cărei acționar majoritar este Consiliul General al Municipiului București, gestionează rețeaua de termoficare, în care continuă să se înregistreze pierderi majore de agent termic.” [13]
+> „Rogobete acuză Primăria că nu și-a făcut treaba la timp, susținând că, în timpul verii, în loc să pregătească Bucureștiul pentru sezonul rece, reprezentanții administrației Capitalei ”au preferat să se ocupe de campanii politice”.” [14]
+> „Edilul cere crearea unui sistem unificat de termoficare, în care producția și distribuția agentului termic să fie gestionate de o singură companie.” [11]
 
 ### Cine face căldura și cine o aduce
 tip: listă
 - ELCEN, a Ministerului Energiei: produce cea mai mare parte a căldurii, în patru centrale
 - Termoenergetica, compania orașului: o duce până la blocuri
-Termoenergetica spunea la începutul lui noiembrie că problemele cu căldura vin de la centrale. ELCEN spune că, la producție, a acoperit tot necesarul și cât timp București Vest a stat oprită.
-> „Potrivit Termoenergetica, problemele cu apa caldă și căldura din București sunt cauzate de defecțiunile și dificultățile de funcționare ale centralelor care alimentează orașul.” [2]
-> „Pe perioada în care CET București Vest a fost oprită pentru reparații, necesarul de energie termică la nivelul producției a fost acoperit integral de CET Grozăvești, susține ELCEN.” [7]
+Când căldura nu ajunge, fiecare companie spune că problema e la cealaltă, din toamnă până acum.
 > „ELCEN, companie aflată în subordinea Ministerului Energiei, deține patru centrale electrotermice care asigură cea mai mare parte a energiei termice necesare Capitalei.” [2]
 > „Potrivit aceleiași surse, există patru centrale electrotermice ale ELCEN, ce aparțin de Ministerul Energiei, care deservesc Capitala: CTE București Sud, CTE București Vest, CTE Grozăvești și CTE Progresu.” [1]
 > „ELCEN este responsabilă de producerea energiei termice, în timp ce Compania Municipală Termoenergetica București asigură transportul, distribuția și furnizarea acesteia către consumatori.” [3]
-
-### Ce se întâmplă la fiecare centrală
-tip: listă
-- București Vest (Sectorul 6): oprită, în reparații
-- Progresu (Sectorul 4 și mare parte din 5): se pregătește de pornire
-- București Sud (Sectoarele 2, 3 și parțial 4): apa nu iese destul de caldă
-- Grozăvești (Sectoarele 1, 5 și 6): nu face față pentru toate trei
-Așa descria Termoenergetica situația fiecărei centrale la începutul lui noiembrie. București Vest a repornit între timp, pe 15 noiembrie. ELCEN spune că Grozăvești a acoperit tot necesarul.
+> „Potrivit Termoenergetica, problemele cu apa caldă și căldura din București sunt cauzate de defecțiunile și dificultățile de funcționare ale centralelor care alimentează orașul.” [2]
 > „Pe perioada în care CET București Vest a fost oprită pentru reparații, necesarul de energie termică la nivelul producției a fost acoperit integral de CET Grozăvești, susține ELCEN.” [7]
-> „Compania își respectă astfel angajamentul ferm asumat încă din vara acestui an privind pornirea centralei la data de 15 noiembrie 2026.” [6]
-> „În ce privește CTE București Vest, care deservește Sectorul 6, aceasta nu este în prezent în funcțiune.” [1]
-> „La CTE Progresu, care deservește Sectorul 4 și o mare parte din Sectorul 5, ELCEN efectuează în prezent manevrele tehnice necesare pentru pornirea centralei, în coordonare cu Termoenergetica.” [1]
-> „În cazul CTE București Sud, care deservește Sectoarele 2, 3 și parțial 4, temperatura agentului termic livrat „nu a corespuns nivelului solicitat” de CMTEB prin nota de comandă, în care au fost precizați parametrii necesari de debit, presiune și temperatură.” [1]
-> „În ce privește CTE Grozăvești, în condițiile actuale, sarcina termică și hidraulică preluată de această centrală "nu permite alimentarea corespunzătoare" a Sectoarelor 1, 5 și 6.” [1]
+> „Duminică, Electrocentrale București a acuzat municipalitatea că încearcă să transfere asupra companiei responsabilitatea pentru lipsa căldurii din apartamentele bucureștenilor.” [13]
 
-### Unele asociații au amânat căldura, spune Termoenergetica
+### Ce urmează
 tip: text
-Termoenergetica spunea la începutul lui noiembrie că unele asociații de proprietari au amânat singure încălzirea. Compania nu spune câte. Ele au închis robinetele mari de la baza blocului, așa că, deși căldura ajunge în rețea, nu intră în bloc.
-> „Sunt asociații de proprietari care au optat pentru amânarea furnizării încălzirii, prin închiderea vanelor de alimentare de la baza imobilelor.” [1]
-> „Astfel, chiar dacă agentul termic ajunge în rețea , furnizarea căldurii poate fi oprită la nivelul imobilului.” [5]
+Ministrul Sănătății spune că are săptămâna aceasta o nouă întâlnire cu instituțiile implicate. Pentru spitale, lucrări mari, cum ar fi generatoare proprii, ar începe abia în primăvară, ca să ajute iarna viitoare.
+> „El a adăugat că, în cursul acestei săptămâni, va avea o nouă întâlnire tehnică cu reprezentanții instituțiilor implicate, pentru a găsi soluții cât mai rapide.” [14]
+> „Printre soluțiile avute în vedere se numără instalarea unor generatoare care să reducă dependența spitalelor de sistemul centralizat de termoficare.” [15]
+> „Proiectele ar urma însă să fie demarate în primăvară, astfel încât să poată produce efecte în următorul sezon rece.” [15]
 
-### Reparații și porniri
-tip: cronologie
-- Aprilie–mai 2026: incendii la București Vest
-- 16 octombrie: pornește încălzirea în oraș
-- 15 noiembrie: repornește București Vest
-- Până la finalul anului: restul reparațiilor la București Vest
-Termoenergetica spunea la începutul lui noiembrie că, după ce pornește Progresu, București Sud ar urma să meargă mai bine. Articolele nu spun dacă Progresu a pornit.
-> „Readucerea în funcțiune a CET București Vest, după avariile majore provocate de incendiile din primăvara acestui an (aprilie–mai 2026), a reprezentat o provocare inginerească și logistică fără precedent.” [6]
+### În noiembrie, a repornit București Vest
+tip: text
+ELCEN a repornit pe 15 noiembrie centrala București Vest, care încălzește Sectorul 6 și stătea oprită din primăvară, după incendii.
 > „Compania își respectă astfel angajamentul ferm asumat încă din vara acestui an privind pornirea centralei la data de 15 noiembrie 2026.” [6]
-> „Celelalte lucrări de refacere completă a tuturor instalațiilor afectate de incendiile din primăvară „continuă în ritm susținut și vor fi finalizate până la finalul acestui an”, a adăugat ELCEN.” [6]
-> „E încă în reparații, în urma a două avarii majore însoțite de incendii, produse în primăvara anului 2026. Repornirea acesteia este programată pentru luna noiembrie 2026”, arată compania.” [1]
-> „În data de 16 octombrie, compania a început furnizarea agentului termic pentru încălzire, ca urmare a îndeplinirii condițiilor privind temperaturile exterioare.” [1]
-> „Odată cu repornirea centralei Progresu, o parte din necesarul de energie termică va fi preluat de aceasta, ceea ce ar urma să îmbunătățească funcționarea centralei București Sud.” [4]
+> „Readucerea în funcțiune a CET București Vest, după avariile majore provocate de incendiile din primăvara acestui an (aprilie–mai 2026), a reprezentat o provocare inginerească și logistică fără precedent.” [6]
+> „În ce privește CTE București Vest, care deservește Sectorul 6, aceasta nu este în prezent în funcțiune.” [1]
 
 ## Articol
 
-Pe 15 noiembrie, ELCEN, compania Ministerului Energiei care produce cea mai mare parte a căldurii din București, a pornit din nou centrala București Vest. Centrala încălzește Sectorul 6. Stătea oprită din primăvară, după incendiile din aprilie și mai. ELCEN spune că și-a ținut promisiunea făcută în vară, de a o porni pe 15 noiembrie.
-> „Compania își respectă astfel angajamentul ferm asumat încă din vara acestui an privind pornirea centralei la data de 15 noiembrie 2026.” [6]
-> „Readucerea în funcțiune a CET București Vest, după avariile majore provocate de incendiile din primăvara acestui an (aprilie–mai 2026), a reprezentat o provocare inginerească și logistică fără precedent.” [6]
-> „În ce privește CTE București Vest, care deservește Sectorul 6, aceasta nu este în prezent în funcțiune.” [1]
-
-[card: București Vest a pornit din nou]
-
-ELCEN spune că lucrări atât de grele ar fi durat, în mod obișnuit, aproximativ un an și jumătate, iar ea le-a făcut în 6 luni. Potrivit ELCEN, focul a stricat echipamente electrice vechi de trei până la cinci decenii. Înainte de pornire, centrala a trecut prin teste, printre care unul în care transformatorul principal a mers 72 de ore fără oprire. Restul reparațiilor ar urma să se termine până la finalul anului.
-> „Lucrări de o asemenea complexitate — care în condiții normale ar fi durat aproximativ un an și jumătate — au fost comprimate și gestionate într-un interval de doar 6 luni, astfel încât toate intervențiile critice necesare pornirii în siguranță a centralei să fie încheiate la termenul asumat de 15 noiembrie, protejând locuitorii arondați în sezonul rece și susținând stabilitatea Sistemului Energetic Național” [9]
-> „ELCEN amintește că incendiile din aprilie și mai 2026 au afectat echipamente cu o vechime cuprinsă între trei și cinci decenii.” [7]
-> „De asemenea, centrala a trecut cu succes toate etapele probelor tehnologice finale, inclusiv un test de funcționare continuă de 72 de ore al transformatorului principal, urmat de verificări amănunțite ale sistemelor de automatizare și protecție și de pregătirea agregatelor energetice.” [9]
-> „Lucrările de refacere completă a tuturor instalațiilor afectate de incendii continuă și ar urma să fie finalizate până la sfârșitul acestui an.” [7]
-
-### Drumul până la calorifer
-
-ELCEN produce căldura și o dă până la gardul centralei. De acolo, Termoenergetica, compania orașului, o duce prin țevile ei până la blocuri. ELCEN spune că lucrările multe de pe străzile Capitalei și starea țevilor îngreunează drumul căldurii. Tot ELCEN spune că apa caldă și caloriferele mai calde se simt treptat, pentru că sistemul se încălzește greu, și ajung la ultimul consumator cel târziu la miezul nopții de 15 noiembrie.
-> „Odată cu pornirea centralei, ELCEN livrează energie termică până la limita de proprietate (gardul centralei).” [6]
-> „Pentru ca apa caldă și căldura să ajungă la consumatori, este însă necesară preluarea și distribuirea agentului termic prin rețeaua municipală, operată de Termoenergetica.” [8]
-> „ELCEN atrage atenția că distribuția este îngreunată de lucrările extinse din București și de starea generală a infrastructurii de transport.” [7]
-> „Îmbunătățirea parametrilor de furnizare a apei calde și căldurii se va resimți treptat, din cauza inerției sistemului centralizat de termoficare, până la ultimul consumator, cel târziu la miezul nopții.” [8]
-> „Compania își respectă astfel angajamentul ferm asumat încă din vara acestui an privind pornirea centralei la data de 15 noiembrie 2026.” [6]
-
-[card: Căldura vine treptat, spune ELCEN]
-
-Cele două companii nu descriu la fel ce s-a întâmplat. La începutul lui noiembrie, Termoenergetica spunea că problemele vin de la centrale și că Grozăvești nu poate încălzi cum trebuie Sectoarele 1, 5 și 6. ELCEN spunea pe 15 noiembrie că, în timpul cât București Vest a stat oprită, Grozăvești a produs toată căldura necesară, fără întreruperi. ELCEN mai spune că datoriile acumulate în relația cu Termoenergetica îi îngreunează investițiile. Articolele nu redau un răspuns al Termoenergetica.
-> „Potrivit Termoenergetica, problemele cu apa caldă și căldura din București sunt cauzate de defecțiunile și dificultățile de funcționare ale centralelor care alimentează orașul.” [2]
-> „În ce privește CTE Grozăvești, în condițiile actuale, sarcina termică și hidraulică preluată de această centrală "nu permite alimentarea corespunzătoare" a Sectoarelor 1, 5 și 6.” [1]
-> „Pe perioada în care CET București Vest a fost oprită pentru reparații, necesarul de energie termică la nivelul producției a fost acoperit integral de CET Grozăvești, susține ELCEN.” [7]
-> „Compania își respectă astfel angajamentul ferm asumat încă din vara acestui an privind pornirea centralei la data de 15 noiembrie 2026.” [6]
-> „Compania afirmă că serviciul a fost menținut fără întreruperi în alimentarea cu agent termic.” [7]
-> „Totodată, atrage atenția că datoriile acumulate în relația cu operatorul de termoficare reprezintă o dificultate recurentă pentru susținerea planurilor de investiții.” [7]
-
-[card: Cele două companii spun lucruri diferite]
-
-### Ce spunea Termoenergetica la începutul lui noiembrie
-
-În București, căldura pentru blocurile legate la sistemul orașului, numit termoficare, a început să fie trimisă pe 16 octombrie, când vremea s-a răcit destul. Termoenergetica, compania orașului care duce căldura până la blocuri, spunea la începutul lui noiembrie că 71% dintre asociațiile de proprietari au căldură și apă caldă la parametri corespunzători, adică destul de calde și cu destulă presiune. Celelalte 29% nu le aveau.
-> „În data de 16 octombrie, compania a început furnizarea agentului termic pentru încălzire, ca urmare a îndeplinirii condițiilor privind temperaturile exterioare.” [1]
-> „În prezent, 71% dintre asociațiile de proprietari au apă caldă și căldură la parametri corespunzători, în timp ce restul de 29% nu, pe fondul situației actuale a capacităților de producție a energiei termice", transmite Termoenergetica, luni, pe pagina sa de Facebook.” [1]
-
-[card: Aproape trei din zece asociații aveau probleme]
-
-### De ce nu ajungea căldura
-
-Cea mai mare parte a căldurii e produsă de ELCEN, o companie a Ministerului Energiei, în patru centrale. Termoenergetica o duce apoi prin țevi până la blocuri. Termoenergetica spunea că problemele vin din faptul că centralele nu puteau produce destulă căldură. Articolele din Surse de la începutul lui noiembrie redau doar explicațiile Termoenergetica.
+În Sectoarele 2 și 3 din București, mulți oameni stau de câteva zile fără destulă căldură și apă caldă. Așa spun Primăria Capitalei și Termoenergetica, compania orașului care duce căldura prin țevi până la blocuri. Căldura pentru această zonă vine de la centrala București Sud. Centrala e a ELCEN, compania Ministerului Energiei care produce cea mai mare parte a căldurii din oraș. Cel mai grav, spune Primăria, e în trei spitale mari de pe Platforma Fundeni.
+> „Locuitorii din sectoarele 2 și 3 se confruntă în continuare cu lipsa apei calde și a căldurii, însă cea mai gravă situație este în trei spitale din București, inclusiv la Institutul Oncologic.” [12]
+> „Compania Municipală Termoenergetica București (CMTEB) informează că parametrii agentului termic livrat de ELCEN prin CET București Sud se situează sub valorile solicitate pentru asigurarea necesarului de apă caldă și căldură.” [11]
 > „ELCEN, companie aflată în subordinea Ministerului Energiei, deține patru centrale electrotermice care asigură cea mai mare parte a energiei termice necesare Capitalei.” [2]
 > „ELCEN este responsabilă de producerea energiei termice, în timp ce Compania Municipală Termoenergetica București asigură transportul, distribuția și furnizarea acesteia către consumatori.” [3]
-> „Potrivit Termoenergetica, problemele cu apa caldă și căldura din București sunt cauzate de defecțiunile și dificultățile de funcționare ale centralelor care alimentează orașul.” [2]
+
+[card: Frig în Sectoarele 2 și 3]
+
+### Prea puțină apă fierbinte, spune Primăria
+
+Căldura ajunge la calorifere ca apă fierbinte, trimisă prin țevi de la centrală. Luni, Termoenergetica a cerut de la București Sud între 7.500 și 8.000 de tone de apă pe oră, la 94 de grade. Primăria spune că ELCEN a trimis doar 5.450 de tone pe oră, la 84 de grade. Articolele nu redau cifrele ELCEN pentru aceeași zi.
+> „Conform datelor prezentate de municipalitate, luni, Termoenergetica a solicitat CET Sud un debit de 7.500–8.000 de tone pe oră și o temperatură de 94 de grade Celsius.” [12]
+> „ELCEN a livrat însă un debit de numai 5.450 de tone pe oră, la o temperatură de 84 de grade.” [12]
+
+[card: Mai puțin decât s-a cerut, spune Primăria]
+
+Vineri, primarul general a chemat la o ședință de urgență conducerile ELCEN și Termoenergetica. Atunci, aproximativ 900 de blocuri din București aveau probleme cu încălzirea. Potrivit Termoenergetica, ELCEN a spus la ședință că va porni încă o turbină la București Sud, care ar fi adăugat aproximativ 55 de gigacalorii pe oră. Gigacaloria este o unitate de măsură a căldurii. Primăria spune că nici atât nu ar fi ajuns, dar ar fi ajutat. Luni seara, la ora 22, Primăria a scris că turbina nu pornise.
+> „Conflictul dintre municipalitate și producătorul de energie termică s-a acutizat vineri, când primarul general Ciprian Ciucu a convocat conducerile ELCEN și Termoenergetica la o ședință de urgență.” [12]
+> „La acel moment, aproximativ 900 de blocuri din Capitală aveau probleme cu încălzirea.” [12]
+> „În cadrul discuțiilor de vineri, desfășurate în prezența primarului general și a viceprimarului general, reprezentanții ELCEN au comunicat că, începând de ieri, 7 decembrie, urma să fie pusă în funcțiune o turbină suplimentară la CET Sud, care ar fi permis creșterea capacității de producție cu aproximativ 55 Gcal/h.” [11]
+> „Potrivit municipalității, pornirea turbinei ar fi adus un aport suplimentar de 55 de gigacalorii, insuficient pentru a acoperi necesarul, dar care ar fi contribuit la ameliorarea situației.” [12]
+> „Municipalitatea afirmă însă că, până luni, la ora 22.00, acest angajament nu fusese respectat.” [13]
+
+[card: Turbina promisă]
+
+### Spitalele de la Fundeni
+
+Pe Platforma Fundeni sunt trei spitale mari, unde se tratează oameni cu cancer, boli de sânge și boli de inimă: Institutul Clinic Fundeni, Institutul de Boli Cardiovasculare „C.C. Iliescu” și Institutul Oncologic București. Ministrul Sănătății spune că, după ce au semnalat conducerile lor, temperatura din saloane nu e potrivită pentru tratament în condiții bune.
+> „Alianța Pacienților Cronici din România (APCR) acuză autoritățile că nu au reușit să rezolve problemele legate de furnizarea căldurii și a apei calde pe Platforma Medicală Fundeni, unde sunt tratați pacienți cu afecțiuni grave, inclusiv oncologice, hematologice și cardiovasculare.” [10]
+> „Probleme importante au fost semnalate de conducerile celor trei institute medicale de pe platforma Fundeni: Institutul de Urgență pentru Boli Cardiovasculare «Prof. Dr. C.C. Iliescu», Institutul Clinic Fundeni și Institutul Oncologic București.” [14]
+> „În aceste unități sanitare, temperatura din saloane este improprie desfășurării actului medical în condiții corespunzătoare.” [14]
+
+[card: Trei spitale mari, cu saloane reci]
+
+Alianța Pacienților Cronici din România, o organizație a pacienților cu boli de lungă durată, spune că s-au amânat operații și tratamente și că unii pacienți cer să plece acasă înainte să termine tratamentul. Mulți pacienți de aici au imunitatea scăzută, iar lipsa apei calde face mai grea igiena. Alianța a cerut Guvernului și Ministerului Sănătății să spună public, în cel mult 48 de ore, ce măsuri au luat.
+> „Organizația susține că au fost semnalate deja consecințe grave: intervenții chirurgicale și proceduri amânate, pacienți care solicită externarea înainte de finalizarea tratamentului, dificultăți în respectarea normelor de igienă și condiții improprii pentru desfășurarea activității personalului medical.” [15]
+> „APCR atrage atenția că numeroși pacienți internați în aceste unități medicale sunt imunodeprimați și au nevoie de tratamente care nu pot fi întrerupte sau amânate.” [15]
+> „Organizația cere Guvernului și Ministerului Sănătății să comunice, în cel mult 48 de ore, măsurile adoptate și termenul estimat pentru rezolvarea situației.” [15]
+
+Managerii spitalelor spun altceva. Managerul Institutului Clinic Fundeni spune că nu s-au amânat operații din cauza frigului, pentru că sălile de operații și terapia intensivă primesc aer cald prin ventilație. Spune că nu știe de pacienți care să fi cerut să plece din cauza frigului, dar recunoaște că în spital nu e la fel de confortabil ca de obicei. Ca să compenseze, spitalul folosește aparate de aer condiționat, pături și boilere. Managerul de la „C.C. Iliescu” spune că pacienții sunt îngrijiți ca de obicei.
+> „Laurențiu Micu, managerul Institutului Clinic Fundeni, a declarat pentru HotNews că spitalul nu a amânat intervenții chirurgicale din cauza situației.” [15]
+> „Acesta a explicat că blocul operator și secția ATI dispun de un sistem centralizat de ventilație care poate asigura aer cald atunci când este necesar.” [15]
+> „Managerul afirmă că nu a fost informat despre pacienți care să fi solicitat externarea din cauza frigului, dar admite că nivelul de confort din spital nu este cel normal.” [15]
+> „Pentru a compensa deficitul de agent termic, unitatea folosește aparate de aer condiționat, pături, pilote și boilere instalate în anumite secții.” [15]
+> „La rândul său, Gheorghe Ceaușu, managerul Institutului de Boli Cardiovasculare „C.C. Iliescu”, recunoaște că agentul termic nu ajunge în calorifere la capacitatea normală, dar susține că îngrijirea pacienților nu a fost perturbată, potrivit Adevarul.” [15]
+
+[card: Pacienții și managerul spun lucruri diferite]
+
+### Cine spune ce
+
+Primăria Capitalei spune că ELCEN trimite mult mai puțină căldură decât i se cere și că nici nu mai răspunde la telefon celor de la Termoenergetica. ELCEN respinge acuzațiile. Compania spune că rețeaua de țevi a orașului e într-o stare proastă și pierde multă căldură și că Termoenergetica îi datorează 1,4 miliarde de lei. Primarul general spune că pierderile din rețea au scăzut după investițiile orașului.
+> „Municipalitatea susține că ELCEN livrează agent termic mult sub parametrii solicitați și că reprezentanții companiei nu mai răspund nici măcar la telefoanele celor de la Termoenergetica.” [12]
+> „ELCEN a respins acuzațiile municipalității și a invocat starea precară a rețelei de termoficare, precum și datoriile de 1,4 miliarde de lei acumulate de Termoenergetica.” [12]
+> „ELCEN a susținut că Termoenergetica, societate al cărei acționar majoritar este Consiliul General al Municipiului București, gestionează rețeaua de termoficare, în care continuă să se înregistreze pierderi majore de agent termic.” [13]
+> „De cealaltă parte, Ciprian Ciucu susține că pierderile din rețea s-au redus în urma investițiilor realizate de municipalitate și cere Ministerului Energiei să accelereze transferul ELCEN în subordinea Primăriei Capitalei, pentru a unifica producția și distribuția agentului termic.” [12]
+
+Marți, ministrul Sănătății a cerut Primăriei să intervină de urgență. El spune că Primăria nu a pregătit sistemul de încălzire în timpul verii. Primarul general spune că îi displace felul în care ELCEN și Termoenergetica își aruncă una alteia vina în fiecare an. El vrea ca o singură companie să producă și să ducă căldura, iar pentru asta cere ca ELCEN să treacă de la Ministerul Energiei la Primărie.
+> „Ministrul Sănătății, Alexandru Rogobete, cere Primăriei Capitalei să intervină și să rezolve situația de pe platforma Fundeni, unde trei institute medicale nu beneficiază de încălzire.” [14]
+> „Rogobete acuză Primăria că nu și-a făcut treaba la timp, susținând că, în timpul verii, în loc să pregătească Bucureștiul pentru sezonul rece, reprezentanții administrației Capitalei ”au preferat să se ocupe de campanii politice”.” [14]
+> „Primarul general al Capitalei, Ciprian Ciucu, a declarat recent la Antena 3 CNN, că s-a săturat de ping-pong-ul declarațiilor dintre ELCEN și Termoenergetica și pasarea responsabilităților, în timp ce bucureștenii stau în frig și așteaptă să aibă căldură în case.” [11]
+> „Edilul cere crearea unui sistem unificat de termoficare, în care producția și distribuția agentului termic să fie gestionate de o singură companie.” [11]
+> „De cealaltă parte, Ciprian Ciucu susține că pierderile din rețea s-au redus în urma investițiilor realizate de municipalitate și cere Ministerului Energiei să accelereze transferul ELCEN în subordinea Primăriei Capitalei, pentru a unifica producția și distribuția agentului termic.” [12]
+
+[card: Fiecare spune că problema e în altă parte]
 
 [card: Cine face căldura și cine o aduce]
 
-Atunci, centrala București Vest era oprită, în reparații după cele două avarii mari, cu incendii, din primăvară. Centrala Progresu, care încălzește Sectorul 4 și o mare parte din Sectorul 5, nu mergea încă, dar ELCEN o pregătea de pornire. Pornirea Progresu urma să aibă loc după ce se terminau lucrări de modernizare a țevilor de termoficare, făcute cu bani europeni, care ar trebui să reducă pierderile de căldură.
-> „E încă în reparații, în urma a două avarii majore însoțite de incendii, produse în primăvara anului 2026. Repornirea acesteia este programată pentru luna noiembrie 2026”, arată compania.” [1]
-> „În ce privește CTE București Vest, care deservește Sectorul 6, aceasta nu este în prezent în funcțiune.” [1]
-> „Nici CTE Progresu, care asigură încălzirea Sectorului 4 și a unei mari părți din Sectorul 5, nu funcționează.” [2]
-> „Pornirea centralei are loc după finalizarea unor lucrări importante de modernizare a rețelei de termoficare, finanțate prin Programul Operațional Infrastructură Mare (POIM).” [4]
-> „ELCEN pregătește în prezent repornirea centralei, „în contextul finalizării unor lucrări importante de modernizare a rețelei de termoficare, realizate prin proiectul finanțat din fonduri europene”, care ar trebui să îmbunătățească rețeaua de termoficare și să reducă pierderile de căldură.” [2]
+### Ce urmează
 
-Nici centralele care merg nu reușesc peste tot. La București Sud, care încălzește Sectoarele 2 și 3 și o parte din Sectorul 4, apa trimisă nu a fost atât de caldă cât a cerut Termoenergetica. Grozăvești, care încălzește Sectoarele 1, 5 și 6, nu putea da destulă căldură pentru toate trei, spunea Termoenergetica.
-> „La București Sud, care deservește sectoarele 2 și 3, precum și o parte din Sectorul 4, temperatura agentului termic livrat nu a atins nivelul solicitat de Termoenergetica.” [4]
-> „Probleme sunt și la centrala Grozăvești, care alimentează sectoarele 1, 5 și 6. În condițiile actuale, aceasta nu poate asigura necesarul de energie termică pentru toate cele trei sectoare.” [4]
+Ministrul Sănătății spune că va avea săptămâna aceasta o nouă întâlnire cu reprezentanții instituțiilor implicate. Managerul de la „C.C. Iliescu” spune că spitalele au primit promisiuni de lucrări. Printre ele sunt generatoare proprii, ca spitalele să depindă mai puțin de rețeaua orașului. Aceste lucrări ar începe abia în primăvară, ca să ajute în iarna următoare.
+> „El a adăugat că, în cursul acestei săptămâni, va avea o nouă întâlnire tehnică cu reprezentanții instituțiilor implicate, pentru a găsi soluții cât mai rapide.” [14]
+> „Potrivit acestuia, conducerile celor trei spitale afectate au discutat situația cu Ministerul Sănătății și cu autoritățile locale și au primit promisiuni privind realizarea unor lucrări.” [15]
+> „Printre soluțiile avute în vedere se numără instalarea unor generatoare care să reducă dependența spitalelor de sistemul centralizat de termoficare.” [15]
+> „Proiectele ar urma însă să fie demarate în primăvară, astfel încât să poată produce efecte în următorul sezon rece.” [15]
 
-[card: Ce se întâmplă la fiecare centrală]
+[card: Ce urmează]
 
-### Blocurile care au amânat
+### Ce s-a întâmplat în noiembrie
 
-Termoenergetica spunea că nu toate blocurile fără căldură au probleme din cauza centralelor. Unele asociații de proprietari au ales să amâne încălzirea și au închis robinetele mari de la baza blocului. Compania nu spune câte sunt. Atunci căldura ajunge în rețea, dar nu intră în bloc.
-> „Compania susține însă că problemele de funcționare ale centralelor nu sunt singurul motiv pentru care unele blocuri nu au căldură.” [2]
+Căldura pentru blocurile legate la sistemul orașului, numit termoficare, a început să fie trimisă pe 16 octombrie. La începutul lui noiembrie, Termoenergetica spunea că 29% dintre asociațiile de proprietari din București nu aveau căldură și apă caldă destul de calde și cu destulă presiune. Spunea că problemele vin de la centrale. Tot atunci, compania spunea că unele asociații au amânat singure încălzirea, închizând robinetele mari de la baza blocului.
+> „În data de 16 octombrie, compania a început furnizarea agentului termic pentru încălzire, ca urmare a îndeplinirii condițiilor privind temperaturile exterioare.” [1]
+> „În prezent, 71% dintre asociațiile de proprietari au apă caldă și căldură la parametri corespunzători, în timp ce restul de 29% nu, pe fondul situației actuale a capacităților de producție a energiei termice", transmite Termoenergetica, luni, pe pagina sa de Facebook.” [1]
+> „Potrivit Termoenergetica, problemele cu apa caldă și căldura din București sunt cauzate de defecțiunile și dificultățile de funcționare ale centralelor care alimentează orașul.” [2]
 > „Sunt asociații de proprietari care au optat pentru amânarea furnizării încălzirii, prin închiderea vanelor de alimentare de la baza imobilelor.” [1]
 > „Astfel, chiar dacă agentul termic ajunge în rețea , furnizarea căldurii poate fi oprită la nivelul imobilului.” [5]
 
-[card: Unele asociații au amânat căldura, spune Termoenergetica]
-
-### Ce urmează
-
-București Vest a repornit pe 15 noiembrie, iar restul reparațiilor ar urma să se termine până la finalul anului. Termoenergetica spunea la începutul lui noiembrie că, atunci când pornește Progresu, București Sud nu mai trebuie să încălzească și zonele pe care le încălzește de obicei Progresu, așa că ar urma să meargă mai bine. Articolele nu spun dacă Progresu a pornit. Ca să meargă mai bine Grozăvești, Termoenergetica spunea că e nevoie să pornească București Vest, ceea ce s-a întâmplat între timp, și o altă centrală, Grivița, despre care articolele nu spun când va porni. Articolele nu spun nici câte asociații au căldură și apă caldă cum trebuie după repornirea București Vest.
-> „Odată cu repornirea centralei Progresu, o parte din necesarul de energie termică va fi preluat de aceasta, ceea ce ar urma să îmbunătățească funcționarea centralei București Sud.” [4]
-> „Pentru îmbunătățirea furnizării sunt necesare repornirea centralei București Vest și punerea în funcțiune a centralei Grivița.” [4]
+Încă de atunci, Termoenergetica spunea că apa trimisă de București Sud nu era atât de caldă cât ceruse. Pe 15 noiembrie, ELCEN a pornit din nou centrala București Vest, care încălzește Sectorul 6 și stătea oprită din primăvară, după incendiile din aprilie și mai. ELCEN spunea atunci că Grozăvești a produs toată căldura necesară cât timp București Vest a stat oprită, că lucrările de pe străzi și starea țevilor îngreunează drumul căldurii și că restul reparațiilor se termină până la finalul anului.
+> „La București Sud, care deservește sectoarele 2 și 3, precum și o parte din Sectorul 4, temperatura agentului termic livrat nu a atins nivelul solicitat de Termoenergetica.” [4]
 > „Compania își respectă astfel angajamentul ferm asumat încă din vara acestui an privind pornirea centralei la data de 15 noiembrie 2026.” [6]
+> „Readucerea în funcțiune a CET București Vest, după avariile majore provocate de incendiile din primăvara acestui an (aprilie–mai 2026), a reprezentat o provocare inginerească și logistică fără precedent.” [6]
+> „În ce privește CTE București Vest, care deservește Sectorul 6, aceasta nu este în prezent în funcțiune.” [1]
+> „Pe perioada în care CET București Vest a fost oprită pentru reparații, necesarul de energie termică la nivelul producției a fost acoperit integral de CET Grozăvești, susține ELCEN.” [7]
+> „ELCEN atrage atenția că distribuția este îngreunată de lucrările extinse din București și de starea generală a infrastructurii de transport.” [7]
+> „Pentru ca apa caldă și căldura să ajungă la consumatori, este însă necesară preluarea și distribuirea agentului termic prin rețeaua municipală, operată de Termoenergetica.” [8]
 > „Lucrările de refacere completă a tuturor instalațiilor afectate de incendii continuă și ar urma să fie finalizate până la sfârșitul acestui an.” [7]
 
-[card: Reparații și porniri]
+[card: În noiembrie, a repornit București Vest]
+
+ELCEN spunea că lucrări atât de grele ar fi durat, în mod obișnuit, aproximativ un an și jumătate, iar ea le-a făcut în 6 luni.
+> „Lucrări de o asemenea complexitate — care în condiții normale ar fi durat aproximativ un an și jumătate — au fost comprimate și gestionate într-un interval de doar 6 luni, astfel încât toate intervențiile critice necesare pornirii în siguranță a centralei să fie încheiate la termenul asumat de 15 noiembrie, protejând locuitorii arondați în sezonul rece și susținând stabilitatea Sistemului Energetic Național” [9]
 
 ## Surse
 
@@ -188,3 +216,9 @@ București Vest a repornit pe 15 noiembrie, iar restul reparațiilor ar urma să
 7. Centrala CET București Vest a revenit în funcțiune după incendiile din primăvară. Precizările ELCEN — Digi24. https://www.digi24.ro/stiri/economie/centrala-cet-bucuresti-vest-a-revenit-in-functiune-dupa-incendiile-din-primavara-precizarile-elcen-4037315
 8. ELCEN a repus în funcțiune CET București Vest — Radio România Actualități. https://www.romania-actualitati.ro/stiri/romania/elcen-a-repus-in-functiune-cet-bucuresti-vest-id237504.html
 9. CET București Vest, repusă în funcțiune după incendiile devastatoare — Știrile ProTV. https://stirileprotv.ro/stiri/actualitate/cet-bucuresti-vest-repusa-in-functiune-dupa-incendiile-devastatoare-o-provocare-inginereasca-si-logistica-fara-precedent.html
+10. Situație revoltătoare la Fundeni: pacienți lăsați în frig și fără apă caldă — Adevărul. https://adevarul.ro/stiri-interne/sanatate/situatie-revoltatoare-la-fundeni-pacienti-lasati-2577210.html
+11. Sectoarele 2 și 3, în continuare fără căldură. Termoenergetica acuză ELCEN că nu și-a respectat promisiunea — Observator. https://observatornews.ro/eveniment/sectoarele-2-si-3-in-continuare-fara-caldura-termoenergetica-acuza-elcen-ca-nu-sia-respectat-promisiunea-674820.html
+12. Bolnavii din trei spitale din București stau în frig. Primăria Capitalei: Este inimaginabil! — Spotmedia. https://spotmedia.ro/stiri/social/bolnavii-din-trei-spitale-din-bucuresti-stau-in-frig-primaria-capitalei-este-inimaginabil
+13. Pacienții din trei spitale din București, ținuți în frig. Primăria Capitalei acuză ELCEN — Știri pe surse. https://www.stiripesurse.ro/primaria-capitalei-elcen-acuzatii-turbina-cet-sud-spitale-fundeni-frig_3942809
+14. Rogobete cere Primăriei Capitalei să intervină și să rezolve situația de pe platforma Fundeni — News.ro. https://www.news.ro/social/rogobete-cere-primariei-capitalei-intervina-rezolve-situatia-platforma-fundeni-unde-trei-institute-medicale-beneficiaza-incalzire-temperatura-saloane-improprie-desfasurarii-actului-medical-conditii-1922401208462026121023038485
+15. Spitalul Fundeni a rămas fără apă caldă și căldură — România TV. https://www.romaniatv.net/spitalul-fundeni-a-ramas-fara-apa-calda-si-caldura-situatie-revoltatoare-pacientii-cu-afectiuni-grave-vor-sa-plece-acasa-din-cauza-frigului-este-inadmisibil_9964585.html
