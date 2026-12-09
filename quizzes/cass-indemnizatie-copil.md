@@ -21,9 +21,10 @@
 1. Să nu se mai rețină deloc
 2. Să se rețină mai puțin de 10%
 3. Să rămână 10%
-4. Nu știu
+4. Să se rețină mai mult de 10%
+5. Nu știu
 
-### Pentru care dintre aceste grupuri crezi că statul ar trebui să nu mai rețină contribuția la sănătate (CASS) din banii pe care li-i dă?
+### Care dintre aceste grupuri crezi că ar trebui scutite de contribuția la sănătate (CASS) pe banii primiți de la stat?
 
 | id | cass-scutiri-grupuri |
 |---|---|
@@ -35,17 +36,17 @@
 3. Persoanele persecutate politic înainte de 1989
 4. Revoluționarii din Decembrie 1989
 5. Călugării și călugărițele
-6. Pentru niciunul dintre acestea
+6. Niciunul dintre acestea
 7. Nu știu
 
-### Dacă ar trebui să aleagă, ce crezi că ar fi mai bine pentru părinții cu copii mici?
+### Dacă statul ar avea bani pentru o singură schimbare, pe care ai alege-o pentru părinții în concediu de creștere a copilului?
 
 | id | parinti-ce-ajuta |
 |---|---|
 | type | single |
 | measures | tradeoff |
 
-1. Indemnizație fără reținerea CASS
-2. Indemnizație mai mare, cu CASS reținut în continuare
+1. Să nu se mai rețină CASS de 10% din indemnizație
+2. Indemnizația să fie 95% din venit în loc de 85%, cu CASS reținut în continuare
 3. Altceva
 4. Nu știu
