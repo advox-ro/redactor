@@ -125,7 +125,7 @@ Senatul a votat deja. Camera Deputaților, care ia decizia finală, votează mie
 
 ## Surse
 
-1. Alexandru Rafila anunță votarea eliminării CASS pentru mame și veteranii de război în Comisia de Sănătate — Știri pe surse. https://www.stiripesurse.ro/alexandru-rafila-anunta-votarea-eliminarii-cass-pentru-mame-si-veteranii-de-razboi-in-comisia-de-sanatate_3943082
+1. Rafila, despre scutirea de plată CASS pentru mame, veterani de război și persoane vulnerabile: Nu este firesc să plătească această contribuție — Mediafax. https://www.mediafax.ro/politic/rafila-despre-scutirea-de-plata-cass-pentru-mame-veterani-de-razboi-si-persoane-vulnerabile-nu-este-firesc-sa-plateasca-aceasta-contributie-23856318
 2. Comisia de Sănătate, vot pentru eliminarea obligației de plată a CASS de 10% pentru mamele aflate în concediu de creștere a copilului — Cotidianul. https://www.cotidianul.ro/comisia-de-sanatate-vot-pentru-eliminarea-obligatiei-de-plata-a-cass-de-10-pentru-mamele-aflate-in-concediu-de-crestere-a-copilului/
 3. Mamele și veteranii, scutiți de plata CASS: Eliminarea obligației de plată, votată în unanimitate de Comisia pentru muncă a Camerei Deputaților — Ziarul Unirea. https://ziarulunirea.ro/mamele-si-veteranii-scutiti-de-plata-cass-eliminarea-obligatiei-de-plata-votata-in-unanimitate-de-comisia-pentru-munca-a-camerei-deputatilor-1023181/
 4. Scutirea de CASS pentru mame, veterani și văduve de război, avizata de deputați. Votul final, miercuri — Radio România Actualități. https://www.romania-actualitati.ro/stiri/romania/scutirea-de-cass-pentru-mame-veterani-si-vaduve-de-razboi-avizata-de-deputati-votul-final-miercuri-id238733.html
