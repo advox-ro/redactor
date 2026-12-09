@@ -1,6 +1,6 @@
 ---
-title: CASS scos din indemnizații
-summary: Deputații au votat scoaterea CASS de 10% din indemnizația de creștere a copilului, de la cea pentru ianuarie 2027. Urmează promulgarea.
+title: CASS scos, votul final
+summary: Deputații au votat scoaterea CASS de 10% din indemnizația de creștere a copilului, începând cu cea pentru ianuarie 2027.
 tags: [familie, bani, sănătate]
 date: 2026-12-09
 stat: { value: "10%", label: "se reține din indemnizația de creștere a copilului pentru contribuția la sănătate", quote: "De atunci, indemnizația lunară acordată părinților aflați în concediu de creștere a copilului a fost supusă unei contribuții CASS de 10%, reținută automat.", source: 3 }
@@ -16,7 +16,7 @@ quiz: cass-indemnizatie-copil
 
 ## Carduri
 
-### Deputații au votat
+### Votul final al deputaților
 tip: text
 Camera Deputaților a adoptat miercuri legea care scoate contribuția la sănătate din indemnizația de creștere a copilului: 214 deputați au votat pentru și trei s-au abținut. A fost votul final în Parlament.
 > „Proiectul de lege a fost adoptat cu 214 voturi pentru și trei abțineri, potrivit Agerpres.” [6]
@@ -29,7 +29,7 @@ din indemnizația pentru creșterea copilului merge la contribuția pentru săn�
 > „De atunci, indemnizația lunară acordată părinților aflați în concediu de creștere a copilului a fost supusă unei contribuții CASS de 10%, reținută automat.” [3]
 > „Suma este reținută din indemnizația lunară de care aceste persoane beneficiază.” [2]
 
-### Cât primește un părinte
+### Pe o indemnizație de 3.000 de lei
 tip: comparație
 - Acum: 2.700 lei
 - Fără CASS: 3.000 lei
@@ -45,7 +45,8 @@ tip: listă
 - Foștii deținuți politici și alți persecutați politic
 - Revoluționarii din Decembrie 1989
 - Călugării și călugărițele
-Camera a adoptat ambele proiecte. Până acum li se reținea contribuția la sănătate din indemnizațiile primite de la stat.
+Camera a adoptat ambele proiecte. Din august 2025 li se reține contribuția la sănătate din indemnizațiile primite de la stat. Scutirea vine după promulgare.
+> „Măsura privind eliminarea contribuției vine după modificările fiscale intrate în vigoare la 1 august 2025.” [3]
 > „Mai multe categorii de români vor fi scutite de plata contribuției de asigurări sociale de sănătate ( CASS) , după ce Camera Deputaților a adoptat două proiecte de lege care modifică regimul fiscal aplicabil acestora.” [7]
 > „Primul proiect vizează persoanele aflate în concediu de creștere a copilului, precum și pe cele aflate în concediu de acomodare, acordat în cazul adopției.” [3]
 > „Cel de-al doilea proiect prevede eliminarea CASS pentru veteranii și văduvele de război, invalizi, foștii deținuți politici și personalul monahal, respectiv călugării și călugărițele.” [3]
@@ -58,7 +59,7 @@ tip: cronologie
 - Apoi: promulgarea
 - Ianuarie 2027: prima lună fără CASS
 - Februarie 2027: prima plată fără reținere
-Legea merge la președinte, care o promulgă, adică o semnează. Scutirea se aplică indemnizației pentru ianuarie, care se plătește în februarie.
+Legea merge la președinte, care trebuie să o promulge, adică să o semneze. Scutirea se aplică indemnizației pentru ianuarie, care se plătește în februarie.
 > „Camera Deputaților a adoptat miercuri, 9 decembrie, proiectul de lege care elimină această obligație și în cazul persoanelor care se află în concediu de acomodare, după adopția unui copil.” [6]
 > „Actul normativ urmează să ajungă la președintele Nicușor Dan pentru promulgare.” [7]
 > „Potrivit proiectului adoptat miercuri, legea va intra în vigoare la trei zile de la publicarea în Monitorul Oficial, iar scutirea de la plata CASS se va aplica începând cu indemnizațiile aferente lunii ianuarie 2027.” [6]
@@ -67,10 +68,10 @@ Legea merge la președinte, care o promulgă, adică o semnează. Scutirea se ap
 ### Cât ar costa
 tip: voci
 - Ministerul Finanțelor: aviz negativ; 430 de milioane de lei anul viitor pentru proiectul despre veterani, fără sursă de bani
-- Ministrul Muncii, în octombrie: peste 500 de milioane de lei pentru părinți
+- Florin Manole, la audierea pentru Ministerul Muncii, în octombrie: peste 500 de milioane de lei pentru părinți
 - Ministerul Muncii: susține scoaterea contribuției
 - Un deputat care a votat proiectele: banii să vină dintr-o colectare mai bună a taxelor
-Finanțele spun că nu s-a găsit de unde să vină banii. Susținătorii spun că din taxe strânse mai bine.
+Sunt estimări pentru două legi diferite. Finanțele spun că nu s-a găsit de unde să vină banii. Susținătorii spun că din taxe strânse mai bine.
 > „În luna octombrie, Florin Manole declara, în timpul audierilor din Parlament pentru preluarea portofoliului Muncii, că eliminarea contribuției pentru părinții aflați în concediu de creștere a copilului ar avea un impact bugetar de peste 500 de milioane de lei.” [6]
 > „Ministerul Muncii susține eliminarea contribuției, în timp ce Ministerul Finanțelor a dat aviz negativ, invocând un impact bugetar de aproximativ 430 de milioane de lei și faptul că nu au fost identificate surse de finanțare pentru compensarea acestei sume.” [5]
 > „El a susținut că soluția pentru creșterea finanțării sistemului de sănătate este o colectare mai bună a taxelor la bugetul de stat, nu împovărarea unor categorii de persoane care au nevoie de sprijin.” [5]
@@ -78,37 +79,41 @@ Finanțele spun că nu s-a găsit de unde să vină banii. Susținătorii spun c
 
 ## Articol
 
-Miercuri, 9 decembrie, Camera Deputaților a adoptat legea prin care părinții în concediu de creștere a copilului nu mai plătesc contribuția la sănătate, numită CASS, din indemnizație. Scutirea îi privește și pe părinții în concediu de acomodare, cel care se ia după adopția unui copil. Au votat pentru 214 deputați, iar trei s-au abținut. Camera Deputaților are ultimul cuvânt pentru această lege, așa că ea merge acum la președinte, pentru promulgare.
+Miercuri, 9 decembrie, Camera Deputaților a adoptat legea prin care părinții în concediu de creștere a copilului nu mai plătesc contribuția la sănătate, numită CASS, din indemnizație. Scutirea îi privește și pe părinții în concediu de acomodare, cel care se ia după adopția unui copil. Au votat pentru 214 deputați, iar trei s-au abținut. Știrile ProTV scrie că legea a trecut cu voturile PSD, AUR, USR și UDMR, iar PNL nu a votat-o. Camera Deputaților are ultimul cuvânt pentru această lege, așa că ea merge acum la președinte, pentru promulgare.
 > „Camera Deputaților a adoptat miercuri, 9 decembrie, proiectul de lege care elimină această obligație și în cazul persoanelor care se află în concediu de acomodare, după adopția unui copil.” [6]
 > „Proiectul de lege a fost adoptat cu 214 voturi pentru și trei abțineri, potrivit Agerpres.” [6]
+> „Proiectul a trecut cu sprijinul parlamentarilor PSD, AUR, USR și UDMR, însă fără voturile PNL.” [8]
 > „Camera Deputaților este for decizional în acest caz, astfel că actul normativ urmează să ajungă la promulgare.” [6]
 
-[card: Deputații au votat]
+[card: Votul final al deputaților]
 
 Ce înseamnă pentru un părinte: cine are dreptul la o indemnizație de 3.000 de lei primește acum 2.700 de lei, după reținere. Fără CASS, va primi toți cei 3.000 de lei. Legea intră în vigoare la trei zile după ce apare în Monitorul Oficial, iar scutirea se aplică indemnizațiilor pentru luna ianuarie 2027.
 > „Concret, un părinte care are dreptul la o indemnizație de 3.000 de lei încasează în prezent 2.700 de lei, după reținerea contribuției la sănătate.” [6]
 > „Odată cu eliminarea CASS, acesta va primi întreaga sumă de 3.000 de lei.” [6]
 > „Potrivit proiectului adoptat miercuri, legea va intra în vigoare la trei zile de la publicarea în Monitorul Oficial, iar scutirea de la plata CASS se va aplica începând cu indemnizațiile aferente lunii ianuarie 2027.” [6]
 
-[card: Cât primește un părinte]
+[card: Pe o indemnizație de 3.000 de lei]
 
-Tot miercuri, Camera a adoptat și al doilea proiect, cel pentru veteranii de război, foștii deținuți politici și celelalte grupuri. Realitatea scrie că el a trecut cu 215 voturi pentru și două abțineri. Știrile ProTV scrie că legea pentru părinți a trecut cu voturile PSD, AUR, USR și UDMR, fără voturile PNL.
+Tot miercuri, Camera a adoptat și al doilea proiect, cel pentru veteranii de război, foștii deținuți politici și celelalte grupuri. Realitatea scrie că el a trecut cu 215 voturi pentru și două abțineri.
 > „Unul dintre proiecte, Pl-x 506/2025, care prevede scutirea de la plata contribuției de sănătate pentru veteranii de război și foștii deținuți politici, a fost adoptat cu 215 voturi favorabile dintr-un total de 217 voturi exprimate.” [7]
 > „Au fost înregistrate și două abțineri.” [7]
-> „Proiectul a trecut cu sprijinul parlamentarilor PSD, AUR, USR și UDMR, însă fără voturile PNL.” [8]
 
-Deputații au respins o propunere, susținută de USR și PNL, ca indemnizația să crească de la 85% la 95% din venitul net luat în calcul. Susținătorii ei au spus că o creștere ar acoperi și contribuția. PNL a spus că preferă o contribuție la sănătate plătită de cât mai mulți, cu oamenii cu venituri mici protejați altfel. Președintele comisiei pentru muncă, de la PSD, a spus că propunerea ar fi trimis legea înapoi la Senat și ar fi întârziat scutirea.
+Deputații au respins o propunere, susținută de USR și PNL, ca indemnizația să crească de la 85% la 95% din venitul net mediu pe care părintele l-a avut înainte de nașterea copilului. Liderul grupului USR a spus că propunerea venea de la deputați din toate grupurile. Susținătorii ei au spus că o creștere ar acoperi și contribuția. PNL a spus că preferă o contribuție la sănătate plătită de cât mai mulți, fără excepții, iar oamenii cu venituri mici să fie protejați prin suma de la care se calculează contribuția. Președintele comisiei pentru muncă, deputatul PSD Adrian Solomon, a spus că propunerea ar fi trimis legea înapoi la Senat și că mamele ar fi plătit CASS cel puțin până în februarie.
 > „Plenul Camerei a respins un amendament la acest proiect care prevedea ca indemnizația lunară pentru persoanele aflate în concediu de creștere a copilului să crească de la 85 la 95% din media veniturilor nete realizate în ultimele 12 luni din ultimii 2 ani anteriori datei nașterii copilului.” [9]
 > „Acest amendament a fost susținut în plen de USR și PNL.” [9]
+> „Lidera grupului USR, Diana Stoica, a afirmat că amendamentul este inițiat de deputați de la toate grupurile parlamentare și "susține concret mamele din România, nu le transformă în categorii exceptate".” [9]
 > „Prin acest amendament creștem indemnizația de creștere a copilului de la 85 la 95%, asta e o creștere care ar compensa și plata contribuției asigurărilor de sănătate și ar însemna și un venit în plus pentru mamele din România.” [9]
 > „Deputata PNL Raluca Turcan a declarat că principiul corect și sustenabil este ca sistemul de asigurări de sănătate să aibă o contribuție cât mai largă, să nu fie presărat de excepții, iar persoanele cu venituri mai mici să fie protejate prin plafonul de la care se calculează contribuția de asigurări de sănătate.” [9]
 > „Pentru modificarea aceasta este nevoie de a modifica actul normativ de bază, Ordonanța de urgență 111 din 2010, și, dacă noi vom vota acest amendament astăzi, înseamnă că legea trebuie să se întoarcă la Senat, acolo unde nu a fost dezbătut acest punct și, după câte știu eu, în două săptămâni intrăm în vacanță.” [9]
+> „Nu va avea timp Camera superioară să dezbată proiectul de lege, iar mamele vor rămâne, cel puțin până în februarie, cu aceeași taxare a indemnizației pentru CASS.” [9]
+> „Președintele Comisiei pentru Muncă, Adrian Solomon, a avertizat însă că introducerea unui asemenea amendament ar putea bloca proiectul privind eliminarea CASS și a fost avansată posibilitatea unei inițiative legislative separate.” [5]
 
 ### De unde vine reținerea
 
-Din august 2025, din indemnizația lunară a părinților aflați în concediu de creștere a copilului se reține automat 10% pentru contribuția la sănătate, numită CASS. Reținerea a fost introdusă în 2025 de Guvernul condus atunci de Ilie Bolojan. Aceeași reținere a început atunci și pentru alte ajutoare de la stat, între care indemnizațiile veteranilor și ale persoanelor persecutate politic.
+Din august 2025, din indemnizația lunară a părinților aflați în concediu de creștere a copilului se reține automat 10% pentru contribuția la sănătate, numită CASS. Reținerea a fost introdusă în 2025 de Guvernul condus atunci de Ilie Bolojan, printre măsurile pentru reducerea deficitului bugetar. Aceeași reținere a început atunci și pentru alte ajutoare de la stat, între care indemnizațiile veteranilor și ale persoanelor persecutate politic.
 > „Măsura privind eliminarea contribuției vine după modificările fiscale intrate în vigoare la 1 august 2025.” [3]
 > „De atunci, indemnizația lunară acordată părinților aflați în concediu de creștere a copilului a fost supusă unei contribuții CASS de 10%, reținută automat.” [3]
+> „Contribuția de 10% a fost introdusă la 1 august 2025, odată cu aplicarea măsurilor fiscale adoptate pentru reducerea deficitului bugetar.” [6]
 > „În prezent, din indemnizația pentru creșterea copilului se reține o contribuție CASS de 10%, măsură introdusă în 2025 de Guvernul Bolojan.” [5]
 > „Măsura a vizat și alte categorii de venituri sociale, inclusiv indemnizațiile acordate veteranilor și persoanelor persecutate politic.” [3]
 
@@ -116,7 +121,7 @@ Din august 2025, din indemnizația lunară a părinților aflați în concediu d
 
 ### Votul din comisii
 
-Marți, comisia pentru muncă și comisia pentru sănătate ale Camerei Deputaților au votat două proiecte care ar scoate această reținere. În comisia pentru muncă, votul a fost unanim, adică toți membrii au votat pentru. Primul proiect îi privește pe părinții în concediu de creștere a copilului și pe cei în concediu de acomodare, cel pe care îl ia un părinte după ce adoptă un copil.
+Marți, comisia pentru muncă și comisia pentru sănătate ale Camerei Deputaților au votat cele două proiecte care scot această reținere. În comisia pentru muncă, votul a fost unanim, adică toți membrii au votat pentru. Primul proiect îi privește pe părinții în concediu de creștere a copilului și pe cei în concediu de acomodare, cel pe care îl ia un părinte după ce adoptă un copil.
 > „Comisia pentru muncă a Camerei Deputaților a dat, marți, raport favorabil, cu unanimitate de voturi, pentru două proiecte de lege care prevăd eliminarea obligației de plată a contribuției de asigurări sociale de sănătate (CASS) pentru mai multe categorii de beneficiari.” [3]
 > „Primul proiect vizează persoanele aflate în concediu de creștere a copilului, precum și pe cele aflate în concediu de acomodare, acordat în cazul adopției.” [3]
 > „Votul s-a desfășurat, marți, în Comisia de Sănătate și Familie a Camerei Deputaților.” [1]
@@ -140,7 +145,7 @@ Ministerul Muncii susține scoaterea contribuției. Ministerul Finanțelor a dat
 > „Potrivit expunerii de motive publicată de Senat la propunerea legislativă pentru modificarea și completarea Legii nr. 227/2015 privind Codul Fiscal, precum și pentru completarea Legii nr. 95/2006 privind reforma în domeniul Sănătății, numărul beneficiarilor este relativ redus, iar sumele vizate nu pun presiune semnificativă pe asupra bugetului de stat.” [1]
 > „În luna octombrie, Florin Manole declara, în timpul audierilor din Parlament pentru preluarea portofoliului Muncii, că eliminarea contribuției pentru părinții aflați în concediu de creștere a copilului ar avea un impact bugetar de peste 500 de milioane de lei.” [6]
 
-Un deputat care susține proiectele spune că nu e firesc ca mamele cu copii mici, veteranii și văduvele de război să plătească această contribuție. El spune că banii pentru sănătate trebuie să vină dintr-o colectare mai bună a taxelor. Deputați de la PNL și USR au întrebat Guvernul de unde ar veni banii, în condițiile în care partidele s-au angajat, la votul pentru actualul Guvern, să respecte țintele de deficit (diferența dintre cât cheltuiește și cât încasează statul). Președintele comisiei pentru muncă a răspuns că banii să vină de unde se luau înainte de reținere și din colectări mai bune.
+Un deputat care susține proiectele spune că nu e firesc ca mamele cu copii mici, veteranii și văduvele de război să plătească această contribuție. El spune că banii pentru sănătate trebuie să vină dintr-o colectare mai bună a taxelor. Marți, în comisie, deputați de la PNL și USR au întrebat Guvernul de unde vin banii. Unul dintre ei a amintit că, la votul pentru actualul Guvern, partidele s-au angajat să respecte țintele de deficit (diferența dintre cât cheltuiește și cât încasează statul). Președintele comisiei pentru muncă a răspuns că banii să vină de unde se luau înainte de reținere și din colectări mai bune.
 > „Nu este firesc ca mamele care își cresc copii în primii doi ani de viață sau cei care aleg să adopte, veteranii de război și văduvele acestora să plătească această contribuție” [1]
 > „El a susținut că soluția pentru creșterea finanțării sistemului de sănătate este o colectare mai bună a taxelor la bugetul de stat, nu împovărarea unor categorii de persoane care au nevoie de sprijin.” [5]
 > „PNL și USR au cerut lămuriri din partea Guvernului în timpul dezbaterilor generale.” [4]
@@ -151,7 +156,7 @@ Un deputat care susține proiectele spune că nu e firesc ca mamele cu copii mic
 
 ### Ce urmează
 
-Senatul aprobase proiectele mai devreme, iar Camera Deputaților a dat votul final. Legea merge acum la președinte, care o promulgă, adică o semnează. Indemnizația se plătește pentru luna trecută, așa că prima plată fără reținere ar ajunge la părinți în februarie 2027.
+Senatul nu a votat proiectele: ele au trecut de Senat prin adoptare tacită, adică pentru că a expirat termenul în care trebuia să le dezbată. Camera Deputaților a dat votul final. Legea merge acum la președinte, care trebuie să o promulge, adică să o semneze. Indemnizația se plătește pentru luna trecută, așa că prima plată fără reținere ar ajunge la părinți în februarie 2027.
 > „Cele două inițiative au primit anterior aviz favorabil în Comisia pentru muncă și protecție socială și au fost aprobate de Senat prin procedura adoptării tacite.” [7]
 > „Actul normativ urmează să ajungă la președintele Nicușor Dan pentru promulgare.” [7]
 > „Cum indemnizațiile se plătesc pentru luna precedentă, primele plăți fără reținerea contribuției ar urma să ajungă la beneficiari în februarie 2027.” [5]
