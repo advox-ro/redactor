@@ -35,21 +35,24 @@ Atâta apă fierbinte a cerut Termoenergetica de la București Sud și atâta sp
 ### Turbina a mers doar câteva ore
 tip: cronologie
 - Vineri: ELCEN promite încă o turbină la București Sud, spune Primăria
-- Marți, 09:33: turbina e repornită
-- Marți, 19:28: dă primii megawați
+- Luni, ora 22: nu pornise, spune Primăria
+- Marți, 09:33: ELCEN repornește a doua turbină, după întreținere
+- Marți, 19:28: începe să dea curent
 - Marți, 21:45: e oprită din nou, din cauza vibrațiilor
-ELCEN spune că turbina e veche, din anii '60-'70, și că nu putea fi forțată fără riscul unei avarii mari. Încă nu are o dată pentru repornire.
+ELCEN spune că turbina e veche, din anii '60-'70, că nu putea fi forțată și că oprirea ei nu a scăzut căldura trimisă. Încă nu are o dată pentru repornire.
 > „Potrivit unei postări publicate luni seara pe pagina de Facebook a Primăriei Capitalei, ELCEN își asumase vineri, în fața primarului și a viceprimarului general, că va porni, începând de luni, o turbină suplimentară la CET Sud” [13]
+> „Ora 22.00 și nimic! Lipsă crasă de responsabilitate!”, a transmis Primăria Capitalei, care susține că turbina nu a fost pornită.” [13]
+> „Turbina TA4 de la CET București Sud, a doua turbină a centralei, a fost oprită din nou marți seară, la doar câteva ore după ce fusese repornită, din cauza unor vibrații puternice apărute la lagăr.” [17]
 > „Turbina urma să revină în funcțiune după încheierea lucrărilor de mentenanță programată, iar specialiștii ELCEN au început procedurile de repornire marți, 8 decembrie, la ora 09:33.” [17]
 > „Seara, la 19:28, agregatul a fost sincronizat și conectat la Sistemul Energetic Național și a livrat primii megawați.” [17]
 > „Echipele ELCEN au intervenit de urgență și au reușit să repornească turbina la 21:02, însă vibrațiile au persistat, așa că la 21:45 s-a luat decizia tehnică de a o opri temporar.” [17]
+> „Compania afirmă că oprirea temporară a turbinei TA4 nu poate fi considerată cauza problemelor de încălzire din locuințele și spitalele Capitalei și anunță că va comunica rezultatele verificărilor tehnice și calendarul măsurilor necesare pentru repunerea acesteia în funcțiune.” [18]
 > „Vorbim despre agregate vechi, din anii '60-'70, iar astfel de incidente tehnice nu sunt anormale în asemenea condiții de exploatare a unor echipamente cu uzură fizică și morală avansată.” [17]
 > „Până în prezent, reprezentanții producătorului de energie termică nu au anunțat un termen pentru repunerea în funcțiune a turbinei TA4.” [19]
 
-### Rețeaua orașului, miercuri dimineață
-tip: parte
-- 60%
-din sistemul de termoficare al Bucureștiului mergea normal miercuri la 09:30, după aplicația Termo Alert a Termoenergetica. Restul avea probleme.
+### Cât din căldura orașului mergea normal
+tip: text
+Miercuri la 09:30, aplicația Termo Alert, în care Termoenergetica arată unde sunt probleme, dădea 60% din rețeaua de căldură a orașului ca mergând normal. Cifra nu spune unde e problema, la centrală sau la țevi, nici câte locuințe sunt afectate.
 > „În ciuda asigurărilor oferite de ELCEN, datele disponibile miercuri, 9 decembrie, la ora 09:30, în aplicația Termo Alert indicau o funcționare normală a sistemului de termoficare în proporție de doar 60%.” [19]
 > „Aproximativ 40% din sistemul de termoficare al Capitalei nu funcționa în parametri normali miercuri dimineață, potrivit datelor Termoenergetica.” [19]
 
@@ -81,6 +84,8 @@ tip: voci
 - Ministrul Sănătății: Primăria nu a pregătit iarna la timp
 Primarul general cere ca producția și transportul căldurii să treacă la o singură companie.
 > „Municipalitatea susține că ELCEN livrează agent termic mult sub parametrii solicitați și că reprezentanții companiei nu mai răspund nici măcar la telefoanele celor de la Termoenergetica.” [12]
+> „Într-un comunicat transmis marți, ELCEN a acuzat Termoenergetica de pierderi masive de agent termic din cauza avariilor din rețeaua de transport și distribuție și a susținut că problema nu este la producător, ci la infrastructura administrată de municipalitate.” [18]
+> „În același context, ELCEN l-a acuzat pe primarul general Ciprian Ciucu de rea-credință și a susținut că municipalitatea nu și-a respectat promisiunile privind investițiile în noi capacități de producție.” [18]
 > „ELCEN a respins acuzațiile municipalității și a invocat starea precară a rețelei de termoficare, precum și datoriile de 1,4 miliarde de lei acumulate de Termoenergetica.” [12]
 > „ELCEN a invocat faptul că Termoenergetica, societate al cărei acționar majoritar este Consiliul General al Municipiului București, gestionează rețeaua de termoficare, în care se înregistrează în continuare pierderi majore de agent termic.” [13]
 > „Rogobete acuză Primăria că nu și-a făcut treaba la timp, susținând că, în timpul verii, în loc să pregătească Bucureștiul pentru sezonul rece, reprezentanții administrației Capitalei ”au preferat să se ocupe de campanii politice”.” [11]
@@ -100,7 +105,8 @@ Când căldura nu ajunge, fiecare companie spune că problema e la cealaltă, di
 
 ### Ce urmează
 tip: text
-Ministrul Sănătății spune că are săptămâna aceasta o nouă întâlnire cu instituțiile implicate. Managerul de la „C.C. Iliescu” spune că spitalele au primit promisiuni de lucrări, cum ar fi generatoare proprii. Ele ar începe în primăvară, ca să ajute iarna viitoare.
+ELCEN verifică turbina și spune că va anunța când o repornește. Ministrul Sănătății spune că are săptămâna aceasta o nouă întâlnire cu instituțiile implicate. Managerul de la „C.C. Iliescu” spune că spitalele au primit promisiuni de lucrări, cum ar fi generatoare proprii. Ele ar începe în primăvară, ca să ajute iarna viitoare.
+> „Compania afirmă că oprirea temporară a turbinei TA4 nu poate fi considerată cauza problemelor de încălzire din locuințele și spitalele Capitalei și anunță că va comunica rezultatele verificărilor tehnice și calendarul măsurilor necesare pentru repunerea acesteia în funcțiune.” [18]
 > „Ministrul a anunțat că în cursul acestei săptămâni va avea loc o nouă întâlnire tehnică, la care vor participa reprezentanții instituțiilor implicate, pentru identificarea unor soluții rapide.” [14]
 > „Potrivit acestuia, conducerile celor trei spitale afectate au discutat situația cu Ministerul Sănătății și cu autoritățile locale și au primit promisiuni privind realizarea unor lucrări.” [15]
 > „Printre soluțiile avute în vedere se numără instalarea unor generatoare care să reducă dependența spitalelor de sistemul centralizat de termoficare.” [15]
@@ -144,21 +150,27 @@ Marți, 8 decembrie, ELCEN a repornit a doua turbină de la București Sud, dup�
 > „La 20:45, sistemele de monitorizare au semnalat vibrații crescute la lagărul turbinei, iar echipamentul s-a oprit automat.” [17]
 > „Echipele ELCEN au intervenit de urgență și au reușit să repornească turbina la 21:02, însă vibrațiile au persistat, așa că la 21:45 s-a luat decizia tehnică de a o opri temporar.” [17]
 
-ELCEN spune că a oprit-o pentru siguranța oamenilor și a instalațiilor: turbina e veche, din anii '60-'70, iar forțată ar fi putut produce o avarie care să oprească toată centrala. Miercuri dimineață, specialiștii verificau vibrațiile, ca să decidă ce trebuie reparat. Nu au anunțat când va merge din nou.
+ELCEN spune că a oprit-o pentru siguranța muncitorilor din centrală și a instalațiilor: turbina e veche, din anii '60-'70, iar forțată ar fi putut produce o avarie care să oprească toată centrala. Miercuri dimineață, specialiștii verificau vibrațiile, ca să decidă ce trebuie reparat. Nu au anunțat când va merge din nou. ELCEN spune că va da rezultatele verificărilor și un calendar al reparației. Articolele nu spun dacă aceasta e turbina promisă vineri.
 > „O turbină de asemenea dimensiuni și complexitate nu poate fi forțată să funcționeze în afara normelor stricte de securitate industrială, riscul unei avarii majore care să oprească întreaga centrală fiind inacceptabil.” [16]
 > „Vorbim despre agregate vechi, din anii '60-'70, iar astfel de incidente tehnice nu sunt anormale în asemenea condiții de exploatare a unor echipamente cu uzură fizică și morală avansată.” [17]
 > „În cursul acestei dimineți, echipele ELCEN realizează evaluarea situației prin efectuarea unei diagnoze a vibrațiilor, iar ulterior acestei analize, se va decide care sunt operațiunile necesare soluționării și repunerii în funcțiune” [17]
 > „Până în prezent, reprezentanții producătorului de energie termică nu au anunțat un termen pentru repunerea în funcțiune a turbinei TA4.” [19]
+> „Compania afirmă că oprirea temporară a turbinei TA4 nu poate fi considerată cauza problemelor de încălzire din locuințele și spitalele Capitalei și anunță că va comunica rezultatele verificărilor tehnice și calendarul măsurilor necesare pentru repunerea acesteia în funcțiune.” [18]
 
 [card: Turbina a mers doar câteva ore]
 
-ELCEN spune că centrala București Sud nu s-a oprit și trimite apă fierbinte fără întrerupere, cu o turbină, două cazane mari și încă două cazane de apă fierbinte pornite ca să ajute. Apa pleacă din centrală la 87 de grade, mai puțin decât la celelalte trei centrale ale ELCEN, unde e 99 sau 100 de grade. ELCEN spune că, de la gardul centralei, cât de caldă ajunge apa la oameni depinde de conductele Termoenergetica. Compania orașului arăta, miercuri la 09:30, în aplicația ei Termo Alert, că doar 60% din sistemul de termoficare mergea normal.
+ELCEN spune că centrala București Sud nu s-a oprit și trimite apă fierbinte fără întrerupere, cu o turbină și patru cazane, două dintre ele pornite special ca să ajute. Compania spune că oprirea turbinei nu e cauza frigului din case și spitale. Apa pleacă din centrală la 87 de grade, mai puțin decât la celelalte trei centrale ale ELCEN, unde e 99 sau 100 de grade. ELCEN spune că, de la gardul centralei, cât de caldă ajunge apa la oameni depinde de conductele Termoenergetica.
 > „Reprezentanții companiei subliniază faptul că CET București Sud nu a fost oprită și livrează agent termic în sistem fără întrerupere, cu o turbină cu două cazane energetice, la care se adaugă două cazane de apă fierbinte (CAF) puse în funcțiune tocmai pentru a susține sarcina termică necesară Capitalei.” [16]
 > „Potrivit companiei, temperatura agentului termic livrat de CET Sud este de 87 de grade Celsius, în timp ce CET București Vest livrează la 99 de grade, iar CET Grozăvești și CET Progresu la 100 de grade Celsius.” [18]
 > „De la gardul centralei, agentul termic este preluat de C.M. Termoenergetica București S.A., astfel încât parametrii cu care ajunge la consumatorii finali depind de starea conductelor și de manevrele tehnice realizate de operatorul municipal în rețea” [16]
+> „Compania afirmă că oprirea temporară a turbinei TA4 nu poate fi considerată cauza problemelor de încălzire din locuințele și spitalele Capitalei și anunță că va comunica rezultatele verificărilor tehnice și calendarul măsurilor necesare pentru repunerea acesteia în funcțiune.” [18]
+
+Viceprimarul general spune, de partea cealaltă, că rețeaua Termoenergetica nu are avarii mari și că problema e la producție: orașul are nevoie de 7.500-8.000 de tone de apă fierbinte pe oră, la 94-96 de grade, iar ELCEN ar trimite în jur de 5.450 de tone pe oră, la 84-86 de grade. Miercuri la 09:30, aplicația Termo Alert, în care Termoenergetica arată unde sunt probleme, dădea 60% din rețeaua de căldură a orașului ca mergând normal. Cifra nu spune unde e problema și nici câte locuințe sunt afectate.
+> „De cealaltă parte, viceprimarul Stelian Bujduveanu a afirmat că rețeaua Termoenergetica nu are avarii majore și că problema este la nivelul producției.” [18]
+> „Acesta a susținut că necesarul Capitalei este de 7.500-8.000 de tone de agent termic pe oră, la o temperatură de 94-96 de grade, în timp ce ELCEN ar livra aproximativ 5.450 de tone pe oră, la 84-86 de grade.” [18]
 > „În ciuda asigurărilor oferite de ELCEN, datele disponibile miercuri, 9 decembrie, la ora 09:30, în aplicația Termo Alert indicau o funcționare normală a sistemului de termoficare în proporție de doar 60%.” [19]
 
-[card: Rețeaua orașului, miercuri dimineață]
+[card: Cât din căldura orașului mergea normal]
 
 ### Spitalele de la Fundeni
 
@@ -187,7 +199,7 @@ Managerii a două dintre spitale recunosc că vine mai puțină căldură decât
 
 ### Cine spune ce
 
-Primăria Capitalei spune că ELCEN trimite mult mai puțină căldură decât i se cere și că nici nu mai răspunde la telefon celor de la Termoenergetica. Vineri, într-un comunicat, ELCEN a respins acuzațiile Primăriei. Compania spune că rețeaua de țevi a orașului e într-o stare proastă și pierde multă căldură și că Termoenergetica îi datorează 1,4 miliarde de lei. Primarul general spune că pierderile din rețea au scăzut după investițiile orașului. Articolele nu redau un răspuns al ELCEN la acuzațiile de luni.
+Primăria Capitalei spune că ELCEN trimite mult mai puțină căldură decât i se cere și că nici nu mai răspunde la telefon celor de la Termoenergetica. Vineri, într-un comunicat, ELCEN a respins acuzațiile Primăriei. Compania spune că rețeaua de țevi a orașului e într-o stare proastă și pierde multă căldură și că Termoenergetica îi datorează 1,4 miliarde de lei. Primarul general spune că pierderile din rețea au scăzut după investițiile orașului. Marți, într-un comunicat, ELCEN a spus din nou că problema nu e la centrale, ci la rețeaua orașului, care pierde multă apă fierbinte prin avarii, și l-a acuzat pe primarul general de rea-credință.
 > „Municipalitatea susține că ELCEN livrează agent termic mult sub parametrii solicitați și că reprezentanții companiei nu mai răspund nici măcar la telefoanele celor de la Termoenergetica.” [12]
 > „ELCEN a respins acuzațiile municipalității și a invocat starea precară a rețelei de termoficare, precum și datoriile de 1,4 miliarde de lei acumulate de Termoenergetica.” [12]
 > „ELCEN a invocat faptul că Termoenergetica, societate al cărei acționar majoritar este Consiliul General al Municipiului București, gestionează rețeaua de termoficare, în care se înregistrează în continuare pierderi majore de agent termic.” [13]
@@ -206,11 +218,12 @@ Marți, ministrul Sănătății a cerut Primăriei să intervină de urgență. 
 
 ### Ce urmează
 
-Ministrul Sănătății spune că va avea săptămâna aceasta o nouă întâlnire cu reprezentanții instituțiilor implicate. Managerul de la „C.C. Iliescu” spune că spitalele au primit promisiuni de lucrări. Printre ele sunt generatoare proprii, ca spitalele să depindă mai puțin de rețeaua orașului. Aceste lucrări ar începe abia în primăvară, ca să ajute în iarna următoare.
+ELCEN verifică turbina oprită și spune că va anunța rezultatele și când o repornește. Ministrul Sănătății spune că va avea săptămâna aceasta o nouă întâlnire cu reprezentanții instituțiilor implicate. Managerul de la „C.C. Iliescu” spune că spitalele au primit promisiuni de lucrări. Printre ele sunt generatoare proprii, ca spitalele să depindă mai puțin de rețeaua orașului. Aceste lucrări ar începe abia în primăvară, ca să ajute în iarna următoare.
 > „Ministrul a anunțat că în cursul acestei săptămâni va avea loc o nouă întâlnire tehnică, la care vor participa reprezentanții instituțiilor implicate, pentru identificarea unor soluții rapide.” [14]
 > „Potrivit acestuia, conducerile celor trei spitale afectate au discutat situația cu Ministerul Sănătății și cu autoritățile locale și au primit promisiuni privind realizarea unor lucrări.” [15]
 > „Printre soluțiile avute în vedere se numără instalarea unor generatoare care să reducă dependența spitalelor de sistemul centralizat de termoficare.” [15]
 > „Proiectele ar urma însă să fie demarate în primăvară, astfel încât să poată produce efecte în următorul sezon rece.” [15]
+> „Compania afirmă că oprirea temporară a turbinei TA4 nu poate fi considerată cauza problemelor de încălzire din locuințele și spitalele Capitalei și anunță că va comunica rezultatele verificărilor tehnice și calendarul măsurilor necesare pentru repunerea acesteia în funcțiune.” [18]
 
 [card: Ce urmează]
 
