@@ -8,14 +8,15 @@
 | type | single |
 | measures | priority |
 | where | romania |
+| na | Gospodăria mea se descurcă fără greutăți |
 
 1. Un salariu mai mare
 2. O pensie mai mare
-3. Prețuri mai mici la mâncare
-4. Facturi mai mici la energie
-5. Costuri mai mici cu locuința
-6. Altceva
-7. Nimic, mă descurc fără greutăți
+3. Ajutoare sociale mai mari
+4. Prețuri mai mici la mâncare
+5. Facturi mai mici la energie
+6. Taxe mai mici
+7. Altceva
 
 ### În ultimele 12 luni, gospodăria ta a primit ajutor de la o fundație ori o asociație caritabilă?
 
@@ -24,9 +25,10 @@
 | type | single |
 | measures | experience |
 
-1. Niciodată
+1. Nu
 2. O dată
 3. De mai multe ori
+4. Nu știu
 
 ### Cine crezi că ar trebui să ajute în primul rând oamenii care nu își pot plăti cheltuielile de zi cu zi?
 
@@ -35,18 +37,21 @@
 | type | single |
 | measures | opinion |
 
-1. Statul
+1. Guvernul
 2. Primăria
-3. Firmele și fundațiile
+3. Fundațiile caritabile
 4. Biserica
 5. Familia
-6. Nu știu
+6. Fiecare om trebuie să se descurce singur
+7. Altcineva
+8. Nu știu
 
-### Cât de mult crezi că ajutorul dat de firme și fundații ajunge la oamenii care au cu adevărat nevoie?
+### Cât de mult crezi că ajutorul dat de fundațiile caritabile ajunge la oamenii care au nevoie?
 
 | id | ajutor-privat-ajunge |
 |---|---|
 | type | scale |
 | measures | trust |
 | scale | Deloc … Foarte mult |
+| na | Nu știu |
 | outlook | 1: -1, 2: -0.5, 3: 0, 4: 0.5, 5: 1 |
