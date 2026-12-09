@@ -1,8 +1,8 @@
 ---
-title: Impozite locale, puse pe pauză
-summary: Guvernul a adoptat actualizarea cu inflația a impozitelor pe casă, teren și mașină, apoi a oprit publicarea ordonanței.
+title: Impozite locale, primăria alege
+summary: Ministerul Finanțelor anunță că în 2027 fiecare primărie ar decide dacă impozitele pe casă, teren și mașină cresc cu inflația.
 tags: [bani, servicii publice]
-date: 2026-12-07
+date: 2026-12-08
 stat: { value: "13,9 mld.", label: "de lei s-au încasat din impozitele pe clădiri, terenuri și mașini în primele 11 luni din 2026", quote: "În primele 11 luni din 2026, încasările din impozitele pe clădiri, terenuri și mijloace de transport au ajuns la 13,9 miliarde de lei", source: 1 }
 image:
   src: /photos/impozite-locale-inflatie.jpg
@@ -16,25 +16,48 @@ quiz: impozite-locale-inflatie
 
 ## Carduri
 
+### Fiecare primărie decide
+tip: text
+După discuții cu reprezentanții primăriilor, Ministerul Finanțelor a anunțat marți că, în 2027, actualizarea impozitelor locale cu inflația va fi la alegere. Decide consiliul local, adică aleșii localității. Guvernul trebuie încă să adopte schimbarea.
+> „Ministerul Finanțelor spune că indexarea taxelor locale cu rata inflației va fi opțională anul viitor și că fiecare Consiliu local va decide dacă o aplică.” [10]
+> „Decizia a fost anunțată după consultările de marți cu reprezentanții autorităților locale.” [10]
+> „Pentru anul 2027, însă, aplicarea indexării va rămâne la alegerea autorităților locale.” [8]
+> „Soluțiile tehnice rezultate în urma analizelor vor fi înaintate Guvernului, în vederea evaluării și adoptării deciziilor necesare” [9]
+
+### Ce s-a mai stabilit
+tip: listă
+- Regula revine în lege, cum era până în 2025, ca primăriile să-și știe veniturile
+- Impozitele care au crescut mult în 2026 ar putea să nu mai crească cu inflația
+- Guvernul trebuie încă să adopte schimbarea
+Ministerul trebuie să scrie schimbarea în lege înainte de 1 ianuarie 2027, ca primăriile să-și poată face calculele.
+> „Potrivit Ministerului Finanțelor, mecanismul de actualizare a impozitelor și taxelor locale cu rata inflației va reveni în Codul fiscal în forma aplicată până în 2025.” [8]
+> „Pentru anul 2027, însă, aplicarea indexării va rămâne la alegerea autorităților locale.” [8]
+> „Măsura are rolul de a asigura un cadru legislativ stabil și de a permite primăriilor să își estimeze mai ușor veniturile.” [8]
+> „De asemenea, discuțiile au avut în vedere evitarea unei noi majorări prin indexare pentru impozitele și taxele care au crescut deja semnificativ în 2026.” [8]
+> „Soluțiile tehnice rezultate în urma analizelor vor fi înaintate Guvernului, în vederea evaluării și adoptării deciziilor necesare” [9]
+> „Ministerul Finanțelor susține că modificările trebuie adoptate înainte de 1 ianuarie 2027, pentru ca primăriile să aibă timp să își adapteze sistemele informatice și să calculeze impozitele și taxele pentru anul viitor.” [8]
+
 ### Ordonanța, oprită
 tip: cronologie
-- Vineri: Guvernul adoptă ordonanța
+- Vineri, 4 decembrie: Guvernul adoptă ordonanța
 - Luni seara: premierul cere să nu fie publicată
-- Urmează: discuții cu primăriile
-Ordonanța se aplică doar după ce apare în Monitorul Oficial. Premierul spune că Guvernul va reveni asupra ei după discuții cu primăriile și cu ministrul Finanțelor.
+- Marți: în 2027, primăriile aleg
+Ordonanța se aplică doar după ce apare în Monitorul Oficial. Premierul a oprit-o ca să discute întâi cu primăriile. După discuții, Ministerul Finanțelor a anunțat că actualizarea va fi opțională în 2027.
 > „Premierul Luca Niculescu a anunțat, luni seara, că a cerut secretarului general al Guvernului să nu transmită la Monitorul Oficial ordonanța de urgență care majorează taxele locale cu rata inflației de la 1 ianuarie 2027.” [5]
 > „Amintim că Guvernul a adoptat vineri o modificare a Codului fiscal prin care obligă primăriile să crească impozitele locale cu rata inflației din anul precedent , de 7,3%.” [5]
 > „Ordonanța intră în vigoare la data publicării în Monitorul Oficial, pentru ca autoritățile locale să poată adopta până la finalul anului hotărârile aplicabile în 2027.” [1]
 > „Vom reveni asupra acestui act normativ, în ceea ce privește actualizarea nivelului de impozitare a proprietăților, după consultări cu reprezentanții autorităților locale și cu Ministrul Finanțelor” [7]
+> „Ministerul Finanțelor spune că indexarea taxelor locale cu rata inflației va fi opțională anul viitor și că fiecare Consiliu local va decide dacă o aplică.” [10]
+> „Propunerea a stat la baza textului adoptat de Guvern pe 4 decembrie, însă discuțiile cu reprezentanții administrației locale au dus la soluția ca indexarea să fie opțională în 2027, se arată în comunicat.” [8]
 
-### Ordonanța: plus 7,3%
+### Ce prevedea ordonanța: 7,3%
 tip: cifră
 - 7,3%
 Ordonanța adoptată vineri prevedea ca, de la 1 ianuarie 2027, impozitele și taxele locale stabilite în lei să crească cu inflația, adică cu cât au crescut prețurile într-un an.
 > „Guvernul Luca Niculescu a adoptat astăzi o ordonanță de urgență care prevede că taxele și impozitele locale vor crește cu 7,3%, ca urmare a actualizării lor cu inflația.” [3]
 > „Impozitele pe locuințe, terenuri și mașini ar putea crește din nou de la 1 ianuarie 2027, după ce Guvernul a decis indexarea impozitelor și taxelor locale cu rata inflației de 7,3%.” [1]
 
-### Ce înseamnă în lei
+### Ce ar fi însemnat ordonanța
 tip: comparație
 - Taxa de acum: 100 lei
 - Aceeași taxă, actualizată: 107,3 lei
@@ -49,7 +72,7 @@ După ordonanță, și impozitele calculate pornind de la o sumă în lei ar fi 
 
 ### Procentul nu putea scădea
 tip: text
-După ordonanță, la clădiri, consiliile locale puteau păstra procentul de impozit din 2026, dar nu îl puteau coborî.
+După ordonanță, la clădiri, consiliile locale puteau păstra procentul de impozit din 2026, dar nu îl puteau coborî. Articolele noi nu spun dacă regula rămâne.
 > „În cazul cotelor procentuale utilizate pentru calcularea impozitelor pe clădiri, Guvernul a stabilit că acestea nu vor putea fi mai mici în 2027 decât cele aplicate în 2026. Consiliile locale vor avea posibilitatea să mențină cotele actuale, dar nu să le reducă sub acest nivel.” [4]
 
 ### Termenul era 31 decembrie
@@ -60,8 +83,10 @@ Ordonanța le cerea consiliilor locale să voteze până la 31 decembrie 2026 im
 
 ### Fără valoarea de piață în 2027
 tip: text
-Tot ordonanța prevedea ca impozitul pe locuință să nu se calculeze anul viitor după cât valorează casa pe piață. Articolele nu spun ce se întâmplă acum cu această parte. Guvernul spune că acel calcul ar fi putut dubla sau tripla impozitul unor locuințe.
+Impozitul pe locuință nu se va calcula anul viitor după cât valorează casa pe piață. Banii pentru sistemul informatic de evaluare a caselor au fost scoși din PNRR, planul finanțat de UE. Guvernul spune că acel calcul ar fi putut dubla sau tripla impozitul unor locuințe.
 > „Guvernul a renunțat pentru 2027 la trecerea la impozitarea proprietăților în funcție de valoarea de piață. Executivul susține că acel sistem ar fi putut conduce, potrivit simulărilor realizate, la dublarea sau chiar triplarea impozitelor pentru unele locuințe.” [1]
+> „Ulterior, la revizuirea PNRR din iunie 2026, investiția în sistemul informatic necesar evaluării în masă a proprietăților a fost eliminată.” [8]
+> „În aceste condiții, impozitarea proprietăților la valoarea de piață nu a mai putut constitui baza regulilor fiscale care urmau să fie aplicate în 2027.” [9]
 
 ### Creștere sau nu?
 tip: voci
@@ -73,13 +98,45 @@ Ministerul spune că actualizarea cu inflația se făcea în fiecare an înainte
 
 ## Articol
 
+### Primăriile vor alege
+
+Marți, după discuții cu reprezentanții primăriilor, Ministerul Finanțelor a anunțat că în 2027 actualizarea impozitelor și taxelor locale cu inflația va fi opțională. Fiecare consiliu local, adică aleșii din fiecare localitate, va decide dacă o aplică. Anunțul a venit la o zi după ce liderul PSD, partid din Guvern, a cerut retragerea ordonanței care făcea actualizarea obligatorie.
+> „Ministerul Finanțelor spune că indexarea taxelor locale cu rata inflației va fi opțională anul viitor și că fiecare Consiliu local va decide dacă o aplică.” [10]
+> „Decizia a fost anunțată după consultările de marți cu reprezentanții autorităților locale.” [10]
+> „Pentru anul 2027, însă, aplicarea indexării va rămâne la alegerea autorităților locale.” [8]
+> „Decizia anunțată azi de Ministerul de Finanțe vine la o zi după ce Sorin Grindeanu a cerut luni retragerea și reanalizarea ordonanței de urgență care prevede indexarea obligatorie a taxelor locale cu rata inflației.” [8]
+
+[card: Fiecare primărie decide]
+
+Ministerul Finanțelor trimite acum soluția Guvernului, care trebuie să o adopte. În septembrie, ministerul propusese ca actualizarea să fie obligatorie peste tot, pentru că România are un deficit prea mare după regulile UE și primăriile nu pot primi mulți bani în plus de la buget.
+> „Soluțiile tehnice rezultate în urma analizelor vor fi înaintate Guvernului, în vederea evaluării și adoptării deciziilor necesare” [9]
+> „La consultările anterioare, organizate pe 29 septembrie, Ministerul Finanțelor a propus reintroducerea indexării generalizate cu rata inflației, în condițiile în care România se află în procedura de deficit excesiv, iar posibilitatea alocării unor resurse suplimentare către bugetele locale este limitată.” [8]
+
+Regula prin care impozitele cresc cu inflația revine în Codul fiscal, legea impozitelor, în forma de până în 2025. Ministerul spune că astfel primăriile își pot estima mai ușor veniturile în anii următori. Doar pentru 2027 aplicarea ei rămâne la alegere, pentru că fiecare localitate are alte nevoi de bani.
+> „Potrivit Ministerului Finanțelor, mecanismul de actualizare a impozitelor și taxelor locale cu rata inflației va reveni în Codul fiscal în forma aplicată până în 2025.” [8]
+> „Măsura are rolul de a asigura un cadru legislativ stabil și de a permite primăriilor să își estimeze mai ușor veniturile.” [8]
+> „Pentru anul 2027, însă, aplicarea indexării va rămâne la alegerea autorităților locale.” [8]
+> „Reprezentanții Ministerului Finanțelor au subliniat că fiecare unitate administrativ-teritorială are propriile nevoi de finanțare și trebuie să poată decide în funcție de situația bugetului local.” [8]
+
+La discuții s-a vorbit și despre impozitele care au crescut deja mult în 2026: ele ar putea fi scoase de sub actualizarea cu inflația. Spotmedia și Radio România Actualități scriu că așa s-a convenit, iar Realitatea, că participanții au luat în calcul această excepție. Articolele nu spun care impozite intră aici și de când.
+> „O altă concluzie a discuțiilor este că impozitele și taxele locale care au înregistrat creșteri semnificative în cursul anului 2026 vor fi exceptate de la mecanismul general de indexare cu inflația.” [8]
+> „La discuțiile dintre reprezentanții guvernului și cei ai autorităților locale, s-a convenit și că impozitele care au înregistrat deja creșteri semnificative în 2026 să nu fie prinse într-o nouă indexare generală.” [10]
+> „În acest context, participanții la discuții au luat în calcul exceptarea acestor obligații fiscale de la aplicarea mecanismului general de indexare cu rata inflației.” [9]
+
+[card: Ce s-a mai stabilit]
+
+Ministerul explică de ce a fost nevoie de o lege nouă. Regulile scrise în 2025 erau doar pentru 2026, în așteptarea impozitului după valoarea de piață a caselor. În iunie 2026, sistemul informatic pentru evaluarea caselor a fost scos din PNRR, planul de investiții finanțat de Uniunea Europeană, așa că pentru 2027 nu mai existau reguli clare.
+> „În 2025, Codul fiscal a prevăzut reguli tranzitorii valabile doar pentru anul 2026, în perspectiva trecerii la impozitarea proprietăților în funcție de valoarea de piață.” [8]
+> „Ulterior, la revizuirea PNRR din iunie 2026, investiția în sistemul informatic necesar evaluării în masă a proprietăților a fost eliminată.” [8]
+> „Modificările sunt necesare pentru că actualul cadru legislativ nu stabilește reguli clare pentru impozitele și taxele locale din 2027, precizează Ministerul de Finanțe.” [8]
+
 ### Ordonanța, oprită înainte de publicare
 
-Luni seara, premierul Luca Niculescu a cerut ca ordonanța despre impozitele locale, adoptată de Guvern vineri, să nu fie trimisă la Monitorul Oficial, unde se publică legile. O ordonanță se aplică doar după ce apare acolo. Premierul spune că Guvernul va reveni asupra ei după discuții cu reprezentanții primăriilor și cu ministrul Finanțelor, care vor începe foarte repede.
+Luni seara, premierul Luca Niculescu a cerut ca ordonanța despre impozitele locale, adoptată de Guvern vineri, să nu fie trimisă la Monitorul Oficial, unde se publică legile. O ordonanță se aplică doar după ce apare acolo. Premierul a spus că Guvernul va reveni asupra ei după discuții cu reprezentanții primăriilor și cu ministrul Finanțelor. Discuțiile au avut loc marți.
 > „Premierul Luca Niculescu a anunțat, luni seara, că a cerut secretarului general al Guvernului să nu transmită la Monitorul Oficial ordonanța de urgență care majorează taxele locale cu rata inflației de la 1 ianuarie 2027.” [5]
 > „Ordonanța intră în vigoare la data publicării în Monitorul Oficial, pentru ca autoritățile locale să poată adopta până la finalul anului hotărârile aplicabile în 2027.” [1]
 > „Vom reveni asupra acestui act normativ, în ceea ce privește actualizarea nivelului de impozitare a proprietăților, după consultări cu reprezentanții autorităților locale și cu Ministrul Finanțelor” [7]
-> „Șeful Executivului a arătat că vor începe foarte repede aceste consultări.” [7]
+> „Decizia a fost anunțată după consultările de marți cu reprezentanții autorităților locale.” [10]
 
 [card: Ordonanța, oprită]
 
@@ -103,7 +160,7 @@ Guvernul a adoptat vineri o ordonanță de urgență, adică o lege făcută dir
 > „Guvernul Luca Niculescu a adoptat astăzi o ordonanță de urgență care prevede că taxele și impozitele locale vor crește cu 7,3%, ca urmare a actualizării lor cu inflația.” [3]
 > „Impozitele pe locuințe, terenuri și mașini ar putea crește din nou de la 1 ianuarie 2027, după ce Guvernul a decis indexarea impozitelor și taxelor locale cu rata inflației de 7,3%.” [1]
 
-[card: Ordonanța: plus 7,3%]
+[card: Ce prevedea ordonanța: 7,3%]
 
 ### Ce s-ar fi schimbat
 
@@ -111,7 +168,7 @@ Taxele stabilite ca sumă fixă în lei s-ar fi actualizat cu inflația. În exe
 > „De exemplu, în cazul unei taxe locale de 100 de lei, o rată de indexare de 7,3% ar determina majorarea acesteia la 107,3 lei. Autoritățile locale nu vor putea decide menținerea sumei la nivelul anterior.” [4]
 > „Pentru proprietari, asta ar putea însemna zeci de lei în plus pentru aceleași bunuri.” [1]
 
-[card: Ce înseamnă în lei]
+[card: Ce ar fi însemnat ordonanța]
 
 Regula s-ar fi aplicat și impozitelor calculate pornind de la o sumă în lei, cum sunt cele pe locuințe, terenuri și mașini. Chiar dacă procentul rămânea același, suma în lei la care se aplică ar fi crescut cu 7,3%, așa că și impozitul final putea crește.
 > „Actul normativ prevede indexarea cu rata inflației a impozitelor și taxelor stabilite într-o anumită sumă în lei sau calculate pe baza unei astfel de sume. În această categorie intră și impozitele pe locuințe, terenuri și mijloace de transport.” [1]
@@ -144,8 +201,9 @@ Regula ar fi contat și pentru orașele care voiau să păstreze impozitele de a
 
 ### Valoarea de piață, amânată
 
-Tot în ordonanță, Guvernul renunța pentru 2027 la calculul impozitului pe locuință după valoarea de piață, adică după cât s-ar vinde casa. Articolele nu spun ce se întâmplă acum cu această parte. Executivul spune că, după simulările lui, acel calcul ar fi putut dubla sau chiar tripla impozitul pentru unele locuințe.
+Tot în ordonanță, Guvernul renunța pentru 2027 la calculul impozitului pe locuință după valoarea de piață, adică după cât s-ar vinde casa. Nici noua soluție nu folosește valoarea de piață în 2027, pentru că banii pentru sistemul de evaluare a caselor au fost scoși din PNRR. Executivul spune că, după simulările lui, acel calcul ar fi putut dubla sau chiar tripla impozitul pentru unele locuințe.
 > „Guvernul a renunțat pentru 2027 la trecerea la impozitarea proprietăților în funcție de valoarea de piață. Executivul susține că acel sistem ar fi putut conduce, potrivit simulărilor realizate, la dublarea sau chiar triplarea impozitelor pentru unele locuințe.” [1]
+> „În aceste condiții, impozitarea proprietăților la valoarea de piață nu a mai putut constitui baza regulilor fiscale care urmau să fie aplicate în 2027.” [9]
 
 [card: Fără valoarea de piață în 2027]
 
@@ -169,9 +227,9 @@ Purtătorul de cuvânt al Guvernului a spus același lucru: procentele rămânea
 
 ### Ce urmează
 
-Ordonanța se aplică doar din ziua în care apare în Monitorul Oficial, iar acum publicarea ei a fost oprită. Guvernul spune că va reveni asupra ei după discuțiile cu primăriile. Articolele nu spun încă ce reguli se vor aplica pentru 2027.
-> „Ordonanța intră în vigoare la data publicării în Monitorul Oficial, pentru ca autoritățile locale să poată adopta până la finalul anului hotărârile aplicabile în 2027.” [1]
-> „Luca Niculescu a mai precizat că Guvernul va reveni asupra acestui act normativ.” [7]
+Ministerul Finanțelor pregătește acum schimbarea din Codul fiscal și o trimite Guvernului, care trebuie să o adopte înainte de 1 ianuarie 2027, ca cele peste 3.000 de primării să-și poată adapta programele informatice și calculele. Articolele nu spun încă ce termen vor avea consiliile locale ca să voteze și ce se aplică dacă un consiliu nu votează.
+> „Ministerul Finanțelor trebuie să pregătească modificările înainte de 1 ianuarie 2027, pentru a permite celor peste 3.000 de primării să-și poată adapta sistemele informatice și să efectueze calculele aferente.” [10]
+> „Soluțiile tehnice rezultate în urma analizelor vor fi înaintate Guvernului, în vederea evaluării și adoptării deciziilor necesare” [9]
 
 ## Surse
 
@@ -182,3 +240,6 @@ Ordonanța se aplică doar din ziua în care apare în Monitorul Oficial, iar ac
 5. Majorarea impozitelor locale cu rata inflației, blocată. Premierul Luca Niculescu a oprit de la publicare ordonanța, așa cum a cerut PSD — Economedia. https://economedia.ro/majorarea-impozitelor-locale-cu-rata-inflatiei-blocata-premierul-luca-niculescu-a-oprit-de-la-publicare-ordonanta-asa-cum-a-cerut-psd-vom-reveni-asupra-acestui-act-normativ-dupa-ce-ministrul-finan.html
 6. Guvernul blochează publicarea ordonanței privind taxele locale. Luca Niculescu spune că impozitarea proprietăților va fi rediscutată — Mediafax. https://www.mediafax.ro/politic/guvernul-blocheaza-publicarea-ordonantei-privind-taxele-locale-luca-niculescu-spune-ca-impozitarea-proprietatilor-va-fi-rediscutata-23855752
 7. Ordonanța privind creșterea taxelor locale, blocată înainte de publicare. Anunțul premierului — Știrile ProTV. https://stirileprotv.ro/stiri/politic/ordonanta-privind-cresterea-taxelor-locale-blocata-inainte-de-publicare-premierul-vrea-consultari-cu-finantele-si-edilii.html
+8. Ministerul de Finanțe renunță la indexarea obligatorie a taxelor locale în 2027. Majorarea impozitelor va fi la alegerea primăriilor — Spotmedia. https://spotmedia.ro/stiri/economie/ministerul-de-finante-renunta-la-indexarea-obligatorie-a-taxelor-locale-in-2027-majorarea-impozitelor-va-fi-la-alegerea-primariilor
+9. Impozitele și taxele locale din 2027 vor putea fi indexate opțional cu rata inflației. Ministerul Finanțelor a stabilit soluția după consultările cu autoritățile locale — Realitatea. https://www.realitatea.net/stiri/economie/impozitele-si-taxele-locale-din-2027-vor-putea-fi-indexate-optional-cu-rata-inflatiei-ministerul-finantelor-a-stabilit-solutia-dupa-consultarile-cu-autoritatile-locale-1bnrrn
+10. Primăriile decid dacă majorează taxele cu rata inflației în 2027 — Radio România Actualități. https://www.romania-actualitati.ro/stiri/romania/primariile-decid-daca-majoreaza-taxele-cu-rata-inflatiei-in-2027-id238768.html
