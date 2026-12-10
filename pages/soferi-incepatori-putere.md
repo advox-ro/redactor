@@ -1,6 +1,6 @@
 ---
 title: Limită de putere, primii doi ani
-summary: Parlamentul a votat o lege prin care șoferii cu permis de sub doi ani nu pot conduce singuri mașini puternice pentru greutatea lor.
+summary: Parlamentul a votat o lege prin care șoferii cu permis de sub doi ani nu vor putea conduce singuri mașini cu motor prea puternic.
 tags: [transport, siguranță]
 date: 2026-12-09
 image:
@@ -48,7 +48,8 @@ NewsBV scrie că regula îi privește doar pe cei care iau permisul pentru mași
 tip: listă
 - Depășire de cel mult 10%: amendă
 - Depășire mai mare: amendă și permis suspendat 90 de zile
-România TV scrie că amenzile trec de 4.000 de lei.
+NewsBV scrie că amenda e din clasa a IV-a, cea de 9 până la 20 de puncte-amendă. România TV scrie că amenzile pot trece de 4.000 de lei.
+> „Șoferii care nu vor respecta noile prevederi ale Codului Rutier riscă amenzi din clasa a IV-a de sancțiuni, cuprinse între 9 și 20 de puncte-amendă.” [4]
 > „Dacă raportul este depășit cu cel mult 10%, șoferul riscă o amendă.” [2]
 > „Pentru o depășire mai mare, sancțiunea ar urma să includă și suspendarea dreptului de a conduce pentru 90 de zile.” [2]
 > „Șoferii începători care nu vor respecta noile restricții riscă amenzi de peste 4.000 de lei.” [5]
@@ -56,7 +57,7 @@ România TV scrie că amenzile trec de 4.000 de lei.
 ### Accidente grave cu șoferi tineri
 tip: parte
 - 16,5%
-dintre accidentele grave din 2024 au fost provocate de șoferi de până la 22 de ani, după cifrele Ministerului de Interne citate de Mediafax.
+dintre accidentele grave din 2024 au fost provocate de șoferi de până la 22 de ani, după cifrele Ministerului de Interne citate de Mediafax. Cifrele țin de vârstă, nu de câți ani aveau permis.
 > „În anul 2023, dintr-un total de 4.526 de accidente grave, 781 au fost provocate de conducători auto cu vârsta de până la 22 de ani, reprezentând 17,26% din total.” [3]
 > „În 2024, numărul total al accidentelor grave a scăzut la 4.234, însă cel al accidentelor produse de șoferii tineri a rămas la un nivel îngrijorător – 699 de cazuri (adică 16,5% din total).” [3]
 
@@ -64,14 +65,14 @@ dintre accidentele grave din 2024 au fost provocate de șoferi de până la 22 d
 tip: voci
 - Deputatul care a propus legea: un începător poate pierde mai ușor controlul unei mașini puternice
 - Un expert în condus defensiv: o mașină grea nu e mai ușor de stăpânit doar pentru că intră în limită
-Experții mai spun că la mașinile hibride și electrice puterea motorului nu e scrisă mereu la fel.
+Experții mai spun că la mașinile hibride și electrice puterea motorului nu e trecută mereu la fel în acte, așa că limita se poate aplica diferit.
 > „Inițiatorii spun că un conducător fără experiență poate pierde mai ușor controlul unei mașini puternice.” [1]
 > „Expertul în conducere defensivă Titi Aur consideră că o mașină cu o masă mai mare nu devine automat mai sigură sau mai ușor de controlat doar pentru că raportul dintre putere și greutate se încadrează în limita legală.” [2]
 > „La mașinile hibride sau electrice puterea motorului nu este întotdeauna declarată în același mod.” [1]
 
 ## Articol
 
-Parlamentul a votat miercuri, 9 decembrie, o lege care schimbă Codul rutier, adică legea după care se circulă pe drumuri. În primii doi ani după ce iau permisul, șoferii nu vor mai putea conduce singuri mașini prea puternice pentru greutatea lor. Regula se aplică oricărui începător, oricâți ani ar avea.
+Parlamentul a votat miercuri, 9 decembrie, o lege care schimbă Codul rutier, adică legea după care se circulă pe drumuri. În primii doi ani după ce iau permisul, șoferii nu vor mai putea conduce singuri mașini cu motor prea puternic față de greutatea mașinii. Regula se aplică oricărui începător, oricâți ani ar avea.
 > „Camera Deputaților, în calitate de for decizional, a adoptat proiectul pe 9 decembrie 2026, cu 229 de voturi pentru, 16 împotrivă și o abținere.” [2]
 > „Șoferii începători nu vor mai avea voie să conducă mașini cu mulți cai putere în primii doi ani de când au obținut permisul.” [1]
 > „Restricția se aplică în primii doi ani de la obținerea permisului, indiferent de vârsta șoferului.” [1]
@@ -111,7 +112,7 @@ A doua: cine conduce o astfel de mașină pentru serviciu, doar în timpul progr
 
 ### De când și pentru cine
 
-Legea intră în vigoare la șase luni după ce apare în Monitorul Oficial, unde se publică legile. NewsBV scrie că regula îi privește doar pe cei care iau permisul pentru mașină după 1 ianuarie 2028. Cine are deja permis sau îl ia înainte de această dată nu e afectat.
+Legea intră în vigoare la șase luni după ce apare în Monitorul Oficial, unde se publică legile. Chiar dacă intră în vigoare mai devreme, NewsBV scrie că regula îi privește doar pe cei care iau permisul pentru mașină după 1 ianuarie 2028. Cine are deja permis sau îl ia înainte de această dată nu e afectat.
 > „Legea prevede intrarea în vigoare la șase luni de la publicarea în Monitorul Oficial.” [4]
 > „Un detaliu important este că măsura îi va viza doar pe cei care obțin permisul de conducere pentru categoria B după data de 1 ianuarie 2028.” [4]
 > „Prin urmare, persoanele care dețin deja permisul, dar și cele care îl vor obține înainte de această dată nu vor fi afectate de noile restricții.” [4]
@@ -120,7 +121,8 @@ Legea intră în vigoare la șase luni după ce apare în Monitorul Oficial, und
 
 ### Amenzi și permis suspendat
 
-Dacă mașina trece de limită cu cel mult 10%, începătorul primește amendă. Dacă trece cu mai mult, primește amendă și i se suspendă permisul pentru 90 de zile. România TV scrie că amenzile trec de 4.000 de lei.
+Dacă mașina trece de limită cu cel mult 10%, începătorul primește amendă. Dacă trece cu mai mult, primește amendă și i se suspendă permisul pentru 90 de zile. NewsBV scrie că amenda e din clasa a IV-a, între 9 și 20 de puncte-amendă. Un punct-amendă este o sumă în lei stabilită de lege. România TV scrie că amenzile pot trece de 4.000 de lei.
+> „Șoferii care nu vor respecta noile prevederi ale Codului Rutier riscă amenzi din clasa a IV-a de sancțiuni, cuprinse între 9 și 20 de puncte-amendă.” [4]
 > „Dacă raportul este depășit cu cel mult 10%, șoferul riscă o amendă.” [2]
 > „Pentru o depășire mai mare, sancțiunea ar urma să includă și suspendarea dreptului de a conduce pentru 90 de zile.” [2]
 > „Șoferii începători care nu vor respecta noile restricții riscă amenzi de peste 4.000 de lei.” [5]
@@ -129,7 +131,8 @@ Dacă mașina trece de limită cu cel mult 10%, începătorul primește amendă.
 
 ### De ce s-a propus legea
 
-Proiectul a fost depus după ce cifrele Ministerului de Interne au arătat că multe accidente grave sunt provocate de șoferi tineri. În 2023, șoferii de până la 22 de ani au provocat 781 din 4.526 de accidente grave. În 2024, au provocat 699 din 4.234, adică 16,5%. Vârsta nu spune însă de cât timp are cineva permis.
+Proiectul a fost depus în contextul în care cifrele Ministerului de Interne arată că multe accidente grave sunt provocate de șoferi începători. Cifrele date țin însă de vârstă. În 2023, șoferii de până la 22 de ani au provocat 781 din 4.526 de accidente grave. În 2024, au provocat 699 din 4.234, adică 16,5%. Vârsta nu spune însă de cât timp are cineva permis. Știrile ProTV scrie că, anul trecut, cei mai mulți șoferi vinovați de accidente grave aveau permis de mai puțin de 5 ani.
+> „Măsura vine în contextul în care anul trecut cei mai mulți șoferi vinovați de producerea accidentelor rutiere grave aveau permisul de mai puțin de 5 ani.” [1]
 > „Inițiativa a fost depusă în contextul în care statisticile MAI arată că numeroase accidente rutiere grave sunt provocate de șoferi începători.” [3]
 > „În anul 2023, dintr-un total de 4.526 de accidente grave, 781 au fost provocate de conducători auto cu vârsta de până la 22 de ani, reprezentând 17,26% din total.” [3]
 > „În 2024, numărul total al accidentelor grave a scăzut la 4.234, însă cel al accidentelor produse de șoferii tineri a rămas la un nivel îngrijorător – 699 de cazuri (adică 16,5% din total).” [3]
@@ -142,14 +145,14 @@ Deputatul care a propus legea spune că în România mor în fiecare an peste 1.
 
 ### Ce spun cei care se îndoiesc
 
-Unii experți spun că formula poate da greș. La mașinile hibride și electrice, puterea motorului nu e scrisă mereu la fel. Un expert în condus defensiv spune că o mașină foarte grea poate intra în limită, dar tot e greu de oprit și de virat.
+Unii experți spun că formula poate da greș. La mașinile hibride și electrice, puterea motorului nu e trecută mereu la fel în actele mașinii, așa că limita se poate aplica diferit. Un expert în condus defensiv spune că o mașină foarte grea poate intra în limită, dar tot e greu de oprit și de virat.
 > „Experții atrag însă atenția că formula propusă poate fi deficitară în anumite cazuri.” [1]
 > „La mașinile hibride sau electrice puterea motorului nu este întotdeauna declarată în același mod.” [1]
 > „Expertul în conducere defensivă Titi Aur consideră că o mașină cu o masă mai mare nu devine automat mai sigură sau mai ușor de controlat doar pentru că raportul dintre putere și greutate se încadrează în limita legală.” [2]
 
 [card: Ce spun cei pentru și cei care se îndoiesc]
 
-După promulgare, Guvernul are 60 de zile să schimbe regulamentul care arată cum se aplică în practică Codul rutier.
+Apoi, Guvernul are 60 de zile să schimbe regulamentul care arată cum se aplică în practică Codul rutier.
 > „Ulterior, Guvernul va avea la dispoziție 60 de zile pentru modificarea regulamentului de aplicare a Codului Rutier.” [4]
 
 ## Surse

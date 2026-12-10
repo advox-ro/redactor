@@ -10,13 +10,13 @@
 3. De cel puțin 2 ani, dar de mai puțin de 10 ani
 4. De 10 ani sau mai mult
 
-### Cât de mult ești de acord ca, în primii doi ani de permis, șoferii să nu poată conduce singuri mașini puternice?
+### Ce părere ai despre o limită de putere pentru mașinile pe care șoferii le conduc singuri în primii doi ani de permis?
 
-| id | acord-limita |
+| id | parere-limita |
 |---|---|
 | type | scale |
 | measures | opinion |
-| scale | Deloc de acord … Total de acord |
+| scale | Total împotrivă … Total de acord |
 
 ### Ce crezi că l-ar ajuta cel mai mult pe un șofer începător să conducă în siguranță?
 
@@ -32,19 +32,18 @@
 5. Altceva
 6. Nu știu
 
-### În ultimele 12 luni, cât de des ai văzut în localitatea ta mașini care mergeau mult peste viteza legală?
+### În ultimele 12 luni, de câte ori ai stat lângă un șofer începător, ca să-l îndrumi la volan?
 
-| id | viteza-localitate |
+| id | insotitor-incepator |
 |---|---|
 | type | single |
 | measures | experience |
-| where | romania |
+| na | Nu am permis de conducere |
 
 1. Niciodată
-2. Mai rar de o dată pe lună
-3. Lunar
-4. Săptămânal
-5. Zilnic
+2. De 1–2 ori
+3. De 3–10 ori
+4. De mai mult de 10 ori
 
 ### Cum crezi că se va schimba numărul accidentelor grave cu șoferi începători după ce se aplică limita de putere?
 
@@ -53,8 +52,7 @@
 | type | single |
 | measures | expectation |
 
-1. Va scădea mult
-2. Va scădea puțin
-3. Nu se va schimba
-4. Va crește
-5. Nu știu
+1. Va scădea
+2. Nu se va schimba
+3. Va crește
+4. Nu știu
