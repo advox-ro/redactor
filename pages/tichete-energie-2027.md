@@ -1,6 +1,6 @@
 ---
 title: Tichetul de energie în 2027
-summary: Guvernul a anunțat că tichetul de energie crește de la 50 la 100 de lei pe lună în ianuarie, februarie și martie 2027.
+summary: Guvernul a anunțat că tichetul de energie urmează să crească de la 50 la 100 de lei pe lună în ianuarie, februarie și martie 2027.
 tags: [energie, bani]
 date: 2026-12-09
 stat: { value: "715.000", label: "de gospodării primesc acum tichetul de energie", quote: "De ajutor beneficiază aproximativ 715.000 de gospodării, în care locuiesc peste două milioane de persoane.", source: 12 }
@@ -20,7 +20,7 @@ quiz: tichete-energie-2027
 tip: comparație
 - Acum: 50 lei
 - Ianuarie–martie 2027: 100 lei
-pe lună primesc oamenii cu venituri mici, ca ajutor la factura de curent. Guvernul a anunțat că suma se dublează iarna, pentru aceiași oameni.
+pe lună primesc oamenii cu venituri mici, ca ajutor la factura de curent. Guvernul a anunțat că va dubla suma iarna, pentru aceiași oameni.
 > „Ordonanța prevede și dublarea sumei acordate lunar, de la 50 de lei la 100 de lei, începând din ianuarie până în martie inclusiv.” [8]
 > „Conform proiectului de ordonanţă de urgenţă, gospodăriile din medii vulnerabile vor primi ajutorul încă 3 luni, în care cuantumul actual se dublează – de la 50 la 100 de lei, fără schimbarea criteriilor de acordare.” [11]
 > „Guvernul va adopta în şedinţa de joi o ordonanță prin care sprijinul acordat consumatorilor vulnerabili pentru plata facturilor la energie va fi prelungit și pentru anul 2027.” [7]
@@ -29,8 +29,8 @@ pe lună primesc oamenii cu venituri mici, ca ajutor la factura de curent. Guver
 tip: cronologie
 - Joi: Guvernul ar urma să adopte ordonanța
 - Ianuarie–martie 2027: 100 de lei pe lună
-- Aprilie–decembrie 2027: 50 de lei pe lună, după NewsBV
-NewsBV și Digi24 scriu că ajutorul continuă tot anul 2027. Știri pe surse scrie că suma de după martie nu e încă stabilită.
+- Aprilie–decembrie 2027: 50 de lei pe lună (doar NewsBV dă suma)
+NewsBV și Digi24 scriu că ajutorul continuă tot anul 2027. Știri pe surse scria mai devreme că suma de după martie nu e stabilită.
 > „Ulterior, sprijinul financiar va reveni la valoarea de 50 de lei pe lună și va fi acordat până la finalul anului 2027.” [9]
 > „Guvernul va adopta în şedinţa de joi o ordonanță prin care sprijinul acordat consumatorilor vulnerabili pentru plata facturilor la energie va fi prelungit și pentru anul 2027.” [7]
 > „Suma care s-ar acorda din aprilie rămâne de stabilit.” [10]
@@ -40,7 +40,8 @@ NewsBV și Digi24 scriu că ajutorul continuă tot anul 2027. Știri pe surse sc
 tip: listă
 - Cine locuiește singur: venit net de cel mult 1.940 de lei
 - Cine locuiește cu alții: venit net pe membru sub 1.784 de lei
-Acestea sunt pragurile de venit, după ministru. Pentru familii, miercuri s-a scris 1.760 de lei de persoană, iar duminică, 1.784 de lei. Diferența nu a fost explicată.
+Acestea sunt pragurile de venit, după ministru. Pentru familii, la început s-a scris 1.760 de lei de persoană, apoi 1.784 de lei. Articolele noi, despre dublare, dau tot 1.784 de lei.
+> „În schema actuală, tichetul poate fi cerut de persoanele singure cu un venit net lunar de cel mult 1.940 de lei și de familiile cu un venit net de cel mult 1.784 de lei pe lună pentru fiecare membru.” [10]
 > „Ministrul a amintit că pragurile de venit pentru acordarea acestui sprijin sunt de 1.940 de lei în cazul persoanelor care locuiesc singure și de 1.760 de lei în cazul celor care locuiesc în gospodării cu mai mulți membri.” [1]
 > „Potrivit ministrului Muncii, pragurile luate în calcul sunt de 1.940 de lei pentru persoanele care locuiesc singure și de 1.760 de lei pentru fiecare persoană din gospodăriile cu mai mulți membri, potrivit criteriilor programului.” [4]
 > „De acest sprijin beneficiază persoanele singure care au un venit net lunar de până la 1.940 de lei, dar și familiile care au un venit net pe membru de sub 1.784 de lei.” [5]
@@ -54,7 +55,7 @@ de gospodării sunt acum în evidența Ministerului Muncii pentru tichet, spune 
 
 ### Ministrul propusese 50 de lei
 tip: text
-Pe 6 decembrie, ministrul Muncii propusese ca tichetul să rămână de 50 de lei până în iunie. Apoi premierul a spus că suma va crește iarna. Dublarea a fost anunțată pe 9 decembrie.
+Pe 6 decembrie, ministrul Muncii propusese ca tichetul să rămână de 50 de lei până în iunie. Apoi premierul a spus că dublarea e analizată pentru iarnă. Dublarea a fost anunțată pe 9 decembrie.
 > „Înainte ca premierul să anunțe că ia în calcul dublarea tichetului pentru perioada de iarnă, ministrul Muncii, Florin Manole, propusese prelungirea ajutorului până la sfârșitul lunii iunie 2027, la valoarea de 50 de lei pe lună.” [10]
 > „Ministrul Muncii, Florin Manole, a anunțat duminică, 6 decembrie, acordarea unui ajutor financiar pentru văduvele și veteranii de război, precum și prelungirea programului de acordare a tichetelor pentru plata facturilor la energia electrică.” [6]
 > „Decizia a fost anunţată la finalul comandamentului de iarnă reunit miercuri, 9 decembrie, la Palatul Victoria, în cadrul căruia a fost discutată situaţia actuală şi capacitatea de intervenţie a instituţiilor cu responsabilităţi în domeniu.” [11]
@@ -77,7 +78,7 @@ Acum fiecare are alte praguri și alte reguli. Ministerele vor să le pună înt
 
 ## Articol
 
-Tichetul de energie este un ajutor de la stat pentru oamenii cu venituri mici, ca să-și poată plăti factura la curent. Acum este de 50 de lei pe lună. Miercuri, 9 decembrie, purtătorul de cuvânt al Guvernului a anunțat că suma se dublează la 100 de lei pe lună în ianuarie, februarie și martie 2027.
+Tichetul de energie este un ajutor de la stat pentru oamenii cu venituri mici, ca să-și poată plăti factura la curent. Acum este de 50 de lei pe lună. Miercuri, 9 decembrie, purtătorul de cuvânt al Guvernului a anunțat că Guvernul va dubla suma la 100 de lei pe lună în ianuarie, februarie și martie 2027.
 > „Urmează ca mâine, în şedinţa de guvern, să luăm această decizie de a dubla ajutorul pentru acele familii, acele gospodării care beneficiau de acest pachet de 50 de lei, lunar, astfel, acest ajutor ajungând la 100 de lei, lunar.” [7]
 > „Este vorba de perioada iernii, începând din ianuarie până în martie inclusiv.” [7]
 > „Guvernul va adopta în şedinţa de joi o ordonanță prin care sprijinul acordat consumatorilor vulnerabili pentru plata facturilor la energie va fi prelungit și pentru anul 2027.” [7]
@@ -90,20 +91,20 @@ O gospodărie care primește tichetul ar avea astfel 300 de lei în primele trei
 
 [card: 100 de lei, trei luni de iarnă]
 
-### Ce se întâmplă după martie
+### Ce urmează
 
-Decizia o ia Guvernul printr-o ordonanță de urgență, o hotărâre care are putere de lege. Guvernul a spus că o adoptă joi. Fără ea, ajutorul de acum se termină la 31 decembrie 2026.
+Decizia o ia Guvernul printr-o ordonanță de urgență, un act al Guvernului care are putere de lege. Guvernul a spus că o adoptă joi. Fără ea, ajutorul de acum se termină la 31 decembrie 2026.
 > „Guvernul va adopta în şedinţa de joi o ordonanță prin care sprijinul acordat consumatorilor vulnerabili pentru plata facturilor la energie va fi prelungit și pentru anul 2027.” [7]
 > „Schemă de ajutor este valabilă până la 31 decembrie 2026.” [3]
 
-Publicațiile nu spun același lucru despre ce urmează după martie. NewsBV scrie că tichetul revine la 50 de lei pe lună și se plătește până la 31 decembrie 2027. Digi24 scrie că ajutorul se prelungește pentru anul 2027. Radio Cluj scrie doar despre încă trei luni, iar Știri pe surse scrie că suma de după martie nu e încă stabilită.
+Publicațiile nu spun același lucru despre ce urmează după martie. NewsBV scrie că tichetul revine la 50 de lei pe lună și se plătește până la 31 decembrie 2027. Digi24 scrie că ajutorul se prelungește pentru anul 2027. Radio Cluj scrie despre cele trei luni de iarnă și nu spune ce urmează după. Știri pe surse, care citează un secretar de stat din Ministerul Energiei, scria mai devreme în aceeași zi că suma de după martie nu e stabilită.
 > „Ulterior, sprijinul financiar va reveni la valoarea de 50 de lei pe lună și va fi acordat până la finalul anului 2027.” [9]
 > „Pentru continuarea măsurilor de protecție socială, Guvernul a pregătit o ordonanță de urgență prin care mecanismul de sprijin destinat consumatorilor vulnerabili va fi extins până la 31 decembrie 2027.” [9]
 > „Guvernul va adopta în şedinţa de joi o ordonanță prin care sprijinul acordat consumatorilor vulnerabili pentru plata facturilor la energie va fi prelungit și pentru anul 2027.” [7]
 > „Conform proiectului de ordonanţă de urgenţă, gospodăriile din medii vulnerabile vor primi ajutorul încă 3 luni, în care cuantumul actual se dublează – de la 50 la 100 de lei, fără schimbarea criteriilor de acordare.” [11]
 > „Suma care s-ar acorda din aprilie rămâne de stabilit.” [10]
 
-NewsBV mai scrie că banii primiți și necheltuiți până la sfârșitul perioadei pot fi folosiți și mai târziu, pentru facturile din perioada în care omul a avut dreptul la ajutor.
+NewsBV mai scrie că banii rămași necheltuiți la sfârșitul perioadei pot fi folosiți și după aceea, pentru facturile din lunile în care omul a avut dreptul la ajutor.
 > „O altă prevedere importantă se referă la sumele acordate beneficiarilor, dar care nu au fost utilizate până la expirarea perioadei de sprijin.” [9]
 > „Acestea vor putea fi folosite și ulterior, pentru achitarea facturilor aferente perioadei în care beneficiarii au avut dreptul la ajutor.” [9]
 
@@ -115,9 +116,10 @@ Tichetul se dă după venit. La început, ministrul a spus că pragul este de 1.
 > „Ministrul a amintit că pragurile de venit pentru acordarea acestui sprijin sunt de 1.940 de lei în cazul persoanelor care locuiesc singure și de 1.760 de lei în cazul celor care locuiesc în gospodării cu mai mulți membri.” [1]
 > „Potrivit ministrului Muncii, pragurile luate în calcul sunt de 1.940 de lei pentru persoanele care locuiesc singure și de 1.760 de lei pentru fiecare persoană din gospodăriile cu mai mulți membri, potrivit criteriilor programului.” [4]
 
-Duminică, ministrul a dat un alt prag pentru familii: venit net sub 1.784 de lei pe membru. Diferența față de pragul spus miercuri nu a fost explicată. Pentru cine locuiește singur, pragul a rămas de cel mult 1.940 de lei, venit net.
+Mai târziu, ministrul a dat un alt prag pentru familii: venit net sub 1.784 de lei pe membru. Diferența față de pragul spus la început nu a fost explicată. Articolele noi, despre dublare, dau tot 1.784 de lei. Pentru cine locuiește singur, pragul a rămas de cel mult 1.940 de lei, venit net.
 > „De acest sprijin beneficiază persoanele singure care au un venit net lunar de până la 1.940 de lei, dar și familiile care au un venit net pe membru de sub 1.784 de lei.” [5]
 > „Sprijinul se adresează persoanelor singure cu venituri nete lunare de cel mult 1.940 de lei și familiilor cu venituri nete de sub 1.784 de lei pe membru.” [6]
+> „În schema actuală, tichetul poate fi cerut de persoanele singure cu un venit net lunar de cel mult 1.940 de lei și de familiile cu un venit net de cel mult 1.784 de lei pe lună pentru fiecare membru.” [10]
 
 [card: Cine îl primește acum]
 

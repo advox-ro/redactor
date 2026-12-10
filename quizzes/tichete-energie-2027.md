@@ -48,16 +48,18 @@
 3. Mai greu
 4. Nu știu
 
-### Dacă tichetul de energie ajunge la 100 de lei pe lună în această iarnă, ce vei face?
+### Din ianuarie, tichetul de energie ar urma să fie de 100 de lei pe lună. Ce crezi că vei face?
 
 | id | cerere-100-lei |
 |---|---|
 | type | single |
 | measures | expectation |
 | where | romania |
+| na | Nu plătesc eu factura la curent |
 
-1. Îl primesc deja
-2. Voi face cerere pentru el
-3. Nu voi face cerere, deși cred că am dreptul
+1. Gospodăria mea îl primește deja
+2. Voi cere tichetul
+3. Nu îl voi cere, deși cred că am dreptul
 4. Nu am dreptul la tichet
 5. Nu știu dacă am dreptul
+6. Nu m-am hotărât
