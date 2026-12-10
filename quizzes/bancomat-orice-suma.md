@@ -9,10 +9,9 @@
 | na | Nu am card bancar |
 
 1. Niciodată
-2. O dată sau de două ori
-3. De câteva ori
-4. Lunar
-5. Mai des decât lunar
+2. Mai rar de o dată pe lună
+3. Lunar
+4. Mai des decât lunar
 
 ### În ultimele 12 luni, ți s-a întâmplat să scoți de la bancomat mai mulți bani decât îți trebuiau, pentru că suma ta nu apărea pe ecran?
 
@@ -46,4 +45,4 @@
 |---|---|
 | type | scale |
 | measures | opinion |
-| scale | Total împotrivă … Total de acord |
+| scale | Total în dezacord … Total de acord |
