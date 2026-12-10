@@ -1,4 +1,4 @@
-### La ultima naștere din familia ta apropiată, din ultimii 5 ani, cum a venit pe lume copilul?
+### Gândește-te la ultimul copil născut în familia ta apropiată în ultimii 5 ani. Cum s-a născut?
 
 | id | ultima-nastere |
 |---|---|
@@ -11,7 +11,7 @@
 3. Prin cezariană hotărâtă în ziua nașterii
 4. Nu știu
 
-### Dacă medicul ar spune că ambele sunt la fel de sigure, ce fel de naștere ai alege pentru tine sau pentru partenera ta?
+### Dacă nu ar exista niciun motiv medical pentru una sau alta, ce fel de naștere ți-ai dori pentru copilul tău?
 
 | id | ce-ai-alege |
 |---|---|
