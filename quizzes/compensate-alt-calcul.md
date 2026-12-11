@@ -1,27 +1,29 @@
-### Câte medicamente compensate iei, de obicei, într-o lună?
+### Cât plătești de obicei într-o lună, din banii tăi, pentru medicamentele compensate sau gratuite pe care le iei pe rețetă?
 
-| id | cate-compensate |
+| id | cat-platesti-luna |
 |---|---|
 | type | single |
 | measures | experience |
 | where | romania |
+| na | Nu iau medicamente compensate sau gratuite |
 
-1. Niciunul
-2. Unul
-3. Două sau trei
-4. Patru sau mai multe
-5. Nu știu
+1. Nimic
+2. Sub 20 de lei
+3. Între 20 și 50 de lei
+4. Între 51 și 100 de lei
+5. Peste 100 de lei
+6. Nu știu
 
-### Dacă ar trebui să plătești cu 10 lei mai mult pe lună pentru medicamentele tale compensate, cât de greu ți-ar fi?
+### Cât de îngrijorat(ă) ești că medicamentele tale compensate sau gratuite vor costa mai mult în 2027?
 
-| id | zece-lei-in-plus |
+| id | ingrijorare-2027 |
 |---|---|
 | type | scale |
 | measures | expectation |
 | where | romania |
-| scale | Foarte greu … Deloc greu |
-| na | Nu iau medicamente compensate |
-| outlook | 1: -1, 2: -0.5, 3: 0, 4: 0.5, 5: 1 |
+| scale | Deloc îngrijorat(ă) … Foarte îngrijorat(ă) |
+| na | Nu iau medicamente compensate sau gratuite |
+| outlook | 1: 1, 2: 0.5, 3: 0, 4: -0.5, 5: -1 |
 
 ### Dacă un medicament compensat pe care îl iei s-ar scumpi pentru tine, ce ai face cel mai probabil?
 
@@ -30,7 +32,7 @@
 | type | single |
 | measures | expectation |
 | where | romania |
-| na | Nu iau medicamente compensate |
+| na | Nu iau medicamente compensate sau gratuite |
 
 1. Aș plăti diferența
 2. Aș cere unul mai ieftin, cu aceeași substanță
@@ -39,19 +41,19 @@
 5. Altceva
 6. Nu știu
 
-### Când iei un medicament compensat, întrebi la farmacie dacă există unul mai ieftin, cu aceeași substanță?
+### Când iei un medicament compensat, cât de des întrebi la farmacie de unul mai ieftin, cu aceeași substanță?
 
 | id | intrebi-mai-ieftin |
 |---|---|
 | type | single |
 | measures | experience |
 | where | romania |
-| na | Nu iau medicamente compensate |
+| na | Nu iau medicamente compensate sau gratuite |
 
-1. Da, de fiecare dată
-2. Uneori
-3. Niciodată
-4. Nu știam că se poate
+1. De fiecare dată
+2. De cele mai multe ori
+3. Uneori
+4. Niciodată
 
 ### Cu aceiași bani pentru medicamente compensate, ce ar trebui să aleagă statul?
 
@@ -60,6 +62,6 @@
 | type | single |
 | measures | tradeoff |
 
-1. Să plătească o parte mai mare din preț, pentru medicamentele de acum
-2. Să plătească o parte mai mică din preț, ca să ajungă la mai mulți pacienți și la medicamente noi
+1. Să plătească mai mult din prețul medicamentelor de pe listă, chiar dacă intră mai greu medicamente noi
+2. Să plătească mai puțin din prețul lor, chiar dacă pacienții plătesc mai mult, ca să intre medicamente noi pe listă
 3. Nu știu
