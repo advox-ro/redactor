@@ -13,6 +13,7 @@
 4. Cu mașina altcuiva
 5. Cu avionul
 6. Altfel
+7. Nu știu încă
 
 ### Cât de îngrijorat(ă) ești că trenul cu care vrei să mergi de sărbători va fi anulat?
 
@@ -25,7 +26,7 @@
 | na | Nu plănuiesc să merg cu trenul de sărbători |
 | outlook | 1: 1, 2: 0.5, 3: 0, 4: -0.5, 5: -1 |
 
-### Cât de important este trenul pentru drumurile pe care le faci tu din localitatea ta?
+### Cât de important a fost trenul pentru drumurile tale în ultimele 12 luni?
 
 | id | tren-localitate |
 |---|---|
@@ -33,7 +34,6 @@
 | measures | priority |
 | where | romania |
 | scale | Deloc important … Foarte important |
-| na | Prin localitatea mea nu trece trenul |
 
 ### Față de acum, câți bani ar trebui să dea statul pentru trenurile de călători?
 
@@ -56,8 +56,9 @@
 | measures | tradeoff |
 | where | romania |
 
-1. Din bugetul statului
+1. Din bugetul statului, cu mai puțini bani pentru alte lucruri
 2. Din bilete mai scumpe
 3. Din renunțarea la trenurile cu puțini călători
-4. Din altă parte
-5. Nu știu
+4. Din cheltuieli mai mici ale firmelor de tren
+5. Din altă parte
+6. Nu știu
