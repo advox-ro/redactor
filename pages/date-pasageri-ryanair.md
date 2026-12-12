@@ -58,16 +58,6 @@ deocamdată nu se pot schimba online la rezervările afectate, ci doar prin serv
 > „Pentru aceste modificări, clienții trebuie să contacteze serviciul de relații cu clienții Ryanair.” [1]
 > „Alte operațiuni, precum adăugarea bagajelor sau alegerea locurilor, pot fi efectuate în continuare online.” [1]
 
-### Nu doar Ryanair
-tip: listă
-- Jet2, după Financial Times: aproximativ 75.000 de clienți, la aceeași firmă de plăți, iar la 23 dintre ei și datele de plată
-- Wizz Air: conturi accesate, cu adresa de e-mail, fără parole sau carduri
-Wizz Air nu a spus câte conturi au fost atinse și le recomandă clienților să-și schimbe parola.
-> „Financial Times a relatat că aproximativ 75.000 de clienți ai companiei aeriene britanice Jet2 au fost afectați de aceeași breșă de securitate la APEXX, inclusiv 23 ale căror date de plată au fost accesate.” [4]
-> „Separat, compania aeriană Wizz Air, cu sediul în Ungaria, a anunțat că a identificat joi accesarea neautorizată a mai multor conturi ale clienților, fiind compromise adresele de e-mail, dar nu și parolele sau datele cardurilor de plată.” [4]
-> „Compania aeriană a precizat că îi notifică pe clienți, precum și autoritățile, și le recomandă clienților să își schimbe parolele.” [4]
-> „Wizz Air nu a precizat câte conturi ale clienților au fost afectate.” [4]
-
 ## Articol
 
 Ryanair, o companie aeriană cu bilete ieftine, a anunțat vineri, 11 decembrie, că datele a aproximativ 500.000 de pasageri au ajuns la atacatori. Ryanair spune că atacul nu a fost în calculatoarele sale, ci la APEXX, o firmă din afară care încasa plățile pentru companie. Adevărul scrie în titlu că printre pasageri sunt și români, dar articolele nu spun câți.
@@ -89,15 +79,15 @@ Atacatorii au văzut numele pasagerilor, datele lor de contact și codurile reze
 ### De ce contează, chiar fără datele cardului
 
 Cine știe numele tău, adresa de e-mail și zborul pe care l-ai rezervat poate scrie un mesaj care pare să vină chiar de la companie. Poate pomeni o problemă cu zborul, o rambursare sau o plată de confirmat. Scopul e să deschizi un link fals, să dai alte date sau să plătești. Acest fel de înșelătorie se numește phishing.
-> „Un atacator care știe că o persoană are o rezervare la o anumită companie poate construi un mesaj care pare să vină chiar de la aceasta, invocând o problemă cu zborul, o modificare a comenzii, o rambursare sau o plată care ar trebui confirmată.” [5]
-> „Acest tip de înșelăciune este cunoscut sub numele de phishing și se bazează pe imitarea unei organizații de încredere pentru a determina victima să acceseze un link, să introducă date personale sau să autorizeze o plată.” [5]
+> „Un atacator care știe că o persoană are o rezervare la o anumită companie poate construi un mesaj care pare să vină chiar de la aceasta, invocând o problemă cu zborul, o modificare a comenzii, o rambursare sau o plată care ar trebui confirmată.” [4]
+> „Acest tip de înșelăciune este cunoscut sub numele de phishing și se bazează pe imitarea unei organizații de încredere pentru a determina victima să acceseze un link, să introducă date personale sau să autorizeze o plată.” [4]
 > „Atacatorii ar putea trimite e-mailuri, mesaje text sau ar putea suna pasagerii, folosind detaliile reale ale rezervărilor pentru a face comunicările să pară legitime.” [1]
 
 [card: Cum te pot păcăli]
 
 Asta nu înseamnă că oricine a fost atins de atac va fi și păcălit. Riscul depinde de ce date au fost luate și de ce mai știu atacatorii din alte surse.
-> „Faptul că anumite informații au fost expuse nu înseamnă că atacatorii le vor folosi imediat sau că fiecare persoană afectată va deveni victimă a unei fraude.” [5]
-> „Riscul depinde de tipul datelor obținute, de informațiile suplimentare pe care atacatorii le dețin și de măsurile de securitate aplicate de companiile implicate.” [5]
+> „Faptul că anumite informații au fost expuse nu înseamnă că atacatorii le vor folosi imediat sau că fiecare persoană afectată va deveni victimă a unei fraude.” [4]
+> „Riscul depinde de tipul datelor obținute, de informațiile suplimentare pe care atacatorii le dețin și de măsurile de securitate aplicate de companiile implicate.” [4]
 
 ### Ce poți face
 
@@ -121,28 +111,16 @@ Compania spune că îi anunță pe toți clienții atinși și că a anunțat au
 
 [card: Unele schimbări, prin serviciul clienți]
 
-### Și alte companii
-
-Agenția Reuters scrie că atacurile raportate vineri au atins trei companii aeriene. Ziarul Financial Times relatează că aproximativ 75.000 de clienți ai companiei britanice Jet2 au fost atinși de același atac la APEXX, iar la 23 dintre ei atacatorii au ajuns și la datele de plată. Separat, Wizz Air a anunțat că atacatorii au intrat în mai multe conturi de clienți și au văzut adresele de e-mail, dar nu și parolele sau datele cardurilor. Wizz Air nu a spus câte conturi au fost atinse și le recomandă clienților să-și schimbe parola.
-> „Datele personale ale unui număr de peste 575.000 de pasageri au fost furate în urma unor atacuri cibernetice raportate vineri la trei companii aeriene low-cost care operează în Europa – Ryanair, Wizz Air și Jet2 –, potrivit companiilor și unei relatări din presă, breșa de securitate vizând un procesator terț de plăți, relatează Reuters.” [4]
-> „Financial Times a relatat că aproximativ 75.000 de clienți ai companiei aeriene britanice Jet2 au fost afectați de aceeași breșă de securitate la APEXX, inclusiv 23 ale căror date de plată au fost accesate.” [4]
-> „Separat, compania aeriană Wizz Air, cu sediul în Ungaria, a anunțat că a identificat joi accesarea neautorizată a mai multor conturi ale clienților, fiind compromise adresele de e-mail, dar nu și parolele sau datele cardurilor de plată.” [4]
-> „Compania aeriană a precizat că îi notifică pe clienți, precum și autoritățile, și le recomandă clienților să își schimbe parolele.” [4]
-> „Wizz Air nu a precizat câte conturi ale clienților au fost afectate.” [4]
-
-[card: Nu doar Ryanair]
-
 ### Ce urmează
 
-Ancheta continuă. Ryanair spune că lucrează cu APEXX ca să afle cât de mare e atacul și că va anunța pasagerii dacă apar alte riscuri sau e nevoie de alte măsuri. Încă nu se știe cine e în spatele atacului.
+Ancheta continuă. Ryanair spune că lucrează cu APEXX ca să afle cât de mare e atacul și că va anunța pasagerii dacă apar alte riscuri sau e nevoie de alte măsuri. Încă nu au fost făcute publice toate detaliile tehnice ale atacului.
 > „Ryanair a precizat că investigația este în desfășurare și că lucrează cu furnizorul pentru clarificarea incidentului.” [3]
 > „Compania a anunțat că monitorizează rezervările afectate și că va informa pasagerii dacă ancheta va scoate la iveală alte riscuri sau măsuri necesare.” [1]
-> „Nu era clar cine se afla în spatele atacului informatic.” [4]
+> „Deocamdată, nu au fost prezentate public toate detaliile tehnice ale breșei și nici modul în care au fost accesate informațiile clienților.” [3]
 
 ## Surse
 
 1. Datele a 500.000 de pasageri Ryanair, printre care și români, au ajuns pe mâna hackerilor. Ce trebuie să știe cei care au rezervări — Adevărul. https://adevarul.ro/stiri-interne/evenimente/datele-a-500000-de-pasageri-ryanair-printre-care-2578451.html
 2. Breșă de securitate la Ryanair. Datele a 500.000 de pasageri, vizate — Gândul. https://www.gandul.ro/actualitate/bresa-de-securitate-la-ryanair-datele-a-500-000-de-pasageri-vizate-21088517
 3. Breșă de securitate la Ryanair: datele a 500.000 de pasageri au fost expuse — Realitatea. https://www.realitatea.net/stiri/extern/bresa-de-securitate-la-ryanair-datele-a-500000-de-pasageri-au-fost-expuse-c5tyzo
-4. Mai multe companii aeriene europene, printre care Ryanair și Wizz Air, afectate de o breșă de securitate informatică — News.ro. https://www.news.ro/externe/mai-multe-companii-aeriene-europene-printre-care-ryanair-si-wizz-airm-afectate-de-o-bresa-de-securitate-informatica-1922404812372026120623049744
-5. Cât de mult ne expun datele oferite la rezervări și cumpărături online. Lecția unui incident de securitate — Cotidianul. https://www.cotidianul.ro/ryanair-lovita-de-un-atac-informatic-datele-personale-a-500-000-de-pasageri-au-ajuns-la-hackeri-ce-informatii-au-fost-expuse/
+4. Cât de mult ne expun datele oferite la rezervări și cumpărături online. Lecția unui incident de securitate — Cotidianul. https://www.cotidianul.ro/ryanair-lovita-de-un-atac-informatic-datele-personale-a-500-000-de-pasageri-au-ajuns-la-hackeri-ce-informatii-au-fost-expuse/
