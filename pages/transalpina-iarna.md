@@ -19,8 +19,9 @@ quiz: transalpina-iarna
 ### Drumul rămâne deschis iarna
 tip: text
 Porțiunea de Transalpina dintre Obârșia Lotrului și Curpăt rămâne deschisă și iarna, cu reguli speciale. Porțiunea leagă județele Vâlcea și Alba.
-> „Circulația rutieră pe DN 67C - Transalpina, între Obârșia Lotrului și Curpăt, rămâne deschisă și pe timp de iarnă, în condiții speciale de siguranță, anunță Prefectura Vâlcea.” [3]
-> „Potrivit autorităților locale, măsura asigură legătura rutieră între județele Vâlcea și Alba, venind atât în sprijinul locuitorilor din zonă, cât și al turiștilor și operatorilor economici care activează în stațiunea Voineasa și pe Domeniul Schiabil Transalpina-Voineasa.” [3]
+> „Circulația pe DN 67C (Transalpina), pe sectorul cuprins între Obârșia Lotrului și Curpăt, va fi menținută deschisă și pe timpul iernii, însă în condiții speciale de circulație și cu reguli stricte de siguranță.” [3]
+> „Potrivit informațiilor transmise de Instituția Prefectului – Județul Vâlcea, măsura vizează sectorul cuprins între kilometrul 59+800, Obârșia Lotrului, și kilometrul 79+200, Curpăt, asigurând astfel legătura rutieră între județele Vâlcea și Alba.” [3]
+> „Decizia permite menținerea legăturii rutiere între județele Vâlcea și Alba și facilitează accesul către stațiunea Voineasa și Domeniul Schiabil Transalpina-Voineasa.” [4]
 
 ### Deschis ziua
 tip: cronologie
@@ -28,7 +29,7 @@ tip: cronologie
 - 17:00: drumul se închide până dimineață
 Noaptea, nicio mașină nu are voie pe această porțiune.
 > „Circulația rutieră pe DN67C – Transalpina, pe sectorul cuprins între Obârșia Lotrului și Curpăt, este deschisă zilnic în intervalul orar 09:00 – 17:00, cu restricție de tonaj de 3,5 tone, anunță, sâmbătă, reprezentanții Direcției Regionale de Drumuri și Poduri (DRDP) Craiova.” [1]
-> „Închidere pe timpul nopții: traficul este complet interzis în intervalul orar 17:00 – 09:00;” [3]
+> „Pe timpul nopții, în intervalul 17:00–09:00, circulația este complet interzisă.” [3]
 
 ### Regulile de pe drum
 tip: listă
@@ -37,8 +38,8 @@ tip: listă
 - Anvelope de iarnă, obligatoriu
 - Lanțuri în portbagaj, recomandat
 Camioanele și autocarele nu au voie, iar mașinile merg încet.
-> „Limită de tonaj: accesul este permis doar autovehiculelor cu masa totală maximă autorizată de până la 3,5 tone;” [3]
-> „Limită de viteză: viteza maximă admisă este de 30 km/h.” [3]
+> „Limită de tonaj: accesul este permis doar autovehiculelor cu masa totală maximă autorizată de până la 3,5 tone.” [3]
+> „De asemenea, pe acest tronson pot circula numai autovehicule cu masa totală maximă autorizată de cel mult 3,5 tone, iar viteza maximă admisă este de 30 km/h.” [4]
 > „Pe acest sector de drum este obligatorie echiparea autovehiculelor cu anvelope de iarnă. De asemenea, recomandăm să aveți în portbagaj lanțuri antiderapante, potrivite dimensiunilor anvelopelor autovehiculului” [1]
 
 ### Cine curăță zăpada
@@ -52,7 +53,8 @@ Drumarii din cele două județe și-au împărțit drumul, ca să-l poată ține
 ### Pe viscol, drumul se poate închide
 tip: text
 Cât timp meteorologii au dat cod galben, portocaliu sau roșu de viscol ori ninsoare abundentă, utilajele nu ies să curețe zăpada, ca să nu fie puși în pericol oamenii. Pe vreme extremă, drumul poate fi închis până se oprește ninsoarea și se poate curăța.
-> „Totodată, pe durata avertizărilor meteorologice cod galben, cod portocaliu și cod roșu de viscol și ninsoare abundentă, nu se vor efectua intervenții de deszăpezire, prioritatea absolută fiind protejarea vieții participanților la trafic și a personalului de intervenție.” [3]
+> „De asemenea, autoritățile precizează că, în perioadele în care sunt emise avertizări meteorologice de cod galben, portocaliu sau roșu pentru viscol și ninsori abundente, nu vor fi efectuate intervenții de deszăpezire.” [3]
+> „Prioritatea va fi protejarea vieții participanților la trafic și a personalului care intervine în teren.” [3]
 > „În cazul apariției unor fenomene meteorologice extreme, circulația poate fi închisă temporar.” [1]
 > „Reluarea traficului se va face după încetarea fenomenelor meteo și după ce utilajele de deszăpezire vor putea interveni pentru asigurarea condițiilor de circulație.” [1]
 
@@ -68,29 +70,29 @@ tip: listă
 - Pregătește mașina pentru iarnă
 - Respectă semnele și indicațiile echipelor de pe drum
 Asta le recomandă șoferilor prefectura și drumarii.
-> „Prefectura Vâlcea face apel la șoferi să se informeze permanent asupra stării carosabilului înainte de a porni la drum, să își echipeze corespunzător autovehiculele pentru condiții de iarnă și să respecte cu strictețe semnalizarea rutieră și indicațiile echipajelor din teren.” [3]
+> „Instituția Prefectului – Județul Vâlcea le recomandă conducătorilor auto să verifice permanent starea drumului înainte de plecare, să aibă autovehiculele echipate corespunzător pentru iarnă și să respecte semnalizarea rutieră, precum și indicațiile echipajelor din teren.” [3]
 > „Drumarii le recomandă participanților la trafic să se informeze înainte de plecarea la drum și să adapteze viteza la condițiile de circulație.” [1]
 
 ## Articol
 
-Transalpina, drumul național DN 67C, trece prin Munții Parâng și leagă orașele Novaci, din Gorj, și Sebeș, din Alba. Porțiunea ei dintre Obârșia Lotrului și Curpăt rămâne deschisă și în această iarnă, anunță Prefectura Vâlcea. Prefectura este instituția care reprezintă Guvernul în județ.
-> „Circulația rutieră pe DN 67C - Transalpina, între Obârșia Lotrului și Curpăt, rămâne deschisă și pe timp de iarnă, în condiții speciale de siguranță, anunță Prefectura Vâlcea.” [3]
-> „Drumul face legătura între orașele Novaci din județul Gorj și Sebeș din județul Alba.” [3]
-> „Transalpina (DN 67C) este un drum național din Munții Parâng, în Carpații Meridionali.” [3]
+Transalpina, drumul național DN 67C, trece prin munți. Porțiunea ei dintre Obârșia Lotrului și Curpăt rămâne deschisă și în această iarnă, anunță Prefectura Vâlcea. Prefectura este instituția care reprezintă Guvernul în județ.
+> „Circulația pe DN 67C (Transalpina), pe sectorul cuprins între Obârșia Lotrului și Curpăt, va fi menținută deschisă și pe timpul iernii, însă în condiții speciale de circulație și cu reguli stricte de siguranță.” [3]
+> „Potrivit informațiilor transmise de Instituția Prefectului – Județul Vâlcea, măsura vizează sectorul cuprins între kilometrul 59+800, Obârșia Lotrului, și kilometrul 79+200, Curpăt, asigurând astfel legătura rutieră între județele Vâlcea și Alba.” [3]
+> „Potrivit sursei citate, fiind un sector de drum montan, menținerea circulației deschise este condiționată de asigurarea unor condiții de siguranță pentru participanții la trafic.” [1]
 
 [card: Drumul rămâne deschis iarna]
 
-Porțiunea face legătura între județele Vâlcea și Alba. Autoritățile spun că măsura îi ajută pe localnici, pe turiști și pe firmele din stațiunea Voineasa și de pe pârtiile de schi din zonă. Prefectul de Vâlcea spune că măsura e „un câștig real” pentru localnici și pentru turismul de munte. Prefectul de Alba spune că poate ajuta turismul în sezonul de iarnă.
-> „Potrivit autorităților locale, măsura asigură legătura rutieră între județele Vâlcea și Alba, venind atât în sprijinul locuitorilor din zonă, cât și al turiștilor și operatorilor economici care activează în stațiunea Voineasa și pe Domeniul Schiabil Transalpina-Voineasa.” [3]
-> „Menținerea deschisă a acestui tronson de pe Transalpina, în condiții stricte de siguranță, reprezintă un câștig real pentru comunitățile locale și pentru dezvoltarea turismului montan din județul Vâlcea pe perioada sezonului de iarnă” [3]
+Porțiunea face legătura între județele Vâlcea și Alba. Decizia ușurează drumul spre stațiunea Voineasa și spre pârtiile de schi din zonă. Prefectul de Vâlcea spune că măsura e „un câștig real” pentru localnici și pentru turismul de munte. Prefectul de Alba spune că poate ajuta turismul în sezonul de iarnă.
+> „Decizia permite menținerea legăturii rutiere între județele Vâlcea și Alba și facilitează accesul către stațiunea Voineasa și Domeniul Schiabil Transalpina-Voineasa.” [4]
+> „Menținerea deschisă a acestui tronson de pe Transalpina, în condiții stricte de siguranță, reprezintă un câștig real pentru comunitățile locale și pentru dezvoltarea turismului montan din județul Vâlcea pe perioada sezonului de iarnă.” [3]
 > „Este o veste pe care cred că turiștii, dar și operatorii din turism din zonă o așteptau și care poate ajuta activitatea turistică în sezonul de iarnă” [2]
 
 ### Când și cum se circulă
 
 Drumul e deschis zilnic între orele 09:00 și 17:00. Noaptea, între 17:00 și 09:00, circulația e oprită complet. Au voie doar mașinile de cel mult 3,5 tone, iar viteza maximă e de 30 km/h.
 > „Circulația rutieră pe DN67C – Transalpina, pe sectorul cuprins între Obârșia Lotrului și Curpăt, este deschisă zilnic în intervalul orar 09:00 – 17:00, cu restricție de tonaj de 3,5 tone, anunță, sâmbătă, reprezentanții Direcției Regionale de Drumuri și Poduri (DRDP) Craiova.” [1]
-> „Închidere pe timpul nopții: traficul este complet interzis în intervalul orar 17:00 – 09:00;” [3]
-> „Limită de viteză: viteza maximă admisă este de 30 km/h.” [3]
+> „Pe timpul nopții, în intervalul 17:00–09:00, circulația este complet interzisă.” [3]
+> „De asemenea, pe acest tronson pot circula numai autovehicule cu masa totală maximă autorizată de cel mult 3,5 tone, iar viteza maximă admisă este de 30 km/h.” [4]
 
 [card: Deschis ziua]
 
@@ -110,7 +112,8 @@ Compania Națională de Administrare a Infrastructurii Rutiere (CNAIR), care se 
 ### Când se poate închide
 
 Deschiderea are condiții. Cât timp e în vigoare o avertizare meteo cu cod galben, portocaliu sau roșu de viscol și ninsoare abundentă, utilajele nu curăță zăpada, ca să nu fie puse în pericol viețile șoferilor și ale drumarilor. Pe vreme extremă, drumul poate fi închis o vreme și se redeschide după ce se oprește ninsoarea și utilajele pot interveni.
-> „Totodată, pe durata avertizărilor meteorologice cod galben, cod portocaliu și cod roșu de viscol și ninsoare abundentă, nu se vor efectua intervenții de deszăpezire, prioritatea absolută fiind protejarea vieții participanților la trafic și a personalului de intervenție.” [3]
+> „De asemenea, autoritățile precizează că, în perioadele în care sunt emise avertizări meteorologice de cod galben, portocaliu sau roșu pentru viscol și ninsori abundente, nu vor fi efectuate intervenții de deszăpezire.” [3]
+> „Prioritatea va fi protejarea vieții participanților la trafic și a personalului care intervine în teren.” [3]
 > „În cazul apariției unor fenomene meteorologice extreme, circulația poate fi închisă temporar.” [1]
 > „Reluarea traficului se va face după încetarea fenomenelor meteo și după ce utilajele de deszăpezire vor putea interveni pentru asigurarea condițiilor de circulație.” [1]
 
@@ -128,7 +131,7 @@ Zona are curbe și pante mari, iar acolo nu e semnal la telefonul mobil. Nu sunt
 ### Ce poți face
 
 Cine vrea să treacă pe aici ar trebui să afle starea drumului înainte de plecare, să aibă mașina pregătită pentru iarnă și să respecte semnele și indicațiile echipelor de pe drum. Drumarii le recomandă șoferilor și să-și potrivească viteza după starea drumului.
-> „Prefectura Vâlcea face apel la șoferi să se informeze permanent asupra stării carosabilului înainte de a porni la drum, să își echipeze corespunzător autovehiculele pentru condiții de iarnă și să respecte cu strictețe semnalizarea rutieră și indicațiile echipajelor din teren.” [3]
+> „Instituția Prefectului – Județul Vâlcea le recomandă conducătorilor auto să verifice permanent starea drumului înainte de plecare, să aibă autovehiculele echipate corespunzător pentru iarnă și să respecte semnalizarea rutieră, precum și indicațiile echipajelor din teren.” [3]
 > „Drumarii le recomandă participanților la trafic să se informeze înainte de plecarea la drum și să adapteze viteza la condițiile de circulație.” [1]
 
 [card: Dacă pleci la drum]
@@ -137,4 +140,5 @@ Cine vrea să treacă pe aici ar trebui să afle starea drumului înainte de ple
 
 1. Circulația rutieră pe DN67C – Transalpina, între Obârșia Lotrului și Curpăt, deschisă zilnic între 09:00 și 17:00 — G4Media. https://www.g4media.ro/circulatia-rutiera-pe-dn67c-transalpina-intre-obarsia-lotrului-si-curpat-deschisa-zilnic-intre-0900-si-1700.html
 2. Circulația pe Transalpina, pe sectorul dintre Obârșia Lotrului și Curpăt, va fi deschisă și pe perioada iernii — G4Media. https://www.g4media.ro/circulatia-pe-transalpina-pe-sectorul-dintre-obarsia-lotrului-si-curpat-va-fi-deschisa-si-pe-perioada-iernii.html
-3. Circulația rutieră pe Transalpina, între Obârșia Lotrului și Curpăt, rămâne deschisă și pe timp de iarnă — Profit.ro. https://www.profit.ro/povesti-cu-profit/auto-transporturi/anunt-circulatia-rutiera-pe-transalpina-intre-obarsia-lotrului-si-curpat-ramane-deschisa-si-pe-timp-de-iarna-23048264
+3. FOTO Transalpina rămâne deschisă iarna pe sectorul Obârșia Lotrului – Curpăt. Ce reguli trebuie să respecte șoferii — Eveniment Vâlcean. https://evenimentvalcean.ro/foto-transalpina-ramane-deschisa-iarna-pe-sectorul-obarsia-lotrului-curpat-ce-reguli-trebuie-sa-respecte-soferii/
+4. Transalpina, deschisă iarna între Obârșia Lotrului și Curpăt — As în Gorj. https://www.asingorj.ro/transalpina-deschisa-iarna-intre-obarsia-lotrului-si-curpat/
