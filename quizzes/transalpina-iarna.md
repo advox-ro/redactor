@@ -6,12 +6,12 @@
 |---|---|
 | type | single |
 | measures | experience |
-| where | romania |
 
-1. Lunar
-2. De câteva ori
-3. O dată
-4. Niciodată
+1. Cel puțin o dată pe săptămână
+2. De 1–3 ori pe lună
+3. De 2–11 ori pe an
+4. O dată
+5. Niciodată
 
 ### Iarna aceasta, cât de probabil e să mergi cu mașina pe un drum de munte?
 
@@ -22,34 +22,35 @@
 | where | romania |
 | scale | Deloc probabil … Foarte probabil |
 
-### Cât de sigur(ă) te-ai simți iarna pe un drum de munte fără semnal la telefon?
+### Cât de în siguranță te-ai simți iarna pe un drum de munte fără semnal la telefon?
 
 | id | siguranta-fara-semnal |
 |---|---|
 | type | scale |
 | measures | opinion |
-| scale | Deloc sigur(ă) … Foarte sigur(ă) |
-| na | Nu merg pe drumuri de munte |
+| scale | Deloc în siguranță … Foarte în siguranță |
 
-### Mașina cu care mergi cel mai des are anvelope de iarnă în această iarnă?
+### Ce anvelope are în acest sezon mașina cu care mergi cel mai des?
 
 | id | anvelope-iarna |
 |---|---|
 | type | single |
 | measures | experience |
-| where | romania |
 | na | Nu merg cu mașina |
 
-1. Da, de iarnă
-2. Da, pentru toate anotimpurile
-3. Nu
+1. De iarnă
+2. Pentru toate anotimpurile
+3. De vară
 4. Nu știu
 
-### Cât de important e pentru tine ca drumurile de munte din județul tău să rămână deschise iarna?
+### Iarna, ce preferi pentru drumurile de munte din județul tău?
 
 | id | munte-deschis-iarna |
 |---|---|
-| type | scale |
-| measures | priority |
+| type | single |
+| measures | tradeoff |
 | where | romania |
-| scale | Deloc important … Foarte important |
+
+1. Să rămână deschise ziua, cu restricții
+2. Să fie închise până în primăvară
+3. Nu știu

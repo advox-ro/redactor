@@ -1,6 +1,6 @@
 ---
 title: Transalpina, deschisă și iarna
-summary: Porțiunea dintre Obârșia Lotrului și Curpăt rămâne deschisă în această iarnă, doar ziua, între 09:00 și 17:00, cu reguli stricte.
+summary: Porțiunea dintre Obârșia Lotrului și Curpăt rămâne deschisă în această iarnă, ziua, între 09:00 și 17:00, cu reguli speciale.
 tags: [transport, vreme, județ]
 counties: [VL, AB]
 date: 2026-12-12
@@ -18,11 +18,11 @@ quiz: transalpina-iarna
 
 ### Drumul rămâne deschis iarna
 tip: text
-Porțiunea de Transalpina dintre Obârșia Lotrului și Curpăt nu se mai închide pentru toată iarna. Drumul leagă județele Vâlcea și Alba.
+Porțiunea de Transalpina dintre Obârșia Lotrului și Curpăt rămâne deschisă și iarna, cu reguli speciale. Porțiunea leagă județele Vâlcea și Alba.
 > „Circulația rutieră pe DN 67C - Transalpina, între Obârșia Lotrului și Curpăt, rămâne deschisă și pe timp de iarnă, în condiții speciale de siguranță, anunță Prefectura Vâlcea.” [3]
 > „Potrivit autorităților locale, măsura asigură legătura rutieră între județele Vâlcea și Alba, venind atât în sprijinul locuitorilor din zonă, cât și al turiștilor și operatorilor economici care activează în stațiunea Voineasa și pe Domeniul Schiabil Transalpina-Voineasa.” [3]
 
-### Doar ziua
+### Deschis ziua
 tip: cronologie
 - 09:00: drumul se deschide
 - 17:00: drumul se închide până dimineață
@@ -36,7 +36,7 @@ tip: listă
 - Cel mult 30 km/h
 - Anvelope de iarnă, obligatoriu
 - Lanțuri în portbagaj, recomandat
-Camioanele mari nu au voie, iar mașinile merg încet.
+Camioanele și autocarele nu au voie, iar mașinile merg încet.
 > „Limită de tonaj: accesul este permis doar autovehiculelor cu masa totală maximă autorizată de până la 3,5 tone;” [3]
 > „Limită de viteză: viteza maximă admisă este de 30 km/h.” [3]
 > „Pe acest sector de drum este obligatorie echiparea autovehiculelor cu anvelope de iarnă. De asemenea, recomandăm să aveți în portbagaj lanțuri antiderapante, potrivite dimensiunilor anvelopelor autovehiculului” [1]
@@ -45,20 +45,20 @@ Camioanele mari nu au voie, iar mașinile merg încet.
 tip: listă
 - Drumarii din Alba: până la podul peste râul Tărtărău
 - Drumarii din Vâlcea: de la pod mai departe
-Un singur județ nu poate ține deschis singur un drum de munte care trece în alt județ.
+Drumarii din cele două județe și-au împărțit drumul, ca să-l poată ține deschis.
 > „Astfel, pe partea județului Alba, echipele SDN Alba vor asigura deszăpezirea până la podul peste râul Tărtărău, iar de acolo drumul va fi deszăpezit de drumarii din Vâlcea.” [2]
 > „Pe un drum de munte care trece dintr-un județ în altul, niciun județ nu poate ține circulația deschisă de unul singur.” [2]
 
 ### Pe viscol, drumul se poate închide
 tip: text
-Cât timp e avertizare meteo cu cod de viscol sau ninsoare abundentă, utilajele nu ies să curețe zăpada, ca să nu fie puși în pericol oamenii. Pe vreme extremă, drumul poate fi închis până se oprește ninsoarea și se poate curăța.
+Cât timp meteorologii au dat cod galben, portocaliu sau roșu de viscol ori ninsoare abundentă, utilajele nu ies să curețe zăpada, ca să nu fie puși în pericol oamenii. Pe vreme extremă, drumul poate fi închis până se oprește ninsoarea și se poate curăța.
 > „Totodată, pe durata avertizărilor meteorologice cod galben, cod portocaliu și cod roșu de viscol și ninsoare abundentă, nu se vor efectua intervenții de deszăpezire, prioritatea absolută fiind protejarea vieții participanților la trafic și a personalului de intervenție.” [3]
 > „În cazul apariției unor fenomene meteorologice extreme, circulația poate fi închisă temporar.” [1]
 > „Reluarea traficului se va face după încetarea fenomenelor meteo și după ce utilajele de deszăpezire vor putea interveni pentru asigurarea condițiilor de circulație.” [1]
 
 ### Fără semnal de telefon
 tip: text
-Pe această porțiune nu e semnal la telefonul mobil și nu sunt case locuite. Drumul are multe curbe și pante mari.
+Pe această porțiune nu e semnal la telefonul mobil și nu sunt case locuite pe lângă drum.
 > „În zona respectivă, caracterizată prin curbe și declivități accentuate, nu există semnal GSM.” [2]
 > „Sectorul respectiv este încadrat în clasa a IV-a de viabilitate și nu există locuințe sau imobile locuite în zona pe care se instituie restricția, potrivit DRDP Craiova.” [2]
 
@@ -66,8 +66,8 @@ Pe această porțiune nu e semnal la telefonul mobil și nu sunt case locuite. D
 tip: listă
 - Află starea drumului înainte să pleci
 - Pregătește mașina pentru iarnă
-- Respectă semnele și echipele de pe drum
-Așa le cer șoferilor prefectura și drumarii.
+- Respectă semnele și indicațiile echipelor de pe drum
+Asta le recomandă șoferilor prefectura și drumarii.
 > „Prefectura Vâlcea face apel la șoferi să se informeze permanent asupra stării carosabilului înainte de a porni la drum, să își echipeze corespunzător autovehiculele pentru condiții de iarnă și să respecte cu strictețe semnalizarea rutieră și indicațiile echipajelor din teren.” [3]
 > „Drumarii le recomandă participanților la trafic să se informeze înainte de plecarea la drum și să adapteze viteza la condițiile de circulație.” [1]
 
@@ -80,9 +80,10 @@ Transalpina, drumul național DN 67C, trece prin Munții Parâng și leagă ora�
 
 [card: Drumul rămâne deschis iarna]
 
-Porțiunea face legătura între județele Vâlcea și Alba. Autoritățile spun că măsura îi ajută pe localnici, pe turiști și pe firmele din stațiunea Voineasa și de pe pârtiile de schi din zonă. Prefecții din Vâlcea și Alba spun că decizia va ajuta turismul în sezonul de iarnă.
+Porțiunea face legătura între județele Vâlcea și Alba. Autoritățile spun că măsura îi ajută pe localnici, pe turiști și pe firmele din stațiunea Voineasa și de pe pârtiile de schi din zonă. Prefectul de Vâlcea spune că măsura e „un câștig real” pentru localnici și pentru turismul de munte. Prefectul de Alba spune că poate ajuta turismul în sezonul de iarnă.
 > „Potrivit autorităților locale, măsura asigură legătura rutieră între județele Vâlcea și Alba, venind atât în sprijinul locuitorilor din zonă, cât și al turiștilor și operatorilor economici care activează în stațiunea Voineasa și pe Domeniul Schiabil Transalpina-Voineasa.” [3]
-> „Este o veste pe care cred că turiștii, dar și operatorii din turism din zonă o așteptau și care poate ajuta activitatea turistică în sezonul de iarnă”, a mai spus prefectul de Alba.” [2]
+> „Menținerea deschisă a acestui tronson de pe Transalpina, în condiții stricte de siguranță, reprezintă un câștig real pentru comunitățile locale și pentru dezvoltarea turismului montan din județul Vâlcea pe perioada sezonului de iarnă” [3]
+> „Este o veste pe care cred că turiștii, dar și operatorii din turism din zonă o așteptau și care poate ajuta activitatea turistică în sezonul de iarnă” [2]
 
 ### Când și cum se circulă
 
@@ -91,7 +92,7 @@ Drumul e deschis zilnic între orele 09:00 și 17:00. Noaptea, între 17:00 și 
 > „Închidere pe timpul nopții: traficul este complet interzis în intervalul orar 17:00 – 09:00;” [3]
 > „Limită de viteză: viteza maximă admisă este de 30 km/h.” [3]
 
-[card: Doar ziua]
+[card: Deschis ziua]
 
 Pe această porțiune, anvelopele de iarnă sunt obligatorii. Drumarii recomandă și lanțuri antiderapante în portbagaj, adică lanțuri care se pun pe roți ca mașina să nu alunece pe zăpadă.
 > „Pe acest sector de drum este obligatorie echiparea autovehiculelor cu anvelope de iarnă. De asemenea, recomandăm să aveți în portbagaj lanțuri antiderapante, potrivite dimensiunilor anvelopelor autovehiculului” [1]
@@ -115,7 +116,7 @@ Deschiderea are condiții. Cât timp e în vigoare o avertizare meteo cu cod gal
 
 [card: Pe viscol, drumul se poate închide]
 
-S-a întâmplat deja în această toamnă. Între 23 și 25 noiembrie, porțiunea a fost închisă din cauza zăpezii multe și a vremii rele.
+Porțiunea a mai fost închisă între 23 și 25 noiembrie, din cauza ninsorilor abundente și a vremii rele.
 > „Între 23 și 25 noiembrie, sectorul de drum dintre Obârșia Lotrului și Curpăt a fost închis din cauza căderilor abundente de zăpadă și a condițiilor meteorologice nefavorabile.” [2]
 
 Zona are curbe și pante mari, iar acolo nu e semnal la telefonul mobil. Nu sunt nici case locuite de-a lungul porțiunii, spun drumarii de la Direcția Regională de Drumuri și Poduri (DRDP) Craiova.
@@ -126,7 +127,7 @@ Zona are curbe și pante mari, iar acolo nu e semnal la telefonul mobil. Nu sunt
 
 ### Ce poți face
 
-Cine vrea să treacă pe aici ar trebui să afle starea drumului înainte de plecare, să aibă mașina pregătită pentru iarnă și să respecte semnele și indicațiile echipelor de pe drum. Drumarii le cer șoferilor și să meargă cu o viteză potrivită drumului.
+Cine vrea să treacă pe aici ar trebui să afle starea drumului înainte de plecare, să aibă mașina pregătită pentru iarnă și să respecte semnele și indicațiile echipelor de pe drum. Drumarii le recomandă șoferilor și să-și potrivească viteza după starea drumului.
 > „Prefectura Vâlcea face apel la șoferi să se informeze permanent asupra stării carosabilului înainte de a porni la drum, să își echipeze corespunzător autovehiculele pentru condiții de iarnă și să respecte cu strictețe semnalizarea rutieră și indicațiile echipajelor din teren.” [3]
 > „Drumarii le recomandă participanților la trafic să se informeze înainte de plecarea la drum și să adapteze viteza la condițiile de circulație.” [1]
 
