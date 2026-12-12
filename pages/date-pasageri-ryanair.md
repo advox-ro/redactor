@@ -5,10 +5,10 @@ tags: [securitate, transport]
 date: 2026-12-11
 image:
   src: /photos/date-pasageri-ryanair.jpg
-  alt: Avion Ryanair în zbor, imediat după decolare
+  alt: Avion Ryanair care decolează
   credit: Raimond Spekking
   license: CC BY-SA 4.0
-  url: https://commons.wikimedia.org/wiki/File:Ryanair,_Boeing_737-800,_EI-DWD,_Airport_Cologne_Bonn-7175.jpg
+  url: https://commons.wikimedia.org/wiki/File:Ryanair_-_Boeing_737-800_-_EI-DCW_-_Orio_al_Serio_International_Airport-7869.jpg
   illustrative: true
 quiz: date-pasageri-ryanair
 ---
