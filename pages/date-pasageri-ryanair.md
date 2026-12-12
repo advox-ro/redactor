@@ -1,6 +1,6 @@
 ---
 title: Datele pasagerilor Ryanair
-summary: Atacatorii au luat numele, datele de contact și codurile de rezervare a 500.000 de pasageri Ryanair. Pot urma mesaje false.
+summary: Atacatorii au luat numele, datele de contact și codurile de rezervare a circa 500.000 de pasageri Ryanair. Pot urma mesaje false.
 tags: [securitate, transport]
 date: 2026-12-11
 image:
