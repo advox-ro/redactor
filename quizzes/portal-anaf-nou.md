@@ -11,9 +11,9 @@
 1. Niciodată
 2. De 1–2 ori
 3. De 3–11 ori
-4. Cel puțin o dată pe lună
+4. De 12 ori sau mai mult
 
-### În ultimele 12 luni, ți s-a întâmplat ca site-ul ANAF să nu meargă chiar când aveai ceva de depus sau de plătit până la un termen?
+### În ultimele 12 luni, ți s-a întâmplat ca site-ul ANAF să nu meargă chiar când aveai ceva de rezolvat până la un termen?
 
 | id | blocat-la-termen |
 |---|---|
@@ -25,9 +25,8 @@
 1. Nu
 2. Da, o dată
 3. Da, de mai multe ori
-4. Nu știu
 
-### Când va fi posibil, cât de probabil e să folosești buletinul electronic ca să intri în conturile tale de pe site-urile statului?
+### Dacă va fi posibil, cât de probabil e să folosești buletinul electronic ca să intri în conturile tale de pe site-urile statului?
 
 | id | buletin-electronic |
 |---|---|
@@ -37,7 +36,7 @@
 | scale | Deloc probabil … Foarte probabil |
 | na | Nu am buletin electronic |
 
-### Cât de mulțumit(ă) ești de cât de ușor se folosește Spațiul Privat Virtual (SPV)?
+### În ultimele 12 luni, cât de mulțumit(ă) ai fost de cât de ușor se folosește Spațiul Privat Virtual (SPV)?
 
 | id | spv-usor |
 |---|---|
