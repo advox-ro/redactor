@@ -22,13 +22,13 @@
 
 1. Aș plăti mai mult
 2. Aș folosi mai puțin
-3. Aș trece la un produs mai ieftin
+3. Aș trece la o marcă sau la un produs mai ieftin, din România
 4. Aș cumpăra din altă țară
 5. Aș renunța
 6. Altceva
 7. Nu știu
 
-### Cât de de acord ești ca taxele pe produsele cu nicotină să crească în toată Uniunea Europeană?
+### În ce măsură ești de acord ca taxele pe produsele cu nicotină să crească în toată Uniunea Europeană?
 
 | id | de-acord-taxe |
 |---|---|
@@ -36,7 +36,7 @@
 | measures | opinion |
 | scale | Deloc de acord … Total de acord |
 
-### În ultimele 12 luni, cât de des ai văzut în localitatea ta țigări de contrabandă vândute?
+### În ultimele 12 luni, cât de des ai văzut vânzându-se țigări de contrabandă în localitatea ta?
 
 | id | contrabanda |
 |---|---|
@@ -50,20 +50,10 @@
 4. Des
 5. Nu știu
 
-### Cât de îngrijorat(ă) ești de cât de mult folosesc tinerii țigările electronice?
+### Cât de îngrijorat(ă) ești de folosirea țigărilor electronice de către tineri?
 
 | id | tineri-ingrijorare |
 |---|---|
 | type | scale |
 | measures | opinion |
 | scale | Deloc îngrijorat(ă) … Foarte îngrijorat(ă) |
-
-### Cât de mult ar conta pentru tine o scumpire de 8 lei la un pachet de țigări?
-
-| id | cat-conteaza |
-|---|---|
-| type | scale |
-| measures | expectation |
-| where | romania |
-| scale | Deloc … Foarte mult |
-| na | Nu cumpăr țigări |

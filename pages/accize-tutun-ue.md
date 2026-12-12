@@ -35,49 +35,51 @@ Pentru prima dată, regulile UE privind taxele pe tutun cuprind și aceste produ
 > „În cazul pliculețelor cu nicotină, statele membre vor trebui să introducă o taxare, dar nu există deocamdată un nivel minim convenit.” [1]
 > „Statele membre au convenit să includă, pentru prima dată în domeniul de aplicare al directivei, lichidele pentru țigări electronice, tutunul încălzit, pliculețele cu nicotină și alte produse pe bază de nicotină.” [4]
 
-### România e deja peste minimul de azi
+### România, între minimul vechi și cel nou
 tip: comparație
 - Minimul UE acum: 90 euro
 - România acum: 134 euro
 - Minimul UE nou: 200 euro
-la 1.000 de țigări. România cere deja puțin peste 134 de euro, scrie Gândul.
+la 1.000 de țigări. România cere deja peste 134 de euro, scrie Gândul.
 > „România are deja o acciză la țigări de peste 134 de euro pentru 1.000 de unități, peste minimul european actual.” [2]
 > „Miniștrii Finanțelor din UE au convenit să majoreze de peste două ori acciza minimă la țigări, de la 90 la 200 de euro pentru 1.000 de unități, începând cu 1 iulie 2028.” [2]
 
 ### Cât ar putea costa un pachet
 tip: cifră
 - 8,35 lei
-în plus la un pachet, față de prețul de acum, dacă acciza ar urca la 200 de euro, calculează Gândul. Scumpirile anuale deja programate în România ar acoperi creșterea în două etape, până la 1 iulie 2028.
+în plus la un pachet, față de prețul de acum, ar însemna o acciză de 200 de euro, calculează Gândul. Tot Gândul scrie că scumpirile anuale deja programate în România includ această creștere, în două etape, până la 1 iulie 2028.
 > „Creșterea pragului la 200 de euro ar însemna o scumpire de 8,35 lei pentru un pachet, față de prețul actual.” [2]
 > „Totuși, majorările anuale programate în România vor absorbi această creștere în 2 etape, până la 1 iulie 2028.” [2]
 
-### Mai puține țigări peste graniță
+### Țigări aduse din altă țară UE
 tip: text
-Cantitatea de țigări pe care o poți aduce dintr-o țară UE în alta ca fiind pentru tine ar scădea de la 800 la 200 sau 300, după cum decide fiecare țară.
+Până la cât sunt considerate de obicei pentru tine țigările aduse din altă țară UE: limita orientativă ar scădea de la 800 la 200 sau 300, după cum decide fiecare țară.
 > „O altă schimbare privește transportul țigărilor între țările Uniunii, cantitatea orientativă până la care acestea sunt considerate cumpărături pentru consum propriu, va scădea de 800 la 200 sau 300 de țigări, în funcție de opțiunea statului membru.” [1]
 
 ### De ce, după UE
 tip: listă
 - Taxele minime n-au ținut pasul cu inflația
 - Diferențele dintre țări îi trimit pe oameni peste graniță după țigări
-- Produsele noi pot fi o poartă spre fumat pentru tineri
+- Sănătatea oamenilor, mai ales a tinerilor
 - Comerțul ilegal: pierderi de 13 miliarde de euro pe an
-Așa explică schimbarea Consiliul UE, instituția în care stau miniștrii țărilor membre.
+Primele trei motive le dă Consiliul UE, instituția în care stau miniștrii țărilor membre. Cifra despre comerțul ilegal e de la Radio România Actualități.
+> „Reformele sunt menite să sprijine sănătatea publică, în special protecția tinerilor noștri, asigurând în același timp o abordare mai coerentă în cadrul pieței unice a UE” [3]
 > „Consiliul UE susține că actualele accize minime la tutun nu au ținut pasul cu inflația și puterea de cumpărare.” [2]
 > „Diferențele mari de taxe între state încurajează cumpărăturile transfrontaliere și limitează eforturile de reducere a consumului de tutun.” [2]
-> „Acestea sunt considerate o posibilă poartă către fumatul convențional, în special în rândul tinerilor .” [2]
 > „Miza Bruxelles-ului este și combaterea comerțului ilegal cu tutun, care provoacă pierderi fiscale estimate la 13 miliarde de euro anual, dar și reducerea consumului de nicotină.” [1]
 
 ### Ce urmează
 tip: cronologie
 - Acum: acordul miniștrilor de finanțe
-- Apoi: părerea Parlamentului European
-- 30 iunie 2028: regulile intră în legile fiecărei țări
+- Apoi: e consultat Parlamentul European
+- Până la 30 iunie 2028: țările trec regulile în legile lor
+- 1 iulie 2028: încep creșterile
 - 2032: taxele ajung la nivelul întreg
 Creșterea vine treptat, în patru ani.
 > „Miniștrii de finanțe din statele membre au ajuns, la Bruxelles, la un acord asupra revizuirii directivei europene privind accizele la tutun.” [1]
 > „După consultarea Parlamentului European, Consiliul UE va putea adopta oficial noile reguli.” [2]
 > „Statele membre trebuie să le introducă în legislația națională până la 30 iunie 2028.” [2]
+> „Miniștrii Finanțelor din UE au convenit să majoreze de peste două ori acciza minimă la țigări, de la 90 la 200 de euro pentru 1.000 de unități, începând cu 1 iulie 2028.” [2]
 > „Taxele vor crește treptat, pe parcursul unei perioade de tranziție de patru ani, urmând să ajungă la nivelul integral în 2032.” [2]
 
 ## Articol
@@ -108,21 +110,23 @@ Pentru prima dată, regulile UE cuprind și lichidele pentru țigări electronic
 
 ### Ce înseamnă în România
 
-România cere deja o acciză de peste 134 de euro la 1.000 de țigări, mai mult decât minimul european de acum, scrie Gândul. Ziarul calculează că, dacă acciza ar urca la 200 de euro, un pachet s-ar scumpi cu 8,35 lei față de prețul de acum. Tot Gândul scrie că scumpirile anuale deja programate în România ar acoperi această creștere în două etape, până la 1 iulie 2028.
+România cere deja o acciză de peste 134 de euro la 1.000 de țigări, mai mult decât minimul european de acum, scrie Gândul. Ziarul calculează că o acciză de 200 de euro ar însemna un pachet mai scump cu 8,35 lei față de prețul de acum. Tot Gândul scrie că scumpirile anuale deja programate în România includ această creștere, în două etape, până la 1 iulie 2028.
 > „România are deja o acciză la țigări de peste 134 de euro pentru 1.000 de unități, peste minimul european actual.” [2]
 > „Creșterea pragului la 200 de euro ar însemna o scumpire de 8,35 lei pentru un pachet, față de prețul actual.” [2]
 > „Totuși, majorările anuale programate în România vor absorbi această creștere în 2 etape, până la 1 iulie 2028.” [2]
 
-[card: România e deja peste minimul de azi]
+[card: România, între minimul vechi și cel nou]
 
-Se schimbă și cât poți aduce dintr-o țară UE în alta. Cantitatea de țigări considerată de obicei pentru tine, nu pentru vânzare, ar scădea de la 800 la 200 sau 300, după cum decide fiecare țară.
+Se schimbă și cât poți aduce dintr-o țară UE în alta. Limita orientativă până la care țigările aduse sunt considerate pentru tine, nu pentru vânzare, ar scădea de la 800 la 200 sau 300, după cum decide fiecare țară.
 > „O altă schimbare privește transportul țigărilor între țările Uniunii, cantitatea orientativă până la care acestea sunt considerate cumpărături pentru consum propriu, va scădea de 800 la 200 sau 300 de țigări, în funcție de opțiunea statului membru.” [1]
 
-[card: Mai puține țigări peste graniță]
+[card: Țigări aduse din altă țară UE]
 
 ### De ce
 
-Consiliul UE, instituția în care se întâlnesc miniștrii țărilor membre, spune că taxele minime de acum nu au ținut pasul cu inflația. Taxele diferă mult de la o țară la alta, iar asta îi face pe oameni să cumpere țigări din țările cu taxe mai mici. Consiliul spune și că produsele noi pot fi o poartă spre fumat, mai ales pentru tineri. Radio România Actualități adaugă că UE vrea să combată comerțul ilegal cu tutun, care aduce pierderi la buget estimate la 13 miliarde de euro pe an, și să scadă consumul de nicotină.
+Consiliul UE, instituția în care se întâlnesc miniștrii țărilor membre, spune că taxele minime de acum nu au ținut pasul cu inflația. Taxele diferă mult de la o țară la alta, iar asta îi face pe oameni să cumpere țigări din țările cu taxe mai mici. Consiliul spune că schimbările sunt pentru sănătatea oamenilor, mai ales a tinerilor. Gândul scrie că produsele noi sunt considerate o posibilă poartă spre fumat, mai ales pentru tineri. Radio România Actualități adaugă că UE vrea să combată comerțul ilegal cu tutun, care aduce pierderi la buget estimate la 13 miliarde de euro pe an, și să scadă consumul de nicotină. Tot postul de radio scrie că tutunul provoacă în UE aproximativ 535 de mii de decese pe an. Articolele nu citează pe nimeni care să se opună măsurii.
+> „Reformele sunt menite să sprijine sănătatea publică, în special protecția tinerilor noștri, asigurând în același timp o abordare mai coerentă în cadrul pieței unice a UE” [3]
+> „În Uniunea Europeană, tutunul provoacă aproximativ 535 de mii de decese în fiecare an.” [1]
 > „Consiliul UE susține că actualele accize minime la tutun nu au ținut pasul cu inflația și puterea de cumpărare.” [2]
 > „Diferențele mari de taxe între state încurajează cumpărăturile transfrontaliere și limitează eforturile de reducere a consumului de tutun.” [2]
 > „Acestea sunt considerate o posibilă poartă către fumatul convențional, în special în rândul tinerilor .” [2]
@@ -132,8 +136,9 @@ Consiliul UE, instituția în care se întâlnesc miniștrii țărilor membre, s
 
 ### Ce urmează
 
-Acordul nu e încă lege. Parlamentul European trebuie să-și spună părerea, apoi Consiliul UE poate adopta oficial regulile. Țările au timp până la 30 iunie 2028 să le treacă în legile lor. Taxele cresc treptat, în patru ani, și ajung la nivelul întreg în 2032.
+Acordul nu e încă lege. Gândul scrie că, după consultarea Parlamentului European, Consiliul UE poate adopta oficial regulile. Radio România Actualități scrie că e nevoie și de acordul Parlamentului European. Țările au timp până la 30 iunie 2028 să le treacă în legile lor. Taxele cresc treptat, în patru ani, și ajung la nivelul întreg în 2032.
 > „După consultarea Parlamentului European, Consiliul UE va putea adopta oficial noile reguli.” [2]
+> „Pentru intrarea în vigoare este nevoie, însă, și de acordul Parlamentului European.” [1]
 > „Statele membre trebuie să le introducă în legislația națională până la 30 iunie 2028.” [2]
 > „Taxele vor crește treptat, pe parcursul unei perioade de tranziție de patru ani, urmând să ajungă la nivelul integral în 2032.” [2]
 
