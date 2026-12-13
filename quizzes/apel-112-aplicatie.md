@@ -11,12 +11,13 @@
 3. Nu
 4. Nu știu
 
-### În ultimele 12 luni, de câte ori ai sunat la 112?
+### În ultimele 12 luni, de câte ori ai sunat la 112 în România?
 
 | id | apeluri-112 |
 |---|---|
 | type | single |
 | measures | experience |
+| where | romania |
 
 1. Niciodată
 2. O dată
@@ -29,6 +30,7 @@
 |---|---|
 | type | single |
 | measures | expectation |
+| where | romania |
 
 1. Aș suna la 112
 2. Aș folosi aplicația Apel 112
@@ -44,9 +46,10 @@
 | measures | opinion |
 | na | Nu am telefon inteligent |
 
-1. Da
-2. Nu
-3. Nu știu
+1. Le-am trecut deja
+2. Da
+3. Nu
+4. Nu știu
 
 ### Câtă încredere ai că datele despre sănătatea ta dintr-o aplicație a statului sunt păstrate în siguranță?
 
@@ -54,5 +57,5 @@
 |---|---|
 | type | scale |
 | measures | trust |
-| scale | Deloc … Foarte multă |
+| scale | Nicio încredere … Foarte multă încredere |
 | outlook | 1: -1, 2: -0.5, 3: 0, 4: 0.5, 5: 1 |

@@ -52,7 +52,7 @@ Oamenii care nu aud sau nu pot vorbi pot cere ajutor printr-un apel video, cu un
 ### Unde ești, la fiecare 30 de secunde
 tip: cifră
 - 30 de secunde
-La un apel, aplicația trimite singură locația ta și o tot actualizează. Trimite și ce ai trecut în profil: grupa de sânge, alergii, boli sau o dizabilitate.
+Pe toată durata unui apel, aplicația îți trimite singură locația și o actualizează. Trimite și ce ai trecut în profil: grupa de sânge, alergii, alte date medicale sau o dizabilitate.
 > „La inițierea apelului, aplicația transmite automat locația ta exactă, actualizată la fiecare 30 de secunde.” [2]
 > „Sunt transmise și informațiile completate în profil, precum grupa sanguină, alergiile, datele medicale sau informațiile despre eventuale dizabilități.” [4]
 
@@ -62,21 +62,22 @@ tip: listă
 - Îți completezi profilul
 - Îi dai voie la cameră, microfon și locație
 - Ții pornite internetul și locația
-Totul se face din timp, înainte să ai nevoie. Datele tale ajung la 112 doar când începi un apel de urgență.
+Totul se face din timp, înainte să ai nevoie. Potrivit autorităților, datele tale ajung la 112 doar când începi un apel de urgență.
 > „Este important să o instalezi și să îți completezi profilul din timp, înainte să apară o urgență.” [5]
 > „Acordă permisiunile pentru cameră, microfon și localizare și păstrează active conexiunea la internet și serviciile de localizare.” [5]
 > „Datele sunt protejate prin parolă și sunt transmise către Serviciul 112 numai în momentul inițierii unui apel de urgență.” [4]
 
 ## Articol
 
-Apel 112 este o aplicație pentru telefon prin care poți chema ajutorul într-o urgență: ambulanța, poliția, SMURD (echipajele de urgență și descarcerare), pompierii, jandarmeria sau Salvamont. E gratuită și se descarcă din App Store sau Google Play. Acum, Guvernul a prezentat-o din nou, împreună cu 112 NG, noua versiune a sistemului 112.
+Apel 112 este o aplicație pentru telefon prin care poți chema ajutorul într-o urgență: ambulanța, poliția, SMURD (echipajele de urgență și descarcerare), pompierii, jandarmeria sau Salvamont. E gratuită și se descarcă din App Store sau Google Play. Acum, Guvernul a prezentat-o, împreună cu 112 NG, noua versiune a sistemului 112.
 > „Prin intermediul aplicației pot fi solicitate intervenții ale Ambulanței, Poliției, SMURD (Serviciul Mobil de Urgență, Reanimare și Descarcerare), Pompierilor, Jandarmeriei și echipajelor Salvamont.” [1]
 > „Aplicația Apel112 este gratuită și poate fi descărcată din magazinele App Store și Google Play.” [3]
 > „Serviciul de Telecomunicații Speciale (STS) a lansat sistemul 112 NG și aplicația mobilă Apel112, care oferă noi modalități de solicitare a ajutorului în situații de urgență, anunță Guvernul României.” [5]
 
 [card: O aplicație pentru urgențe]
 
-Aplicația e făcută de Serviciul de Telecomunicații Speciale (STS), instituția care o administrează. Realitatea scrie că STS a anunțat încă din 1 iunie 2026 că aplicația funcționează, gândită mai ales pentru oamenii care nu aud sau nu pot vorbi. Gândul scrie că acum STS a lansat 112 NG și a adus actualizări aplicației.
+Aplicația a fost construită de Serviciul de Telecomunicații Speciale (STS), instituția statului care o și administrează. Realitatea scrie că STS a anunțat încă din 1 iunie 2026 că aplicația funcționează, gândită mai ales pentru oamenii care nu aud sau nu pot vorbi. Gândul scrie că acum STS a lansat 112 NG și a adus actualizări aplicației.
+> „O nouă aplicație mobilă denumită „Apel 112”, construită de STS, schimbă modul în care sunt gestionate urgențele în România.” [2]
 > „Soluția este administrată de Serviciul de Telecomunicații Speciale (STS), iar printre facilitățile prezentate în manualul de utilizare se numără transmiterea localizării, apelul silențios și actualizarea periodică a poziției utilizatorului.” [1]
 > „Potrivit unui comunicat transmis de Serviciul de Telecomunicații Speciale (STS) la 1 iunie 2026, instituția a operaționalizat aplicația mobilă Apel 112 în cadrul arhitecturii Next Generation 112.” [1]
 > „Aceasta este destinată în special persoanelor cu deficiențe de auz și/sau vorbire și le permite să contacteze serviciul de urgență prin mai multe modalități de comunicare.” [1]
@@ -95,7 +96,7 @@ Cine e în pericol și nu poate vorbi fără să se pună într-un pericol mai m
 
 [card: Când nu poți vorbi]
 
-Oamenii care nu aud sau nu pot vorbi pot vorbi cu operatorul printr-un apel video, cu ajutorul unui interpret în limbajul semnelor. Interpretul e disponibil 24 de ore din 24.
+Oamenii care nu aud sau nu pot vorbi pot comunica cu operatorul printr-un apel video, cu ajutorul unui interpret în limbajul semnelor. Interpretul e disponibil 24 de ore din 24.
 > „Persoanele cu deficiențe de auz sau de vorbire pot comunica, în timpul apelului video, cu ajutorul unui interpret autorizat în limbajul semnelor, disponibil 24 de ore din 24.” [2]
 
 [card: Interpret în limbajul semnelor]
