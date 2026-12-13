@@ -1,8 +1,8 @@
 ---
 title: Ultimii bani din PNRR
-summary: Din ultimele două cereri din PNRR, România primește acum 4,26 miliarde de euro net. Alte 2,17 miliarde sunt suspendate, nu pierdute.
+summary: Din ultimele două cereri din PNRR, România urmează să primească 4,26 miliarde de euro. Alte 2,17 miliarde sunt suspendate până în 2027.
 tags: [bani, economie]
-date: 2026-12-12
+date: 2026-12-11
 image:
   src: /photos/pnrr-ultima-cerere.jpg
   alt: Clădirea Comisiei Europene din Bruxelles
@@ -15,7 +15,25 @@ quiz: pnrr-ultima-cerere
 
 ## Carduri
 
-### Ultima cerere, aprobată în parte
+### Ce a decis Comisia
+tip: comparație
+- Aprobat, cu avansul: 6,53 miliarde de euro
+- Suspendat: 2,17 miliarde de euro
+din ultimele două cereri, a cincea și a șasea, potrivit ministerului care coordonează PNRR. Plata mai trece pe la un comitet care asistă Comisia. Pentru banii suspendați, decizia finală vine în 2027.
+> „Pentru restul sumelor, proiectele de acte de punere în aplicare, care vor fi supuse comitetului care asistă Comisia, vor prevedea plata sumei de 6,53 miliarde de euro.” [6]
+> „După deducerea prefinanțării primite anterior, de 2,27 miliarde de euro, suma netă de încasat este de 4,26 miliarde de euro.” [6]
+> „În urma evaluării, Comisia Europeană a identificat 29 de jaloane și ținte care nu au fost îndeplinite în mod satisfăcător și a decis suspendarea termenului de plată pentru suma de 2,17 miliarde de euro, reprezentând 24,93% din valoarea totală solicitată prin cele două cereri”, se menționează în comunicat.” [6]
+> „Această măsură nu reprezintă o decizie finală privind reducerea fondurilor, transmite Ministerul Investițiilor și Proiectelor Europene.” [8]
+> „după 11 februarie 2027 - analiza observațiilor de către Comisie în termen de 60 de zile, urmată de decizia finală a Comisiei privind sumele pentru care termenul de plată a fost suspendat.” [7]
+
+### Tot PNRR-ul, la final
+tip: parte
+- 86,88%
+din banii rămași în PNRR după ce planul a fost micșorat de trei ori ajung să fie primiți după aceste plăți, spune ministerul. Banii suspendați nu sunt socotiți aici.
+> „Cu aceste plăți, totalul sumelor primite de România din PNRR, inclusiv prefinanțarea, va ajunge la 17,47 miliarde euro, adică 86,88% din alocarea totală de 20,11 miliarde euro” , precizează MIPE.” [7]
+> „Planul a fost renegociat de trei ori, în 2023, 2025 și 2026, iar valoarea totală a finanțării a fost redusă cu aproximativ 9,1 miliarde de euro.” [7]
+
+### Prima evaluare, în noiembrie
 tip: cifră
 - 6 miliarde de euro
 cere România în ultima tranșă din PNRR, planul prin care Uniunea Europeană dă bani pentru reforme și investiții. Comisia Europeană a aprobat cererea doar în parte, într-o primă evaluare.
@@ -23,7 +41,7 @@ cere România în ultima tranșă din PNRR, planul prin care Uniunea Europeană 
 > „Cererea depusă de România pe 30 septembrie, a șasea și ultima din Planul Național de Redresare și Reziliență, are o valoare de aproximativ 6 miliarde de euro.” [5]
 > „Este vorba însă de o evaluare preliminară – primul pas din procesul de validare a cererii de plată.” [2]
 
-### Pașii pentru ultima tranșă
+### În noiembrie: pașii verificați
 tip: listă
 - Acceptați: 81 din 104
 - Jaloane: 34 din 40
@@ -33,7 +51,7 @@ Jaloanele și țintele sunt pașii promiși pentru această tranșă. Pentru 23 
 > „Comisia Europeană a anunțat luni că 23 dintre cele 104 jaloane și ținte nu au fost îndeplinite integral, fără să precizeze cu cât s-ar putea reduce plata.” [5]
 > „Numărul lor nu indică direct proporția banilor aflați în risc: suma aferentă fiecărui jalon sau fiecărei ținte se stabilește potrivit metodologiei Comisiei Europene.” [3]
 
-### Unde a găsit Comisia probleme
+### În noiembrie: unde au fost probleme
 tip: listă
 - Drumuri noi
 - Stații de încărcare pentru mașini electrice
@@ -47,29 +65,13 @@ Problemele sunt în multe domenii, de la energie și transport la sănătate și
 > „Comisia mai reclamă probleme privind salarizarea angajaților din serviciile publice, modernizarea sistemelor informatice din spitale și reforma structurală a Agenției Naționale de Administrare Fiscală.” [2]
 > „Problemele identificate acoperă mai multe domenii – de la administrație publică, justiție și fiscalitate până la energie, transporturi, digitalizare, politici sociale și sănătate.” [2]
 
-### Ce a trecut de verificare
+### În noiembrie: ce a trecut
 tip: listă
 - 95 de kilometri din autostrada A7, Focșani–Bacău
 - Bani pentru peste 2.000 de școli unde mulți copii riscă să abandoneze
 - Noul sistem informatic al asigurărilor de sănătate
 Comisia a acceptat și multe lucrări și reforme.
 > „Printre investițiile pe care Comisia Europeană le-a validat se numără finalizarea a 95 de kilometri din autostrada A7 între Focșani și Bacău, granturile pentru peste 2.000 de școli cu risc de abandon școlar și noua platformă informatică a asigurărilor de sănătate.” [5]
-
-### Ce a decis Comisia
-tip: comparație
-- De plătit: 6,53 miliarde de euro
-- Suspendat: 2,17 miliarde de euro
-din ultimele două cereri, a cincea și a șasea. După ce se scade avansul primit deja, România încasează acum 4,26 miliarde de euro. Suspendat nu înseamnă, deocamdată, pierdut.
-> „Pentru restul sumelor, proiectele de acte de punere în aplicare, care vor fi supuse comitetului care asistă Comisia, vor prevedea plata sumei de 6,53 miliarde de euro.” [6]
-> „După deducerea prefinanțării primite anterior, de 2,27 miliarde de euro, suma netă de încasat este de 4,26 miliarde de euro.” [6]
-> „În urma evaluării, Comisia Europeană a identificat 29 de jaloane și ținte care nu au fost îndeplinite în mod satisfăcător și a decis suspendarea termenului de plată pentru suma de 2,17 miliarde de euro, reprezentând 24,93% din valoarea totală solicitată prin cele două cereri”, se menționează în comunicat.” [6]
-> „Această măsură nu reprezintă o decizie finală privind reducerea fondurilor, transmite Ministerul Investițiilor și Proiectelor Europene.” [8]
-
-### Tot PNRR-ul, la final
-tip: parte
-- 86,88%
-din cele 20,11 miliarde de euro alocate României prin PNRR ajung să fie primite, adică 17,47 miliarde, după aceste plăți. Banii suspendați nu sunt socotiți aici.
-> „Cu aceste plăți, totalul sumelor primite de România din PNRR, inclusiv prefinanțarea, va ajunge la 17,47 miliarde euro, adică 86,88% din alocarea totală de 20,11 miliarde euro” , precizează MIPE.” [7]
 
 ### Ce urmează
 tip: cronologie
@@ -93,7 +95,7 @@ Luni, 30 noiembrie, Comisia Europeană, instituția care conduce zi de zi Uniune
 > „Evaluarea preliminară, anunțată luni, 30 noiembrie, lasă deschisă posibilitatea unor observații din partea autorităților române, însă suma care ar putea fi pierdută nu este cunoscută deocamdată.” [3]
 > „La 16 noiembrie, Comisia Europeană a prezentat evaluarea celei de-a cincea cereri de plată, în valoare de 2,67 miliarde de euro.” [3]
 
-[card: Ultima cerere, aprobată în parte]
+[card: Prima evaluare, în noiembrie]
 
 ### Ce a verificat Comisia
 
@@ -102,45 +104,46 @@ Pentru fiecare tranșă, România trebuie să facă anumiți pași, numiți jalo
 > „Comisia Europeană a anunțat luni că 23 dintre cele 104 jaloane și ținte nu au fost îndeplinite integral, fără să precizeze cu cât s-ar putea reduce plata.” [5]
 > „Numărul lor nu indică direct proporția banilor aflați în risc: suma aferentă fiecărui jalon sau fiecărei ținte se stabilește potrivit metodologiei Comisiei Europene.” [3]
 
-[card: Pașii pentru ultima tranșă]
+[card: În noiembrie: pașii verificați]
 
 Problemele sunt în multe domenii. Unele drumuri noi și stațiile de încărcare pentru mașini electrice au întârzieri. La fel panourile solare cu baterii pentru case și renovarea locuințelor și a clădirilor publice, ca să consume mai puțină energie. Comisia mai vede probleme la legea salariilor de la stat, la sistemele informatice din spitale și la reorganizarea Agenției Naționale de Administrare Fiscală (ANAF), instituția care strânge taxele. Știrile ProTV scrie că legea salariilor de la stat nu există încă.
 > „Printre deficiențele semnalate se numără întârzieri sau neîndeplinirea unor obligații privind construcția de drumuri și instalarea stațiilor de încărcare pentru mașini electrice, decarbonizarea, montarea de panouri solare și sisteme de stocare a energiei pentru gospodării, precum și renovarea energetică a locuințelor și clădirilor publice.” [2]
 > „Comisia mai reclamă probleme privind salarizarea angajaților din serviciile publice, modernizarea sistemelor informatice din spitale și reforma structurală a Agenției Naționale de Administrare Fiscală.” [2]
 > „Pentru cererea de plată numărul șase, oficialii de la Bruxelles au constatat că jalonul integrității, care include controversatul „amendament Fritz”, este îndeplinit „satisfăcător”, dar legea salarizării bugetare nu există.” [4]
 
-[card: Unde a găsit Comisia probleme]
+[card: În noiembrie: unde au fost probleme]
 
 Alte lucrări au trecut de verificare. Printre ele sunt 95 de kilometri din autostrada A7, între Focșani și Bacău, banii pentru peste 2.000 de școli unde mulți copii riscă să abandoneze și noul sistem informatic al asigurărilor de sănătate.
 > „Printre investițiile pe care Comisia Europeană le-a validat se numără finalizarea a 95 de kilometri din autostrada A7 între Focșani și Bacău, granturile pentru peste 2.000 de școli cu risc de abandon școlar și noua platformă informatică a asigurărilor de sănătate.” [5]
 
-[card: Ce a trecut de verificare]
+[card: În noiembrie: ce a trecut]
 
 ### Ce a decis Comisia
 
-Pe 11 decembrie, Comisia a trimis României evaluarea finală pentru ultimele două cereri, a cincea și a șasea. Pentru 29 de jaloane și ținte, Comisia spune că nu au fost îndeplinite cum trebuie. De aceea a suspendat plata a 2,17 miliarde de euro, adică 24,93% din cât a cerut România în cele două cereri.
+Pe 11 decembrie, potrivit Ministerului Investițiilor și Proiectelor Europene, care coordonează PNRR, Comisia a trimis României rezultatul evaluării ultimelor două cereri, a cincea și a șasea. Pentru 29 de jaloane și ținte din cele două cereri, Comisia spune că nu au fost îndeplinite cum trebuie. De aceea a suspendat plata a 2,17 miliarde de euro, adică 24,93% din cât a cerut România în cele două cereri.
 > „Ministerul Investițiilor și Proiectelor Europene, în calitate de coordonator național al PNRR, a primit astăzi comunicările oficiale ale Comisiei Europene privind evaluarea cererilor de plată nr. 5 și nr. 6, depuse de România la 15 august, respectiv 30 septembrie 2026.” [6]
 > „Calendarul procedurii, începând cu data primirii comunicărilor (11 decembrie 2026), este următorul:” [6]
 > „În urma evaluării, Comisia Europeană a identificat 29 de jaloane și ținte care nu au fost îndeplinite în mod satisfăcător și a decis suspendarea termenului de plată pentru suma de 2,17 miliarde de euro, reprezentând 24,93% din valoarea totală solicitată prin cele două cereri”, se menționează în comunicat.” [6]
 
-Restul, 6,53 miliarde de euro, urmează să fie plătit. Din el se scade avansul primit deja la începutul programului, de 2,27 miliarde. Rămân 4,26 miliarde de euro pe care România îi încasează acum.
+Restul, 6,53 miliarde de euro, urmează să fie plătit, după ce trece și pe la comitetul care asistă Comisia. Din el se scade avansul primit deja, de 2,27 miliarde. Rămân 4,26 miliarde de euro pe care România urmează să-i încaseze.
 > „Pentru restul sumelor, proiectele de acte de punere în aplicare, care vor fi supuse comitetului care asistă Comisia, vor prevedea plata sumei de 6,53 miliarde de euro.” [6]
 > „După deducerea prefinanțării primite anterior, de 2,27 miliarde de euro, suma netă de încasat este de 4,26 miliarde de euro.” [6]
 
 [card: Ce a decis Comisia]
 
-Banii suspendați nu sunt, deocamdată, pierduți. Ministerul Investițiilor și Proiectelor Europene spune că nu e o decizie finală de tăiere a banilor. România are două luni să trimită explicații și dovezi.
+Ministerul spune că suspendarea nu e o decizie finală de tăiere a banilor. România are două luni să trimită explicații și dovezi.
 > „Această măsură nu reprezintă o decizie finală privind reducerea fondurilor, transmite Ministerul Investițiilor și Proiectelor Europene.” [8]
 > „România are la dispoziție două luni pentru a transmite observații și documente justificative în vederea clarificării constatărilor Comisiei și obținerii plății sumelor suspendate.” [8]
 
-Ministerul spune că o mare parte din probleme vin din verificări prin sondaj: Comisia a luat la rând o parte din lucrări, de exemplu renovări de clădiri, stații de încărcare, panouri solare sau sistemele informatice din spitale, iar dovezile pentru unele dintre ele nu s-au potrivit cu ce raportase România. Altele țin de legi care nu îndeplinesc toate cerințele sau n-au fost publicate la timp, cum sunt legea salariilor de la stat și reforma ANAF, și de lucrări neterminate, cum e autostrada A7.
+Ministerul spune că o mare parte din probleme vin din verificări prin sondaj: Comisia a luat la rând o parte din lucrări, de exemplu renovări de clădiri, stații de încărcare, panouri solare, sistemele informatice din spitale sau mandatele din consiliile firmelor statului, iar dovezile pentru unele dintre ele nu s-au potrivit cu ce raportase România. Altele țin de legi care nu îndeplinesc toate cerințele sau n-au fost publicate la timp, cum sunt legea salariilor de la stat și reforma ANAF, și de lucrări neterminate sau sub nivelul cerut, printre care o parte legată de autostrada A7. În noiembrie, Comisia validase 95 de kilometri din A7, între Focșani și Bacău.
 > „Reprezentanții ministerului subliniază că o parte importantă a constatărilor privește ținte verificate de Comisie prin eșantionare (renovarea energetică a clădirilor, punctele de reîncărcare, panourile fotovoltaice, renovarea locuințelor, infrastructura informatică a spitalelor și mandatele din consiliile întreprinderilor de stat).” [6]
 > „În aceste cazuri, dovezile prezentate pentru o parte din unitățile verificate nu au corespuns datelor raportate de România.” [6]
 > „Celelalte situații privesc acte normative care nu îndeplinesc toate cerințele sau nu au fost publicate până la 31 august 2026 (remunerarea în sectorul public, reforma ANAF, hidrogenul, zonele de accelerare), investiții nefinalizate sau cu realizări sub nivelul cerut (autostrada A7, centrele medicale, infrastructura universitară, ECRIS V) și aplicarea insuficientă a unor reforme (testul IMM, registrul terenurilor statului, scoaterea din operare a capacităților pe cărbune și lignit, dezinstituționalizarea, ruta profesională).” [6]
+> „Printre investițiile pe care Comisia Europeană le-a validat se numără finalizarea a 95 de kilometri din autostrada A7 între Focșani și Bacău, granturile pentru peste 2.000 de școli cu risc de abandon școlar și noua platformă informatică a asigurărilor de sănătate.” [5]
 
 ### Tot PNRR-ul
 
-După aceste plăți, România va fi primit din PNRR 17,47 miliarde de euro, adică 86,88% din cele 20,11 miliarde alocate. La început, în 2021, alocarea era de aproximativ 29,2 miliarde de euro. Planul a fost renegociat de trei ori, în 2023, 2025 și 2026, iar suma a scăzut cu aproximativ 9,1 miliarde. Din cele 20,11 miliarde de la final, o parte sunt bani nerambursabili, iar restul sunt împrumuturi.
+După aceste plăți, România va fi primit din PNRR 17,47 miliarde de euro, adică 86,88% din cele 20,11 miliarde alocate. La început, în 2021, alocarea era de aproximativ 29,2 miliarde de euro. Planul a fost renegociat de trei ori, în 2023, 2025 și 2026, iar suma a scăzut cu aproximativ 9,1 miliarde.
 > „Cu aceste plăți, totalul sumelor primite de România din PNRR, inclusiv prefinanțarea, va ajunge la 17,47 miliarde euro, adică 86,88% din alocarea totală de 20,11 miliarde euro” , precizează MIPE.” [7]
 > „România a avut inițial o alocare de aproximativ 29,2 miliarde de euro, la aprobarea PNRR în 2021.” [7]
 > „Planul a fost renegociat de trei ori, în 2023, 2025 și 2026, iar valoarea totală a finanțării a fost redusă cu aproximativ 9,1 miliarde de euro.” [7]
@@ -148,7 +151,7 @@ După aceste plăți, România va fi primit din PNRR 17,47 miliarde de euro, adi
 
 [card: Tot PNRR-ul, la final]
 
-Banii contează pentru bugetul țării. Ministerul Finanțelor spune că ținta de deficit de 6,2% din PIB, adică cât cheltuie statul peste ce încasează, depinde de primirea acestor bani până la sfârșitul anului. Dacă banii europeni nu mai vin, lucrările deja plătite rămân în grija statului.
+Banii contează pentru bugetul țării. În noiembrie, Ministerul Finanțelor spunea că ținta de deficit de 6,2% din PIB, adică cât cheltuie statul peste ce încasează, depinde de primirea acestor bani până la sfârșitul anului. Dacă banii europeni nu mai vin, lucrările deja plătite rămân în grija statului.
 > „Potrivit Ministerului Finanțelor, încadrarea în ținta de deficit de 6,2% din PIB depinde de încasarea până la sfârșitul anului a granturilor din ultimele două cereri de plată.” [5]
 > „În cazul granturilor, cheltuielile deja efectuate pentru investiții pot pune presiune suplimentară pe deficitul bugetar dacă finanțarea europeană nu mai este încasată, iar costurile rămân în sarcina statului.” [3]
 
