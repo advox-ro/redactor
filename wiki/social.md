@@ -1,7 +1,7 @@
 ---
 title: "Costul vieții, sărăcie și protecție socială"
 summary: "Sărăcia a scăzut până în 2025, dar rămâne printre cele mai ridicate din UE; scumpirile la energie și înghețarea pensiilor și alocațiilor apasă din 2025."
-updated: 2026-10-17
+updated: 2026-12-13
 order: 3
 ---
 
@@ -157,6 +157,9 @@ Guvernul Bolojan a fost demis prin moțiune de cenzură pe 5 mai 2026 (281 de vo
 | Creșterea prețului locuințelor | +12,1% an/an | T2 2026 | +4,7% | [27] |
 | Cheltuieli cu protecția socială | 18,3% din PIB | 2024 | 28,6% | [13] |
 | Reducerea sărăciei prin transferuri (fără pensii) | 21,7% | 2025 | 33,2% | [14] |
+| Pensionari în sistemul public de pensii (CNPP), la final de lună | 4.674.547 | oct. 2026 | – | [34][35] |
+| Pensia medie (CNPP) | 2.786 lei/lună | oct. 2026 | – | [34][35] |
+| Pensia medie: limită de vârstă / pensionari cu perioade lucrate în agricultură | 3.120 lei / 707 lei | oct. 2026 | – | [34][35] |
 
 ## Idei de întrebări pentru chestionar
 
@@ -211,3 +214,5 @@ Guvernul Bolojan a fost demis prin moțiune de cenzură pe 5 mai 2026 (281 de vo
 31. Arhiva etichetei „pensii” (articole din 7 septembrie 2025, 2 și 23 octombrie 2025, 18 februarie 2026, 19 aprilie 2026) — G4Media, consultat 17 octombrie 2026. https://www.g4media.ro/tag/pensii
 32. Arhiva etichetei „pensii speciale” (articole din octombrie 2025 – iulie 2026) — G4Media, consultat 17 octombrie 2026. https://www.g4media.ro/tag/pensii-speciale
 33. România: risc de sărăcie, comparații UE (date Eurostat 2025) — Playtech.ro, 2026. https://playtech.ro/2026/romania-printre-tarile-ue-cu-cel-mai-mare-risc-de-saracie-anul-trecut-datele-eurostat-arata-un-decalaj-ingrijorator/
+34. Casa de Pensii: La finele lunii octombrie erau 4.674.547 de pensionari. Pensia medie a fost de 2.786 de lei — G4Media (preluare AGERPRES), 13 decembrie 2026. https://www.g4media.ro/casa-de-pensii-la-finele-lunii-octombrie-erau-4-674-547-de-pensionari-pensia-medie-a-fost-de-2-786-de-lei.html
+35. Câți pensionari avea România în octombrie 2026. Pensia medie a fost de 2.786 de lei — Știrile ProTV (preluare AGERPRES), 13 decembrie 2026. https://stirileprotv.ro/stiri/financiar/cati-pensionari-avea-romania-in-octombrie-2026-pensia-medie-a-fost-de-2-786-de-lei.html
