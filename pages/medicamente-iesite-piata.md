@@ -1,6 +1,6 @@
 ---
-title: Medicamente care ies de pe piață
-summary: Firmele au anunțat 19 opriri ale vânzării unor medicamente, pentru o vreme sau de tot. Printre ele, anestezice și tratamente pentru cancer.
+title: Medicamente oprite de la vânzare
+summary: Agenția Medicamentului a primit 19 anunțuri noi despre medicamente oprite de la vânzare, pentru o vreme sau de tot. Printre ele, anestezice.
 tags: [sănătate]
 date: 2026-12-13
 stat: { value: "19", label: "anunțuri noi de oprire a vânzării unor medicamente, între 8 și 11 decembrie", quote: "Documentul cuprinde 19 notificări datate în perioada 8-11 decembrie, dintre care cinci au fost înregistrate vineri.", source: 1 }
@@ -19,7 +19,7 @@ quiz: medicamente-iesite-piata
 ### 19 anunțuri noi pe listă
 tip: cifră
 - 19
-Atâtea anunțuri a primit Agenția Medicamentului între 8 și 11 decembrie. În fiecare, o firmă spune că oprește vânzarea unui medicament în România, pentru o vreme sau de tot.
+Atâtea anunțuri a primit Agenția Medicamentului între 8 și 11 decembrie, de la firmele care vând medicamente în România. Ele privesc opriri ale vânzării, pentru o vreme sau de tot.
 > „Documentul cuprinde 19 notificări datate în perioada 8-11 decembrie, dintre care cinci au fost înregistrate vineri.” [1]
 > „Potrivit documentului publicat de ANMDMR, au fost înregistrate 19 notificări în perioada 8-11 decembrie, dintre care cinci au fost transmise vineri.” [2]
 > „Agenția Națională a Medicamentului și a Dispozitivelor Medicale din România (ANMDMR) a actualizat vineri lista medicamentelor pentru care deținătorii autorizațiilor de punere pe piață au notificat întreruperea comercializării, scrie News.ro.” [1]
@@ -28,9 +28,9 @@ Atâtea anunțuri a primit Agenția Medicamentului între 8 și 11 decembrie. Î
 tip: listă
 - Anestezice, folosite în spitale
 - Tratamente pentru cancer
-- Medicamente pentru inimă
-- Medicamente pentru boli ale nervilor și ale creierului
-Unele se folosesc mai ales în spitale, altele se cumpără din farmacii.
+- Medicamente pentru inimă și vasele de sânge
+- Medicamente pentru boli ale sistemului nervos
+Sunt medicamente folosite în spitale și în farmacii.
 > „Mai multe medicamente utilizate în spitalele și farmaciile din România fac obiectul unor noi notificări privind întreruperea temporară sau definitivă a comercializării.” [1]
 > „Printre acestea se numără anestezice, tratamente oncologice, medicamente pentru afecțiuni cardiovasculare și neurologice.” [1]
 > „Printre produsele vizate se regăsesc anestezice utilizate în spitale, tratamente oncologice, precum și medicamente destinate pacienților cu afecțiuni cardiovasculare și neurologice.” [3]
@@ -40,7 +40,7 @@ tip: cronologie
 - Februarie 2027: ar trebui să revină un alt anestezic injectabil cu propofol
 - Iulie 2027: ar trebui să revină anestezicul Profast (propofol)
 - Decembrie 2027: Votrient și Zoladex 3,6 mg nu se mai vând deloc
-Datele sunt estimările firmelor. Votrient e un tratament pentru cancerul de rinichi avansat și pentru unele cancere ale țesuturilor moi.
+Datele de revenire sunt estimate. Opririle din decembrie 2027 sunt definitive. Votrient e un tratament pentru cancerul de rinichi avansat și pentru unele cancere ale țesuturilor moi.
 > „Reluarea comercializării este estimată pentru luna iulie 2027.” [1]
 > „Pentru o altă formulă injectabilă pe bază de propofol, întreruperea este determinată de probleme de fabricație, comercializarea urmând să fie reluată, potrivit estimărilor, în februarie 2027.” [1]
 > „În oncologie, a fost notificată întreruperea definitivă, începând din decembrie 2027, a comercializării medicamentului Votrient (pazopanib), în concentrațiile de 200 mg și 400 mg.” [1]
@@ -51,20 +51,20 @@ Datele sunt estimările firmelor. Votrient e un tratament pentru cancerul de rin
 tip: listă
 - Motive comerciale: Profast, Votrient, Zoladex
 - Probleme la fabricare: celălalt anestezic cu propofol
-Firmele nu au explicat care sunt motivele comerciale.
+Firmele nu au explicat care sunt motivele comerciale. Pentru celelalte anunțuri, articolele nu spun motivul.
 > „Decizia are la bază considerente comerciale ale companiei farmaceutice, care nu sunt detaliate în notificare.” [1]
 > „În ambele cazuri, deciziile au la bază considerente comerciale, fără ca producătorii să detalieze motivele economice sau strategice care au determinat retragerea produselor de pe piața din România.” [1]
 > „În această situație, cauza care a determinat întreruperile de funrizare se referă la dificultățile întâmpinate în procesul de fabricație.” [3]
 
-### Nu înseamnă că s-a terminat
+### Stocurile nu dispar pe loc
 tip: text
-Când o firmă oprește vânzarea, medicamentele deja aduse nu dispar automat. Pot exista și alte medicamente cu aceeași substanță activă, adică același ingredient care tratează.
+Digi24 notează că, atunci când o firmă oprește vânzarea, medicamentele deja aduse nu dispar automat. Pot exista și alte medicamente cu aceeași substanță activă, adică același ingredient care tratează.
 > „Întreruperea comercializării unui anumit medicament nu înseamnă automat epuizarea stocurilor existente sau indisponibilitatea altor produse care conțin aceeași substanță activă.” [1]
 
 ### O listă ținută din 2016
 tip: cifră
 - 811
-de anunțuri de acest fel sunt pe lista Agenției Medicamentului, adunate din iunie 2016 până acum.
+poziții are lista Agenției Medicamentului cu astfel de opriri, adunate din iunie 2016 până acum.
 > „Lista publicată de ANMDMR cuprinde 811 poziții și centralizează notificările privind întreruperile temporare sau definitive ale comercializării medicamentelor, începând din iunie 2016.” [1]
 
 ## Articol
@@ -77,7 +77,7 @@ Agenția Națională a Medicamentului și a Dispozitivelor Medicale (ANMDMR) est
 
 [card: 19 anunțuri noi pe listă]
 
-Unele opriri sunt pentru o vreme, altele de tot. Pe listă sunt anestezice, tratamente pentru cancer și medicamente pentru boli de inimă și ale sistemului nervos. Unele se folosesc în spitale, altele se vând în farmacii.
+Unele opriri sunt pentru o vreme, altele de tot. Pe listă sunt anestezice, tratamente pentru cancer și medicamente pentru boli ale inimii și vaselor de sânge sau ale sistemului nervos. Sunt medicamente folosite în spitale și în farmacii.
 > „Mai multe medicamente utilizate în spitalele și farmaciile din România fac obiectul unor noi notificări privind întreruperea temporară sau definitivă a comercializării.” [1]
 > „Printre acestea se numără anestezice, tratamente oncologice, medicamente pentru afecțiuni cardiovasculare și neurologice.” [1]
 
@@ -91,7 +91,7 @@ Anestezicele se folosesc în spitale, inclusiv în terapie intensivă. Vânzarea
 > „Decizia are la bază considerente comerciale ale companiei farmaceutice, care nu sunt detaliate în notificare.” [1]
 > „Reluarea comercializării este estimată pentru luna iulie 2027.” [1]
 
-Un alt anestezic cu propofol, care se dă prin injecție, lipsește din cauza unor probleme la fabricare. El ar urma să revină în februarie 2027.
+Vânzarea unui alt anestezic cu propofol se oprește pentru o vreme, din cauza unor probleme la fabricare. Ar urma să revină în februarie 2027.
 > „Pentru o altă formulă injectabilă pe bază de propofol, întreruperea este determinată de probleme de fabricație, comercializarea urmând să fie reluată, potrivit estimărilor, în februarie 2027.” [1]
 
 ### Tratamentele pentru cancer
@@ -104,25 +104,25 @@ Votrient (pazopanib), de 200 și de 400 mg, nu se va mai vinde deloc din decembr
 
 [card: Când revin sau când pleacă]
 
+[card: De ce se opresc]
+
 Pentru o vreme se opresc și două concentrații ale medicamentului pentru cancer Trabectedin Accord, de 0,25 mg și de 1 mg. La fel, un medicament cu granisetron, folosit ca să prevină grețurile și vărsăturile de la chimioterapie.
 > „Lista include și întreruperi temporare ale comercializării pentru două concentrații ale medicamentului oncologic Trabectedin Accord (0,25 mg și 1 mg), precum și pentru un medicament pe bază de granisetron, utilizat în prevenirea grețurilor și vărsăturilor asociate chimioterapiei.” [1]
 
-[card: De ce se opresc]
-
 ### Alte medicamente de pe listă
 
-Alte anunțuri privesc medicamente cu venlafaxină, paracetamol care se dă pe venă, acid valproic, amiodaronă, levetiracetam, midazolam și isotretinoină. Pe listă e și un preparat folosit pentru hrănirea pe venă. Pentru o soluție injectabilă cu tramadol, firma a anunțat că are cantități limitate.
+Alte anunțuri privesc medicamente cu aceste substanțe active: venlafaxină, paracetamol care se dă pe venă, acid valproic, amiodaronă, levetiracetam, midazolam și isotretinoină. Pe listă e și un preparat folosit pentru hrănirea pe venă. Pentru o soluție injectabilă cu tramadol, firma a anunțat că are cantități limitate.
 > „Alte notificări vizează medicamente pe bază de venlafaxină, paracetamol intravenos, acid valproic, amiodaronă, levetiracetam, midazolam și isotretinoină, precum și un preparat utilizat în nutriția parenterală.” [1]
 > „Pentru o soluție injectabilă și perfuzabilă pe bază de tramadol au fost notificate cantități limitate.” [1]
 
 ### Ce înseamnă pentru pacienți
 
-Oprirea vânzării unui medicament nu înseamnă automat că s-a terminat ce există deja. Nici că lipsesc alte medicamente cu aceeași substanță activă, adică același ingredient care tratează, vândute sub alt nume.
+Digi24 notează că oprirea vânzării unui medicament nu înseamnă automat că s-a terminat ce există deja. Nici că lipsesc alte medicamente cu aceeași substanță activă, adică același ingredient care tratează, vândute sub alt nume.
 > „Întreruperea comercializării unui anumit medicament nu înseamnă automat epuizarea stocurilor existente sau indisponibilitatea altor produse care conțin aceeași substanță activă.” [1]
 
-[card: Nu înseamnă că s-a terminat]
+[card: Stocurile nu dispar pe loc]
 
-Lista Agenției Medicamentului adună astfel de anunțuri din iunie 2016. Acum are 811 poziții.
+Lista Agenției Medicamentului adună astfel de anunțuri din iunie 2016. Acum are 811 poziții. Articolele nu spun ce face Agenția sau Ministerul Sănătății în legătură cu aceste opriri.
 > „Lista publicată de ANMDMR cuprinde 811 poziții și centralizează notificările privind întreruperile temporare sau definitive ale comercializării medicamentelor, începând din iunie 2016.” [1]
 
 [card: O listă ținută din 2016]
