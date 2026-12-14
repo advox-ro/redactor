@@ -3,7 +3,7 @@ title: Ce s-a scumpit într-un an
 summary: Prețurile au crescut cu 6,7% într-un an, până în noiembrie. Cel mai mult s-au scumpit chiriile, motorina și benzina.
 tags: [bani, prețuri, economie]
 date: 2026-12-14
-stat: { value: "6,7%", label: "au crescut prețurile într-un an, până în noiembrie 2026", quote: "Rata anuală a inflației în luna noiembrie 2026 comparativ cu luna noiembrie 2025 a fost 6,7%.", source: 2 }
+stat: { value: "6,7%", label: "au crescut prețurile într-un an, până în noiembrie 2026", quote: "Rata anuală a inflației a scăzut la 6,7% în noiembrie 2026, de la 6,9% în octombrie", source: 1 }
 image:
   src: /photos/preturi-noiembrie.jpg
   alt: Tarabă din Piața Obor din București, plină de detergenți, hârtie igienică și alte produse pentru casă
@@ -21,8 +21,7 @@ quiz: preturi-noiembrie
 ### Prețurile, cu 6,7% mai mari
 tip: cifră
 - 6,7%
-au crescut prețurile în noiembrie, față de noiembrie 2025. Cresc în continuare, dar puțin mai încet decât în octombrie.
-> „Rata anuală a inflației în luna noiembrie 2026 comparativ cu luna noiembrie 2025 a fost 6,7%.” [2]
+au crescut prețurile în noiembrie, față de aceeași lună a anului trecut. Cresc în continuare, dar puțin mai încet decât în octombrie.
 > „Rata anuală a inflației a scăzut la 6,7% în noiembrie 2026, de la 6,9% în octombrie” [1]
 
 ### Serviciile s-au scumpit cel mai mult
@@ -66,35 +65,34 @@ tip: comparație
 - Pâine: 4,50%
 Atât s-au scumpit într-un an câteva alimente de zi cu zi.
 > „La alimente, cele mai mari creșteri anuale au fost înregistrate la cafea, cu 11,75%, ouă, cu 9,34%, lapte de vacă, cu 8,74%, și ulei comestibil, cu 7,63%.” [1]
-> „Uleiul comestibil este cu 7,63% mai scump decât în noiembrie 2025, în timp ce pâinea s-a scumpit cu 4,50%.” [2]
+> „Alte majorări de preț la alimente se pot constata la pâine, cu 4,50%, la telemeaua de vacă, cu 3,78%, și la cea de oaie, cu 3,74%.” [2]
 
 ### Ce s-a ieftinit
 tip: listă
 - Fructele proaspete: mai ieftine cu 11,7%
 - Mălaiul: mai ieftin cu 2,82%
 - Făina: mai ieftină cu 2,03%
-Sunt mai ieftine decât în noiembrie 2025.
-> „Cea mai importantă ieftinire dintre produsele menționate a fost înregistrată la fructele proaspete, ale căror prețuri au scăzut cu 11,7% față de noiembrie 2025.” [2]
-> „Diminuări de prețuri în noiembrie 2026 față de anul anterior la perioadă se pot constata la făină, cu 2,03%, și la mălai, cu 2,82%.” [3]
+Sunt mai ieftine decât acum un an.
+> „fructele proaspete, și-au diminuat prețul cu 11,7%” [2]
+> „Diminuări de prețuri în noiembrie 2026 față de anul anterior la perioadă se pot constata la făină, cu 2,03%, și la mălai, cu 2,82%.” [2]
 
 ### Față de octombrie
 tip: text
 Într-o lună, prețurile au crescut cu 0,23%. Alimentele s-au scumpit, iar benzina și motorina s-au ieftinit.
-> „În ciuda temperării ratei anuale a inflației, prețurile de consum au continuat să crească în noiembrie, fiind cu 0,23% mai mari decât în luna precedentă.” [2]
+> „Față de luna precedentă, prețurile de consum au crescut cu 0,23%, iar serviciile au consemnat cele mai mari scumpiri anuale, de 10,77%, urmate de mărfurile nealimentare, cu 7,10%, și de alimente, cu 3,54%.” [1]
 > „Față de octombrie, alimentele s-au scumpit în medie cu 0,70%, iar serviciile cu 0,30%.” [1]
 > „În sens opus, benzina s-a ieftinit cu 6,53% față de octombrie, motorina cu 2,26%, iar energia termică cu 7,35%.” [1]
 
 ## Articol
 
-Inflația arată cu cât au crescut prețurile într-un an. În noiembrie, prețurile erau cu 6,7% mai mari decât în noiembrie 2025, arată datele publicate luni de Institutul Național de Statistică (INS), instituția statului care face statisticile țării. În octombrie, creșterea fusese de 6,9%.
+Inflația arată cu cât au crescut prețurile într-un an. În noiembrie, prețurile erau cu 6,7% mai mari decât acum un an, arată datele publicate luni de Institutul Național de Statistică (INS), instituția statului care face statisticile țării. În octombrie, creșterea fusese de 6,9%.
 > „Rata anuală a inflației a scăzut la 6,7% în noiembrie 2026, de la 6,9% în octombrie” [1]
-> „Rata anuală a inflației în luna noiembrie 2026 comparativ cu luna noiembrie 2025 a fost 6,7%.” [2]
 
 [card: Prețurile, cu 6,7% mai mari]
 
 Inflația a scăzut deci de la 6,9% la 6,7%. Asta nu înseamnă că prețurile au scăzut, ci că au crescut puțin mai încet. Față de octombrie, ele au mai crescut cu 0,23%. Alimentele s-au scumpit într-o lună cu 0,70%, iar serviciile cu 0,30%.
 > „Rata anuală a inflației a scăzut la 6,7% în noiembrie 2026, de la 6,9% în octombrie” [1]
-> „În ciuda temperării ratei anuale a inflației, prețurile de consum au continuat să crească în noiembrie, fiind cu 0,23% mai mari decât în luna precedentă.” [2]
+> „Față de luna precedentă, prețurile de consum au crescut cu 0,23%, iar serviciile au consemnat cele mai mari scumpiri anuale, de 10,77%, urmate de mărfurile nealimentare, cu 7,10%, și de alimente, cu 3,54%.” [1]
 > „Față de octombrie, alimentele s-au scumpit în medie cu 0,70%, iar serviciile cu 0,30%.” [1]
 
 Cel mai mult s-au scumpit serviciile, adică lucrurile pe care le plătești fără să cumperi un obiect: chiria, transportul, reparațiile, apa. Ele au crescut cu 10,77% într-un an. Produsele care nu sunt alimente s-au scumpit cu 7,10%, iar alimentele cu 3,54%.
@@ -112,12 +110,11 @@ Cea mai mare creștere dintre servicii a fost la chirii: 37,87% într-un an. Bil
 
 Dintre produsele care nu sunt alimente, motorina s-a scumpit cel mai mult, cu 35,35% față de noiembrie anul trecut. Benzina s-a scumpit cu 22,19%. Chiriile, motorina și benzina sunt prețurile care au crescut cel mai mult într-un an, după analiza INS.
 > „În cazul mărfurilor nealimentare, motorina a fost mai scumpă cu 35,35% față de noiembrie anul trecut, iar benzina cu 22,19%.” [1]
-> „Chiriile, motorina și benzina au înregistrat cele mai mari creșteri de prețuri în noiembrie 2026, comparativ cu aceeași lună a anului trecut, cu 37,87%, 35,35% și, respectiv, 22,19%, potrivit unei analize realizate de Institutul Național de Statistică (INS), scrie Agerpres.” [3]
+> „Chiriile, motorina și benzina au înregistrat cele mai mari creșteri de prețuri în noiembrie 2026, comparativ cu aceeași lună a anului trecut, cu 37,87%, 35,35% și, respectiv, 22,19%, potrivit unei analize realizate de Institutul Național de Statistică (INS), scrie Agerpres.” [2]
 
 [card: Motorina și benzina, mult mai scumpe]
 
-Și energia pentru casă s-a scumpit, dar mai puțin. Curentul costă cu 7,31% mai mult decât în noiembrie 2025. Energia termică, adică căldura livrată prin sistemul centralizat, s-a scumpit cu 5,84%, iar gazele cu 1,41%.
-> „Energia electrică este cu 7,31% mai scumpă decât în noiembrie 2025, după încetarea efectului de bază asociat eliminării schemei de plafonare a prețurilor.” [2]
+Și energia pentru casă s-a scumpit, dar mai puțin. Curentul costă cu 7,31% mai mult decât acum un an. Energia termică, adică căldura livrată prin sistemul centralizat, s-a scumpit cu 5,84%, iar gazele cu 1,41%.
 > „Energia electrică s-a scumpit cu 7,31%, energia termică cu 5,84%, iar gazele naturale cu 1,41%.” [1]
 
 [card: Energia pentru casă]
@@ -131,13 +128,13 @@ Dintre produsele care nu sunt alimente, motorina s-a scumpit cel mai mult, cu 35
 
 La mâncare, cel mai mult s-a scumpit cafeaua, cu 11,75% într-un an. Urmează ouăle, cu 9,34%, laptele de vacă, cu 8,74%, și uleiul, cu 7,63%. Pâinea s-a scumpit cu 4,50%.
 > „La alimente, cele mai mari creșteri anuale au fost înregistrate la cafea, cu 11,75%, ouă, cu 9,34%, lapte de vacă, cu 8,74%, și ulei comestibil, cu 7,63%.” [1]
-> „Uleiul comestibil este cu 7,63% mai scump decât în noiembrie 2025, în timp ce pâinea s-a scumpit cu 4,50%.” [2]
+> „Alte majorări de preț la alimente se pot constata la pâine, cu 4,50%, la telemeaua de vacă, cu 3,78%, și la cea de oaie, cu 3,74%.” [2]
 
 [card: Alimente de zi cu zi]
 
 Unele alimente sunt mai ieftine decât acum un an. Fructele proaspete au prețuri cu 11,7% mai mici, mălaiul cu 2,82%, iar făina cu 2,03%.
-> „Cea mai importantă ieftinire dintre produsele menționate a fost înregistrată la fructele proaspete, ale căror prețuri au scăzut cu 11,7% față de noiembrie 2025.” [2]
-> „Diminuări de prețuri în noiembrie 2026 față de anul anterior la perioadă se pot constata la făină, cu 2,03%, și la mălai, cu 2,82%.” [3]
+> „fructele proaspete, și-au diminuat prețul cu 11,7%” [2]
+> „Diminuări de prețuri în noiembrie 2026 față de anul anterior la perioadă se pot constata la făină, cu 2,03%, și la mălai, cu 2,82%.” [2]
 
 [card: Ce s-a ieftinit]
 
@@ -155,5 +152,4 @@ Dacă se iau la un loc ultimele 12 luni, din decembrie 2025 până în noiembrie
 ## Surse
 
 1. Rata anuală a inflației a scăzut la 6,7% în luna noiembrie. Ce produse și servicii s-au scumpit cel mai mult — Digi24. https://www.digi24.ro/stiri/economie/rata-anuala-a-inflatiei-a-scazut-la-67-in-luna-noiembrie-ce-produse-si-servicii-s-au-scumpit-cel-mai-mult-4078153
-2. Inflația scade în România, dar unele prețuri au explodat: Chiriile sunt cu aproape 38% mai scumpe, iar motorina cu peste 35% — Știri pe surse. https://www.stiripesurse.ro/inflatie-romania-noiembrie-2026-ins-top-scumpiri-chirii-motorina-alimente_3944456
-3. Topul scumpirilor din acest an. Ce prețuri s-au majorat cel mai mult în 2026 — HotNews. https://hotnews.ro/topul-scumpirilor-din-acest-an-ce-preturi-s-au-majorat-cel-mai-mult-in-2026-2431262
+2. Topul scumpirilor din acest an. Ce prețuri s-au majorat cel mai mult în 2026 — HotNews. https://hotnews.ro/topul-scumpirilor-din-acest-an-ce-preturi-s-au-majorat-cel-mai-mult-in-2026-2431262
