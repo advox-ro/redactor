@@ -1,5 +1,5 @@
 ---
-title: Urci în autobuz doar prin față
+title: Linia 479, urci doar prin față
 summary: Pe linia 479, din 19 decembrie, călătorii urcă doar pe ușa din față și arată biletul la șofer. Regula ar putea ajunge pe alte linii.
 tags: [transport, județ]
 date: 2026-12-14
@@ -30,7 +30,7 @@ durează testul, care începe sâmbătă, 19 decembrie. Angajații asociației d
 > „În acest sens, începând de sâmbătă, 19 decembrie, Asociația de Dezvoltare Intercomunitară pentru Transport Public București – Ilfov (TPBI) va derula un proiect-pilot pe linia 479, care va funcționa pentru o perioadă de 60 de zile.” [2]
 > „Potrivit TPBI, pe perioada derulării proiectului-pilot, pasagerii vor fi informați și îndrumați de angajații asociației în ceea ce privește respectarea noilor reguli de validare și achitare a călătoriei, precum și a fluxului de acces și deplasare în vehicul.” [1]
 
-### Arăți biletul la urcare
+### Plătești sau arăți biletul la urcare
 tip: listă
 - Biletul cumpărat prin SMS
 - Biletul din aplicația 24Pay
@@ -79,7 +79,7 @@ Deocamdată, regula e doar pe linia 479. Restul autobuzelor merg ca până acum.
 La urcare, fiecare călător arată că are bilet. Cine a cumpărat biletul prin SMS sau din aplicația gratuită 24Pay îl arată șoferului, care e ajutat de un controlor. Ceilalți validează cardul de călătorie sau plătesc pe loc cu cardul bancar.
 > „La urcare, călătorii vor prezenta conducătorului de vehicul (asistat de un controlor) titlul de călătorie valabil - SMS ori titlu achiziționat în aplicația gratuită pentru mobil 24Pay - sau vor valida/ achita călătoria cu cardul de călătorie/ cardul bancar”, precizează sursa citată.” [1]
 
-[card: Arăți biletul la urcare]
+[card: Plătești sau arăți biletul la urcare]
 
 Oamenii în scaun cu rotile și cei cu copii în cărucior sunt singurele excepții. Ei urcă și coboară pe ușa din spate, cea cu rampă. Cât durează testul, angajații TPBI le explică oamenilor cum se plătește și pe unde se urcă.
 > „Excepție de la noul mod de acces fac doar utilizatorii de scaune cu rotile sau persoanele cu copii în cărucior, care vor putea folosi, atât pentru urcare, cât și pentru coborâre, ușa prevăzută cu rampă (ușa din spate).” [1]
@@ -93,7 +93,7 @@ TPBI spune că vrea, în primul rând, mai puțini oameni care merg fără bilet
 > „Potrivit TPBI, principalul obiectiv al proiectului este reducerea numărului de persoane care circulă fără bilet, dar și îmbunătățirea condițiilor de transport prin organizarea mai eficientă a fluxului de pasageri.” [4]
 > „Autoritatea invocă exemplele mai multor orașe europene în care accesul în autobuze se realizează deja prin ușa din față, sub supravegherea conducătorului auto.” [4]
 
-Profit.ro observă că în multe dintre acele orașe regula merge pentru că biletul se cumpără sau se validează obligatoriu la un aparat de lângă șofer. Mai scrie că Societatea de Transport București (STB), compania care operează autobuzele, e în insolvență și caută bani în plus, iar mai puțini călători fără bilet ar ajuta.
+Profit.ro scrie că în multe dintre acele orașe regula merge pentru că biletul se cumpără sau se validează obligatoriu la un aparat de lângă șofer. Profit.ro leagă testul și de situația Societății de Transport București (STB), compania care operează autobuzele: STB e în insolvență și caută bani în plus, iar publicația scrie că încearcă astfel să aibă mai puțini călători fără bilet.
 > „În multe țări, sistemul cu urcarea doar pe ușa din față funcționează însă numai pentru simplul motiv că biletul de călătorie trebuie validat sau cumpărat obligatoriu de la un aparat instalat lângă șofer.” [3]
 > „Același sistem, cu validarea la șofer, se vrea acum și în capitală, în condițiile în care STB, aflată acum în insolvență, caută surse suplimentare de venituri și încearcă astfel să ma taie din numărul de persoane care călătoresc fără bilet.” [3]
 

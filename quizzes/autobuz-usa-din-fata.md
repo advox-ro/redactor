@@ -1,4 +1,4 @@
-### În ultima lună, cât de des ai mers cu autobuzul în localitatea ta?
+### În ultima lună, cât de des ai mers cu autobuzul în zona în care locuiești?
 
 | id | cat-de-des |
 |---|---|
@@ -28,7 +28,7 @@
 5. Merg gratuit
 6. Altfel
 
-### Cât de des vezi, în autobuzele din localitatea ta, călători care nu își plătesc călătoria?
+### În ultima lună, cât de des ai văzut în autobuze călători care nu își plătesc călătoria?
 
 | id | fara-bilet |
 |---|---|
@@ -51,8 +51,9 @@
 | measures | opinion |
 | where | romania |
 | scale | Deloc de acord … Total de acord |
+| na | În localitatea mea nu circulă autobuze |
 
-### Dacă toți călătorii ar urca doar pe ușa din față, cât crezi că ar dura în plus drumul tău cu autobuzul?
+### Dacă toți călătorii ar urca doar pe ușa din față, cum crezi că s-ar schimba durata drumului tău cu autobuzul?
 
 | id | timp-in-plus |
 |---|---|
@@ -61,8 +62,9 @@
 | where | romania |
 | na | Nu merg cu autobuzul |
 
-1. Nimic în plus
-2. Sub 5 minute
-3. 5–10 minute
-4. Peste 10 minute
-5. Nu știu
+1. Ar fi mai scurt
+2. Ar rămâne la fel
+3. Ar fi mai lung cu sub 5 minute
+4. Ar fi mai lung cu 5–10 minute
+5. Ar fi mai lung cu peste 10 minute
+6. Nu știu
