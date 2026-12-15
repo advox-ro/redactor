@@ -18,14 +18,15 @@
 |---|---|
 | type | single |
 | measures | experience |
-| na | Nu am telefon mobil |
+| na | Nu am primit astfel de mesaje |
 
 1. Deschid linkul
 2. Verific pe site-ul instituției
 3. Sun la instituție
-4. Șterg mesajul
-5. Întreb pe cineva apropiat
-6. Altceva
+4. Ignor mesajul
+5. Șterg mesajul
+6. Întreb pe cineva apropiat
+7. Altceva
 
 ### Cât de ușor îți este să-ți dai seama dacă un SMS care pare să vină de la o instituție e fals?
 
@@ -37,21 +38,15 @@
 | na | Nu am telefon mobil |
 | outlook | 1: -1, 2: -0.5, 3: 0, 4: 0.5, 5: 1 |
 
-### Dacă ai da din greșeală datele cardului pe o pagină falsă, pe cine ai anunța mai întâi?
+### Câtă încredere ai că banca ta te-ar ajuta să-ți recuperezi banii dacă ai fi păcălit(ă) printr-un SMS fals?
 
-| id | pe-cine-anunti |
+| id | incredere-banca |
 |---|---|
-| type | single |
-| measures | expectation |
-| where | romania |
+| type | scale |
+| measures | trust |
+| scale | Nicio încredere … Foarte multă încredere |
 | na | Nu am card bancar |
-
-1. Banca
-2. Poliția
-3. Instituția în numele căreia a venit mesajul
-4. Pe cineva apropiat
-5. Pe nimeni
-6. Nu știu
+| outlook | 1: -1, 2: -0.5, 3: 0, 4: 0.5, 5: 1 |
 
 ### Câtă încredere ai că un SMS primit în numele furnizorului tău de energie vine chiar de la furnizor?
 

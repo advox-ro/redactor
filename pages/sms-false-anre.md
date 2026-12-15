@@ -26,7 +26,7 @@ tip: listă
 - Nu deschide linkul din mesaj
 - Nu scrie date personale sau bancare pe pagina la care ajungi
 - Nu da parole, coduri de confirmare sau datele cardului
-Mesajele pot urmări datele cu care cineva îți golește contul fără să știi.
+Mesajele pot urmări datele cu care cineva îți intră în cont sau face plăți fără acordul tău.
 > „Conducerea ANRE le recomandă consumatorilor să nu acceseze linkurile din mesajele suspecte și să nu furnizeze date personale sau bancare.” [1]
 > „Nu comunica parole, coduri de confirmare sau informații despre card.” [2]
 > „Astfel de mesaje pot urmări obținerea datelor necesare accesării conturilor bancare sau efectuării unor operațiuni fără acordul titularului.” [2]
@@ -43,7 +43,7 @@ tip: listă
 - Ceri blocarea cardului, dacă e nevoie
 - Anunți Poliția
 - Păstrezi mesajul primit
-Așa poți opri plățile pe care nu le-ai făcut tu.
+Banca poate bloca plățile pe care nu le-ai făcut tu.
 > „Persoanele care au accesat un link dintr-un mesaj suspect și au introdus informații bancare ar trebui să contacteze imediat banca. Este important să solicite verificarea situației și, dacă este necesar, blocarea cardului sau a operațiunilor care ar putea produce pierderi financiare.” [2]
 > „De asemenea, situația trebuie semnalată Poliției, iar mesajul primit și celelalte dovezi disponibile ar trebui păstrate.” [2]
 
@@ -94,7 +94,7 @@ Cine a deschis linkul și a scris acolo datele cardului ar trebui să sune imedi
 
 ### Nu e primul caz
 
-Nu e prima dată când cineva se dă drept o firmă sau o instituție din energie. În 2026, mai mulți furnizori și producători de energie, printre care E.ON, PPC Energie, Electrica Furnizare și Hidroelectrica, au anunțat înșelătorii pe internet făcute în numele lor. ANRE le cere oamenilor să dea mai departe avertizarea, ca să ajungă la cât mai mulți.
+Nu e prima dată când cineva se dă drept o firmă din energie. În 2026, mai mulți furnizori și producători de energie, printre care E.ON, PPC Energie, Electrica Furnizare și Hidroelectrica, au anunțat înșelătorii pe internet făcute în numele lor. ANRE le cere oamenilor să dea mai departe avertizarea, ca să ajungă la cât mai mulți.
 > „Pe parcursul anului 2026, mai mulți furnizori și producători din piața de energie, printre care E.ON, PPC Energie, Electrica Furnizare și Hidroelectrica, au emis comunicări prin care au semnalat apariția unor scheme de fraudă în mediul online realizate în numele companiilor respective.” [3]
 > „Fiți vigilenți și distribuiți această informare pentru a preveni tentativele de fraudă!”, transmit oficialii ANRE.” [1]
 
