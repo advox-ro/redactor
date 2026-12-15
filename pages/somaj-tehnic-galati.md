@@ -1,8 +1,8 @@
 ---
 title: Șomaj tehnic la combinat
-summary: Combinatul din Galați, unde majoritatea angajaților sunt în șomaj tehnic, va fi vândut prin negociere. Cum stai cu locul tău de muncă.
+summary: Angajații combinatului din Galați primesc cinci salarii restante. Ofertele pentru combinat se pot depune până pe 21 decembrie.
 tags: [muncă, județ]
-date: 2026-11-06
+date: 2026-12-14
 counties: [GL]
 stat: { value: "2.200", label: "de angajați are combinatul, iar majoritatea sunt în șomaj tehnic în noiembrie", quote: "Majoritatea celor 2.200 de angajați ai combinatului siderurgic Liberty Galați vor intra în șomaj tehnic de la 1 noiembrie, din cauza dificultăților cu care se confruntă compania", source: 1 }
 image:
@@ -16,6 +16,26 @@ quiz: somaj-tehnic-galati
 ---
 
 ## Carduri
+
+### Cinci salarii, înainte de Crăciun
+tip: cronologie
+- Marți: banii ajung la agenția pentru ocuparea forței de muncă
+- Miercuri sau joi: banii intră pe carduri
+Sunt salariile pe mai–septembrie 2026, plătite de stat din Fondul de garantare. Banii merg direct la angajați, nu prin conturile combinatului.
+> „Angajații combinatului siderurgic Liberty Galați ar urma să primească, miercuri sau joi, cinci salarii restante, aferente perioadei mai-septembrie 2026, prin intermediul Fondului de garantare pentru plata creanțelor salariale, a anunțat, luni, conducerea companiei, într-o informare adresată salariaților.” [10]
+> „Potrivit sursei citate, Agenția Județeană pentru Ocuparea Forței de Muncă (AJOFM) Galați așteaptă să primească, marți, fondurile necesare achitării drepturilor salariale restante, în vederea efectuării plăților către beneficiari.” [10]
+> „Sumele vor fi virate direct beneficiarilor, fără a tranzita conturile combinatului siderurgic.” [10]
+
+### Ce nu se plătește din fond
+tip: listă
+- Tichetele de masă
+- Primele
+- Pachetele sociale
+- Subvențiile pentru transport
+- Alimentația de efort
+Se plătesc salariile de bază și alte câteva drepturi, până la o limită. Avansurile deja primite se scad.
+> „La fel ca în cazul plăților precedente, mai multe drepturi prevăzute în Contractul Colectiv de Muncă nu vor fi decontate din Fondul de garantare, printre acestea numărându-se tichetele de masă, primele, pachetele sociale, subvențiile pentru transport și contravaloarea alimentației de efort. De asemenea, din sumele cuvenite vor fi scăzute avansurile deja achitate.” [10]
+> „Conducerea companiei precizează că, prin intermediul Fondului de garantare, vor fi achitate, în limita unui plafon, salariile de bază și o serie de alte drepturi salariale, în funcție de regimul de lucru al fiecărui angajat în lunile pentru care se efectuează plățile, respectiv activitate normală, săptămână redusă de lucru sau șomaj tehnic.” [10]
 
 ### Combinatul, scos din nou la vânzare
 tip: cifră
@@ -33,10 +53,12 @@ de salarii restante poate plăti acum statul angajaților combinatului, din Fond
 
 ### Ce urmează la vânzare
 tip: cronologie
-- Vineri: se anunță aprobarea creditorilor
-- Apoi: judecătorul trebuie să-l aprobe
-- După aceea: anunțul public pentru oferte
+- 20 noiembrie: tribunalul aprobă planul
+- 21 decembrie: ultima zi pentru oferte
+- Apoi: ofertele sunt analizate
 Ofertele vor conta după bani, dar și după cât de bine poate cumpărătorul să pornească din nou producția.
+> „Tribunalul Galați a omologat, pe 20 noiembrie, planurile de restructurare ale celor două companii, ceea ce a permis continuarea procedurii de vânzare prin negociere directă.” [11]
+> „Termenul pentru depunerea ofertelor de cumpărare a combinatului siderurgic Liberty Galați și a fabricii de țevi sudate longitudinal a fost prelungit până pe 21 decembrie 2026.” [11]
 > „Următoarea etapă este solicitarea omologării planului de către judecătorul-sindic, procedură necesară înainte de lansarea procesului de vânzare. Ulterior, va fi publicat un anunț care va cuprinde condițiile de participare, calendarul și termenul-limită pentru depunerea ofertelor angajante.” [6]
 > „Ofertele vor fi evaluate atât în funcție de valoarea pentru creditori, cât și în funcție de capacitatea de a relansa activitatea industrială.” [7]
 
@@ -80,6 +102,45 @@ ar putea dura repornirea dacă platforma rămâne fără curent, spun directorii
 
 ## Articol
 
+### Salariile restante, plătite înainte de Crăciun
+
+Angajații combinatului Liberty Galați ar urma să primească miercuri sau joi cinci salarii restante, pentru lunile mai–septembrie 2026. A anunțat-o luni conducerea combinatului, într-o informare către angajați. Agenția Județeană pentru Ocuparea Forței de Muncă (AJOFM) Galați, instituția statului care se ocupă de plată, aștepta banii marți.
+> „Angajații combinatului siderurgic Liberty Galați ar urma să primească, miercuri sau joi, cinci salarii restante, aferente perioadei mai-septembrie 2026, prin intermediul Fondului de garantare pentru plata creanțelor salariale, a anunțat, luni, conducerea companiei, într-o informare adresată salariaților.” [10]
+> „Potrivit sursei citate, Agenția Județeană pentru Ocuparea Forței de Muncă (AJOFM) Galați așteaptă să primească, marți, fondurile necesare achitării drepturilor salariale restante, în vederea efectuării plăților către beneficiari.” [10]
+
+Banii vin din Fondul de garantare, din care statul plătește salariile pe care o firmă nu le mai poate plăti. Ei ajung direct la angajați, fără să treacă prin conturile combinatului. Se plătesc, până la o limită, salariile de bază și alte câteva drepturi, după cum a lucrat fiecare în acele luni: normal, cu săptămână de lucru redusă sau în șomaj tehnic.
+> „Sumele vor fi virate direct beneficiarilor, fără a tranzita conturile combinatului siderurgic.” [10]
+> „Conducerea companiei precizează că, prin intermediul Fondului de garantare, vor fi achitate, în limita unui plafon, salariile de bază și o serie de alte drepturi salariale, în funcție de regimul de lucru al fiecărui angajat în lunile pentru care se efectuează plățile, respectiv activitate normală, săptămână redusă de lucru sau șomaj tehnic.” [10]
+
+[card: Cinci salarii, înainte de Crăciun]
+
+Ca la plățile de până acum, unele drepturi din contractul colectiv de muncă nu se plătesc din fond: tichetele de masă, primele, pachetele sociale, subvențiile pentru transport și alimentația de efort. Avansurile primite deja se scad din sumă. Din bani nu se opresc nici popririle, pensiile de întreținere sau cotizațiile: angajații le plătesc singuri.
+> „La fel ca în cazul plăților precedente, mai multe drepturi prevăzute în Contractul Colectiv de Muncă nu vor fi decontate din Fondul de garantare, printre acestea numărându-se tichetele de masă, primele, pachetele sociale, subvențiile pentru transport și contravaloarea alimentației de efort. De asemenea, din sumele cuvenite vor fi scăzute avansurile deja achitate.” [10]
+> „Reprezentanții companiei atrag atenția că din sumele virate nu vor fi reținute obligațiile de plată ale salariaților, precum popririle, pensiile de întreținere sau cotizațiile, acestea urmând să fie achitate direct de către beneficiari.” [10]
+
+[card: Ce nu se plătește din fond]
+
+Plata e posibilă după ce Guvernul a prelungit, pe 12 noiembrie, de la șase la 12 luni perioada pentru care fondul poate plăti salariile restante, iar pe 20 noiembrie a aprobat regulile de aplicare. Potrivit Ministerului Muncii, de plată beneficiază 2.963 de angajați ai combinatului și 137 de angajați ai Liberty Tubular Products, secția de țevi. Realitatea scrie că între timp aproximativ 800 de oameni au plecat, iar pe platformă au rămas circa 2.300.
+> „Pe 12 noiembrie, Guvernul a aprobat cadrul legislativ prin care perioada pentru care salariile și alte drepturi bănești restante ale angajaților companiilor de interes strategic aflate în concordat preventiv pot fi acoperite din Fondul de Garantare a Creanțelor Salariale a fost extinsă de la șase la 12 luni. Pe 20 noiembrie, Executivul a aprobat și normele metodologice necesare efectuării plăților.” [10]
+> „Conform Ministerului Muncii, de aceste măsuri vor beneficia 2.963 de salariați ai combinatului siderurgic Liberty Galați și 137 de angajați ai Liberty Tubular Products Galați.” [10]
+> „Între timp, numărul angajaților de pe platformă a scăzut la aproximativ 2.300, după ce circa 800 de persoane au plecat treptat, pe fondul dificultăților financiare.” [12]
+
+Directoarea generală a combinatului spune că plata e „o reparație morală și materială” pentru angajați, dar că situația combinatului rămâne critică și că speră ca vânzarea să pună bazele unui nou început.
+> „Acum, înainte de Crăciun, această plată înseamnă o reparație morală și materială pentru siderurgiștii care, de mai bine de un an și jumătate, se luptă, în condiții grele, pentru viitorul producției de oțel la Galați, pentru slujbele și pentru familiile lor.” [11]
+> „Dar încă suntem într-o situație critică, ceea ce înseamnă că ne luptăm pe mai departe, în condiții la fel de grele.” [11]
+
+### Oferte până pe 21 decembrie
+
+Tribunalul Galați a aprobat pe 20 noiembrie planurile de restructurare, iar vânzarea prin negociere directă a mers mai departe. Ofertele pentru combinat și pentru fabrica de țevi se pot depune până pe 21 decembrie 2026, după ce termenul a fost prelungit. Șapte posibili investitori au cumpărat caietul de sarcini, documentul cu condițiile vânzării, iar mai multe firme au cerut timp în plus ca să verifice ce cumpără.
+> „Tribunalul Galați a omologat, pe 20 noiembrie, planurile de restructurare ale celor două companii, ceea ce a permis continuarea procedurii de vânzare prin negociere directă.” [11]
+> „Termenul pentru depunerea ofertelor de cumpărare a combinatului siderurgic Liberty Galați și a fabricii de țevi sudate longitudinal a fost prelungit până pe 21 decembrie 2026.” [11]
+> „Șapte potențiali investitori au achiziționat caietul de sarcini, iar administratorii concordatari spun că mai multe companii au cerut timp suplimentar pentru verificarea activelor și pregătirea ofertelor angajante.” [11]
+
+Prețul de pornire nu include banii de care e nevoie ca să pornească din nou combinatul. Viitorul proprietar va trebui să plătească și repornirea instalațiilor, și materiile prime.
+> „Prețul de pornire nu acoperă însă automat investițiile necesare repornirii combinatului. Viitorul proprietar va trebui să asigure finanțarea pentru repunerea în funcțiune a instalațiilor, achiziția materiilor prime și reluarea producției.” [11]
+
+[card: Ce urmează la vânzare]
+
 ### Combinatul, scos la vânzare
 
 Creditorii combinatului Liberty Galați, adică firmele și instituțiile cărora le datorează bani, au aprobat un plan nou, anunțat vineri. Combinatul și secția de țevi, Liberty Tubular Products, vor fi vândute împreună prin negociere directă, adică administratorii vorbesc direct cu cumpărătorii interesați, nu prin licitație, ca până acum. Prețul de pornire e de 200 de milioane de euro, fără TVA. Planul vine de la CITR și Euro Insol, cele două firme numite să conducă restructurarea combinatului.
@@ -114,12 +175,10 @@ Guvernul spune că 2.400 de angajați au salarii restante. Documentele ordonanț
 
 [card: Salarii restante, pe până la un an]
 
-Urmează ca judecătorul care se ocupă de dosar să aprobe planul. Abia apoi va fi publicat un anunț, cu condițiile, calendarul și termenul până la care se pot face oferte. Ofertele vor fi judecate după banii oferiți creditorilor, dar și după cât de bine poate cumpărătorul să pornească din nou producția. Șeful CITR, unul dintre administratori, spune că miza e să rămână și combinatul, și locurile de muncă.
+În noiembrie urma ca judecătorul care se ocupă de dosar să aprobe planul și abia apoi să fie publicat un anunț, cu condițiile, calendarul și termenul până la care se pot face oferte. Ofertele vor fi judecate după banii oferiți creditorilor, dar și după cât de bine poate cumpărătorul să pornească din nou producția. Șeful CITR, unul dintre administratori, spune că miza e să rămână și combinatul, și locurile de muncă.
 > „Următoarea etapă este solicitarea omologării planului de către judecătorul-sindic, procedură necesară înainte de lansarea procesului de vânzare. Ulterior, va fi publicat un anunț care va cuprinde condițiile de participare, calendarul și termenul-limită pentru depunerea ofertelor angajante.” [6]
 > „Ofertele vor fi evaluate atât în funcție de valoarea pentru creditori, cât și în funcție de capacitatea de a relansa activitatea industrială.” [7]
 > „De aceea, pentru noi miza nu a fost niciodată doar vânzarea unor active, ci păstrarea capacității industriale și a locurilor de muncă.” [7]
-
-[card: Ce urmează la vânzare]
 
 ### Șomajul tehnic din noiembrie
 
@@ -213,3 +272,6 @@ La sfârșitul lui octombrie, angajații au pregătit un protest pentru vineri, 
 7. Liberty Galați va fi vândut prin negociere directă, cu preț de pornire de 200 de milioane de euro — Economedia. https://economedia.ro/liberty-galati-va-fi-vandut-prin-negociere-directa-cu-pret-de-pornire-de-200-de-milioane-de-euro.html
 8. Guvernul României a extins la un an plata salariilor restante pentru angajații Liberty Galați — Digi24. https://www.digi24.ro/stiri/economie/guvernul-romaniei-a-extins-la-un-an-plata-salariilor-restante-pentru-angajatii-liberty-galati-4033383
 9. Guvernul vrea să dubleze perioada în care angajații Liberty Galați pot primi salariile restante din Fondul de garantare — Gândul. https://www.gandul.ro/politica/guvernul-vrea-sa-dubleze-perioada-in-care-angajatii-liberty-galati-pot-primi-salariile-restante-din-fondul-de-garantare-peste-2-200-de-salariati-au-fost-afectati-de-oprirea-activitatii-combinatului-21062499
+10. Angajații combinatului siderurgic Liberty Galați ar urma să primească săptămâna aceasta mai multe salarii restante — Digi24. https://www.digi24.ro/stiri/actualitate/social/angajatii-combinatului-siderurgic-liberty-galati-ar-urma-sa-primeasca-saptamana-aceasta-mai-multe-salarii-restante-4079409
+11. Angajații Liberty Galați vor primi cinci salarii restante înainte de Crăciun — Adevărul. https://adevarul.ro/economie/angajatii-liberty-galati-vor-primi-cinci-salarii-2579070.html
+12. Peste 3.000 de angajați de la Liberty Galați primesc cinci salarii restante înainte de Crăciun — Realitatea. https://www.realitatea.net/stiri/social/peste-3000-de-angajati-de-la-liberty-galati-primesc-cinci-salarii-restante-inainte-de-craciun-zarwyv
