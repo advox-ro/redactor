@@ -25,9 +25,8 @@ Acciza e o taxă specială pe unele produse, inclusă în preț. Ministerul Fina
 tip: cifră
 - 7%
 pe an ar crește accizele după o primă creștere în 2027, până în 2031. Până acum, ele creșteau după inflație.
-> „Formula este aceeași: după pasul din 2027, accizele cresc cu 7% pe an, în fiecare an, timp de cinci ani.” [3]
 > „După majorarea prevăzută pentru 2027, taxele ar urma să crească în fiecare an cu 7%, până în 2031.” [1]
-> „Până acum, Codul fiscal lega accizele de inflație, tocmai ca taxa să nu crească mai repede decât prețurile din economie.” [3]
+> „Spre deosebire de mecanismul aplicat până acum, care lega evoluția accizelor de inflație, noua formulă stabilește o majorare fixă, indiferent de evoluția prețurilor sau a veniturilor populației.” [1]
 
 ### Ce produse
 tip: listă
@@ -46,9 +45,9 @@ tip: listă
 - O bere de jumătate de litru: circa 14 bani
 Sunt estimări ale firmei de analiză Frames, doar din acciză și TVA. Prețul final depinde și de producători și magazine.
 > „Până în 2031, majorarea cumulată generată de acciză ar ajunge la aproape 7 lei pe pachet.” [1]
-> „În cazul unei sticle de doi litri, cu un conținut de peste 8 grame de zahăr la 100 de mililitri, scumpirea estimată ar putea fi de 12 bani în 2027, de 39 de bani în 2029 și de aproximativ 70 de bani în 2031, comparativ cu nivelul actual.” [4]
-> „Pentru o sticlă de bere de jumătate de litru, creșterea estimată este de aproximativ doi bani în 2027, opt bani în 2029 și 14 bani în 2031.” [4]
-> „Aceste valori reflectă în principal efectul fiscal al majorării accizelor, însă prețurile finale din magazine vor depinde și de costurile de producție, transport, distribuție și de adaosurile comerciale.” [4]
+> „În cazul unei sticle de doi litri, cu un conținut de peste 8 grame de zahăr la 100 de mililitri, scumpirea estimată ar putea fi de 12 bani în 2027, de 39 de bani în 2029 și de aproximativ 70 de bani în 2031, comparativ cu nivelul actual.” [3]
+> „Pentru o sticlă de bere de jumătate de litru, creșterea estimată este de aproximativ doi bani în 2027, opt bani în 2029 și 14 bani în 2031.” [3]
+> „Aceste valori reflectă în principal efectul fiscal al majorării accizelor, însă prețurile finale din magazine vor depinde și de costurile de producție, transport, distribuție și de adaosurile comerciale.” [3]
 
 ### Nu e automat 7% la raft
 tip: text
@@ -85,7 +84,7 @@ După o primă creștere în 2027, accizele ar crește cu 7% în fiecare an, pâ
 > „După majorarea prevăzută pentru 2027, taxele ar urma să crească în fiecare an cu 7%, până în 2031.” [1]
 > „Accizele aplicate produselor din tutun, băuturilor alcoolice și băuturilor cu zahăr adăugat ar urma să crească cu 7% de la 1 ianuarie 2027, arată o variantă de lucru a ordonanței „trenuleț” consultată de Digi24.” [2]
 > „La țigarete, acciza minimă ar urma să crească de la 755 de lei pentru 1.000 de bucăți în prezent la 791,97 lei în aprilie 2027.” [1]
-> „Până acum, Codul fiscal lega accizele de inflație, tocmai ca taxa să nu crească mai repede decât prețurile din economie.” [3]
+> „Spre deosebire de mecanismul aplicat până acum, care lega evoluția accizelor de inflație, noua formulă stabilește o majorare fixă, indiferent de evoluția prețurilor sau a veniturilor populației.” [1]
 
 [card: Plus 7% în fiecare an]
 
@@ -103,15 +102,15 @@ Frames, o firmă de analiză economică, a estimat cât ar adăuga accizele la p
 > „Până în 2031, majorarea cumulată generată de acciză ar ajunge la aproape 7 lei pe pachet.” [1]
 
 La o sticlă de doi litri de suc cu peste 8 grame de zahăr la 100 de mililitri, scumpirea ar fi de circa 70 de bani până în 2031. La o bere de jumătate de litru, de circa 14 bani. Prețul final din magazin depinde însă și de costurile de producție, de transport și de adaosul magazinelor.
-> „În cazul unei sticle de doi litri, cu un conținut de peste 8 grame de zahăr la 100 de mililitri, scumpirea estimată ar putea fi de 12 bani în 2027, de 39 de bani în 2029 și de aproximativ 70 de bani în 2031, comparativ cu nivelul actual.” [4]
-> „Pentru o sticlă de bere de jumătate de litru, creșterea estimată este de aproximativ doi bani în 2027, opt bani în 2029 și 14 bani în 2031.” [4]
-> „Aceste valori reflectă în principal efectul fiscal al majorării accizelor, însă prețurile finale din magazine vor depinde și de costurile de producție, transport, distribuție și de adaosurile comerciale.” [4]
+> „În cazul unei sticle de doi litri, cu un conținut de peste 8 grame de zahăr la 100 de mililitri, scumpirea estimată ar putea fi de 12 bani în 2027, de 39 de bani în 2029 și de aproximativ 70 de bani în 2031, comparativ cu nivelul actual.” [3]
+> „Pentru o sticlă de bere de jumătate de litru, creșterea estimată este de aproximativ doi bani în 2027, opt bani în 2029 și 14 bani în 2031.” [3]
+> „Aceste valori reflectă în principal efectul fiscal al majorării accizelor, însă prețurile finale din magazine vor depinde și de costurile de producție, transport, distribuție și de adaosurile comerciale.” [3]
 
 [card: Cât ar crește prețul până în 2031]
 
 Digi24 notează că o acciză mai mare cu 7% nu face automat prețul mai mare cu 7%. Contează cât din preț e acciză, TVA-ul și ce decid producătorii și magazinele. Frames estimează că, în 2027, noile accize ar face inflația să crească cu 0,2 până la 0,3 puncte procentuale, adică puțin.
 > „O majorare cu 7% a accizei nu înseamnă automat că prețurile produselor vor crește tot cu 7%. Efectul final la raft depinde de valoarea accizei incluse în prețul fiecărui produs, de TVA și de deciziile comerciale ale producătorilor și magazinelor.” [2]
-> „Potrivit analizei Frames, noile accize ar putea adăuga între 0,2 și 0,3 puncte procentuale la rata inflației în 2027.” [4]
+> „Potrivit analizei Frames, noile accize ar putea adăuga între 0,2 și 0,3 puncte procentuale la rata inflației în 2027.” [3]
 
 [card: Nu e automat 7% la raft]
 
@@ -134,11 +133,10 @@ Frames critică proiectul. Spune că 7% pe an ar face taxele să crească mai re
 ### Ce urmează
 
 Calendarul accizelor va fi stabilit definitiv după ce actul normativ e adoptat. Până atunci, procentele se pot schimba.
-> „Calendarul majorării accizelor va fi stabilit definitiv după adoptarea actului normativ.” [4]
+> „Calendarul majorării accizelor va fi stabilit definitiv după adoptarea actului normativ.” [3]
 
 ## Surse
 
 1. Accizele cresc automat cu 7% pe an până în 2031. Cu cât se scumpesc țigările, alcoolul și băuturile cu zahăr — Adevărul. https://adevarul.ro/economie/accizele-cresc-automat-cu-7percent-pe-an-pana-in-2031-2578950.html
 2. Accizele ar putea crește cu 7% din 2027. Tutunul, alcoolul și băuturile cu zahăr, printre produsele vizate — Digi24. https://www.digi24.ro/stiri/economie/accizele-ar-putea-creste-cu-7-din-2027-tutunul-alcoolul-si-bauturile-cu-zahar-printre-produsele-vizate-4080083
-3. Scumpiri garantate în România până în 2031, accize pe pilot automat: 7% creștere în fiecare an, indiferent de inflație — Profit.ro. https://www.profit.ro/taxe-si-consultanta/scumpiri-garantate-in-romania-pana-in-2031-accize-pe-pilot-automat-7-crestere-in-fiecare-an-indiferent-de-inflatie-analiza-23054696
-4. Accize mai mari cu 7% pe an, din 2027: cu cât s-ar putea scumpi țigările, berea, vinul și sucurile până în 2031 — Realitatea. https://www.realitatea.net/stiri/economie/accize-mai-mari-cu-7-pe-an-din-2027-cu-cat-s-ar-putea-scumpi-tigarile-berea-vinul-si-sucurile-pana-in-2031-krt4eb
+3. Accize mai mari cu 7% pe an, din 2027: cu cât s-ar putea scumpi țigările, berea, vinul și sucurile până în 2031 — Realitatea. https://www.realitatea.net/stiri/economie/accize-mai-mari-cu-7-pe-an-din-2027-cu-cat-s-ar-putea-scumpi-tigarile-berea-vinul-si-sucurile-pana-in-2031-krt4eb
