@@ -25,6 +25,7 @@
 2. A rămas la fel
 3. A scăzut
 4. Nu știu
+5. Am creditul de mai puțin de un an
 
 ### Cât de îngrijorat(ă) ești că rata ta lunară la credit va crește în următoarele 6 luni?
 
@@ -47,7 +48,7 @@
 | scale | Deloc … Foarte bine |
 | na | Nu am niciun credit |
 
-### În ultimele 12 luni, cât de des ai verificat cât e dobânda de referință la creditul tău?
+### În ultimele 12 luni, cât de des ai verificat cât e ROBOR sau IRCC, dobânda după care se calculează creditul tău?
 
 | id | verifici-indicele |
 |---|---|
@@ -61,3 +62,14 @@
 3. De câteva ori
 4. Lunar
 5. Mai des decât lunar
+
+### Câtă încredere ai că BNR va calcula corect ROBOR cu metoda nouă?
+
+| id | incredere-bnr-robor |
+|---|---|
+| type | scale |
+| measures | trust |
+| where | romania |
+| scale | Nicio încredere … Foarte multă încredere |
+| na | Nu știu |
+| outlook | 1: -1, 2: -0.5, 3: 0, 4: 0.5, 5: 1 |

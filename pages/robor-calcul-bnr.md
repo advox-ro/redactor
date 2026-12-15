@@ -3,7 +3,7 @@ title: ROBOR, calculat de BNR
 summary: Din 15 decembrie, BNR calculează ROBOR după o metodă de rezervă, pentru că prea puține bănci mai trimit cotații. Contractele rămân la fel.
 tags: [bani, economie]
 date: 2026-12-15
-stat: { value: "152.000", label: "de persoane aveau, la jumătatea anului, credite în lei legate de ROBOR, după datele BNR", quote: "La jumătatea anului, peste 152.000 de persoane fizice aveau astfel de împrumuturi, potrivit datelor BNR citate de Ziarul Financiar.", source: 1 }
+stat: { value: "152.000+", label: "de persoane aveau, la jumătatea anului, credite în lei legate de ROBOR, după datele BNR", quote: "La jumătatea anului, peste 152.000 de persoane fizice aveau astfel de împrumuturi, potrivit datelor BNR citate de Ziarul Financiar.", source: 1 }
 image:
   src: /photos/robor-calcul-bnr.jpg
   alt: Clădirea Băncii Naționale a României din București
@@ -18,16 +18,16 @@ quiz: robor-calcul-bnr
 
 ### Ce e ROBOR
 tip: text
-E dobânda la care băncile spun că sunt dispuse să se împrumute între ele în lei. La unele credite, dobânda ta e ROBOR plus o marjă fixă a băncii.
+E dobânda la care băncile spun că sunt dispuse să se împrumute între ele în lei. La unele credite, dobânda ta e ROBOR plus un adaos fix al băncii, numit marjă.
 > „ROBOR arată dobânda la care băncile se declară dispuse să se împrumute între ele în lei.” [1]
 > „Pentru o parte dintre creditele în lei, dobânda se obține adunând ROBOR, de regulă cel la trei sau la șase luni, cu marja fixă a băncii.” [1]
 
-### Băncile s-au oprit din cotat
+### Băncile nu și-au mai trimis dobânzile
 tip: cronologie
-- 10 decembrie: cinci din zece bănci nu mai trimit cotații
+- 10 decembrie: cinci din zece bănci nu mai trimit dobânda lor
 - 11 și 14 decembrie: se repetă valorile de joi
 - 15 decembrie: BNR calculează ROBOR altfel
-Calculul obișnuit s-a blocat două zile lucrătoare la rând, așa că Banca Națională a trecut la o metodă de rezervă.
+Fără cotațiile lor, adică dobânzile anunțate de fiecare bancă, calculul obișnuit s-a blocat. Banca Națională a trecut la o metodă de rezervă, făcută pentru astfel de situații.
 > „Joi, 10 decembrie, cinci dintre cele zece bănci nu au mai transmis cotații : BCR, Raiffeisen Bank, CEC Bank, Exim Banca Românească și Intesa Sanpaolo.” [1]
 > „Reamintim că vineri, 11 decembrie, nu au existat suficiente bănci care să trimită cotații pentru calcularea indicilor dobânzilor , după ce joi doar cinci bănci au transmis cotații, conform informațiilor Economedia.” [3]
 > „Potrivit informațiilor publicate de Ziarul Financiar , ROBOR nu a fost calculat prin metodologia obișnuită nici luni, 14 decembrie, situație înregistrată și vineri. În aceste condiții, au fost republicate cotațiile din ziua de joi.” [4]
@@ -55,29 +55,30 @@ Sunt mai ales creditele luate înainte de mai 2019 și care nu au trecut între 
 
 ### Contractul rămâne la fel
 tip: text
-Formula din contract nu se schimbă, iar metoda nouă nu face singură rata mai mare sau mai mică. Contează cât e ROBOR în ziua în care banca îți recalculează dobânda.
+Formula din contract nu se schimbă. Rata se schimbă doar dacă metoda nouă dă alt ROBOR decât ar fi dat cea veche. Contează cât e ROBOR în ziua în care banca îți recalculează dobânda.
 > „Formula din contractele de credit nu se modifică.” [1]
+> „Ratele se pot schimba doar dacă noua metodă produce o altă valoare a indicelui.” [1]
 > „Schimbarea metodei nu înseamnă, prin ea însăși, o rată mai mare sau mai mică. Contează valoarea indicelui la data la care banca actualizează dobânda, prevăzută în contract.” [1]
 > „Schimbarea metodologiei nu determină automat creșterea sau scăderea ratelor bancare.” [5]
 
 ### Cât contează o mică diferență
 tip: listă
-- ROBOR mai mare cu 0,1 puncte: rata crește cu circa 19 lei
-- ROBOR mai mic cu 0,1 puncte: rata scade cu aproape tot atât
-- ROBOR mai mare cu 0,5 puncte: rata crește cu circa 96 de lei
-E un exemplu făcut de HotNews pentru un credit de 300.000 de lei pe 20 de ani, nu o prognoză.
+- ROBOR mai mare cu 0,1 puncte procentuale: rata crește cu circa 19 lei
+- ROBOR mai mic cu 0,1 puncte procentuale: rata scade cu aproape tot atât
+- ROBOR cu 0,5 puncte procentuale mai mare: rata crește cu circa 96 de lei
+E doar un exemplu făcut de HotNews, pentru 300.000 de lei rămași de plătit în 20 de ani, nu o prognoză.
 > „Un exemplu: pentru un sold de 300.000 de lei, cu 20 de ani rămași, rate egale și o marjă de 2,5 puncte procentuale, rata lunară este de circa 2.613 lei la un ROBOR de 6,05%. Dacă indicele ar fi cu 0,1 puncte procentuale mai mare, rata ar crește cu aproximativ 19 lei. Dacă ar fi cu 0,1 puncte mai mic, ar scădea cu aproape aceeași sumă. La o diferență de 0,5 puncte în plus, rata ar urca cu circa 96 de lei. Calculul este ilustrativ și nu reprezintă o prognoză.” [1]
 
 ### Ce spune fiecare
 tip: voci
 - BNR: metoda e temporară și se revine la regulile vechi când se poate
-- Consiliul Concurenței: băncile și-au coordonat cotațiile la ROBOR
+- Consiliul Concurenței: băncile și-au coordonat comportamentul, schimbând informații despre ROBOR
 - Băncile: resping acuzațiile și le contestă în instanță
-Asociația băncilor spune că metoda BNR rezolvă temporar o problemă creată de Consiliul Concurenței.
+Instanța a respins cererile băncilor de a suspenda amenzile, iar procesele continuă.
 > „Metodologia va fi utilizată temporar, pe perioada în care determinarea acestora pe baza regulilor aplicabile anterior este imposibilă”, a transmis BNR.” [5]
 > „Banca centrală a precizat că va reveni la mecanismul obișnuit de calcul după încetarea împrejurărilor care au determinat situația excepțională.” [5]
 > „Autoritatea susține că băncile și-au coordonat comportamentul, schimbând informații confidențiale despre nivelul ROBOR în timpul fixingului. Băncile resping acuzațiile și au contestat decizia în instanță.” [1]
-> „Aceste norme sunt menite să rezolve temporar o problemă indusă de către o altă autoritate a statului român, anume Consiliul Concurenței și reprezentanții ei.” [3]
+> „Pe 7 decembrie, președintele Consiliului Concurenței, Bogdan Chirițoiu, a anunțat că instanța a respins toate cele zece cereri de suspendare a sancțiunilor. Hotărârile Curții de Apel București pot fi atacate cu recurs, dar amenzile rămân executorii. Procesele privind fondul deciziei pot continua.” [1]
 
 ## Articol
 
@@ -96,13 +97,16 @@ Joi, 10 decembrie, cinci dintre cele zece bănci nu au mai trimis cotații. Vine
 > „Joi, 10 decembrie, cinci dintre cele zece bănci nu au mai transmis cotații : BCR, Raiffeisen Bank, CEC Bank, Exim Banca Românească și Intesa Sanpaolo.” [1]
 > „Vineri și luni, numărul băncilor a coborât sub minimul necesar, iar BNR a republicat valorile de joi : 6,05% pentru ROBOR la trei luni și 6,11% pentru cel la șase luni.” [1]
 
-[card: Băncile s-au oprit din cotat]
+[card: Băncile nu și-au mai trimis dobânzile]
 
 BNR nu spune în comunicatul ei de ce s-a blocat calculul. Blocajul vine însă la șase luni după ce Consiliul Concurenței, instituția care verifică dacă firmele concurează corect, a amendat în iunie cele zece bănci cu 3,73 miliarde de lei. Consiliul spune că băncile și-au coordonat cotațiile la ROBOR. Băncile resping acuzațiile și au contestat decizia în instanță.
 > „În comunicatul de marți, BNR nu menționează cauza blocajului. Acesta survine însă la șase luni după ce Consiliul Concurenței a amendat, în iunie, cele zece bănci participante la fixing cu 3,73 miliarde de lei , circa 710 milioane de euro.” [1]
 > „Autoritatea susține că băncile și-au coordonat comportamentul, schimbând informații confidențiale despre nivelul ROBOR în timpul fixingului. Băncile resping acuzațiile și au contestat decizia în instanță.” [1]
 
-Realitatea, care citează Ziarul Financiar, scrie că băncile au renunțat treptat să mai trimită cotații, după ce Consiliul Concurenței a considerat că felul în care cotațiile se vedeau între bănci în acel interval încalcă regulile concurenței.
+Pe 7 decembrie, Consiliul Concurenței a anunțat că instanța a respins toate cele zece cereri ale băncilor de a suspenda amenzile. Hotărârile pot fi atacate, dar amenzile trebuie plătite, iar procesele despre decizia în sine pot continua.
+> „Pe 7 decembrie, președintele Consiliului Concurenței, Bogdan Chirițoiu, a anunțat că instanța a respins toate cele zece cereri de suspendare a sancțiunilor. Hotărârile Curții de Apel București pot fi atacate cu recurs, dar amenzile rămân executorii. Procesele privind fondul deciziei pot continua.” [1]
+
+Realitatea, care citează Ziarul Financiar, scrie că băncile au renunțat treptat să mai trimită cotații, adică dobânzile pe care le anunță fiecare, după ce Consiliul Concurenței a considerat că felul în care cotațiile se vedeau între bănci în acel interval încalcă regulile concurenței.
 > „Publicația economică arată că, începând de săptămâna trecută, băncile au renunțat treptat să mai transmită cotații în intervalul de fixing, perioada în care se stabilea indicele ROBOR. Decizia instituțiilor bancare a venit în contextul în care transparența cotațiilor din această perioadă a fost considerată anticoncurențială de către autoritatea de concurență, iar băncile au fost sancționate cu amenzi.” [4]
 
 ### Cum se calculează acum
@@ -114,7 +118,7 @@ Din 15 decembrie, BNR ia cotațiile a cel puțin cinci și cel mult zece bănci,
 
 [card: Cum se calculează acum]
 
-Metoda a fost aprobată de conducerea BNR pe 2 decembrie. Băncile trebuie să-și afișeze în continuare cotațiile și să-i dea BNR datele de care are nevoie. Valoarea calculată așa rămâne, oficial, ROBOR, inclusiv pentru legile și contractele care trimit la el.
+Metoda a fost aprobată de conducerea BNR pe 2 decembrie. Băncile trebuie să-și afișeze în continuare cotațiile și să-i dea BNR datele de care are nevoie. Valoarea calculată așa rămâne, oficial, ROBOR, inclusiv pentru legile care trimit la el.
 > „Metoda a fost aprobată de Consiliul de administrație al BNR pe 2 decembrie, prin Norma 1/2026.” [1]
 > „Norma BNR prevede că acestea trebuie să continue să afișeze cotațiile potrivit regulilor anterioare și să furnizeze băncii centrale, la cererea acesteia, datele necesare calculării indicilor.” [2]
 > „Până atunci , valorile calculate de banca centrală vor fi considerate oficial indici ROBID și ROBOR, inclusiv în sensul actelor normative care fac trimitere la aceștia.” [2]
@@ -135,17 +139,18 @@ Formula din contract nu se schimbă. Băncile adună în continuare ROBOR public
 
 [card: Contractul rămâne la fel]
 
-HotNews dă un exemplu: pentru un credit cu 300.000 de lei de plătit în 20 de ani, rata e de circa 2.613 lei pe lună la un ROBOR de 6,05%. Dacă ROBOR ar fi mai mare cu 0,1 puncte, rata ar crește cu circa 19 lei. La 0,5 puncte în plus, ar crește cu circa 96 de lei. Calculul arată doar ordinul de mărime și nu e o prognoză.
+HotNews dă un exemplu: pentru un credit cu 300.000 de lei rămași de plătit în 20 de ani, rata e de circa 2.613 lei pe lună la un ROBOR de 6,05%. Dacă ROBOR ar fi mai mare cu 0,1 puncte procentuale, rata ar crește cu circa 19 lei. Dacă ar fi mai mic cu tot atât, rata ar scădea cu aproape aceeași sumă. La 0,5 puncte în plus, ar crește cu circa 96 de lei. E doar un exemplu, nu o prognoză.
 > „Un exemplu: pentru un sold de 300.000 de lei, cu 20 de ani rămași, rate egale și o marjă de 2,5 puncte procentuale, rata lunară este de circa 2.613 lei la un ROBOR de 6,05%. Dacă indicele ar fi cu 0,1 puncte procentuale mai mare, rata ar crește cu aproximativ 19 lei. Dacă ar fi cu 0,1 puncte mai mic, ar scădea cu aproape aceeași sumă. La o diferență de 0,5 puncte în plus, rata ar urca cu circa 96 de lei. Calculul este ilustrativ și nu reprezintă o prognoză.” [1]
 
 [card: Cât contează o mică diferență]
 
 ### Ce spune fiecare și ce urmează
 
-BNR spune că metoda e temporară și că revine la regulile obișnuite când acestea se pot aplica din nou. Nu a spus când. Asociația Română a Băncilor apreciază măsura, dar spune că ea rezolvă temporar o problemă creată de Consiliul Concurenței și cere dialog între cele două instituții.
+BNR spune că metoda e temporară și că revine la regulile obișnuite când acestea se pot aplica din nou. Nu a spus când. Asociația Română a Băncilor apreciază măsura, dar spune că ea rezolvă temporar o problemă creată de Consiliul Concurenței. Asociația scrie că, după termenul de 2 decembrie dat de Consiliu, unele bănci au hotărât singure să nu mai trimită cotații, și cere dialog între cele două instituții.
 > „Banca centrală a precizat că va reveni la mecanismul obișnuit de calcul după încetarea împrejurărilor care au determinat situația excepțională.” [5]
 > „Deocamdată, banca centrală nu a anunțat o dată exactă pentru revenirea la metodologia obișnuită.” [4]
 > „Aceste norme sunt menite să rezolve temporar o problemă indusă de către o altă autoritate a statului român, anume Consiliul Concurenței și reprezentanții ei.” [3]
+> „Inclusiv prin scrisoarea din 24 noiembrie 2026 adresată Băncii Naționale a României, comunitatea bancară și-a exprimat îngrijorarea lipsei unui cadru de stabilire a ratelor de referință ROBID/ROBOR după data de 2 decembrie 2026 – termen impus de Consiliul Concurenței, iar unele bănci au decis, în mod individual, să nu coteze în mecanismul de fixing, conform informațiilor din mass-media.” [3]
 > „Comunitatea bancară solicită continuarea dialogului instituțional dintre BNR și Consiliul Concurenței cu respectarea independenței și competențelor fiecărei autorități, pentru identificarea unei soluții durabile, coerente juridic și fezabile operațional.” [3]
 
 Președintele Consiliului Concurenței spune că cele zece bănci amendate au trimis planuri despre cum își vor schimba felul de a lucra. Unele au propus măsuri concrete, altele au spus că vor să iasă din calculul ROBOR. Discuțiile cu fiecare bancă încep săptămâna viitoare, iar ținta e ca toate planurile să fie aprobate până la sfârșitul lui ianuarie.
