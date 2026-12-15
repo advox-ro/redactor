@@ -4,7 +4,7 @@ summary: Angajații combinatului din Galați primesc cinci din cele șase salari
 tags: [muncă, județ]
 date: 2026-12-14
 counties: [GL]
-stat: { value: "3.100", label: "de angajați ai combinatului ar urma să primească salariile restante", quote: "Aproximativ 3.100 de angajați ai combinatului siderurgic Liberty Galați ar urma să primească cinci dintre cele șase salarii restante, în cursul acestei săptămâni.", source: 12 }
+stat: { value: "3.100", label: "de angajați ai combinatului ar urma să primească salariile restante", quote: "Aproximativ 3.100 de angajați ai combinatului siderurgic Liberty Galați ar urma să primească cinci dintre cele șase salarii restante, în cursul acestei săptămâni.", source: 4 }
 image:
   src: /photos/somaj-tehnic-galati.jpg
   alt: Combinatul siderurgic de la Galați, văzut de departe
@@ -22,7 +22,7 @@ tip: cronologie
 - Marți: agenția de ocupare așteaptă banii
 - Miercuri sau joi: banii ar urma să ajungă în conturile angajaților
 Sunt cinci din cele șase salarii restante, pe mai–septembrie 2026, plătite din Fondul de garantare. Banii merg direct la angajați, nu prin conturile combinatului.
-> „Aproximativ 3.100 de angajați ai combinatului siderurgic Liberty Galați ar urma să primească cinci dintre cele șase salarii restante, în cursul acestei săptămâni. Potrivit conducerii companiei, banii ar urma să ajungă în conturile salariaților miercuri sau joi, prin intermediul Fondului de garantare pentru plata creanțelor salariale.” [12]
+> „Aproximativ 3.100 de angajați ai combinatului siderurgic Liberty Galați ar urma să primească cinci dintre cele șase salarii restante, în cursul acestei săptămâni. Potrivit conducerii companiei, banii ar urma să ajungă în conturile salariaților miercuri sau joi, prin intermediul Fondului de garantare pentru plata creanțelor salariale.” [4]
 > „Angajații combinatului siderurgic Liberty Galați ar urma să primească, miercuri sau joi, cinci salarii restante, aferente perioadei mai-septembrie 2026, prin intermediul Fondului de garantare pentru plata creanțelor salariale, a anunțat, luni, conducerea companiei, într-o informare adresată salariaților.” [10]
 > „Potrivit sursei citate, Agenția Județeană pentru Ocuparea Forței de Muncă (AJOFM) Galați așteaptă să primească, marți, fondurile necesare achitării drepturilor salariale restante, în vederea efectuării plăților către beneficiari.” [10]
 > „Sumele vor fi virate direct beneficiarilor, fără a tranzita conturile combinatului siderurgic.” [10]
@@ -82,9 +82,8 @@ La sfârșitul lui octombrie, fiecare departament își făcea lista celor care 
 
 ### Salarii neplătite din mai
 tip: text
-În octombrie, conducerea spunea că nu are din ce: vânzarea unor stocuri vechi de materii prime e blocată, iar fără bani nu poate plăti nici oamenii, nici curentul de care ar avea nevoie ca să pornească iar producția.
+Angajații combinatului nu și-au mai primit salariile din mai. La sfârșitul lui octombrie pregăteau un nou protest.
 > „Măsura vine în contextul în care salariații nu și-au mai primit salariile din luna mai și pregătesc un nou protest.” [1]
-> „Conducerea spune că nu poate face plăți salariale și către furnizori, în condițiile în care vânzarea unor stocuri vechi de materii prime este blocată, și nu poate plăti resursele energetice, astfel că reluarea producției rămâne imposibilă, în ciuda eforturilor tehnice și comerciale făcute până acum.” [4]
 
 ### Combinatul nu mai are contract de curent
 tip: text
@@ -93,14 +92,6 @@ La sfârșitul lui octombrie, un reprezentant al companiei spunea că contractul
 > „Un reprezentant al Liberty Galați, familiarizat cu situația, a declarat că deconectarea este iminentă și ar putea avea loc în următoarele zile.” [5]
 > „Reprezentantul combinatului a explicat că, în prezent, societatea nu mai are un contract de furnizare a energiei electrice și se bazează pe achizițiile de pe Piața pentru Ziua Următoare (PZU), soluție care îi mai permite să rămână conectată pentru o perioadă limitată.” [5]
 
-### Fără curent, combinatul s-ar putea strica
-tip: cifră
-- 50 de zile
-ar putea dura repornirea dacă platforma rămâne fără curent, spun directorii combinatului. Toate sistemele s-ar opri în câteva ore, iar unele utilaje s-ar putea pierde de tot.
-> „Re-energizarea platformei siderurgice ar fi un proces extrem de complex, care nu a mai fost realizat niciodată și care ar putea dura până la 50 de zile, estimează managerii, care nu exclud nici dezechilibre în sistemul energetic național.” [4]
-> „o eventuală deconectare a platformei de la energia electrică ar duce, în doar câteva ore, la colapsul tuturor sistemelor combinatului” [4]
-> „Totodată, unele echipamente ar putea fi pierdute ireversibil.” [4]
-
 ## Articol
 
 ### Salariile restante, plătite înainte de Crăciun
@@ -108,7 +99,7 @@ ar putea dura repornirea dacă platforma rămâne fără curent, spun directorii
 Angajații combinatului Liberty Galați ar urma să primească miercuri sau joi cinci salarii restante, pentru lunile mai–septembrie 2026. A anunțat-o luni conducerea combinatului, într-o informare către angajați. Realitatea scrie că sunt cinci din cele șase salarii restante. Agenția Județeană pentru Ocuparea Forței de Muncă (AJOFM) Galați, instituția statului care se ocupă de plată, urma să primească banii marți.
 > „Angajații combinatului siderurgic Liberty Galați ar urma să primească, miercuri sau joi, cinci salarii restante, aferente perioadei mai-septembrie 2026, prin intermediul Fondului de garantare pentru plata creanțelor salariale, a anunțat, luni, conducerea companiei, într-o informare adresată salariaților.” [10]
 > „Potrivit sursei citate, Agenția Județeană pentru Ocuparea Forței de Muncă (AJOFM) Galați așteaptă să primească, marți, fondurile necesare achitării drepturilor salariale restante, în vederea efectuării plăților către beneficiari.” [10]
-> „Aproximativ 3.100 de angajați ai combinatului siderurgic Liberty Galați ar urma să primească cinci dintre cele șase salarii restante, în cursul acestei săptămâni.” [12]
+> „Aproximativ 3.100 de angajați ai combinatului siderurgic Liberty Galați ar urma să primească cinci dintre cele șase salarii restante, în cursul acestei săptămâni.” [4]
 
 Banii vin din Fondul de garantare, un fond strâns din contribuția asiguratorie pentru muncă, din care se plătesc salariile pe care o firmă nu le mai poate plăti. Ei ajung direct la angajați, fără să treacă prin conturile combinatului. Se plătesc, până la o limită, salariile de bază și alte câteva drepturi, după cum a lucrat fiecare în acele luni: normal, cu săptămână de lucru redusă sau în șomaj tehnic.
 > „Banii vor fi acordați salariaților din Fondul de garantare, finanțat din contribuția asiguratorie pentru muncă.” [8]
@@ -126,8 +117,8 @@ Ca la plățile de până acum, unele drepturi din contractul colectiv de muncă
 Plata e posibilă după ce Guvernul a prelungit, pe 12 noiembrie, de la șase la 12 luni perioada pentru care fondul poate plăti salariile restante, iar pe 20 noiembrie a aprobat regulile de aplicare. Potrivit Ministerului Muncii, de plată beneficiază 2.963 de angajați ai combinatului și 137 de angajați ai fabricii de țevi, Liberty Tubular Products, adică aproximativ 3.100 de oameni. Realitatea scrie că între timp circa 800 de oameni au plecat, iar pe platformă au rămas aproximativ 2.300.
 > „Pe 12 noiembrie, Guvernul a aprobat cadrul legislativ prin care perioada pentru care salariile și alte drepturi bănești restante ale angajaților companiilor de interes strategic aflate în concordat preventiv pot fi acoperite din Fondul de Garantare a Creanțelor Salariale a fost extinsă de la șase la 12 luni. Pe 20 noiembrie, Executivul a aprobat și normele metodologice necesare efectuării plăților.” [10]
 > „Conform Ministerului Muncii, de aceste măsuri vor beneficia 2.963 de salariați ai combinatului siderurgic Liberty Galați și 137 de angajați ai Liberty Tubular Products Galați.” [10]
-> „Măsurile de sprijin aprobate de Guvern vizează aproximativ 3.100 de salariați de pe platforma siderurgică, dintre care 2.963 lucrează la Combinatul Siderurgic Liberty Galați, iar 137 la Liberty Tubular Products Galați.” [12]
-> „Între timp, numărul angajaților de pe platformă a scăzut la aproximativ 2.300, după ce circa 800 de persoane au plecat treptat, pe fondul dificultăților financiare.” [12]
+> „Măsurile de sprijin aprobate de Guvern vizează aproximativ 3.100 de salariați de pe platforma siderurgică, dintre care 2.963 lucrează la Combinatul Siderurgic Liberty Galați, iar 137 la Liberty Tubular Products Galați.” [4]
+> „Între timp, numărul angajaților de pe platformă a scăzut la aproximativ 2.300, după ce circa 800 de persoane au plecat treptat, pe fondul dificultăților financiare.” [4]
 
 Directoarea generală a combinatului spune că plata e „o reparație morală și materială” pentru angajați, dar că situația combinatului rămâne critică și că speră ca vânzarea să pună bazele unui nou început.
 > „Acum, înainte de Crăciun, această plată înseamnă o reparație morală și materială pentru siderurgiștii care, de mai bine de un an și jumătate, se luptă, în condiții grele, pentru viitorul producției de oțel la Galați, pentru slujbele și pentru familiile lor.” [11]
@@ -175,7 +166,7 @@ Documentele ordonanței estimează costul la aproximativ 60,8 milioane de lei î
 > „Potrivit notei de fundamentare, cheltuielile generate de măsură sunt estimate la aproximativ 60,8 milioane de lei în 2026 și 30,4 milioane de lei în 2027. După luarea în calcul a veniturilor bugetare asociate, impactul net este evaluat la 35,6 milioane de lei în 2026 și la 17,8 milioane de lei în anul următor.” [8]
 
 În noiembrie, Guvernul spunea că 2.400 de angajați au salarii restante, iar documentele ordonanței, că aproximativ 2.200 de angajați urmau să fie afectați de oprirea de la 1 noiembrie. În decembrie, Ministerul Muncii vorbește de aproximativ 3.100 de oameni care primesc banii. Articolele nu explică diferențele. În paralel, spune Guvernul, continuă căutarea unui investitor care să pornească din nou producția.
-> „Măsurile de sprijin aprobate de Guvern vizează aproximativ 3.100 de salariați de pe platforma siderurgică, dintre care 2.963 lucrează la Combinatul Siderurgic Liberty Galați, iar 137 la Liberty Tubular Products Galați.” [12]
+> „Măsurile de sprijin aprobate de Guvern vizează aproximativ 3.100 de salariați de pe platforma siderurgică, dintre care 2.963 lucrează la Combinatul Siderurgic Liberty Galați, iar 137 la Liberty Tubular Products Galați.” [4]
 > „Separat de cei 2.400 de salariați menționați de purtătorul de cuvânt al Guvernului în legătură cu plata restanțelor, documentația actului normativ arată că aproximativ 2.200 de angajați urmau să fie afectați de oprirea temporară a activității începând cu 1 noiembrie.” [8]
 > „Purtătorul de cuvânt al Guvernului a precizat că, în paralel, continuă discuțiile pentru identificarea unui investitor care să poată relua producția la combinatul siderurgic din Galați.” [8]
 
@@ -188,10 +179,9 @@ Judecătorul a aprobat planul pe 20 noiembrie. Ofertele vor fi judecate după ba
 
 ### Șomajul tehnic din noiembrie
 
-Combinatul siderurgic Liberty Galați, cel mai mare din România, avea 2.200 de angajați în octombrie. Cei mai mulți dintre ei au intrat în șomaj tehnic de la 1 noiembrie. Angajații au aflat joi dimineață, dintr-o notificare internă, că activitatea se întrerupe temporar pe toată durata lunii noiembrie, prin decizia conducerii.
+Combinatul siderurgic Liberty Galați avea 2.200 de angajați în octombrie. Cei mai mulți dintre ei au intrat în șomaj tehnic de la 1 noiembrie. Angajații au aflat joi dimineață, dintr-o notificare internă, că activitatea se întrerupe temporar pe toată durata lunii noiembrie, prin decizia conducerii.
 > „Majoritatea celor 2.200 de angajați ai combinatului siderurgic Liberty Galați vor intra în șomaj tehnic de la 1 noiembrie, din cauza dificultăților cu care se confruntă compania, arată o notificare internă consultată de News.ro.” [1]
 > „Angajații au fost informați joi dimineață că activitatea va fi întreruptă temporar pe parcursul lunii noiembrie, în urma unei decizii a conducerii companiei.” [1]
-> „Membrii conducerii executive a combinatului siderurgic Liberty Galați, cel mai mare din România, avertizează că situația financiară a companiei a devenit "disperată" și că o eventuală deconectare a platformei de la energia electrică ar duce, în doar câteva ore, la colapsul tuturor sistemelor combinatului, cu riscuri pentru angajați, pentru mediu și chiar pentru sistemul energetic național.” [4]
 
 Șomajul tehnic înseamnă, cum scrie chiar în notificare, „întreruperea temporară a activității”: producția stă, iar cei mai mulți oameni sunt trimiși acasă. Câteva ore mai târziu, o a doua notificare a explicat de ce: dificultăți severe, inclusiv cu furnizarea de energie și cu transportul salariaților. Măsura îi cuprinde și pe angajații de la Liberty Tubular Products.
 > „Vă informăm că, pe fondul dificultăților severe prin care trecem, inclusiv cele legate de furnizarea de energie și de transportul salariaților, s-a luat decizia ca regimul de lucru de la 1 noiembrie 2026 să fie cel de «întrerupere temporară a activității», cunoscut sub denumirea de «șomaj tehnic». Măsura se aplică și pentru salariații de la Liberty Tubular Products S.A.” [1]
@@ -212,14 +202,8 @@ Nu toți au plecat acasă. Unii urmau să păzească combinatul, să întrețin�
 
 ### De ce s-a ajuns aici
 
-Angajații nu și-au mai primit salariile din mai. Pe 8 octombrie, 27 de directori și șefi de departament ai combinatului, în frunte cu directoarea generală Aida Nechifor, au trimis o scrisoare deschisă Guvernului, creditorilor, parlamentarilor de Galați, autorităților locale și angajaților. Ei descriu situația financiară a companiei drept „disperată”.
+Angajații nu și-au mai primit salariile din mai, iar la sfârșitul lui octombrie pregăteau un nou protest.
 > „Măsura vine în contextul în care salariații nu și-au mai primit salariile din luna mai și pregătesc un nou protest.” [1]
-> „Avertismentul apare într-o scrisoare deschisă datată 8 octombrie 2026 și semnată de 27 de directori și șefi de departament ai combinatului, în frunte cu directorul general Aida Nechifor.” [4]
-> „Documentul este adresat Guvernului, Comitetului interministerial pentru protejarea intereselor statului la Liberty Galați, administratorilor concordatari, creditorilor, parlamentarilor de Galați, autorităților locale și angajaților actuali și foști.” [4]
-
-Conducerea spune că nu are bani nici pentru salarii, nici pentru furnizori, pentru că vânzarea unor stocuri vechi de materii prime e blocată. Nu poate plăti nici energia, așa că producția nu poate reporni. Între timp, unii angajați au plecat și lucrează acum în oțelării din Europa și din alte părți ale lumii.
-> „Conducerea spune că nu poate face plăți salariale și către furnizori, în condițiile în care vânzarea unor stocuri vechi de materii prime este blocată, și nu poate plăti resursele energetice, astfel că reluarea producției rămâne imposibilă, în ciuda eforturilor tehnice și comerciale făcute până acum.” [4]
-> „Potrivit managerilor, angajații combinatului nu și-au mai primit salariile de peste cinci luni, iar oțelăriile din Europa și din restul lumii beneficiază deja de experiența foștilor colegi care au plecat.” [4]
 
 [card: Salarii neplătite din mai]
 
@@ -246,20 +230,9 @@ Electrica nu a răspuns la întrebările presei. Prefectul județului Galați, r
 
 ### Ce s-ar întâmpla fără curent
 
-Conducerea spune că fără curent s-ar opri și secția de țevi sudate, singura care merge acum la capacitate întreagă, cu comenzi pentru următoarele două-trei luni.
+În octombrie, conducerea spunea că fără curent s-ar opri și secția de țevi sudate, singura care mergea atunci la capacitate întreagă, cu comenzi pentru următoarele două-trei luni.
 > „O eventuală întrerupere a alimentării cu energie electrică ar afecta inclusiv secția de țevi sudate, singura unitate de producție a combinatului care funcționează în prezent la întreaga capacitate, potrivit conducerii Liberty Galați.” [5]
 > „Reprezentanții companiei susțin că secția are producția contractată integral pentru următoarele două-trei luni, însă o oprire ar putea afecta relațiile comerciale cu actualii și viitorii clienți.” [5]
-
-Cel mai grav risc descris de directori este ca platforma să fie deconectată de la rețeaua de electricitate. În câteva ore, toate sistemele combinatului s-ar prăbuși, cu riscuri pentru angajați, pentru mediu și chiar pentru sistemul energetic al țării. Repornirea ar fi foarte complicată, nu s-a mai făcut niciodată și ar putea dura până la 50 de zile.
-> „Membrii conducerii executive a combinatului siderurgic Liberty Galați, cel mai mare din România, avertizează că situația financiară a companiei a devenit "disperată" și că o eventuală deconectare a platformei de la energia electrică ar duce, în doar câteva ore, la colapsul tuturor sistemelor combinatului, cu riscuri pentru angajați, pentru mediu și chiar pentru sistemul energetic național.” [4]
-> „Re-energizarea platformei siderurgice ar fi un proces extrem de complex, care nu a mai fost realizat niciodată și care ar putea dura până la 50 de zile, estimează managerii, care nu exclud nici dezechilibre în sistemul energetic național.” [4]
-
-[card: Fără curent, combinatul s-ar putea strica]
-
-Directorii mai avertizează că în rețeaua internă de gaze, lungă de 25 de kilometri, se pot aduna pe alocuri amestecuri explozive. Unele utilaje s-ar putea pierde de tot. Doar repararea mașinilor de turnare continuă și a băii de zinc ar costa 70–80 de milioane de euro și ar dura mult, iar fără lucrări de conservare peste iarnă combinatul ar putea pierde utilaje de sute de milioane de euro.
-> „Conducerea mai atrage atenția că, deși au fost făcute unele blindări, în anumite puncte ale rețelei interne de gaze naturale, lungă de 25 de kilometri, se pot acumula amestecuri explozive.” [4]
-> „Totodată, unele echipamente ar putea fi pierdute ireversibil.” [4]
-> „Doar degradarea severă a mașinilor de turnare continuă și a băii de zinc ar presupune ulterior investiții de 70-80 de milioane de euro și o perioadă îndelungată pentru repunerea lor în funcțiune, iar fără măsuri de conservare pe timpul iernii combinatul ar putea pierde utilaje în valoare de sute de milioane de euro, arată documentul.” [4]
 
 ### Protestul din octombrie
 
@@ -272,7 +245,7 @@ La sfârșitul lui octombrie, angajații au pregătit un protest pentru vineri, 
 1. Majoritatea angajaților de la Liberty Galați vor intra în șomaj tehnic de la 1 noiembrie — Digi24. https://www.digi24.ro/stiri/economie/majoritatea-angajatilor-de-la-liberty-galati-vor-intra-in-somaj-tehnic-de-la-1-noiembrie-4013895
 2. Angajații de la Liberty Galați, trimiși în șomaj tehnic de la 1 noiembrie. Muncitorii pregătesc un protest — Observator. https://observatornews.ro/economic/angajatii-de-la-liberty-galati-trimisi-in-somaj-tehnic-de-la-1-noiembrie-muncitorii-pregatesc-un-protest-670711.html
 3. Alertă la Liberty Galați! Mii de angajați intră în șomaj tehnic de la 1 noiembrie — Realitatea. https://www.realitatea.net/stiri/social/alerta-la-liberty-galati-mii-de-angajati-intra-in-somaj-tehnic-de-la-1-noiembrie-muncitorii-ies-in-strada-wdstzb
-4. Conducerea executivă a combinatului Liberty Galați trage un semnal de alarmă — Ziarul Financiar. https://www.zf.ro/business-construct/conducerea-executiva-a-combinatului-liberty-galati-trage-un-semnal-de-alarma-mii-de-angajati-sunt-neplatiti-de-peste-cinci-luni-si-vor-intra-in-somaj-in-noiembrie-23270561
+4. Peste 3.000 de angajați de la Liberty Galați primesc cinci salarii restante înainte de Crăciun — Realitatea. https://www.realitatea.net/stiri/social/peste-3000-de-angajati-de-la-liberty-galati-primesc-cinci-salarii-restante-inainte-de-craciun-zarwyv
 5. Liberty Galați riscă să rămână fără energie electrică. Reprezentant combinat: Deconectarea ar putea avea loc în câteva zile — Realitatea. https://www.realitatea.net/stiri/economie/liberty-galati-risca-sa-ramana-fara-energie-electrica-reprezentant-combinat-deconectarea-ar-putea-avea-loc-in-cateva-zile-zbny8w
 6. Creditorii au aprobat planul de restructurare pentru Liberty Galați și secția Tubular. Care este prețul de pornire al vânzării — Digi24. https://www.digi24.ro/stiri/economie/creditorii-au-aprobat-planul-de-restructurare-pentru-liberty-galati-si-sectia-tubular-care-este-pretul-de-pornire-al-vanzarii-4025703
 7. Liberty Galați va fi vândut prin negociere directă, cu preț de pornire de 200 de milioane de euro — Economedia. https://economedia.ro/liberty-galati-va-fi-vandut-prin-negociere-directa-cu-pret-de-pornire-de-200-de-milioane-de-euro.html
@@ -280,4 +253,3 @@ La sfârșitul lui octombrie, angajații au pregătit un protest pentru vineri, 
 9. Guvernul vrea să dubleze perioada în care angajații Liberty Galați pot primi salariile restante din Fondul de garantare — Gândul. https://www.gandul.ro/politica/guvernul-vrea-sa-dubleze-perioada-in-care-angajatii-liberty-galati-pot-primi-salariile-restante-din-fondul-de-garantare-peste-2-200-de-salariati-au-fost-afectati-de-oprirea-activitatii-combinatului-21062499
 10. Angajații combinatului siderurgic Liberty Galați ar urma să primească săptămâna aceasta mai multe salarii restante — Digi24. https://www.digi24.ro/stiri/actualitate/social/angajatii-combinatului-siderurgic-liberty-galati-ar-urma-sa-primeasca-saptamana-aceasta-mai-multe-salarii-restante-4079409
 11. Angajații Liberty Galați vor primi cinci salarii restante înainte de Crăciun — Adevărul. https://adevarul.ro/economie/angajatii-liberty-galati-vor-primi-cinci-salarii-2579070.html
-12. Peste 3.000 de angajați de la Liberty Galați primesc cinci salarii restante înainte de Crăciun — Realitatea. https://www.realitatea.net/stiri/social/peste-3000-de-angajati-de-la-liberty-galati-primesc-cinci-salarii-restante-inainte-de-craciun-zarwyv
