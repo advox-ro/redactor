@@ -1,17 +1,16 @@
-### În ultimele 12 luni, cât de des ai mers cu mașina pe autostradă?
+### În ultimele 12 luni, de câte ori ai mers cu mașina pe autostradă, ca șofer sau ca pasager?
 
 | id | cat-de-des-autostrada |
 |---|---|
 | type | single |
 | measures | experience |
 | where | romania |
-| na | Nu merg cu mașina |
 
 1. Niciodată
-2. O dată sau de două ori
-3. De câteva ori
-4. Lunar
-5. Săptămânal
+2. 1–2 ori
+3. 3–11 ori
+4. 1–3 ori pe lună
+5. Cel puțin o dată pe săptămână
 
 ### Cât timp îți ia, de obicei, să ajungi cu mașina de acasă până la cea mai apropiată intrare pe autostradă?
 
@@ -28,7 +27,7 @@
 4. O oră sau mai mult
 5. Nu știu
 
-### Cât de mult crezi că porțiunea nouă de autostradă îți va schimba drumurile în următorul an?
+### Cât de mult crezi că porțiunea nouă de autostradă îți va scurta drumurile pe care le faci, în următorul an?
 
 | id | schimba-drumurile |
 |---|---|
@@ -36,7 +35,6 @@
 | measures | expectation |
 | where | romania |
 | scale | Deloc … Foarte mult |
-| outlook | 1: -1, 2: -0.5, 3: 0, 4: 0.5, 5: 1 |
 
 ### Câtă încredere ai că autostrăzile din zona ta vor fi curățate la timp de zăpadă iarna aceasta?
 
