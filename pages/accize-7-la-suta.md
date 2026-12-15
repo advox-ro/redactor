@@ -24,7 +24,7 @@ Acciza e o taxă specială pe unele produse, inclusă în preț. Ministerul Fina
 ### Plus 7% în fiecare an
 tip: cifră
 - 7%
-pe an ar crește accizele după pasul din 2027, până în 2031. Până acum, ele creșteau după inflație.
+pe an ar crește accizele după o primă creștere în 2027, până în 2031. Până acum, ele creșteau după inflație.
 > „Formula este aceeași: după pasul din 2027, accizele cresc cu 7% pe an, în fiecare an, timp de cinci ani.” [3]
 > „După majorarea prevăzută pentru 2027, taxele ar urma să crească în fiecare an cu 7%, până în 2031.” [1]
 > „Până acum, Codul fiscal lega accizele de inflație, tocmai ca taxa să nu crească mai repede decât prețurile din economie.” [3]
@@ -35,7 +35,7 @@ tip: listă
 - Bere, vin și băuturi spirtoase
 - Sucuri cu zahăr adăugat
 - Lichide pentru țigări electronice
-Benzina și motorina nu sunt în proiect.
+La benzină și motorină, acciza ar rămâne la fel.
 > „Sunt vizate țigaretele, berea, vinurile, băuturile spirtoase, băuturile cu zahăr adăugat, lichidele pentru țigări electronice, tutunul încălzit și alte produse care conțin nicotină.” [1]
 > „În cazul benzinei și motorinei, proiectul consultat de Digi24 nu prevede o nouă creștere a accizelor de la 1 ianuarie 2027.” [2]
 
@@ -57,12 +57,12 @@ O acciză mai mare cu 7% nu înseamnă că prețul crește tot cu 7%. Contează 
 
 ### Ce argumente se aud
 tip: listă
-- Pentru: un calendar știut dinainte de firme
+- Pentru: Guvernul are nevoie de bani pentru promisiunile făcute
 - Pentru: accize la tutun mai mici decât în alte țări din UE
 - Împotrivă: creșteri peste inflație, fără studiu de impact
 - Împotrivă: risc de mai multă contrabandă
-Argumentele împotrivă vin de la Frames; celelalte, din articolele Adevărul și Digi24.
-> „Calendarul multianual oferă predictibilitate pentru producători și comercianți, însă procentul fix de 7% poate transforma această predictibilitate într-o garanție a unor majorări care depășesc inflația.” [1]
+Argumentele pentru apar în Digi24. Cele împotrivă sunt ale firmei de analiză Frames, citată de Adevărul. Ministerul nu a comentat în articole.
+> „În momentul de față se discută despre aceste creșteri, pe de o parte, în contextul în care Guvernul are nevoie de bani pentru a putea să susțină toate promisiunile pe care le-a făcut”, a precizat Ema Stoica.” [2]
 > „România are în prezent un nivel al accizelor mai redus decât alte țări din Uniunea Europeană.” [2]
 > „Proiectul nu este însoțit de o justificare publică detaliată pentru alegerea procentului de 7% și nici de un studiu de impact care să evalueze efectele asupra prețurilor, consumului, locurilor de muncă și încasărilor bugetare.” [1]
 > „Diferențele de preț față de țările vecine și posibilitatea de a cumpăra produse prin intermediul comerțului online pot face ca majorările să încurajeze migrarea unei părți a consumului către piața neagră.” [1]
@@ -73,7 +73,7 @@ Accizele sunt taxe speciale pe anumite produse, cum ar fi țigările, alcoolul, 
 > „Un proiect de modificare a Codului fiscal prevede majorarea anuală a accizelor cu 7% pentru aproape toate produsele accizabile, cu excepția carburanților.” [1]
 > „Calendarul se întinde până în 2031 și vizează țigaretele, berea, vinul, băuturile spirtoase, sucurile cu zahăr adăugat, lichidele pentru țigări electronice, tutunul încălzit și produsele cu nicotină.” [1]
 
-Proiectul face parte dintr-o ordonanță pe baza căreia Guvernul pregătește bugetul pe anul viitor. Documentul e încă în lucru la Ministerul Finanțelor și se poate schimba înainte să fie publicat și adoptat.
+Proiectul face parte dintr-o ordonanță, o lege pe care o adoptă Guvernul, pe baza căreia Guvernul pregătește bugetul pe anul viitor. Documentul e încă în lucru la Ministerul Finanțelor și se poate schimba înainte să fie publicat și adoptat.
 > „Noile niveluri ale accizelor sunt prevăzute în proiectul de ordonanță pe baza căruia Guvernul pregătește bugetul pentru anul viitor.” [2]
 > „Documentul se află încă în lucru la Ministerul Finanțelor și poate suferi modificări înainte de publicare și adoptarea de către Guvern.” [2]
 
@@ -81,8 +81,10 @@ Proiectul face parte dintr-o ordonanță pe baza căreia Guvernul pregătește b
 
 ### Ce s-ar schimba
 
-După pasul din 2027, accizele ar crește cu 7% în fiecare an, timp de cinci ani. Până acum, Codul fiscal lega accizele de inflație, ca taxa să nu crească mai repede decât prețurile. Cu proiectul, creșterea ar fi aceeași, indiferent cât de mare e inflația.
-> „Formula este aceeași: după pasul din 2027, accizele cresc cu 7% pe an, în fiecare an, timp de cinci ani.” [3]
+După o primă creștere în 2027, accizele ar crește cu 7% în fiecare an, până în 2031. Publicațiile dau date diferite pentru prima creștere: Digi24 scrie de 1 ianuarie, iar Adevărul, pentru țigări, de aprilie 2027. Până acum, Codul fiscal lega accizele de inflație, ca taxa să nu crească mai repede decât prețurile. Cu proiectul, creșterea ar fi aceeași, indiferent cât de mare e inflația.
+> „După majorarea prevăzută pentru 2027, taxele ar urma să crească în fiecare an cu 7%, până în 2031.” [1]
+> „Accizele aplicate produselor din tutun, băuturilor alcoolice și băuturilor cu zahăr adăugat ar urma să crească cu 7% de la 1 ianuarie 2027, arată o variantă de lucru a ordonanței „trenuleț” consultată de Digi24.” [2]
+> „La țigarete, acciza minimă ar urma să crească de la 755 de lei pentru 1.000 de bucăți în prezent la 791,97 lei în aprilie 2027.” [1]
 > „Până acum, Codul fiscal lega accizele de inflație, tocmai ca taxa să nu crească mai repede decât prețurile din economie.” [3]
 
 [card: Plus 7% în fiecare an]
@@ -107,7 +109,7 @@ La o sticlă de doi litri de suc cu peste 8 grame de zahăr la 100 de mililitri,
 
 [card: Cât ar crește prețul până în 2031]
 
-Digi24 notează că o acciză mai mare cu 7% nu face automat prețul mai mare cu 7%. Contează cât din preț e acciză, TVA-ul și ce decid producătorii și magazinele. Frames estimează că, în 2027, noile accize ar adăuga între 0,2 și 0,3 puncte procentuale la inflație.
+Digi24 notează că o acciză mai mare cu 7% nu face automat prețul mai mare cu 7%. Contează cât din preț e acciză, TVA-ul și ce decid producătorii și magazinele. Frames estimează că, în 2027, noile accize ar face inflația să crească cu 0,2 până la 0,3 puncte procentuale, adică puțin.
 > „O majorare cu 7% a accizei nu înseamnă automat că prețurile produselor vor crește tot cu 7%. Efectul final la raft depinde de valoarea accizei incluse în prețul fiecărui produs, de TVA și de deciziile comerciale ale producătorilor și magazinelor.” [2]
 > „Potrivit analizei Frames, noile accize ar putea adăuga între 0,2 și 0,3 puncte procentuale la rata inflației în 2027.” [4]
 
@@ -115,14 +117,15 @@ Digi24 notează că o acciză mai mare cu 7% nu face automat prețul mai mare cu
 
 ### Ce spune fiecare parte
 
-Un calendar pe mai mulți ani le spune dinainte producătorilor și comercianților ce taxe vor plăti. Digi24 scrie că, la tutun, se discută în UE ca acciza să fie aceeași în toate țările, iar România are acum accize mai mici decât alte state din Uniune. Jurnalista Digi24 mai spune că Guvernul are nevoie de bani ca să-și țină promisiunile.
+Un calendar pe mai mulți ani le spune dinainte producătorilor și comercianților ce taxe vor plăti. Digi24 scrie că, la tutun, se discută în UE ca acciza să fie aceeași în toate țările, iar România are acum accize mai mici decât alte state din Uniune. Jurnalista Digi24 mai spune că Guvernul are nevoie de bani ca să-și țină promisiunile. Articolele nu citează un comentariu al ministerului.
 > „Calendarul multianual oferă predictibilitate pentru producători și comercianți, însă procentul fix de 7% poate transforma această predictibilitate într-o garanție a unor majorări care depășesc inflația.” [1]
 > „Majorarea accizelor la produsele din tutun este analizată și în contextul discuțiilor europene privind armonizarea taxării în statele membre. România are în prezent un nivel al accizelor mai redus decât alte țări din Uniunea Europeană.” [2]
 > „În momentul de față se discută despre aceste creșteri, pe de o parte, în contextul în care Guvernul are nevoie de bani pentru a putea să susțină toate promisiunile pe care le-a făcut”, a precizat Ema Stoica.” [2]
 
-Frames critică proiectul. Spune că 7% pe an ar face taxele să crească mai repede decât inflația și că proiectul nu are un studiu despre efectele asupra prețurilor, vânzărilor, locurilor de muncă și banilor strânși la buget. După Frames, la sucurile cu zahăr, la bere și la tutun, accizele mai mari au adus deja mai puțini bani, iar prețurile mai mari pot muta o parte din cumpărături spre contrabandă. Firma propune ca accizele să crească din nou după inflație.
+Frames critică proiectul. Spune că 7% pe an ar face taxele să crească mai repede decât inflația și că proiectul nu are un studiu de impact, adică o analiză publică despre efectele asupra prețurilor, vânzărilor, locurilor de muncă și banilor strânși la buget. După Frames, la sucurile cu zahăr și la tutun, accizele mai mari au adus deja mai puțini bani la buget, iar prețurile mai mari pot muta o parte din cumpărături spre contrabandă. Firma propune ca accizele să crească din nou după inflație.
 > „Proiectul nu este însoțit de o justificare publică detaliată pentru alegerea procentului de 7% și nici de un studiu de impact care să evalueze efectele asupra prețurilor, consumului, locurilor de muncă și încasărilor bugetare.” [1]
-> „Acolo unde datele arată deja că taxa aduce mai puțini bani, cum este cazul băuturilor cu zahăr, al berii sau al tutunului, cea mai înțeleaptă decizie ar fi o pauză.” [1]
+> „Deși nivelul accizei a crescut cu 21% față de 2024, încasările au scăzut cu 12% în termeni nominali și cu aproape 25% în termeni reali.” [1]
+> „Tutunul aduce anual aproximativ 20 de miliarde de lei la buget din accize, însă în 2025 încasările au scăzut cu 6,9%, adică aproximativ 1,5 miliarde de lei, deși taxa a fost majorată de două ori în cursul anului.” [1]
 > „Diferențele de preț față de țările vecine și posibilitatea de a cumpăra produse prin intermediul comerțului online pot face ca majorările să încurajeze migrarea unei părți a consumului către piața neagră.” [1]
 > „Accizele trebuie să revină la regula indexării cu inflația, iar orice majorare peste acest nivel trebuie însoțită de un studiu de impact public, pe fiecare sector în parte, care să arate efectele asupra prețurilor, consumului, locurilor de muncă și încasărilor.” [1]
 

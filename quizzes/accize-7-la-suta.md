@@ -7,13 +7,14 @@
 
 1. Niciodată
 2. O dată
-3. De câteva ori
-4. Săptămânal
-5. Zilnic
+3. De 2–3 ori
+4. O dată pe săptămână
+5. De mai multe ori pe săptămână
+6. Zilnic
 
-### Fumezi în prezent țigări?
+### Fumezi în prezent țigări, tutun încălzit sau țigări electronice?
 
-| id | fumezi-tigari |
+| id | fumezi |
 |---|---|
 | type | single |
 | measures | experience |
@@ -36,18 +37,17 @@
 4. Renunț la el
 5. Altceva
 
-### Cum ar trebui să crească în fiecare an accizele pe tutun, alcool și sucuri cu zahăr?
+### Cum ar trebui să se schimbe în următorii ani acciza, taxa specială, pe țigări?
 
-| id | cum-cresc-accizele |
+| id | acciza-tigari |
 |---|---|
 | type | single |
 | measures | opinion |
-| where | romania |
 
-1. Să nu crească deloc
-2. Cât inflația
-3. Cu un procent fix, știut dinainte
-4. Mai repede decât inflația
+1. Să scadă
+2. Să rămână la fel
+3. Să crească cât inflația
+4. Să crească mai mult decât inflația
 5. Nu știu
 
 ### Cât de îngrijorat(ă) ești că prețurile produselor pe care le cumperi des vor crește în 2027?
