@@ -64,3 +64,27 @@
 2. Să o scoată treptat
 3. Să o scoată de tot
 4. Nu știu
+
+### Din 16 decembrie, reducerea accizei la motorină e mai mică. În sărbători, cum crezi că vei folosi mașina, față de cât plănuiai?
+
+| id | masina-sarbatori |
+|---|---|
+| type | single |
+| measures | expectation |
+| where | romania |
+| na | Nu conduc o mașină pe motorină |
+
+1. Mai puțin
+2. La fel
+3. Mai mult
+4. Nu știu
+
+### Câtă încredere ai că prețul de la pompă urmează schimbările accizei la motorină?
+
+| id | incredere-reducere-pompa |
+|---|---|
+| type | scale |
+| measures | trust |
+| where | romania |
+| scale | Nicio încredere … Foarte multă încredere |
+| outlook | 1: -1, 2: -0.5, 3: 0, 4: 0.5, 5: 1 |
