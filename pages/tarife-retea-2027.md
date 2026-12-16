@@ -1,9 +1,8 @@
 ---
 title: Rețeaua de curent, tarife noi
-summary: Din 1 ianuarie 2027 cresc cu 9–11% tarifele pentru transportul și distribuția curentului. ANRE spune că factura crește mai puțin.
+summary: Din 1 ianuarie 2027, tarifele pentru rețeaua de curent cresc cu 9–11%. ANRE spune că factura crește mai puțin, rețeaua fiind doar o parte.
 tags: [energie, prețuri]
 date: 2026-12-15
-stat: { value: "3,43 lei", label: "pe lună în plus, fără TVA, la un consum de 100 kWh, după calculul ANRE", quote: "Astfel, pentru un consum lunar de 100 kWh, impactul mediu la nivel național este de 3,43 lei, fără TVA", source: 1 }
 image:
   src: /photos/tarife-retea-2027.jpg
   alt: Un transformator de curent pe stâlpi de beton, la marginea unui sat din județul Sibiu
@@ -27,10 +26,11 @@ ANRE stabilește cât plătim pentru rețelele care aduc curentul până la case
 ### Ce crește și ce scade
 tip: listă
 - Distribuție la joasă tensiune: +9,10%
-- Transport, partea de extragere din rețea: +10,26%
+- Transport: +10,26%
 - Distribuție la înaltă tensiune: +11,18%
 - Servicii de sistem: −13,47%
-Așa se schimbă tarifele față de 2026. Doar serviciile de sistem, adică ce ține rețeaua în echilibru, se ieftinesc.
+Așa se schimbă tarifele față de 2026, după ANRE. Pentru o locuință contează distribuția la joasă tensiune, transportul și serviciile de sistem.
+> „Impactul mediu cumulat al modificării tarifelor de distribuție la joasă tensiune, transport și servicii de sistem este de aproximativ 3,43 bani/kWh.” [1]
 > „Autoritatea Națională de Reglementare în Domeniul Energiei (ANRE) a aprobat, marți, noile tarife pentru serviciile de transport și distribuție a energiei electrice, cu creșteri cuprinse între 9% și 11%” [1]
 > „Comparativ cu anul 2026, la nivelul serviciilor de sistem tarifele au înregistrat o scădere de 13,47% în timp ce tarifele pentru distribuție la înaltă tensiune cresc cu 11,18%, cele pentru distribuție la joasă tensiune cu 9,10% iar cele de transport – componenta de extragere din rețea (TL), cu 10,26%.” [3]
 
@@ -51,7 +51,7 @@ tip: comparație
 - Încadrate sau raportate greșit: 49,73 milioane lei
 - Nejustificate sau evitabile: 12,5 milioane lei
 - Ale grupului de firme: 5,57 milioane lei
-Firmele care se ocupă de rețele au cerut să pună în tarife și aceste costuri. ANRE le-a respins, în total 67,8 milioane de lei, și spune că ele nu vor ajunge în facturi.
+Firmele care se ocupă de rețele au cerut să pună în tarife și aceste costuri. ANRE le-a respins și spune că ele nu vor ajunge în facturi.
 > „În procesul de analiză, ANRE a identificat și a eliminat din calculul tarifelor costuri în valoare de 67,8 milioane lei, solicitate pentru recunoaștere, dar care nu îndeplineau condițiile prevăzute de Metodologie.” [1]
 > „Acestea se împart în trei categorii: costuri încadrate sau reportate eronat – 49,73 milioane lei; costuri nejustificate sau evitabile – 12,5 milioane de lei; costuri corporative ale grupului – 5,57 milioane lei.” [3]
 > „Sumele de mai sus nu au fost incluse în tarife și, prin urmare, nu se vor regăsi în facturi” [3]
@@ -60,10 +60,9 @@ Firmele care se ocupă de rețele au cerut să pună în tarife și aceste costu
 tip: voci
 - Președintele ANRE: cea mai mică creștere din ultimii ani; inflația e motivul principal
 - Realitatea: părțile principale ale tarifelor cresc semnificativ
-ANRE spune că banii rămași în tarife merg în investiții și în servicii mai bune.
+ANRE vede o creștere mică. Realitatea scrie că părțile principale cresc mult.
 > „Astfel am reușit să menținem rata creșterii tarifelor la cel mai mic nivel din ultimii ani. Inflația rămâne însă principalul factor de creștere al tarifelor” [3]
 > „Deși ANRE vorbește despre o majorare limitată, principalele componente reglementate ale tarifelor înregistrează creșteri semnificative” [2]
-> „Fiecare leu din tarifele de transport și distribuție energie electrică trebuie să se reflecte direct în investiții și în creșterea calității serviciilor pentru consumatori.” [3]
 
 ## Articol
 
@@ -78,8 +77,9 @@ Aceste tarife sunt banii pentru rețelele electrice: pentru funcționarea, într
 
 ### Cât cresc
 
-Față de 2026, tariful pentru distribuția la joasă tensiune crește cu 9,10%. Tariful de transport, partea de extragere din rețea, crește cu 10,26%. Distribuția la înaltă tensiune crește cu 11,18%. Tarifele pentru serviciile de sistem scad cu 13,47%.
+Față de 2026, tariful pentru distribuția la joasă tensiune crește cu 9,10%. Tariful de transport, partea de extragere din rețea, crește cu 10,26%. Distribuția la înaltă tensiune crește cu 11,18%. Tarifele pentru serviciile de sistem scad cu 13,47%. Cifrele și calculele de pe această pagină sunt ale ANRE, din comunicatul ei.
 > „Comparativ cu anul 2026, la nivelul serviciilor de sistem tarifele au înregistrat o scădere de 13,47% în timp ce tarifele pentru distribuție la înaltă tensiune cresc cu 11,18%, cele pentru distribuție la joasă tensiune cu 9,10% iar cele de transport – componenta de extragere din rețea (TL), cu 10,26%.” [3]
+> „Comitetul de Reglementare al Autorității Naționale de Reglementare în Domeniul Energiei (ANRE) a aprobat, în ședința din 15 decembrie 2026, tarifele reglementate pentru serviciile de transport și distribuție a energiei electrice, aplicabile începând cu 1 ianuarie 2027.” [1]
 
 [card: Ce crește și ce scade]
 
@@ -94,7 +94,7 @@ ANRE spune că factura finală nu crește cu aceleași procente, pentru că tran
 
 ### Ce a tăiat ANRE
 
-Firmele care se ocupă de rețele cer în fiecare an ca anumite costuri să fie puse în tarife. De data aceasta, ANRE a respins costuri de 67,8 milioane de lei, care nu îndeplineau condițiile din regulile ei. Cele mai multe, 49,73 milioane de lei, erau costuri încadrate sau raportate greșit. Alte 12,5 milioane de lei erau costuri nejustificate sau care puteau fi evitate, iar 5,57 milioane de lei erau costuri ale grupului de firme. ANRE spune că aceste sume nu vor ajunge în facturi.
+Firmele care se ocupă de rețele au cerut ca anumite costuri să fie puse în tarife. ANRE a respins costuri de 67,8 milioane de lei, care nu îndeplineau condițiile din regulile ei. Cele mai multe, 49,73 milioane de lei, erau costuri încadrate sau raportate greșit. Alte 12,5 milioane de lei erau costuri nejustificate sau care puteau fi evitate, iar 5,57 milioane de lei erau costuri ale grupului de firme. ANRE spune că aceste sume nu vor ajunge în facturi.
 > „În procesul de analiză, ANRE a identificat și a eliminat din calculul tarifelor costuri în valoare de 67,8 milioane lei, solicitate pentru recunoaștere, dar care nu îndeplineau condițiile prevăzute de Metodologie.” [1]
 > „Acestea se împart în trei categorii: costuri încadrate sau reportate eronat – 49,73 milioane lei; costuri nejustificate sau evitabile – 12,5 milioane de lei; costuri corporative ale grupului – 5,57 milioane lei.” [3]
 > „Sumele de mai sus nu au fost incluse în tarife și, prin urmare, nu se vor regăsi în facturi” [3]
