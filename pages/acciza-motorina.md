@@ -3,7 +3,7 @@ title: Reducerea accizei scade la 10%
 summary: Din 16 decembrie, acciza la motorină e redusă cu 10%, nu cu 25%, iar taxele pe un litru cresc cu 51 de bani, cu TVA, după Finanțe.
 tags: [bani, transport]
 date: 2026-12-15
-stat: { value: "51 de bani", label: "în plus la taxele dintr-un litru de motorină, cu TVA, din 16 decembrie, după Ministerul Finanțelor", quote: "Ajustarea nivelului reducerii accizei de la 25% la 10% determină o creștere a componentei fiscale din prețul motorinei de aproximativ 42 de bani/litru, fără TVA, respectiv 51 de bani/litru, cu TVA inclusă, comparativ cu prima jumătate a lunii decembrie.", source: 7 }
+stat: { value: "51 de bani", label: "în plus la taxele dintr-un litru de motorină, cu TVA, din 16 decembrie, după Ministerul Finanțelor", quote: "Ajustarea nivelului reducerii accizei de la 25% la 10% determină o creștere a componentei fiscale din prețul motorinei de aproximativ 42 de bani/litru, fără TVA, respectiv 51 de bani/litru, cu TVA inclusă, comparativ cu prima jumătate a lunii decembrie.", source: 6 }
 image:
   src: /photos/acciza-motorina.jpg
   alt: O mână ține pistolul de alimentare în rezervorul unei mașini
@@ -21,29 +21,29 @@ tip: comparație
 - Prima jumătate a lui decembrie: 25%
 - 16–31 decembrie: 10%
 din acciză nu se plătește, la motorina standard. Acciza e o taxă pe care statul o pune pe carburanți și pe care o plătești în prețul litrului. Nivelul reducerii rezultă dintr-o formulă din lege.
-> „Ministerul Finanțelor a anunțat marți că reducerea temporară a accizei la motorina standard va fi de 10% în perioada 16 - 31 decembrie 2026, după reevaluarea bilunară realizată în baza mecanismului prevăzut de Legea nr. 162/2026.” [7]
-> „Decizia vine în contextul prelungirii crizei de pe piața produselor petroliere și presupune diminuarea facilității fiscale acordate în prima jumătate a lunii, când reducerea era de 25%.” [7]
+> „Ministerul Finanțelor a anunțat marți că reducerea temporară a accizei la motorina standard va fi de 10% în perioada 16 - 31 decembrie 2026, după reevaluarea bilunară realizată în baza mecanismului prevăzut de Legea nr. 162/2026.” [6]
+> „Decizia vine în contextul prelungirii crizei de pe piața produselor petroliere și presupune diminuarea facilității fiscale acordate în prima jumătate a lunii, când reducerea era de 25%.” [6]
 
 ### Cât poate crește prețul
 tip: cifră
 - 51 de bani
 în plus la taxele dintr-un litru, cu TVA, față de prima jumătate a lui decembrie. Calculul Ministerului Finanțelor presupune că firmele trec toată diferența în preț și că restul prețului rămâne la fel.
-> „Ajustarea nivelului reducerii accizei de la 25% la 10% determină o creștere a componentei fiscale din prețul motorinei de aproximativ 42 de bani/litru, fără TVA, respectiv 51 de bani/litru, cu TVA inclusă, comparativ cu prima jumătate a lunii decembrie.” [7]
-> „Impactul estimat asupra prețului la pompă are în vedere transferarea integrală a diferenței de acciză în prețul final, în condițiile în care celelalte componente ale acestuia rămân neschimbate.” [7]
+> „Ajustarea nivelului reducerii accizei de la 25% la 10% determină o creștere a componentei fiscale din prețul motorinei de aproximativ 42 de bani/litru, fără TVA, respectiv 51 de bani/litru, cu TVA inclusă, comparativ cu prima jumătate a lunii decembrie.” [6]
+> „Impactul estimat asupra prețului la pompă are în vedere transferarea integrală a diferenței de acciză în prețul final, în condițiile în care celelalte componente ale acestuia rămân neschimbate.” [6]
 
 ### De ce s-a schimbat
 tip: text
 La fiecare două săptămâni, Ministerul Finanțelor compară cât s-a schimbat prețul motorinei pe piața internațională și cât s-a schimbat prețul mediu la pompă. Reducerea are cinci trepte și se alege după indicatorul care a crescut mai puțin. Pentru a doua jumătate a lui decembrie, indicatorul pentru prețul internațional a coborât sub 15%, așa că reducerea a coborât la 10%. Guvernul invocă scăderea prețului internațional, scrie Observator.
-> „Concret, la fiecare două săptămâni, Ministerul Finanțelor analizează, pe baza datelor oficiale transmise de Consiliul Concurenței, evoluția a doi indicatori: variația procentuală a cotațiilor internaționale Platts pentru motorină și variația procentuală a prețului mediu la pompă al motorinei standard comercializate pe piața internă.” [6]
+> „Concret, la fiecare două săptămâni, Ministerul Finanțelor analizează, pe baza datelor oficiale transmise de Consiliul Concurenței, evoluția a doi indicatori: variația procentuală a cotațiilor internaționale Platts pentru motorină și variația procentuală a prețului mediu la pompă al motorinei standard comercializate pe piața internă” [7]
 > „Mecanismul se activează atunci când ambii indicatori depășesc simultan pragul de 5%, iar nivelul reducerii accizei este stabilit gradual, pe cinci trepte – 5%, 10%, 15%, 20% și 25% –, în funcție de pragul inferior comun atins de cei doi indicatori.” [6]
-> „Întrucât ambii indicatori depășesc pragul de 10%, dar numai unul dintre aceștia depășește pragul de 15%, nivelul reducerii accizei se ajustează de la 25% la 10%, în conformitate cu mecanismul prevăzut de lege.” [6]
-> „Decizia vine pe fondul scăderii cotațiilor internaționale la carburant.” [8]
+> „Întrucât ambii indicatori depășesc pragul de 10%, dar numai unul dintre aceștia depășește pragul de 15%, nivelul reducerii accizei se ajustează de la 25% la 10%, în conformitate cu mecanismul prevăzut de lege” [6]
+> „Decizia vine pe fondul scăderii cotațiilor internaționale la carburant.” [7]
 
 ### Taxele rămân sub nivelul întreg
 tip: cifră
 - 34 de bani
 pe litru, cu TVA, mai puțin decât cu acciza întreagă: atât rămâne reducerea în a doua jumătate a lui decembrie.
-> „Totodată, prin menținerea reducerii de 10% a accizei, componenta fiscală aferentă unui litru de motorină rămâne cu aproximativ 34 de bani, inclusiv TVA, mai mică față de cea corespunzătoare aplicării integrale a accizei standard.” [6]
+> „Totodată, prin menținerea reducerii de 10% a accizei, componenta fiscală aferentă unui litru de motorină rămâne cu aproximativ 34 de bani, inclusiv TVA, mai mică față de cea corespunzătoare aplicării integrale a accizei standard” [6]
 
 ### Reducerea accizei mai ține trei luni
 tip: cronologie
@@ -74,7 +74,7 @@ tip: listă
 Adaosul comercial e partea pe care firma o pune peste costurile ei. Firmele nu pot pune un adaos mai mare decât media lor din 2025, crescută o singură dată cu inflația.
 > „Printre acestea se află mecanismul de reducere temporară a accizei la motorina standard, limitarea adaosului comercial practicat de operatorii economici și monitorizarea exporturilor și a livrărilor intracomunitare de țiței și produse petroliere.” [4]
 > „Reducerea accizei la motorina standard este de până la 25%, iar nivelul acesteia se ajustează periodic, în funcție de evoluția prețurilor de pe piață.” [4]
-> „Ministerul Finanțelor a anunțat marți că reducerea temporară a accizei la motorina standard va fi de 10% în perioada 16 - 31 decembrie 2026, după reevaluarea bilunară realizată în baza mecanismului prevăzut de Legea nr. 162/2026.” [7]
+> „Ministerul Finanțelor a anunțat marți că reducerea temporară a accizei la motorina standard va fi de 10% în perioada 16 - 31 decembrie 2026, după reevaluarea bilunară realizată în baza mecanismului prevăzut de Legea nr. 162/2026.” [6]
 > „De asemenea, adaosul comercial va rămâne limitat la valoarea medie anuală din 2025, majorată o singură dată cu rata inflației.” [5]
 
 ### Prețul de la pompă nu e garantat
@@ -87,38 +87,35 @@ Calculul Guvernului nu e o prognoză sigură. Prețul pe care îl vezi la pompă
 ### Din 16 decembrie
 
 Ministerul Finanțelor a anunțat marți că în perioada 16–31 decembrie 2026 acciza la motorina standard va fi redusă cu 10%. În prima jumătate a lunii, reducerea fusese de 25%. Acciza e o taxă pe care statul o pune pe carburanți și care intră în prețul de la pompă.
-> „Ministerul Finanțelor a anunțat marți că reducerea temporară a accizei la motorina standard va fi de 10% în perioada 16 - 31 decembrie 2026, după reevaluarea bilunară realizată în baza mecanismului prevăzut de Legea nr. 162/2026.” [7]
-> „Decizia vine în contextul prelungirii crizei de pe piața produselor petroliere și presupune diminuarea facilității fiscale acordate în prima jumătate a lunii, când reducerea era de 25%.” [7]
+> „Ministerul Finanțelor a anunțat marți că reducerea temporară a accizei la motorina standard va fi de 10% în perioada 16 - 31 decembrie 2026, după reevaluarea bilunară realizată în baza mecanismului prevăzut de Legea nr. 162/2026.” [6]
+> „Decizia vine în contextul prelungirii crizei de pe piața produselor petroliere și presupune diminuarea facilității fiscale acordate în prima jumătate a lunii, când reducerea era de 25%.” [6]
 
 [card: Din 16 decembrie, reducere mai mică]
 
-Ministerul calculează că taxele dintr-un litru de motorină cresc astfel cu aproximativ 42 de bani fără TVA, sau 51 de bani cu TVA inclusă. Acești bani îi încasează statul. Calculul presupune că toată diferența ajunge în prețul de la pompă și că restul prețului nu se schimbă. Ministerul spune că prețul final depinde și de prețul internațional, de cursul valutar și de costurile firmelor.
-> „Ajustarea nivelului reducerii accizei de la 25% la 10% determină o creștere a componentei fiscale din prețul motorinei de aproximativ 42 de bani/litru, fără TVA, respectiv 51 de bani/litru, cu TVA inclusă, comparativ cu prima jumătate a lunii decembrie.” [7]
-> „Impactul estimat asupra prețului la pompă are în vedere transferarea integrală a diferenței de acciză în prețul final, în condițiile în care celelalte componente ale acestuia rămân neschimbate.” [7]
-> „Formula de calcul a reducerii accizei, care depinde de evoluția cotațiilor internaționale și a prețurilor la pompă, impune scăderea procentului de la 25% la 10%, ceea ce înseamnă că statul va încasa suplimentar 51 de bani pe fiecare litru de motorină achiziționat de șoferi (42 de bani reprezentând diferența de acciză și 9 bani TVA aferentă).” [6]
-> „Prețul final al carburanților este influențat și de evoluția cotațiilor internaționale, a cursului de schimb, precum și de costurile de producție și distribuție.” [7]
+Ministerul calculează că taxele dintr-un litru de motorină cresc astfel cu aproximativ 42 de bani fără TVA, sau 51 de bani cu TVA inclusă. Calculul presupune că toată diferența ajunge în prețul de la pompă și că restul prețului nu se schimbă. Ministerul spune că prețul final depinde și de prețul internațional, de cursul valutar și de costurile firmelor.
+> „Ajustarea nivelului reducerii accizei de la 25% la 10% determină o creștere a componentei fiscale din prețul motorinei de aproximativ 42 de bani/litru, fără TVA, respectiv 51 de bani/litru, cu TVA inclusă, comparativ cu prima jumătate a lunii decembrie.” [6]
+> „Impactul estimat asupra prețului la pompă are în vedere transferarea integrală a diferenței de acciză în prețul final, în condițiile în care celelalte componente ale acestuia rămân neschimbate.” [6]
+> „Prețul final al carburanților este influențat și de evoluția cotațiilor internaționale, a cursului de schimb, precum și de costurile de producție și distribuție.” [6]
 
 [card: Cât poate crește prețul]
 
-Schimbarea se aplică de la miezul nopții de marți spre miercuri. Profit.ro a calculat ce ar însemna asta la pompă: 10,28 lei pe litru la Petrom, Lukoil și Socar și 10,34 lei pe litru la OMV, MOL și Rompetrol, dacă alte prețuri nu se schimbă. Observator scrie că, pentru un plin de 50 de litri, șoferii ar plăti cu peste 25 de lei mai mult.
-> „Astfel, pentru un plin de 50 de litri, șoferii ar urma să plătească de mâine cu peste 25 de lei mai mult.” [8]
-> „Astfel, de la miezul nopții de marți spre miercuri, dacă nu sunt efectuate și alte modificări de prețuri rezultate din evoluția cotațiilor, motorina va costa 10,28 de lei/l în stațiile Petrom, Lukoil și Socar, conform datelor Profit.ro.” [6]
-> „În stațiile premium OMV, MOL și Rompetrol, combustibilul diesel va ajunge la 10,34 lei/l, relevă datele Profit.ro.” [6]
+Observator scrie că Guvernul scade reducerea începând de la miezul nopții și că, pentru un plin de 50 de litri, șoferii ar plăti cu peste 25 de lei mai mult.
+> „Astfel, pentru un plin de 50 de litri, șoferii ar urma să plătească de mâine cu peste 25 de lei mai mult.” [7]
 
 Reducerea se schimbă la fiecare două săptămâni, după o regulă din Legea 162/2026. Ministerul Finanțelor compară cât s-a schimbat prețul motorinei pe piața internațională (cotațiile Platts) și cât s-a schimbat prețul mediu la pompă. Reducerea are cinci trepte: 5%, 10%, 15%, 20% și 25%. Treapta se alege după indicatorul care a crescut mai puțin. În prima jumătate a lui decembrie, indicatorul pentru prețul internațional era de 26,15%, iar cel pentru prețul de la pompă de 30,56%. Pentru a doua jumătate, primul a coborât la 13,84%, iar al doilea la 26,96%. Amândouă trec de 10%, dar doar unul trece de 15%, așa că reducerea a coborât la 10%. Guvernul invocă scăderea prețului internațional la motorină.
-> „Decizia vine pe fondul scăderii cotațiilor internaționale la carburant.” [8]
-> „Ministerul Finanțelor a anunțat marți că reducerea temporară a accizei la motorina standard va fi de 10% în perioada 16 - 31 decembrie 2026, după reevaluarea bilunară realizată în baza mecanismului prevăzut de Legea nr. 162/2026.” [7]
-> „Concret, la fiecare două săptămâni, Ministerul Finanțelor analizează, pe baza datelor oficiale transmise de Consiliul Concurenței, evoluția a doi indicatori: variația procentuală a cotațiilor internaționale Platts pentru motorină și variația procentuală a prețului mediu la pompă al motorinei standard comercializate pe piața internă.” [6]
+> „Decizia vine pe fondul scăderii cotațiilor internaționale la carburant.” [7]
+> „Ministerul Finanțelor a anunțat marți că reducerea temporară a accizei la motorina standard va fi de 10% în perioada 16 - 31 decembrie 2026, după reevaluarea bilunară realizată în baza mecanismului prevăzut de Legea nr. 162/2026.” [6]
+> „Concret, la fiecare două săptămâni, Ministerul Finanțelor analizează, pe baza datelor oficiale transmise de Consiliul Concurenței, evoluția a doi indicatori: variația procentuală a cotațiilor internaționale Platts pentru motorină și variația procentuală a prețului mediu la pompă al motorinei standard comercializate pe piața internă” [7]
 > „Mecanismul se activează atunci când ambii indicatori depășesc simultan pragul de 5%, iar nivelul reducerii accizei este stabilit gradual, pe cinci trepte – 5%, 10%, 15%, 20% și 25% –, în funcție de pragul inferior comun atins de cei doi indicatori.” [6]
-> „Dacă în prima jumătate a lunii decembrie variația procentuală a cotațiilor Platts pentru motorină a fost de +26,15%, iar cea a prețului mediu la pompă de +30,56%, analiza aferentă perioadei 16–31 decembrie 2026 indică o variație procentuală a cotațiilor Platts de +13,84%, în timp ce variația procentuală a prețului mediu la pompă este de +26,96%.” [6]
-> „Întrucât ambii indicatori depășesc pragul de 10%, dar numai unul dintre aceștia depășește pragul de 15%, nivelul reducerii accizei se ajustează de la 25% la 10%, în conformitate cu mecanismul prevăzut de lege.” [6]
+> „Dacă în prima jumătate a lunii decembrie variația procentuală a cotațiilor Platts pentru motorină a fost de +26,15%, iar cea a prețului mediu la pompă de +30,56%, analiza aferentă perioadei 16 - 31 decembrie 2026 indică o variație procentuală a cotațiilor Platts de +13,84%, în timp ce variația procentuală a prețului mediu la pompă este de +26,96%.” [6]
+> „Întrucât ambii indicatori depășesc pragul de 10%, dar numai unul dintre aceștia depășește pragul de 15%, nivelul reducerii accizei se ajustează de la 25% la 10%, în conformitate cu mecanismul prevăzut de lege” [6]
 
 [card: De ce s-a schimbat]
 
 Chiar și cu reducerea de 10%, taxele dintr-un litru rămân cu aproximativ 34 de bani, cu TVA, mai mici decât cu acciza întreagă. Transportatorii de marfă și de persoane își primesc în continuare înapoi o parte din acciză, la fel și agricultorii. Situația de criză pe piața carburanților a fost prelungită până la 1 februarie 2027, iar reducerea va fi recalculată la fiecare două săptămâni.
-> „Totodată, prin menținerea reducerii de 10% a accizei, componenta fiscală aferentă unui litru de motorină rămâne cu aproximativ 34 de bani, inclusiv TVA, mai mică față de cea corespunzătoare aplicării integrale a accizei standard.” [6]
-> „Totodată, rămân active schemele de ajutor de stat pentru transportatorii rutieri de mărfuri și persoane, care beneficiază de compensarea parțială a accizei la motorină, precum și pentru agricultori, prin rambursarea unei părți din acciza aferentă combustibilului utilizat în activitățile agricole, precizează Ministerul Finanțelor.” [7]
-> „Situația de criză pe piața produselor petroliere a fost prelungită până la 1 februarie 2027, s-a mai menționat în comunicat.” [7]
+> „Totodată, prin menținerea reducerii de 10% a accizei, componenta fiscală aferentă unui litru de motorină rămâne cu aproximativ 34 de bani, inclusiv TVA, mai mică față de cea corespunzătoare aplicării integrale a accizei standard” [6]
+> „Totodată, rămân active schemele de ajutor de stat pentru transportatorii rutieri de mărfuri și persoane, care beneficiază de compensarea parțială a accizei la motorină, precum și pentru agricultori, prin rambursarea unei părți din acciza aferentă combustibilului utilizat în activitățile agricole, precizează Ministerul Finanțelor.” [6]
+> „Situația de criză pe piața produselor petroliere a fost prelungită până la 1 februarie 2027, s-a mai menționat în comunicat.” [6]
 
 [card: Taxele rămân sub nivelul întreg]
 
@@ -177,6 +174,5 @@ Guvernul spune că prețul carburanților e tot mai greu de suportat pentru oame
 3. Guvernul prelungește măsurile de reducere a accizei la motorină. Cât ar putea economisi șoferii la pompă — Știrile ProTV. https://stirileprotv.ro/stiri/financiar/guvernul-prelungeste-masurile-de-reducere-a-accizei-la-motorina-cat-ar-putea-economisi-soferii-la-pompa.html
 4. Guvernul discută prelungirea măsurilor de protecție pe piața carburanților — Gândul. https://www.gandul.ro/actualitate/prelungire-masuri-protectie-carburanti-21049942
 5. Guvernul prelungește plafonarea accizei la motorină până în februarie 2027. Cât ar fi costat în plus un plin fără această măsură — Spotmedia. https://spotmedia.ro/stiri/economie/guvernul-prelungeste-plafonarea-accizei-la-motorina-pana-in-februarie-2027-cat-ar-fi-costat-in-plus-un-plin-fara-aceasta-masura
-6. Ultimele ore în care mai puteți cumpăra motorină mai ieftină. Prețurile vor sări de 10,25 lei de la miezul nopții — Profit.ro. https://www.profit.ro/povesti-cu-profit/auto-transporturi/ultimele-ore-puteti-cumpara-motorina-ieftina-preturile-vor-sari-10-25-lei-miezul-noptii-statul-incasa-jumatate-leu-plus-litru-urma-diminuarii-reducerii-accizei-23057206
-7. Prețul motorinei ar putea crește cu 51 de bani pe litru. Reducerea accizei scade de la 25% la 10% — Antena 3 CNN. https://www.antena3.ro/economic/pretul-motorinei-ar-putea-creste-cu-51-de-bani-pe-litru-reducerea-accizei-scade-de-la-25-la-10-815050.html
-8. Motorina se scumpește cu aproape 50 bani/litru, de la noapte. Motivul invocat de Guvern — Observator. https://observatornews.ro/economic/motorina-se-scumpeste-cu-aproape-50banilitru-de-la-noapte-motivul-invocat-de-guvern-675691.html
+6. Prețul motorinei ar putea crește cu 51 de bani pe litru. Reducerea accizei scade de la 25% la 10% — Antena 3 CNN. https://www.antena3.ro/economic/pretul-motorinei-ar-putea-creste-cu-51-de-bani-pe-litru-reducerea-accizei-scade-de-la-25-la-10-815050.html
+7. Motorina se scumpește cu aproape 50 bani/litru, de la noapte. Motivul invocat de Guvern — Observator. https://observatornews.ro/economic/motorina-se-scumpeste-cu-aproape-50banilitru-de-la-noapte-motivul-invocat-de-guvern-675691.html
