@@ -6,21 +6,21 @@
 | measures | experience |
 | na | Nu am avut încă un loc de muncă |
 
-1. Sub o lună
-2. 1–3 luni
-3. 4–6 luni
-4. 7–12 luni
-5. Peste un an
+1. Am început să lucrez înainte să termin școala
+2. Mai puțin de 3 luni
+3. Între 3 și 6 luni
+4. Între 6 luni și un an
+5. Mai mult de un an
 6. Nu știu
 
-### Cât de mult crezi că 1.000 de lei pe lună, pe lângă salariu, i-ar convinge pe tinerii care nu lucrează să se angajeze?
+### Cât de mult crezi că programul „Primul Job” îi va ajuta pe tinerii fără loc de muncă să se angajeze, în următorul an?
 
-| id | convinge-prima |
+| id | ajuta-programul |
 |---|---|
 | type | scale |
 | measures | expectation |
-| where | romania |
 | scale | Deloc … Foarte mult |
+| na | Nu știu |
 
 ### Ce ți se pare mai util ca să fie angajați mai mulți tineri?
 
@@ -32,23 +32,25 @@
 1. Bani dați direct tinerilor angajați
 2. Bani dați firmelor care îi angajează
 3. Amândouă la fel de utile
-4. Niciuna
-5. Nu știu
+4. Altceva
+5. Niciuna
+6. Nu știu
 
-### Dacă un tânăr din familia ta nu lucrează și nu învață, i-ai recomanda programul „Primul Job”?
+### Ai în familie un tânăr de 16–29 de ani care nu lucrează și nu învață? I-ai recomanda programul „Primul Job”?
 
 | id | recomanzi-program |
 |---|---|
 | type | single |
 | measures | opinion |
 | where | romania |
-| na | Nu am în familie un tânăr care nu lucrează și nu învață |
+| na | Nu am în familie un tânăr în această situație |
 
 1. Da
 2. Nu
 3. Nu știu
+4. Eu sunt în această situație
 
-### Câtă încredere ai că agenția pentru ocuparea forței de muncă din județul tău îi poate ajuta pe tineri să găsească de lucru?
+### Câtă încredere ai că AJOFM (agenția statului pentru locuri de muncă din județ) îi poate ajuta pe tineri să găsească de lucru?
 
 | id | incredere-ajofm |
 |---|---|
