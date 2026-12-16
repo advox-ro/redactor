@@ -64,3 +64,26 @@
 2. Să o scoată treptat
 3. Să o scoată de tot
 4. Nu știu
+
+### În perioada sărbătorilor, cum crezi că vei folosi mașina, cu motorina mai scumpă din 16 decembrie?
+
+| id | masina-sarbatori |
+|---|---|
+| type | single |
+| measures | expectation |
+| where | romania |
+| na | Nu conduc o mașină pe motorină |
+
+1. Mai puțin decât plănuiam
+2. La fel cum plănuiam
+3. Nu știu
+
+### Câtă încredere ai că o reducere a accizei la motorină ajunge în prețul de la pompă?
+
+| id | incredere-reducere-pompa |
+|---|---|
+| type | scale |
+| measures | trust |
+| where | romania |
+| scale | Deloc … Foarte multă |
+| outlook | 1: -1, 2: -0.5, 3: 0, 4: 0.5, 5: 1 |
