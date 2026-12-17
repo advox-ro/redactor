@@ -1,8 +1,8 @@
 ---
 title: Salariul minim, în discuție
-summary: Sindicatele cer ca salariul minim să crească de la 1 ianuarie, patronatele vor amânare, iar decizia o ia Guvernul.
+summary: Ministrul Muncii propune un salariu minim de 4.600 de lei brut în 2027, iar sindicatul BNS cere 4.695 de lei de la 1 ianuarie.
 tags: [bani, muncă]
-date: 2026-11-02
+date: 2026-12-16
 wiki: demografie-munca-diaspora
 sources: [13]
 image:
@@ -17,89 +17,105 @@ quiz: salariul-minim-2027
 
 ## Carduri
 
-### Ce cer sindicatele
+### Ministrul propune 4.600 de lei
 tip: comparație
 - Acum: 4.325 lei
-- Cerut de la 1 ianuarie: 5.000 lei
-Suma de 5.000 de lei e cererea Blocului Național Sindical (BNS), una dintre confederații. E salariul brut, adică înainte de taxe.
-> „În prezent, salariul minim brut este de 4.325 de lei.” [1]
-> „Reprezentanții sindicali cer ca, de la 1 ianuarie, acesta să crească cu 675 de lei brut și să ajungă la valoarea fixă de 5.000 de lei brut, potrivit surselor MEDIAFAX.” [4]
-> „Deși scrisoarea comună adresată premierului nu indică o sumă pentru salariul minim din 2027, Blocul Național Sindical a cerut încă din iulie majorarea acestuia la 5.000 de lei brut, începând cu 1 ianuarie.” [1]
+- Propunerea ministrului: 4.600 lei
+Sunt sume brute, adică înainte de taxe. Ministrul o numește „o formulă de consens” între patronate și sindicate. Surse din Guvern spun că ar fi de la 1 iulie 2027.
+> „În prezent, salariul minim brut este de 4.325 de lei.” [4]
+> „Ministrul Muncii Petre Florin Manole a propus majorarea salariului minim brut la 4.600 de lei, ca variantă de compromis între patronate, care vor menținerea valorii actuale, și sindicate, care solicită creșterea acestuia la 4.800 de lei.” [1]
+> „Este cumva, nu la mijloc în sensul aritmetic, dar o formulă de consens” [1]
+> „Surse guvernamentale au declarat pentru Profit.ro că salariul minim brut va fi majorat la 4.600 de lei de la 1 iulie 2027, conform ultimelor calcule de la nivelul Guvernului.” [2]
 
-### Fiecare parte, altă poziție
+### Fiecare parte, altă sumă
 tip: voci
-- Sindicatele: salariul minim să crească de la 1 ianuarie
-- Patronatele: creșterea să fie amânată deocamdată
-- Ministrul Muncii: nu de la 1 ianuarie, ci în cursul anului viitor
-Sindicatele spun că angajații au pierdut din ce pot cumpăra cu banii lor. Patronatele spun că o creștere acum ar apăsa pe firme.
-> „Mediul de afaceri cere ca majorarea salariului minim să fie amânată, cel puțin pentru moment.” [4]
-> „Aceștia au o poziție diferită și solicită amânarea majorării salariului minim, cel puțin pentru moment, invocând impactul unei astfel de măsuri asupra mediului de afaceri.” [2]
-> „Subiectul a fost abordat și de ministrul Muncii, Florin Manole, care a anunțat că salariul minim nu va crește de la 1 ianuarie 2027, însă majorarea ar urma să fie aplicată în cursul anului viitor.” [5]
-> „Confederația susține că majorarea aplicată la 1 iulie 2026 nu a compensat pierderea puterii de cumpărare din ultimul an și jumătate.” [1]
+- Patronatele, după ministru: salariul minim să nu crească
+- Ministrul Muncii: 4.600 lei brut
+- BNS: cel puțin 4.695 lei brut, de la 1 ianuarie
+- Sindicatele, după ministru: 4.800 lei brut
+BNS, Blocul Național Sindical, este o uniune de sindicate. Ministrul vorbește de 4.800 de lei ceruți de sindicate, iar BNS cere acum 4.695.
+> „Patronatele au zis să nu crească deloc, sindicatele au zis să crească la 4.800 brut.” [1]
+> „Ministrul Muncii Petre Florin Manole a propus majorarea salariului minim brut la 4.600 de lei, ca variantă de compromis între patronate, care vor menținerea valorii actuale, și sindicate, care solicită creșterea acestuia la 4.800 de lei.” [1]
+> „Blocul Național Sindical (BNS) a solicitat miercuri Guvernului ca salariul minim brut pe țară să fie stabilit la cel puțin 4.695 de lei, începând cu 1 ianuarie 2027.” [1]
 
-### Ce vor sindicatele de la premier
-tip: listă
-- O promisiune fermă că salariul minim crește în 2027
-- Inflația să conteze la stabilirea noii sume
-- Să fie consultate la noua lege a salarizării
-Inflația înseamnă cât de repede cresc prețurile. Legea salarizării stabilește salariile din sectorul public.
-> „Potrivit sursei citate, sindicaliștii vor să obțină angajamente ferme din partea premierului că salariul minim va fi majorat în 2027 și că la stabilirea noii valori va fi luată în calcul și rata inflației.” [5]
-> „Sindicatele vor garanții că elaborarea actului normativ se va face prin consultări permanente cu reprezentanții angajaților și că propunerile acestora vor fi luate în considerare.” [5]
+### De când ar crește
+tip: voci
+- BNS: de la 1 ianuarie 2027
+- Surse din Guvern: de la 1 iulie 2027
+Ministrul Muncii spusese în octombrie că salariul minim rămâne la 4.325 de lei la începutul anului viitor. El spune că Guvernul trebuie să decidă când sindicatele și patronatele nu se înțeleg.
+> „Blocul Național Sindical (BNS) a solicitat miercuri Guvernului ca salariul minim brut pe țară să fie stabilit la cel puțin 4.695 de lei, începând cu 1 ianuarie 2027.” [1]
+> „Surse guvernamentale au declarat pentru Profit.ro că salariul minim brut va fi majorat la 4.600 de lei de la 1 iulie 2027, conform ultimelor calcule de la nivelul Guvernului.” [2]
+> „Ministrul Muncii, Florin Manole, a declarat pe 24 octombrie, la Alba Iulia, că salariul minim brut va rămâne la 4.325 de lei la începutul anului viitor.” [4]
+> „Manole consideră că Guvernul trebuie să intervină pentru a găsi o soluție atunci când patronatele și sindicatele nu ajung la un acord.” [1]
+
+### Mai puțini lei scutiți de taxe
+tip: comparație
+- Acum: 200 lei
+- Propunerea ministrului: 100 lei
+din salariul minim brut nu se plătesc taxe. Președintele BNS spune că scăderea ar veni de la 1 iulie.
+> „Ideea ca din cele 200 de lei cu deducere de taxe să rămână doar 100 cu deducere de taxe este iarăși un mijloc, între să nu se umble la subiectul ăsta sau să se taie de tot deducerea” [1]
+> „Guvernul amână decizia de creștere a salariului minim, îl anunță ca posibil crescut la 1 iulie, fără să vehiculeze absolut niciun fel de cifră, dar anunță cu fermitate un alt tip de măsură de la 1 iulie, reducerea sumei deductibile de la 200 la 100 de lei.” [2]
+
+### Sindicatul face plângere împotriva Guvernului
+tip: text
+BNS a depus o plângere împotriva Guvernului, pentru că salariul minim din 2027 nu a fost stabilit. E primul pas înainte de un proces. Sindicatul spune că va sesiza și Comisia Europeană, care poate deschide o procedură împotriva României.
+> „BNS a anunțat, de asemenea, că a depus o plângere prealabilă împotriva Guvernului pentru nestabilirea salariului minim pentru anul 2027.” [1]
+> „Președintele BNS, Dumitru Costin, a explicat că demersul reprezintă un prim pas spre o acțiune în instanță” [2]
+> „Ținând cont de alte elemente prinse în ordonanța trenuleț, i-am informat că luni va pleca o sesizare către Comisia Europeană pentru declanșarea procedurii de infringement” [2]
 
 ## Articol
 
-Premierul Luca Niculescu se întâlnește luni după-amiază, la Palatul Victoria, sediul Guvernului, cu cele cinci mari confederații sindicale din țară. O confederație e o uniune de sindicate din mai multe domenii. Principalul subiect este salariul minim din 2027.
-> „Premierul Luca Niculescu se întâlnește luni, de la ora 16:00, la Palatul Victoria, cu reprezentanții celor cinci mari confederații sindicale.” [1]
-> „Aceștia vor să discute despre salariul minim pentru 2027, măsurile economice ale noului guvern și protejarea veniturilor angajaților.” [1]
-> „Principalul subiect al discuțiilor dintre Luca Niculescu și sindicaliști îl reprezintă majorarea salariului minim.” [2]
+Salariul minim brut este acum de 4.325 de lei pe lună. Brut înseamnă suma dinainte de taxe. Cât va fi în 2027 nu s-a hotărât încă. Ministrul Muncii, Florin Manole, a propus miercuri seară ca salariul minim să crească la 4.600 de lei brut.
+> „În prezent, salariul minim brut este de 4.325 de lei.” [4]
+> „Ministrul Muncii Petre Florin Manole a propus majorarea salariului minim brut la 4.600 de lei, ca variantă de compromis între patronate, care vor menținerea valorii actuale, și sindicate, care solicită creșterea acestuia la 4.800 de lei.” [1]
+> „BNS a anunțat, de asemenea, că a depus o plângere prealabilă împotriva Guvernului pentru nestabilirea salariului minim pentru anul 2027.” [1]
+> „Florin Manole, miercuri seară, la postul de televiziune B1 TV.” [1]
 
-Confederațiile sunt Blocul Național Sindical (BNS), Cartel ALFA, CNSLR-Frăția, Confederația Sindicatelor Democratice din România și CSN Meridian. Ele vor să fie consultate înainte ca Guvernul să ia măsuri care îi privesc pe angajați. Cer și noi discuții despre legea salarizării, care stabilește salariile din sectorul public.
-> „Întâlnirea a fost solicitată de Blocul Național Sindical (BNS), Cartel ALFA, CNSLR-Frăția, Confederația Sindicatelor Democratice din România și CSN Meridian.” [1]
-> „Potrivit comunicatului publicat de BNS , sindicaliștii vor să prezinte premierului propriile propuneri pentru programul de guvernare și să fie consultați înaintea adoptării măsurilor care afectează salariații.” [1]
-> „Pe lângă majorarea salariului minim, sindicatele cer și noi negocieri privind legea salarizării.” [4]
+[card: Ministrul propune 4.600 de lei]
 
-La aceeași oră, premierul fusese chemat în Camera Deputaților să explice deficitul bugetului și starea finanțelor statului. Guvernul a anunțat că premierul nu va merge, pentru că are întâlniri cu sindicatele.
-> „Întâlnirea cu sindicaliștii este programată la aceeași oră la care Luca Niculescu fusese invitat în Camera Deputaților, la solicitarea AUR , pentru a da explicații despre deficitul bugetar și situația finanțelor publice.” [1]
-> „Premierul nu va participa la dezbaterea parlamentară, Guvernul anunțând că acesta are programate întâlniri cu reprezentanții sindicatelor.” [1]
+### Ce cere fiecare
 
-### Ce cer sindicatele
+Ministrul spune că patronatele, adică organizațiile firmelor, vor ca salariul minim să rămână cum este, iar sindicatele au cerut 4.800 de lei brut. El numește suma de 4.600 de lei „o formulă de consens”: nici înghețare, nici cât cer sindicatele.
+> „Patronatele au zis să nu crească deloc, sindicatele au zis să crească la 4.800 brut.” [1]
+> „Ideea unei majorări până la 4.600 brut este nici maximalistă, 4.800, nici înghețare, cum au propus patronatele.” [1]
+> „Este cumva, nu la mijloc în sensul aritmetic, dar o formulă de consens” [1]
 
-Salariul minim brut, adică suma dinainte de taxe, este acum de 4.325 de lei. Publicațiile scriu că sindicatele cer să crească la 5.000 de lei de la 1 ianuarie, cu 675 de lei brut. Spotmedia precizează că scrisoarea comună trimisă premierului nu dă o sumă și că cererea de 5.000 de lei vine de la BNS, care o face încă din iulie.
-> „În prezent, salariul minim brut este de 4.325 de lei.” [1]
-> „Acestea cer majorarea salariului minim cu 675 de lei.” [3]
-> „Reprezentanții sindicali cer ca, de la 1 ianuarie, acesta să crească cu 675 de lei brut și să ajungă la valoarea fixă de 5.000 de lei brut, potrivit surselor MEDIAFAX.” [4]
-> „Deși scrisoarea comună adresată premierului nu indică o sumă pentru salariul minim din 2027, Blocul Național Sindical a cerut încă din iulie majorarea acestuia la 5.000 de lei brut, începând cu 1 ianuarie.” [1]
+Blocul Național Sindical (BNS), o uniune de sindicate, a cerut miercuri ca salariul minim să fie de cel puțin 4.695 de lei brut, de la 1 ianuarie 2027. Sindicaliștii spun că o amânare ar fi o nouă pierdere pentru milioane de angajați.
+> „Blocul Național Sindical (BNS) a solicitat miercuri Guvernului ca salariul minim brut pe țară să fie stabilit la cel puțin 4.695 de lei, începând cu 1 ianuarie 2027.” [1]
+> „Sindicaliștii avertizează că amânarea majorării ar însemna o nouă pierdere pentru milioane de angajați.” [1]
+> „Sindicaliștii au arătat că amânarea majorării ar însemna o nouă pierdere pentru milioane de salariați.” [3]
 
-[card: Ce cer sindicatele]
+[card: Fiecare parte, altă sumă]
 
-Salariul minim a fost înghețat la începutul lui 2026 și a crescut la 1 iulie 2026. BNS spune că mărirea de la 1 iulie 2026 nu a acoperit ce au pierdut angajații prin scumpiri în ultimul an și jumătate. În iulie, BNS estima că cei plătiți cu salariul minim pierduseră peste 13% din puterea de cumpărare, adică din ce pot cumpăra cu banii lor.
-> „Confederația susține că majorarea aplicată la 1 iulie 2026 nu a compensat pierderea puterii de cumpărare din ultimul an și jumătate.” [1]
-> „BNS estima la începutul lunii iulie că angajații plătiți cu salariul minim pierduseră peste 13% din puterea de cumpărare, potrivit News.ro.” [1]
+### De când
 
-Realitatea scrie că sindicatele vor de la premier o promisiune fermă că salariul minim va crește în 2027 și că, la stabilirea noii sume, se va ține cont de inflație, adică de cât cresc prețurile. Mai vor să fie consultate permanent la noua lege a salarizării.
-> „Potrivit sursei citate, sindicaliștii vor să obțină angajamente ferme din partea premierului că salariul minim va fi majorat în 2027 și că la stabilirea noii valori va fi luată în calcul și rata inflației.” [5]
-> „Sindicatele vor garanții că elaborarea actului normativ se va face prin consultări permanente cu reprezentanții angajaților și că propunerile acestora vor fi luate în considerare.” [5]
+Pe 24 octombrie, ministrul Muncii spusese că salariul minim rămâne la 4.325 de lei la începutul anului viitor. Acum, surse din Guvern au declarat pentru Profit.ro că salariul minim va crește la 4.600 de lei de la 1 iulie 2027. Ministrul spune că Guvernul trebuie să caute o soluție atunci când patronatele și sindicatele nu se înțeleg între ele.
+> „Ministrul Muncii, Florin Manole, a declarat pe 24 octombrie, la Alba Iulia, că salariul minim brut va rămâne la 4.325 de lei la începutul anului viitor.” [4]
+> „Surse guvernamentale au declarat pentru Profit.ro că salariul minim brut va fi majorat la 4.600 de lei de la 1 iulie 2027, conform ultimelor calcule de la nivelul Guvernului.” [2]
+> „Manole consideră că Guvernul trebuie să intervină pentru a găsi o soluție atunci când patronatele și sindicatele nu ajung la un acord.” [1]
 
-[card: Ce vor sindicatele de la premier]
+[card: De când ar crește]
 
-### Ce spun patronatele și Guvernul
+### Suma scutită de taxe
 
-Patronatele, adică organizațiile firmelor, s-au întâlnit cu premierul săptămâna trecută. Ele cer ca mărirea să fie amânată, cel puțin deocamdată, din cauza efectului pe care l-ar avea asupra firmelor.
-> „Discuțiile au loc după ce, săptămâna trecută, Luca Niculescu s-a întâlnit și cu reprezentanții patronatelor, tot la Palatul Victoria.” [4]
-> „Aceștia au o poziție diferită și solicită amânarea majorării salariului minim, cel puțin pentru moment, invocând impactul unei astfel de măsuri asupra mediului de afaceri.” [2]
+Acum, pe 200 de lei din salariul minim brut nu se plătesc taxe. Ministrul propune ca această sumă să scadă la 100 de lei. Președintele BNS, Dumitru Costin, spune că Guvernul amână creșterea salariului minim, dar anunță sigur scăderea sumei scutite, de la 1 iulie.
+> „Ideea ca din cele 200 de lei cu deducere de taxe să rămână doar 100 cu deducere de taxe este iarăși un mijloc, între să nu se umble la subiectul ăsta sau să se taie de tot deducerea” [1]
+> „Guvernul amână decizia de creștere a salariului minim, îl anunță ca posibil crescut la 1 iulie, fără să vehiculeze absolut niciun fel de cifră, dar anunță cu fermitate un alt tip de măsură de la 1 iulie, reducerea sumei deductibile de la 200 la 100 de lei.” [2]
 
-[card: Fiecare parte, altă poziție]
+[card: Mai puțini lei scutiți de taxe]
 
-Ministrul Muncii, Florin Manole, a spus pe 24 octombrie că salariul minim brut rămâne la 4.325 de lei la începutul anului viitor și că o eventuală creștere va fi discutată după ce vin datele economice de care e nevoie. Realitatea scrie că ministrul a anunțat o creștere în cursul anului viitor, nu de la 1 ianuarie. Sindicatele cer să știe mai clar când și cum se va stabili creșterea.
-> „Ministrul Muncii, Florin Manole, a declarat pe 24 octombrie, la Alba Iulia, că salariul minim brut va rămâne la 4.325 de lei la începutul anului viitor.” [1]
-> „O eventuală majorare urmează să fie discutată după primirea datelor economice necesare aplicării mecanismului legal de calcul.” [1]
-> „Subiectul a fost abordat și de ministrul Muncii, Florin Manole, care a anunțat că salariul minim nu va crește de la 1 ianuarie 2027, însă majorarea ar urma să fie aplicată în cursul anului viitor.” [5]
-> „Reprezentanții angajaților solicită, însă, mai multă claritate în privința calendarului și a mecanismului prin care va fi stabilită creșterea salarială.” [5]
+### Plângerea sindicatului
+
+BNS a depus o plângere prealabilă împotriva Guvernului, pentru că salariul minim din 2027 nu a fost stabilit. Dumitru Costin spune că este un prim pas spre un proces. El a anunțat și o sesizare la Comisia Europeană, care poate deschide o procedură împotriva României. Costin spune că România nu respectă regulile europene despre salariul minim și despre negocierile salariale din firmele statului.
+> „BNS a anunțat, de asemenea, că a depus o plângere prealabilă împotriva Guvernului pentru nestabilirea salariului minim pentru anul 2027.” [1]
+> „Președintele BNS, Dumitru Costin, a explicat că demersul reprezintă un prim pas spre o acțiune în instanță” [2]
+> „Ținând cont de alte elemente prinse în ordonanța trenuleț, i-am informat că luni va pleca o sesizare către Comisia Europeană pentru declanșarea procedurii de infringement, pentru că România încalcă cu bună știință întreg conținutul directivei transpuse în legea națională, nu numai elementele care vizează salariul minim, ci și elementele care vizează negocierile colective, pentru că ar fi al treilea an consecutiv prin care, printr-o ordonanță trenuleț, se blochează, se îngheață negocierile colective la societățile comerciale cu capital de stat” [2]
+
+[card: Sindicatul face plângere împotriva Guvernului]
 
 ## Surse
 
-1. Sindicatele merg la Guvern cu o listă de revendicări. Ce îi cer premierului Niculescu — Spotmedia. https://spotmedia.ro/stiri/eveniment/sindicatele-merg-la-guvern-cu-o-lista-de-revendicari-ce-ii-cer-premierului-niculescu
-2. Negocieri la Guvern pentru majorarea salariului minim. Luca Niculescu se întâlnește astăzi cu sindicatele — Realitatea. https://www.realitatea.net/stiri/politica/negocieri-la-guvern-pentru-majorarea-salariului-minim-luca-niculescu-se-intalneste-astazi-cu-sindicatele-3fuz1t
-3. Luca Niculescu, față în față cu sindicatele, care cer majorarea salariului minim — Digi24. https://www.digi24.ro/stiri/actualitate/politica/luca-niculescu-fata-in-fata-cu-sindicatele-care-cer-majorarea-salariului-minim-acestea-vor-discutii-separate-si-cu-ministrii-psd-4017843
-4. Luca Niculescu se întâlnește astăzi cu sindicatele, care cer majorarea salariului minim — Mediafax. https://www.mediafax.ro/politic/luca-niculescu-se-intalneste-astazi-cu-sindicatele-care-cer-majorarea-salariului-minim-reprezentantii-sindicali-vor-discutii-si-cu-ministrii-psd-23835665
-5. Ora 16.00. Reprezentanții sindicatelor, așteptați în biroul lui Luca Niculescu. Salariul minim și noua lege a salarizării, principalele teme — Realitatea. https://www.realitatea.net/stiri/social/ora-1600-reprezentantii-sindicatelor-asteptati-in-biroul-lui-luca-niculescu-salariul-minim-si-noua-lege-a-salarizarii-principalele-teme-de-discutie-arvdbz
+1. Negocieri pentru salariul minim din 2027. Ce majorare propune ministrul Muncii — Digi24. https://www.digi24.ro/stiri/actualitate/social/negocieri-pentru-salariul-minim-din-2027-ce-majorare-propune-ministrul-muncii-4083163
+2. Măsura anunțată de sindicaliști împotriva Guvernului, pe tema salariului minim. Nemulțumiri legate și de posibila reducere a sumei scutite de taxe — HotNews. https://hotnews.ro/masura-anuntata-de-sindicalisti-impotriva-guvernului-pe-tema-salariului-minim-nemultumiri-legate-si-de-posibila-reducere-a-sumei-scutite-de-taxe-2434689
+3. Salariul minim ar putea crește la 4.600 de lei brut în 2027, anunță ministrul Florin Manole — Știrile ProTV. https://stirileprotv.ro/stiri/politic/salariul-minim-ar-putea-crește-la-4-600-de-lei-in-2027-anunta-ministrul-florin-manole.html
+4. Sindicatele merg la Guvern cu o listă de revendicări. Ce îi cer premierului Niculescu — Spotmedia. https://spotmedia.ro/stiri/eveniment/sindicatele-merg-la-guvern-cu-o-lista-de-revendicari-ce-ii-cer-premierului-niculescu

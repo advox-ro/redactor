@@ -39,3 +39,26 @@
 4. Toate la fel de mult
 5. Altcineva
 6. Nu știu
+
+### Ce părere ai despre suma de 4.600 de lei brut propusă de ministrul Muncii pentru salariul minim din 2027?
+
+| id | suma-4600 |
+|---|---|
+| type | single |
+| measures | opinion |
+
+1. E prea mică
+2. E potrivită
+3. E prea mare
+4. Nu știu
+
+### Cât de îngrijorat(ă) ești că partea din salariul minim pe care nu se plătesc taxe ar putea scădea de la 200 la 100 de lei?
+
+| id | scutire-100 |
+|---|---|
+| type | scale |
+| measures | expectation |
+| where | romania |
+| scale | Deloc îngrijorat(ă) … Foarte îngrijorat(ă) |
+| na | Nimeni din casa mea nu e plătit cu salariul minim |
+| outlook | 1: 1, 2: 0.5, 3: 0, 4: -0.5, 5: -1 |
