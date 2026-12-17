@@ -40,9 +40,9 @@
 5. Altcineva
 6. Nu știu
 
-### Ce părere ai despre o creștere a salariului minim la 4.600 de lei brut de la 1 iulie 2027?
+### Ce părere ai despre suma de 4.600 de lei brut propusă de ministrul Muncii pentru salariul minim din 2027?
 
-| id | 4600-iulie |
+| id | suma-4600 |
 |---|---|
 | type | single |
 | measures | opinion |
@@ -52,17 +52,13 @@
 3. E prea mare
 4. Nu știu
 
-### Cât de mult ar conta pentru tine dacă suma scutită de taxe din salariul minim ar scădea de la 200 la 100 de lei?
+### Cât de îngrijorat(ă) ești că partea din salariul minim pe care nu se plătesc taxe ar putea scădea de la 200 la 100 de lei?
 
 | id | scutire-100 |
 |---|---|
-| type | single |
+| type | scale |
 | measures | expectation |
 | where | romania |
-| na | Nu sunt plătit(ă) cu salariul minim |
-
-1. Deloc
-2. Puțin
-3. Mult
-4. Foarte mult
-5. Nu știu
+| scale | Deloc îngrijorat(ă) … Foarte îngrijorat(ă) |
+| na | Nimeni din casa mea nu e plătit cu salariul minim |
+| outlook | 1: 1, 2: 0.5, 3: 0, 4: -0.5, 5: -1 |
