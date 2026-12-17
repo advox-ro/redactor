@@ -1,9 +1,8 @@
 ---
 title: Morții de pe calea ferată
-summary: În 2025, 71 de oameni au murit în accidente feroviare în România. Raportat la drumul parcurs de trenuri, e cea mai mare rată din UE.
+summary: În 2025, 71 de oameni au murit în accidente pe calea ferată din România, arată datele Eurostat. Cât de în siguranță te simți lângă tren.
 tags: [transport, siguranță]
 date: 2026-12-16
-stat: { value: "71", label: "de oameni au murit în accidente feroviare în România, în 2025", quote: "În România, în anul 2025, 71 de persoane și-au pierdut viața în accidente feroviare.", source: 2 }
 image:
   src: /photos/accidente-feroviare-2025.jpg
   alt: Calea ferată electrificată care trece prin Bușteni, văzută de sus
@@ -21,14 +20,13 @@ tip: cifră
 - 71
 de oameni au murit în 2025 în accidente pe calea ferată din România, arată datele Eurostat, biroul de statistică al Uniunii Europene.
 > „În România, în anul 2025, 71 de persoane și-au pierdut viața în accidente feroviare.” [2]
-> „România a înregistrat cea mai mare rată a mortalității în accidente feroviare din Uniunea Europeană în 2025, raportată la distanța parcursă de trenuri, potrivit datelor publicate miercuri de Eurostat.” [2]
 
-### Raportat la drum, primul loc în UE
+### Pe kilometru parcurs, primul loc în UE
 tip: comparație
 - România: 0,9
 - Bulgaria: 0,7
 - Croația: 0,7
-decese la un milion de kilometri parcurși de trenuri, în 2025. Așa compară Eurostat țările care au rețele și trafic diferite.
+decese la un milion de kilometri parcurși de trenuri, în 2025. Adică numărul morților e împărțit la drumul făcut de toate trenurile din țară.
 > „România a înregistrat cea mai mare rată a mortalității în accidente feroviare din Uniunea Europeană în 2025, raportată la distanța parcursă de trenuri, potrivit datelor publicate miercuri de Eurostat.” [2]
 > „De asemenea, raportat la distanța parcursă, cele mai ridicate rate ale deceselor au fost înregistrate în România (0,9 decese la un milion de kilometri), Bulgaria și Croația (ambele cu 0,7).” [1]
 > „Suntem pe primul loc în UE la rata deceselor din această cauză, raportată la distanța parcursă de trenuri, potrivit datelor publicate miercuri de Eurostat, anunță Mediafax.” [2]
@@ -47,45 +45,37 @@ tip: comparație
 - Bulgaria: 1,3
 - România: 1,2
 - Letonia: 1,2
-accidente la un milion de kilometri parcurși de trenuri, în 2025. România e pe locul doi, la egalitate cu Letonia.
+accidente la un milion de kilometri parcurși de trenuri. România e pe locul doi, la egalitate cu Letonia.
 > „Raportat la distanța parcursă de trenuri, țara noastră ocupă primul loc în UE la rata mortalității, cu 0,9 decese la un milion de kilometri, și locul al doilea la numărul accidentelor.” [1]
-> „România se află printre țările din Uniunea Europeană cu cele mai multe decese în accidente feroviare, alături de Polonia și Germania, potrivit datelor Eurostat pentru 2025.” [1]
 > „Raportat la distanța totală parcursă de trenuri, cea mai ridicată rată a accidentelor a fost raportată în Bulgaria (1,3 accidente la un milion de kilometri parcurși de trenuri), urmată de România și Letonia (ambele cu 1,2)” [1]
 > „De asemenea, țara noastră ocupă prima poziție la numărul deceselor, raportat la distanța parcursă (0,9 decese la un milion de kilometri) și locul doi în ceea ce privește rata accidentelor.” [3]
 
-### Cine moare pe calea ferată, în UE
-tip: comparație
-- Oameni aflați pe linii fără drept: 58,2%
-- La trecerile la nivel: 32,6%
-- Pasageri: 1,7%
-- Angajați ai căilor ferate: 0,8%
-din morții din accidentele feroviare din toată Uniunea Europeană, în 2025. Puțini dintre ei erau călători în tren.
+### În UE, peste jumătate erau pe linii fără drept
+tip: parte
+- 58,2%
+dintre cei care au murit în accidente feroviare în toată Uniunea Europeană, în 2025, se aflau pe liniile de cale ferată fără să aibă voie. Datele sunt pentru toată UE, nu doar pentru România.
 > „Datele Eurostat arată că 58,2% dintre persoanele care au murit în accidente feroviare în UE în 2025 erau persoane neautorizate aflate pe liniile de cale ferată.” [2]
-> „Alte 32,6% dintre decese s-au produs în accidente la trecerile la nivel cu calea ferată.” [2]
-> „Pasagerii au reprezentat doar 1,7% din totalul victimelor, în timp ce angajații feroviari au reprezentat 0,8%.” [2]
 
-### În UE, aproape la fel ca în 2024
-tip: evoluție
-- 2024: 750
-- 2025: 746
-de oameni au murit în accidente feroviare în toată Uniunea Europeană. În ultimul deceniu, numărul a fost între 683 și 942 pe an.
+### În toată UE, 746 de morți
+tip: cifră
+- 746
+de oameni au murit în 2025 în accidente feroviare în toată Uniunea Europeană, aproape la fel ca în 2024.
 > „În 2025, în UE au fost înregistrate 746 de decese, în urma unor accidente feroviare, număr apropiat de cel din 2024 (750), dar inferior față de nivelurile de dinaintea pandemiei.” [1]
-> „În ultimul deceniu, numărul victimelor a variat între 683 și 942, cele mai scăzute cifre fiind înregistrate în 2020 și 2021, pe fondul perturbărilor din sectorul transporturilor cauzate de pandemia de COVID-19, arată Eurostat.” [1]
 
 ## Articol
 
-Eurostat, biroul de statistică al Uniunii Europene, a publicat miercuri datele despre accidentele de pe calea ferată din 2025. În România, 71 de oameni și-au pierdut viața anul trecut în astfel de accidente.
+Eurostat, biroul de statistică al Uniunii Europene, a publicat datele despre accidentele de pe calea ferată din 2025. În România, 71 de oameni și-au pierdut viața anul trecut în astfel de accidente.
 > „În România, în anul 2025, 71 de persoane și-au pierdut viața în accidente feroviare.” [2]
 > „România a înregistrat cea mai mare rată a mortalității în accidente feroviare din Uniunea Europeană în 2025, raportată la distanța parcursă de trenuri, potrivit datelor publicate miercuri de Eurostat.” [2]
 
 ### Cum se compară țările
 
-Țările din UE au rețele de cale ferată și trafic foarte diferite. De aceea, Eurostat raportează numărul morților la drumul parcurs de trenuri. După acest calcul, România are cea mai mare rată din Uniune: 0,9 decese la un milion de kilometri parcurși de trenuri. Urmează Bulgaria și Croația, cu câte 0,7.
+Eurostat raportează numărul morților la drumul parcurs de trenuri, adică îl împarte la kilometrii făcuți de toate trenurile din țară. După acest calcul, România are cea mai mare rată din Uniune: 0,9 decese la un milion de kilometri parcurși de trenuri. Urmează Bulgaria și Croația, cu câte 0,7.
 > „De asemenea, raportat la distanța parcursă, cele mai ridicate rate ale deceselor au fost înregistrate în România (0,9 decese la un milion de kilometri), Bulgaria și Croația (ambele cu 0,7).” [1]
 > „Suntem pe primul loc în UE la rata deceselor din această cauză, raportată la distanța parcursă de trenuri, potrivit datelor publicate miercuri de Eurostat, anunță Mediafax.” [2]
 > „De asemenea, țara noastră ocupă prima poziție la numărul deceselor, raportat la distanța parcursă (0,9 decese la un milion de kilometri) și locul doi în ceea ce privește rata accidentelor.” [3]
 
-[card: Raportat la drum, primul loc în UE]
+[card: Pe kilometru parcurs, primul loc în UE]
 
 Dacă se numără doar morții, fără să fie raportați la drumul parcurs, cele mai multe decese au fost în Polonia, 175, și în Germania, 162. România vine după ele, cu 71.
 > „În 2025, cel mai mare număr de persoane decedate în accidente feroviare a fost înregistrat în Polonia (175 de decese), urmată de Germania (162) și România (71).” [1]
@@ -100,12 +90,12 @@ Eurostat a calculat la fel și numărul accidentelor. Cele mai multe accidente r
 
 ### Cine sunt victimele
 
-Datele despre victime publicate în articole sunt pentru toată Uniunea Europeană. Peste jumătate dintre morți, 58,2%, erau oameni care se aflau pe liniile de cale ferată fără să aibă voie. Alți 32,6% au murit în accidente la trecerile la nivel, adică în locurile în care un drum traversează calea ferată fără pod sau pasaj. Pasagerii au fost 1,7% dintre victime, iar angajații căilor ferate 0,8%.
+Datele despre victime publicate în articole sunt pentru toată Uniunea Europeană. Ele nu arată cine sunt victimele din România. Peste jumătate dintre morți, 58,2%, erau oameni care se aflau pe liniile de cale ferată fără să aibă voie. Alți 32,6% au murit în accidente la trecerile la nivel, adică în locurile în care un drum traversează calea ferată fără pod sau pasaj. Pasagerii au fost 1,7% dintre victime, iar angajații căilor ferate 0,8%.
 > „Datele Eurostat arată că 58,2% dintre persoanele care au murit în accidente feroviare în UE în 2025 erau persoane neautorizate aflate pe liniile de cale ferată.” [2]
 > „Alte 32,6% dintre decese s-au produs în accidente la trecerile la nivel cu calea ferată.” [2]
 > „Pasagerii au reprezentat doar 1,7% din totalul victimelor, în timp ce angajații feroviari au reprezentat 0,8%.” [2]
 
-[card: Cine moare pe calea ferată, în UE]
+[card: În UE, peste jumătate erau pe linii fără drept]
 
 ### În toată Uniunea
 
@@ -113,7 +103,7 @@ Datele despre victime publicate în articole sunt pentru toată Uniunea European
 > „În 2025, în UE au fost înregistrate 746 de decese, în urma unor accidente feroviare, număr apropiat de cel din 2024 (750), dar inferior față de nivelurile de dinaintea pandemiei.” [1]
 > „În ultimul deceniu, numărul victimelor a variat între 683 și 942, cele mai scăzute cifre fiind înregistrate în 2020 și 2021, pe fondul perturbărilor din sectorul transporturilor cauzate de pandemia de COVID-19, arată Eurostat.” [1]
 
-[card: În UE, aproape la fel ca în 2024]
+[card: În toată UE, 746 de morți]
 
 ## Surse
 
