@@ -9,7 +9,7 @@
 | na | Nu călătoresc cu trenul |
 | outlook | 1: -1, 2: -0.5, 3: 0, 4: 0.5, 5: 1 |
 
-### În ultimele 12 luni, cât de des ai trecut peste calea ferată pe la o trecere la nivel, pe jos sau cu un vehicul?
+### În ultimele 12 luni, cât de des ai trecut peste calea ferată pe la o trecere la nivel (locul unde drumul traversează șinele), pe jos sau cu un vehicul?
 
 | id | trecere-nivel |
 |---|---|
@@ -35,7 +35,7 @@
 | na | Nu e cale ferată în zona mea |
 | outlook | 1: -1, 2: -0.5, 3: 0, 4: 0.5, 5: 1 |
 
-### În ultimele 12 luni, cât de des ai văzut oameni care traversau calea ferată prin locuri unde nu e voie?
+### În ultimele 12 luni, cât de des ai văzut, în zona ta, oameni care traversau calea ferată prin locuri unde nu e voie?
 
 | id | traversari-interzise |
 |---|---|
@@ -45,13 +45,13 @@
 | na | Nu e cale ferată în zona mea |
 
 1. Niciodată
-2. O dată
-3. De câteva ori
-4. Lunar
-5. Săptămânal
+2. Mai rar de o dată pe lună
+3. Lunar
+4. Săptămânal
+5. Zilnic
 6. Nu știu
 
-### Ce ar face mai mult pentru siguranța trecerilor peste calea ferată din zona ta?
+### Ce crezi că ar ajuta cel mai mult la siguranța trecerilor peste calea ferată din zona ta?
 
 | id | masura-treceri |
 |---|---|
@@ -65,5 +65,6 @@
 3. Poduri sau pasaje pe sub calea ferată
 4. Mai multe controale ale poliției
 5. Mai multe informații pentru oameni despre pericole
-6. Altceva
-7. Nu știu
+6. Nu e nevoie de nimic în plus
+7. Altceva
+8. Nu știu
