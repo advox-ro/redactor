@@ -20,6 +20,7 @@ tip: cifră
 - 71
 de oameni au murit în 2025 în accidente pe calea ferată din România, arată datele Eurostat, biroul de statistică al Uniunii Europene.
 > „În România, în anul 2025, 71 de persoane și-au pierdut viața în accidente feroviare.” [2]
+> „Datele Eurostat arată că 58,2% dintre persoanele care au murit în accidente feroviare în UE în 2025 erau persoane neautorizate aflate pe liniile de cale ferată.” [2]
 
 ### Pe kilometru parcurs, primul loc în UE
 tip: comparație
