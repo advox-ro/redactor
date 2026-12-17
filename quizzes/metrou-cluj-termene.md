@@ -10,23 +10,24 @@
 | where | romania |
 
 1. Zilnic
-2. Săptămânal
-3. Lunar
-4. Mai rar de o dată pe lună
-5. Niciodată
-6. Nu știu
+2. De câteva ori pe săptămână
+3. Săptămânal
+4. Lunar
+5. Mai rar de o dată pe lună
+6. Niciodată
+7. Nu știu
 
-### Cât de mult te-ar deranja câțiva ani de șantier în cartierul tău pentru o linie nouă de transport public?
+### Cât de ușor ai accepta câțiva ani de șantier în zona în care locuiești, pentru o linie nouă de transport public?
 
 | id | santier-cartier |
 |---|---|
 | type | scale |
 | measures | tradeoff |
 | where | romania |
-| scale | Deloc … Foarte mult |
-| outlook | 1: 1, 2: 0.5, 3: 0, 4: -0.5, 5: -1 |
+| scale | Foarte greu … Foarte ușor |
+| outlook | 1: -1, 2: -0.5, 3: 0, 4: 0.5, 5: 1 |
 
-### Pe ce cale ai vrea să afli cum merg lucrările mari de transport din județul tău?
+### Care ar fi principala cale prin care ai vrea să afli cum merg lucrările mari de transport din județul tău?
 
 | id | informare-lucrari |
 |---|---|
@@ -36,8 +37,9 @@
 
 1. Site-ul primăriei
 2. Rețelele sociale
-3. Televiziune sau radio
-4. Presa locală online
-5. Panouri la șantier
-6. Nu mă interesează
-7. Altfel
+3. Televiziune
+4. Radio
+5. Site-uri de știri
+6. Panouri la șantier
+7. Nu mă interesează
+8. Altfel

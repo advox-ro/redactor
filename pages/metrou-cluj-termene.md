@@ -1,6 +1,6 @@
 ---
 title: Metroul din Cluj, noile termene
-summary: Lucrările la stațiile metroului din Cluj încep în aprilie 2027, iar termenul de final s-a mutat cu un an, la 30 august 2032.
+summary: Primarul anunță lucrări la primele stații de metrou din aprilie 2027. Constructorul mută termenul de finalizare la 30 august 2032.
 tags: [transport, județ]
 counties: [CJ]
 date: 2026-12-16
@@ -35,11 +35,11 @@ Constructorul spune că termenul s-a mutat cu un an.
 > „Constructorul a precizat că termenul de finalizare a proiectului a fost decalat cu un an, până la 30 august 2032.” [1]
 > „Radu Cojocaru, manager adjunct de proiect pentru construcții în cadrul Gulermak, a explicat că, potrivit scenariului din ofertă, tunelarea ar fi început de la Sopor spre stația Sfânta Maria, cu finalizare la 30 august 2031.” [1]
 
-### De ce s-a amânat
+### De ce întârzie
 tip: voci
 - Constructorul: săpatul începe acum din Florești, la cererea Guvernului
-- Primarul: terenul a alunecat lângă locul de unde pleacă utilajele
-Schimbarea a fost cerută pentru o legătură mai bună cu noul Spital Regional de Urgență.
+- Primarul: alunecările de teren au amânat săpatul tunelului
+Constructorul spune că Guvernul a cerut schimbarea, pentru legătura cu viitorul Spital Regional de Urgență.
 > „Succesiunea a fost schimbată, iar lucrările încep acum din zona Florești, ceea ce a extins graficul cu un an.” [1]
 > „El a spus că modificarea a fost cerută de Guvern, printr-o adresă oficială, pentru o mai bună conectivitate cu Spitalul Regional de Urgență, al cărui termen de finalizare este sfârșitul anului 2029.” [1]
 > „Configurația terenului însă a necesitat două intervenții pentru alunecările de teren, în urma expertizelor suplimentare, aspect ce a determinat amânarea lucrărilor în subteran și a lucrărilor la puțul de lansare.” [4]
@@ -52,15 +52,15 @@ din lucrare era făcută la începutul lui decembrie, după datele primăriei.
 
 ### Banii, în două părți
 tip: listă
-- Până la sfârșitul lui 2029: circa 350 de milioane de euro
-- Din 2028 până în 2034: restul
-Primarul spune că statul plătește tot proiectul. Prima parte de bani e pentru 8,8 km de structură.
+- Prima parte, până la 31 decembrie 2029: circa 350 de milioane de euro
+- A doua parte: din bugetul anilor 2028–2034, din obligațiuni verzi și alte surse
+Așa spune primarul. El spune că statul plătește tot proiectul. Prima parte e pentru 8,8 km de structură.
 > „Acest contract de finanțare spune foarte clar că România asigură finanțarea întregului proiect”, a subliniat Emil Boc.” [1]
 > „Potrivit primarului, finanțarea are două componente: prima, până la 31 decembrie 2029, de circa 350 de milioane de euro, pentru care trebuie realizați 8,8 kilometri de structură de rezistență; a doua urmează din exercițiile financiare 2028-2034, din obligațiuni verzi și alte surse legale, potrivit bugetului național.” [1]
 
 ### Ce urmează
 tip: text
-Primăria va spune o dată la trei luni cum merg lucrările, prima dată în martie. Planul pentru trafic în jurul șantierelor urmează să fie aprobat și anunțat.
+Primăria va spune o dată la trei luni cum merg lucrările, prima dată în martie. Primarul spune că planul de trafic din jurul șantierelor va fi aprobat și anunțat.
 > „Emil Boc a mai spus că în iunie 2027 va intra în subteran prima componentă a TBM-urilor și că primăria va prezenta public, o dată la trei luni, stadiul lucrărilor, următoarea conferință de presă de acest timp fiind programată în martie.” [1]
 > „Planul de trafic va fi aprobat, planul rutier, evident, iar detaliile vor fi anunțate ”, a declarat primarul Clujului.” [4]
 
@@ -71,7 +71,7 @@ Metroul din Cluj are noi termene. Primarul Emil Boc a anunțat miercuri, într-o
 
 [card: Când încep lucrările]
 
-Primarul a explicat că „începerea lucrărilor” la o stație înseamnă la început pregătirea șantierului, săpături și pereții de beton din pământ, nu neapărat construcția stației propriu-zise.
+Primarul a explicat că „începerea lucrărilor” la o stație înseamnă la început pregătirea șantierului, săpături și pereți de beton turnați în pământ, nu neapărat construcția stației propriu-zise.
 > „Edilul a precizat că, atunci când vorbește despre începerea lucrărilor la stații, se referă la pregătirea șantierelor, săpături, realizarea pereților mulați și celelalte operațiuni tehnice necesare, nu neapărat la începerea construcției propriu-zise a stațiilor.” [3]
 
 ### Ce fel de metrou
@@ -91,12 +91,12 @@ Constructorul spune că metroul va fi gata la 30 august 2032, cu un an mai târz
 
 [card: Gata cu un an mai târziu]
 
-A mai fost o problemă: terenul. Lângă stația Teilor, de unde vor porni utilajele, pământul a alunecat de la începutul lui 2025, iar după ploile din primăvara lui 2026 s-a mișcat din nou. Constructorul a bătut în pământ 94 de piloni de beton ca să-l țină pe loc și lucrează acum la a doua etapă. Primarul spune că din această cauză s-au amânat lucrările sub pământ.
+A mai fost o problemă: terenul. Lângă stația Teilor, de unde vor porni utilajele, pământul a alunecat de la începutul lui 2025, iar după ploile din primăvara lui 2026 s-a mișcat din nou. Constructorul a forat și a turnat 94 de piloți, stâlpi de beton în pământ, ca să-l țină pe loc și lucrează acum la a doua etapă. Primarul spune că din această cauză s-au amânat lucrările sub pământ.
 > „Cojocaru a precizat că în zona puțului de lansare a TBM-urilor, lângă stația Teilor, au apărut alunecări de teren încă de la începutul anului 2025, iar o nouă deplasare a fost înregistrată după perioada ploioasă din primăvara lui 2026.” [1]
 > „Au fost executați 94 de piloți forați și s-a finalizat o primă etapă de consolidare, apoi s-a trecut la o a doua, cu 37 de piloți la baza versantului și alți 37, de 25 de metri adâncime, la limita expropierii.” [1]
 > „Configurația terenului însă a necesitat două intervenții pentru alunecările de teren, în urma expertizelor suplimentare, aspect ce a determinat amânarea lucrărilor în subteran și a lucrărilor la puțul de lansare.” [4]
 
-[card: De ce s-a amânat]
+[card: De ce întârzie]
 
 ### Cât s-a făcut și cine plătește
 
@@ -105,15 +105,17 @@ La 3 decembrie, după datele primăriei, lucrarea era făcută în proporție de
 
 [card: Cât s-a construit până acum]
 
-Primarul a arătat contractul de finanțare și a spus că statul plătește tot proiectul. Banii vin în două părți: circa 350 de milioane de euro până la 31 decembrie 2029, pentru 8,8 kilometri de structură, iar restul din bugetul pe anii 2028–2034, din obligațiuni verzi și alte surse legale.
+Primarul a arătat contractul de finanțare și a spus că statul plătește tot proiectul. După el, banii vin în două părți: circa 350 de milioane de euro până la 31 decembrie 2029, pentru 8,8 kilometri de structură, iar restul din bugetul pe anii 2028–2034, din obligațiuni verzi și alte surse legale. Contractul de finanțare are în total aproape 10,87 miliarde de lei, dintre care circa 1,86 miliarde de lei, adică 357 de milioane de euro, sunt bani „eligibili”, cei pe care îi acoperă programul de finanțare.
 > „Acest contract de finanțare spune foarte clar că România asigură finanțarea întregului proiect”, a subliniat Emil Boc.” [1]
 > „Potrivit primarului, finanțarea are două componente: prima, până la 31 decembrie 2029, de circa 350 de milioane de euro, pentru care trebuie realizați 8,8 kilometri de structură de rezistență; a doua urmează din exercițiile financiare 2028-2034, din obligațiuni verzi și alte surse legale, potrivit bugetului național.” [1]
+> „Contractul de finanțare are o valoare totală de aproape 10,87 miliarde de lei, iar valoarea eligibilă este de aproximativ 1,86 miliarde de lei, echivalentul a 357 de milioane de euro.” [1]
 
 [card: Banii, în două părți]
 
 ### Ce urmează
 
-Acum lucrează pe șantier 180 de oameni. În ianuarie vor fi 250, iar când pornesc utilajele de săpat, peste 400, în trei schimburi. Primăria va prezenta o dată la trei luni cum merg lucrările, prima dată în martie. Primarul spune că planul de trafic din jurul șantierelor va fi aprobat și anunțat.
+Pe 7 decembrie, primarul îi ceruse constructorului un calendar al lucrărilor până la sfârșitul lunii. Acum lucrează pe șantier 180 de oameni. În ianuarie vor fi 250, iar când pornesc utilajele de săpat, peste 400, în trei schimburi. Primăria va prezenta o dată la trei luni cum merg lucrările, prima dată în martie. Primarul spune că planul de trafic din jurul șantierelor va fi aprobat și anunțat.
+> „Conferința vine după ce, pe 7 decembrie, Boc a anunțat că antreprenorul trebuie să prezinte până la sfârșitul lunii un calendar al lucrărilor.” [2]
 > „În prezent pe șantier sunt prezenți 180 de oameni , personal Tesa și muncitori, iar în luna ianuarie numărul muncitorilor în teren va ajunge la 250.” [4]
 > „La pornirea TBM-urilor, în teren vor lucra peste 400 de oameni.” [4]
 > „Vor fi peste 400 de oameni, în trei schimburi și se va lucra continuu ”, a mai spus Cojocaru.” [4]
