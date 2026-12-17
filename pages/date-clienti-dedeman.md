@@ -1,6 +1,6 @@
 ---
 title: Atac informatic la Dedeman
-summary: Dintr-un sistem vechi al site-ului Dedeman au fost luate adrese de e-mail și date legate de parole. Cardurile nu au fost atinse.
+summary: Dintr-un sistem vechi al site-ului Dedeman au fost luate adrese de e-mail și date legate de parole. Firma spune că nu și cardurile.
 tags: [securitate]
 date: 2026-12-16
 image:
@@ -15,7 +15,7 @@ quiz: date-clienti-dedeman
 
 ## Carduri
 
-### Date luate dintr-un sistem vechi
+### Un sistem vechi, atacat
 tip: text
 Dedeman, firma de magazine de bricolaj, anunță un atac informatic. Atacatorii au luat date dintr-un sistem vechi prin care clienții intrau în cont pe dedeman.ro.
 > „Dedeman anunță, într-o informare adresată clienților, un incident de securitate informatică la un sistem de autentificare folosit în trecut pentru platforma dedeman.ro.” [1]
@@ -36,15 +36,16 @@ tip: listă
 - Datele bancare
 - Numerele de telefon
 - CNP-urile
-- Cumpărăturile
+- Datele despre cumpărături
 Așa spune firma, în mesajul trimis clienților.
 > „Compania afirmă că nu au fost extrase informații despre carduri, adrese de domiciliu, date bancare, numere de telefon, CNP-uri sau informații despre vânzări.” [1]
 
-### Site-ul nu a mers miercuri
+### Site-ul oprit de miercuri
 tip: text
-Miercuri, site-ul și aplicația de telefon Dedeman nu au mers. Firma i-a trimis pe clienți la magazine. Ea are 65 de magazine în țară.
+Miercuri, site-ul și aplicația de telefon Dedeman nu au mers, iar clienții au fost trimiși la cele 65 de magazine. Firma nu a spus din ce cauză.
 > „Incidentul vine după ce, miercuri, site-ul Dedeman și aplicația mobilă a retailerului au fost indisponibile.” [4]
 > „La momentul respectiv, utilizatorii care încercau să acceseze magazinul online erau întâmpinați de un mesaj care anunța că platforma se află în mentenanță, compania îndrumându-i către magazinele fizice.” [4]
+> „Compania nu a precizat deocamdată cât timp vor fi indisponibile site-ul și aplicația și nici care este cauza problemelor de funcționare.” [2]
 > „Rețeaua companiei cuprinde 65 de magazine la nivel național.” [4]
 
 ### Ce nu se știe încă
@@ -57,10 +58,10 @@ Firma nu a spus aceste lucruri în mesajul către clienți.
 
 ### Ce poți face
 tip: listă
-- Schimbă parola folosită și la Dedeman
+- Schimbă parola pe site-urile unde ai folosit-o și la Dedeman
 - Pornește verificarea în doi pași
 - Folosește altă parolă la fiecare cont
-- Ai grijă la mesajele în numele firmei
+- Ai grijă la mesajele care par să vină de la Dedeman
 Dacă ai avut aceeași parolă la Dedeman și în alte locuri, schimb-o acolo. Firma spune că nu cere niciodată parole sau coduri prin e-mail, SMS sau telefon.
 > „Compania le recomandă utilizatorilor care au folosit aceeași parolă pentru contul Dedeman și pe alte platforme online să o schimbe cât mai curând.” [3]
 > „Totodată, clienții sunt sfătuiți să activeze autentificarea în doi pași acolo unde este disponibilă, să utilizeze parole diferite pentru fiecare cont online și să fie atenți la eventualele emailuri, mesaje sau apeluri telefonice suspecte care pretind că provin din partea companiei.” [3]
@@ -72,15 +73,15 @@ Dedeman, firma de magazine de bricolaj, a anunțat un atac informatic. Atacatori
 > „Dedeman anunță, într-o informare adresată clienților, un incident de securitate informatică la un sistem de autentificare folosit în trecut pentru platforma dedeman.ro.” [1]
 > „Compania a confirmat un incident de securitate informatică și le-a transmis clienților un email prin care îi informează despre situație.” [2]
 
-[card: Date luate dintr-un sistem vechi]
+[card: Un sistem vechi, atacat]
 
-Miercuri, site-ul și aplicația de telefon Dedeman nu au funcționat. Pe site apărea un mesaj că platforma e în lucru, iar firma îi trimitea pe clienți la magazine. Firma nu a spus atunci cât vor sta oprite și din ce cauză. Dedeman are 65 de magazine în țară.
+Miercuri, site-ul și aplicația de telefon Dedeman nu au funcționat. Pe site apărea un mesaj că platforma e în reparații, iar firma îi trimitea pe clienți la magazine. Firma nu a spus atunci cât vor sta oprite și din ce cauză. Dedeman are 65 de magazine în țară.
 > „Incidentul vine după ce, miercuri, site-ul Dedeman și aplicația mobilă a retailerului au fost indisponibile.” [4]
 > „La momentul respectiv, utilizatorii care încercau să acceseze magazinul online erau întâmpinați de un mesaj care anunța că platforma se află în mentenanță, compania îndrumându-i către magazinele fizice.” [4]
 > „Compania nu a precizat deocamdată cât timp vor fi indisponibile site-ul și aplicația și nici care este cauza problemelor de funcționare.” [2]
 > „Rețeaua companiei cuprinde 65 de magazine la nivel național.” [4]
 
-[card: Site-ul nu a mers miercuri]
+[card: Site-ul oprit de miercuri]
 
 ### Ce date au fost luate
 
