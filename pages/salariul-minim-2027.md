@@ -52,7 +52,7 @@ Ministrul Muncii a spus mai demult că la 1 ianuarie salariul minim rămâne cum
 tip: comparație
 - Acum: 200 lei
 - Propunerea ministrului: 100 lei
-din salariul minim nu sunt taxați. Proiectul de ordonanță cu măsurile de taxe pentru 2027 păstrează scutirea de 200 de lei în primele șase luni ale anului.
+din salariul minim brut nu se plătesc impozit și contribuții. Proiectul de ordonanță cu măsurile de taxe pentru 2027 păstrează scutirea de 200 de lei în primele șase luni ale anului.
 > „Ideea ca din cele 200 de lei cu deducere de taxe să rămână doar 100 cu deducere de taxe este iarăși un mijloc, între să nu se umble la subiectul ăsta sau să se taie de tot deducerea” [1]
 > „Proiectul Ordonanței Trenuleț pentru 2027 prevede menținerea, în primele șase luni ale anului, a facilității fiscale prin care suma de 200 de lei din salariul minim brut este scutită de impozit și contribuții sociale.” [3]
 
