@@ -39,3 +39,30 @@
 4. Toate la fel de mult
 5. Altcineva
 6. Nu știu
+
+### Ce părere ai despre o creștere a salariului minim la 4.600 de lei brut de la 1 iulie 2027?
+
+| id | 4600-iulie |
+|---|---|
+| type | single |
+| measures | opinion |
+
+1. E prea mică
+2. E potrivită
+3. E prea mare
+4. Nu știu
+
+### Cât de mult ar conta pentru tine dacă suma scutită de taxe din salariul minim ar scădea de la 200 la 100 de lei?
+
+| id | scutire-100 |
+|---|---|
+| type | single |
+| measures | expectation |
+| where | romania |
+| na | Nu sunt plătit(ă) cu salariul minim |
+
+1. Deloc
+2. Puțin
+3. Mult
+4. Foarte mult
+5. Nu știu
