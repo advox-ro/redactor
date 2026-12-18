@@ -6,6 +6,7 @@
 | measures | opinion |
 | where | romania |
 | scale | Deloc utile … Foarte utile |
+| na | Nu știu |
 
 ### Ce ar trebui să se întâmple cu rezultatul unui elev la testele naționale din clasele a II-a, a IV-a și a VI-a?
 
@@ -15,19 +16,20 @@
 | measures | opinion |
 | where | romania |
 
-1. Să-l afle doar elevul, părinții și școala
-2. Să fie trecut ca notă în catalog, doar dacă cer părinții
-3. Să fie trecut ca notă în catalog pentru toți elevii
+1. Să nu fie trecut în catalog
+2. Să fie trecut în catalog doar dacă cer elevul sau părintele
+3. Să fie trecut în catalog pentru toți elevii
 4. Nu știu
 
-### Cât de mult crezi că îi stresează pe copiii din clasele a II-a și a IV-a testele naționale?
+### Cât de stresați crezi că sunt copiii din clasele a II-a și a IV-a de testele naționale?
 
 | id | stres-clase-mici |
 |---|---|
 | type | scale |
 | measures | opinion |
 | where | romania |
-| scale | Deloc … Foarte mult |
+| scale | Deloc stresați … Foarte stresați |
+| na | Nu știu |
 
 ### Ce ar ajuta cel mai mult un elev de clasa a IV-a care are rezultate slabe la testele naționale?
 
@@ -40,11 +42,12 @@
 1. Ore în plus la școală, cu învățătorul
 2. Meditații plătite de familie
 3. Mai mult ajutor de la părinți, acasă
-4. Mai mult timp, fără nimic în plus
-5. Altceva
-6. Nu știu
+4. Un plan de învățare făcut de școală pentru el
+5. Nimic în plus, recuperează singur în timp
+6. Altceva
+7. Nu știu
 
-### În acest an școlar, de câte ori ai vorbit cu învățătorul sau dirigintele copilului tău despre ce are de recuperat la învățătură?
+### În acest an școlar, de câte ori ai vorbit cu profesorii copilului tău despre cum se descurcă la învățătură?
 
 | id | discutii-invatator |
 |---|---|
