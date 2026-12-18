@@ -51,6 +51,7 @@ Până acum, intervalul orar al testelor era stabilit în fiecare județ.
 > „Ca noutate din Metodologia-cadru, probele scrise sunt proiectate în concordanță cu standardele naționale de evaluare pentru învățământul primar și gimnazial, aprobate prin ordin de ministru, au arătat reprezentanții ministerului.” [1]
 > „Orele recomandate de începere pentru fiecare evaluare națională se stabilesc prin procedură elaborată de CNCE, în timp ce în varianta actuală, intervalul unic de administrare a testelor era stabilit la nivel de județ.” [1]
 > „Totodată, Ministerul Educației poate decide evaluarea testelor printr-o platformă digitală.” [1]
+> „În varianta actuală, intervalul unic de administrare a testelor era la nivel de județ.” [3]
 
 ### Poți trimite o părere
 tip: text
@@ -106,7 +107,6 @@ Calendarul nu este încă definitiv. Articolele citează doar ministerul. Oricin
 > „Proiectul de ordin și documentele aferente au fost publicate în consultare publică pe 17 decembrie 2026.” [2]
 > „Persoanele interesate pot transmite propuneri și sugestii în termen de 10 zile calendaristice, la adresa de e-mail consultare@rocnee.ro.” [2]
 > „Calendarul prezentat nu este încă definitiv, urmând să fie aprobat prin ordinul ministrului.” [2]
-> „Propunerile și sugestiile cu privire la proiectul supus consultării publice pot fi trimise în următoarele 10 zile calendaristice pe adresa de e-mail consultare@rocnee.ro.” [3]
 
 [card: Poți trimite o părere]
 
@@ -114,4 +114,4 @@ Calendarul nu este încă definitiv. Articolele citează doar ministerul. Oricin
 
 1. Ministerul Educației a pus în consultare metodologia și calendarul Evaluării Naționale din clasele a II-a, a IV-a și a VI-a — Știrile ProTV. https://stirileprotv.ro/educatie/ministerul-educatiei-a-pus-in-consultare-metodologia-si-calendarul-evaluarii-nationale-din-clasele-a-ii-a-a-iv-a-si-a-vi-a.html
 2. Când ar putea fi programate Evaluările Naționale în 2027, pentru clasele a II-a, a IV-a și a VI-a — Realitatea. https://www.realitatea.net/stiri/educatie/cand-ar-putea-fi-programate-evaluarile-nationale-in-2027-pentru-clasele-a-ii-a-a-iv-a-si-a-vi-a-anuntul-ministerului-9oikzm
-3. Când ar putea avea loc evaluarea națională pentru elevii din clasele a II-a, a IV-a și a VI-a. Calendarul propus de Ministerul Educației — Știri pe surse. https://www.stiripesurse.ro/evaluarea-nationala-elevii-clasele-a-ii-a-a-iv-a-a-vi-a-calendar-ministerul-educatiei_3945573
+3. Când ar putea avea loc evaluările naționale pentru elevii din ciclul primar și gimnaziu? Ministerul Educației publică în transparență calendarul — Mediafax. https://www.mediafax.ro/social/cand-ar-putea-avea-loc-evaluarile-nationale-pentru-elevii-din-ciclul-primar-si-gimnaziu-ministerul-educatiei-publica-in-transparenta-calendarul-23861707
