@@ -69,7 +69,7 @@ Ministerul Educației a publicat pe 17 decembrie calendarul propus pentru Evalu�
 ### Când sunt testele
 
 Toate testele ar urma să fie în mai 2027. Elevii de clasa a IV-a încep primii, între 5 și 7 mai: limba română, apoi matematică și științe, apoi limba maternă pentru elevii care învață în limba lor. Urmează clasa a II-a, între 11 și 14 mai, cu probe separate de scris și de citit. Clasa a VI-a dă testele între 18 și 20 mai.
-> „Conform propunerii de calendar, la Evaluarea Națională de la finalul clasei a IV-a, proba la Limbă și comunicare - Limba română/ Limba română pentru minoritățile naționale ar urma să aibă loc în 5 mai 2027, cea la Matematică și științe ale naturii - în 6 mai 2027, iar cea la Limbă și comunicare - Limba maternă în 7 mai 2027.” [1]
+> „Conform propunerii de calendar, la Evaluarea Națională de la finalul clasei a IV-a, proba la Limbă și comunicare - Limba română/ Limba română pentru minoritățile naționale ar urma să aibă loc în 5 mai 2027, cea la Matematică și științe ale naturii -în 6 mai 2027, iar cea la Limbă și comunicare - Limba maternă în 7 mai 2027.” [1]
 > „Cât privește Evaluarea Națională de la finalul clasei a II-a, proba la Limbă și comunicare - Scris - Limba română/Limba maternă este programată în 11 mai, cea la Limbă și comunicare - Citit - Limba română/Limba maternă în 12 mai, cea la Matematică și științe ale naturii în 13 mai, în timp ce cea la Limbă și comunicare - Scris - citit - Limba română pentru minoritățile naționale în 14 mai.” [1]
 > „La Evaluarea Națională de la finalul clasei a VI-a, proba la Limbă și comunicare - Limba română/ Limba română pentru minoritățile naționale ar avea loc în 18 mai, cea la Matematică și științe ale naturii în 19 mai, iar cea la Limbă și comunicare - Limba maternă în 20 mai.” [1]
 
@@ -106,10 +106,12 @@ Calendarul nu este încă definitiv. Articolele citează doar ministerul. Oricin
 > „Proiectul de ordin și documentele aferente au fost publicate în consultare publică pe 17 decembrie 2026.” [2]
 > „Persoanele interesate pot transmite propuneri și sugestii în termen de 10 zile calendaristice, la adresa de e-mail consultare@rocnee.ro.” [2]
 > „Calendarul prezentat nu este încă definitiv, urmând să fie aprobat prin ordinul ministrului.” [2]
+> „Propunerile și sugestiile cu privire la proiectul supus consultării publice pot fi trimise în următoarele 10 zile calendaristice pe adresa de e-mail consultare@rocnee.ro.” [3]
 
 [card: Poți trimite o părere]
 
 ## Surse
 
-1. Ministerul Educației a publicat, pentru consultare, metodologia și calendarul pentru Evaluarea Națională pentru clasele a II-a, a IV-a și a VI-a — News.ro. https://www.news.ro/social/ministerul-educatiei-publicat-consultare-metodologia-calendarul-evaluarea-nationala-clasele-ii-a-iv-vi-probele-scrise-proiectate-concordanta-standardele-nationale-evaluare-1922401417062026122023063771
+1. Ministerul Educației a pus în consultare metodologia și calendarul Evaluării Naționale din clasele a II-a, a IV-a și a VI-a — Știrile ProTV. https://stirileprotv.ro/educatie/ministerul-educatiei-a-pus-in-consultare-metodologia-si-calendarul-evaluarii-nationale-din-clasele-a-ii-a-a-iv-a-si-a-vi-a.html
 2. Când ar putea fi programate Evaluările Naționale în 2027, pentru clasele a II-a, a IV-a și a VI-a — Realitatea. https://www.realitatea.net/stiri/educatie/cand-ar-putea-fi-programate-evaluarile-nationale-in-2027-pentru-clasele-a-ii-a-a-iv-a-si-a-vi-a-anuntul-ministerului-9oikzm
+3. Când ar putea avea loc evaluarea națională pentru elevii din clasele a II-a, a IV-a și a VI-a. Calendarul propus de Ministerul Educației — Știri pe surse. https://www.stiripesurse.ro/evaluarea-nationala-elevii-clasele-a-ii-a-a-iv-a-a-vi-a-calendar-ministerul-educatiei_3945573
