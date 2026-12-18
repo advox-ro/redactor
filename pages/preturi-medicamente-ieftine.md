@@ -37,7 +37,7 @@ Ministrul spune că materiile prime, energia și transportul s-au scumpit, mai a
 
 ### Ce nu se știe încă
 tip: text
-Ministrul spune că schimbările nu trebuie să coste mai mult pacienții. Nu a spus însă cu cât vor crește prețurile. Articolele nu spun dacă și cu cât se schimbă prețul la farmacie și nici cine ar plăti diferența.
+Ministrul spune că schimbările nu trebuie să coste mai mult pacienții. Nu a spus însă cu cât vor fi indexate prețurile. Articolele nu spun dacă și cu cât se schimbă prețul la farmacie și nici cine ar plăti diferența.
 > „Un aspect extrem de important pentru mine este ca aceste ajustări să nu genereze costuri suplimentare pentru pacienți, iar ordinul semnat astăzi va proteja pacientul de creșterea cursului valutar.” [2]
 > „În mesajul său, ministrul nu a precizat însă valoarea concretă a indexării prețurilor.” [3]
 
