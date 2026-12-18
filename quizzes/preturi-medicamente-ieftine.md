@@ -1,4 +1,4 @@
-### În ultimele 12 luni, cât de des ai cumpărat medicamente de la farmacie, pentru tine?
+### În ultimele 12 luni, de câte ori ai luat medicamente de la farmacie pentru tine, singur(ă) sau prin altcineva?
 
 | id | cat-de-des-farmacie |
 |---|---|
@@ -9,10 +9,10 @@
 1. Niciodată
 2. 1–2 ori
 3. 3–11 ori
-4. 1–3 ori pe lună
-5. Cel puțin o dată pe săptămână
+4. 12–24 de ori
+5. Peste 24 de ori
 
-### Cât de greu îți este acum să plătești medicamentele de care ai nevoie?
+### În ultimele 12 luni, cât de greu ți-a fost să plătești medicamentele de care ai avut nevoie?
 
 | id | greu-de-platit |
 |---|---|
@@ -20,23 +20,24 @@
 | measures | experience |
 | where | romania |
 | scale | Deloc greu … Foarte greu |
-| na | Nu iau medicamente |
+| na | Nu am avut nevoie de medicamente |
 | outlook | 1: 1, 2: 0.5, 3: 0, 4: -0.5, 5: -1 |
 
-### Dacă ar trebui să alegi, ce ai prefera pentru medicamentele ieftine pe care le iei?
+### Dacă ar trebui să alegi, ce ai prefera pentru medicamentele pe care le iei?
 
 | id | pret-sau-gasit |
 |---|---|
 | type | single |
 | measures | tradeoff |
 | where | romania |
-| na | Nu iau medicamente ieftine |
+| na | Nu iau medicamente |
 
-1. Prețuri neschimbate, chiar dacă unele s-ar găsi mai greu
-2. Prețuri puțin mai mari, dacă așa se găsesc mai ușor
-3. Nu știu
+1. Să rămână prețurile la fel, chiar dacă unele medicamente s-ar găsi mai greu
+2. Să crească prețurile, dacă așa medicamentele s-ar găsi mai ușor
+3. Depinde de medicament
+4. Nu știu
 
-### Câtă încredere ai că, după regulile noi de preț, vei plăti la farmacie la fel ca acum pentru medicamentele tale?
+### Câtă încredere ai că, în următoarele 12 luni, vei plăti la farmacie la fel ca acum pentru medicamentele tale?
 
 | id | incredere-acelasi-pret |
 |---|---|
