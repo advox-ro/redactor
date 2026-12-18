@@ -1,6 +1,6 @@
 ---
-title: A3, 30,5 km noi în Cluj și Sălaj
-summary: Din 18 decembrie, de la ora 15:00, A3 se deschide între Nădășelu și Zimbor, așa că se merge continuu pe aproximativ 155 km.
+title: Autostrada, de la Cluj la Sălaj
+summary: Ce schimbă porțiunea Nădășelu – Zimbor, deschisă pe 18 decembrie, pentru drumurile dintre Cluj și Sălaj și ce mai e de construit.
 tags: [transport, județ]
 date: 2026-12-17
 counties: [CJ, SJ]
