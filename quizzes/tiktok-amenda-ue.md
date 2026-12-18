@@ -7,10 +7,12 @@
 | where | romania |
 | na | Nu folosesc TikTok |
 
-1. Cel mult o oră
-2. Peste o oră, cel mult două ore
-3. Peste două ore, cel mult patru ore
-4. Peste patru ore
+1. Deloc în ultima săptămână
+2. Cel mult o oră
+3. Peste o oră, cel mult două ore
+4. Peste două ore, cel mult patru ore
+5. Peste patru ore
+6. Nu știu
 
 ### În ultima lună, cât de des ai stat pe o rețea socială mai mult decât ți-ai propus?
 
@@ -25,9 +27,10 @@
 2. Rar
 3. Uneori
 4. Des
-5. Aproape de fiecare dată
+5. De fiecare dată
+6. Nu îmi propun un timp anume
 
-### În ultimele 12 luni, ai folosit o setare care îți limitează timpul petrecut pe telefon sau într-o aplicație?
+### În ultimele 12 luni, ai folosit o setare a telefonului care îți limitează timpul petrecut pe el sau într-o aplicație anume?
 
 | id | setare-limita-timp |
 |---|---|
@@ -49,26 +52,27 @@
 | where | romania |
 | na | Nu folosesc rețele sociale |
 
-1. Ar scădea mult
-2. Ar scădea puțin
-3. Ar rămâne la fel
-4. Ar crește
-5. Nu știu
+1. Ar scădea
+2. Ar rămâne la fel
+3. Ar crește
+4. Nu știu
 
-### Ce ai prefera pentru aplicațiile pe care le folosești?
+### Ce fel de limită de timp ai prefera în aplicațiile de pe telefonul tău?
 
 | id | cine-pune-limita |
 |---|---|
 | type | single |
 | measures | tradeoff |
 | where | romania |
+| na | Nu folosesc aplicații pe telefon |
 
-1. Fără limite de timp, decid doar eu cât stau
-2. Limite de timp puse de la început, pe care le pot schimba
-3. Limite de timp pe care nu le pot ocoli
-4. Nu știu
+1. Niciuna
+2. Una pe care mi-o pun singur(ă), dacă vreau
+3. Una pusă de la început, pe care o pot schimba
+4. Una pe care nu o pot ocoli
+5. Nu știu
 
-### Câtă încredere ai că amenzile date de Uniunea Europeană vor schimba felul în care funcționează rețelele sociale?
+### Câtă încredere ai că, în următorii doi ani, amenzile date de Uniunea Europeană vor schimba felul în care funcționează rețelele sociale?
 
 | id | incredere-amenzi-ue |
 |---|---|
@@ -76,4 +80,5 @@
 | measures | trust |
 | where | romania |
 | scale | Nicio încredere … Foarte multă încredere |
+| na | Nu știu |
 | outlook | 1: -1, 2: -0.5, 3: 0, 4: 0.5, 5: 1 |
