@@ -1,6 +1,4 @@
-- sanatate-057
-
-### În ultimii 5 ani, a avut cineva din casa ta nevoie de tratament pentru cancer?
+### În ultimii 5 ani, ai avut tu sau cineva din casa ta nevoie de tratament pentru cancer?
 
 | id | tratament-casa |
 |---|---|
@@ -20,10 +18,11 @@
 | measures | tradeoff |
 | where | romania |
 
-1. Doar în județul meu
-2. Oriunde în România
-3. Și în străinătate
-4. Nu știu
+1. Doar în localitatea mea
+2. Doar în județul meu
+3. Oriunde în România
+4. Și în străinătate
+5. Nu știu
 
 ### Câtă încredere ai că un bolnav de cancer din județul tău primește la timp tratamentul de care are nevoie?
 
@@ -33,9 +32,10 @@
 | measures | trust |
 | where | romania |
 | scale | Nicio încredere … Foarte multă încredere |
+| na | Nu știu |
 | outlook | 1: -1, 2: -0.5, 3: 0, 4: 0.5, 5: 1 |
 
-### Ce ar trebui să fie pe primul loc la banii pentru sănătate în următorii ani?
+### Ce ar trebui să fie pe primul loc la banii publici pentru sănătate în următorii ani?
 
 | id | primul-loc |
 |---|---|
