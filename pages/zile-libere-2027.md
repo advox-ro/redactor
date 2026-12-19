@@ -1,6 +1,6 @@
 ---
 title: Zilele libere din 2027
-summary: În 2027 sunt 17 sărbători legale, iar 8 dintre ele cad sâmbăta sau duminica. Angajații de la stat ar putea avea trei zile libere în plus.
+summary: În 2027 sunt 17 sărbători legale, iar 8 dintre ele cad sâmbăta sau duminica. La stat sunt trei zile libere în plus, care se recuperează.
 tags: [muncă]
 date: 2026-12-06
 stat: { value: "17", label: "zile de sărbătoare legală sunt în calendarul anului 2027", quote: "Potrivit Codului muncii, anul viitor vor fi 17 zile libere legale, însă aproape jumătate dintre ele vor cădea în weekend.", source: 1 }
@@ -63,20 +63,9 @@ tip: listă
 - Vineri, 8 ianuarie
 - Luni, 31 mai
 - Luni, 29 noiembrie
-Ar fi zile libere doar pentru angajații de la stat, puse între sărbători și weekend. Orele nelucrate se recuperează mai târziu.
-> „În 2027, România are prevăzute 17 zile de sărbătoare legală, din care 9 cad în timpul săptămânii (luni-vineri) și 8 în weekend, iar pentru bugetari se propun și zile libere suplimentare (8 ianuarie, 31 mai și 29 noiembrie).” [2]
-> „Guvernul a aprobat trei noi zile libere pentru angajații din sistemul bugetar în 2027. Este vorba despre 8 ianuarie, 31 mai și 29 noiembrie , date care vor permite formarea unor minivacanțe în jurul sărbătorilor legale.” [3]
-> „Deocamdată însă, este doar un proiect propus de guvern, iar cele trei zile libere suplimentare trebuie recuperate ulterior.” [1]
-
-### Aprobat sau încă în lucru
-tip: voci
-- Digi24: deocamdată e doar un proiect al Guvernului
-- Gândul: zilele sunt propuse
-- Știrile ProTV: Guvernul a aprobat o hotărâre
-Publicațiile nu spun la fel dacă zilele libere pentru angajații de la stat sunt deja hotărâte.
-> „Deocamdată însă, este doar un proiect propus de guvern, iar cele trei zile libere suplimentare trebuie recuperate ulterior.” [1]
-> „În 2027, România are prevăzute 17 zile de sărbătoare legală, din care 9 cad în timpul săptămânii (luni-vineri) și 8 în weekend, iar pentru bugetari se propun și zile libere suplimentare (8 ianuarie, 31 mai și 29 noiembrie).” [2]
-> „Guvernul a aprobat trei noi zile libere pentru angajații din sistemul bugetar în 2027.” [3]
+Guvernul a stabilit că sunt zile libere pentru angajații instituțiilor statului, cu unele excepții. Sunt puse între sărbători și weekend. Fiecare instituție hotărăște cum se recuperează orele, prin program mai lung.
+> „Guvernul a stabilit vineri că 8 ianuarie, 31 mai și 29 noiembrie 2027 sunt zile libere pentru salariații din instituțiile și autoritățile publice, având în vedere că acestea sunt situate între sărbătorile legale și zilele de repaus săptămânal, relatează Agerpres.” [4]
+> „Potrivit unui comunicat al Executivului, pentru recuperarea zilelor libere, timpul de lucru va fi prelungit conform planificărilor stabilite prin acte administrative emise la nivelul fiecărei instituții și autorități publice.” [5]
 
 ## Articol
 
@@ -126,32 +115,36 @@ Anul începe cu un weekend de trei zile: 1 ianuarie cade vineri, iar 2 ianuarie,
 
 ### Trei zile libere în plus pentru angajații de la stat
 
-Angajații din instituțiile statului ar putea avea trei zile libere în plus: 8 ianuarie, 31 mai și 29 noiembrie. Fiecare leagă o sărbătoare de weekend, ca să iasă mai multe zile libere la rând. Cu 8 ianuarie liberă, ei ar avea cinci zile libere la rând, între 6 și 10 ianuarie. Cu 29 noiembrie, tot cinci, de sâmbătă până miercuri, 1 decembrie. Zilele nu sunt date și angajaților din firmele private.
+Angajații din instituțiile statului au trei zile libere în plus: 8 ianuarie, 31 mai și 29 noiembrie. Guvernul le-a stabilit în decembrie. Fiecare leagă o sărbătoare de weekend, ca să iasă mai multe zile libere la rând. Cu 8 ianuarie liberă, ei au cinci zile libere la rând, între 6 și 10 ianuarie. Cu 29 noiembrie, tot cinci, de sâmbătă până miercuri, 1 decembrie. Zilele nu sunt date și angajaților din firmele private.
 > „Dacă ziua de 8 ianuarie va fi declarată liberă, angajații de la stat vor avea cinci zile libere consecutive în perioada 6–10 ianuarie.” [1]
 > „Guvernul a aprobat trei noi zile libere pentru angajații din sistemul bugetar în 2027.” [3]
 > „Este vorba despre 8 ianuarie, 31 mai și 29 noiembrie , date care vor permite formarea unor minivacanțe în jurul sărbătorilor legale.” [3]
+> „Guvernul a stabilit vineri că 8 ianuarie, 31 mai și 29 noiembrie 2027 sunt zile libere pentru salariații din instituțiile și autoritățile publice, având în vedere că acestea sunt situate între sărbătorile legale și zilele de repaus săptămânal, relatează Agerpres.” [4]
 > „Guvernul a stabilit și data de luni, 29 noiembrie, ca zi liberă legală, așa că angajații vor avea parte de o punte și de o minivacanță de cinci zile libere consecutive, de sâmbătă până miercuri.” [3]
 > „• 30 noiembrie (marți): Sfântul Andrei • 1 decembrie (miercuri): Ziua Națională a României” [2]
 
 [card: Trei zile în plus, la stat]
 
-Digi24 și Știrile ProTV scriu că orele nelucrate în aceste zile se recuperează mai târziu. Potrivit Știrilor ProTV, hotărârea prevede că fiecare instituție stabilește cum se lucrează mai mult, iar pentru aceste ore nu se dă timp liber în schimb. Măsura nu îi privește pe cei care lucrează în locuri unde munca nu se poate opri și nici pe magistrații și angajații instanțelor care au dosare cu termen în acele zile.
+Potrivit comunicatului Guvernului, orele nelucrate în aceste zile se recuperează: fiecare instituție stabilește cum se lucrează mai mult. Știrile ProTV scrie că pentru aceste ore nu se dă timp liber în schimb. Măsura nu îi privește pe cei care lucrează în locuri unde munca nu se poate opri, pe unii angajați ai Ministerului Finanțelor care se ocupă de încasările statului și nici pe magistrații, angajații instanțelor și oamenii care au procese cu termen în acele zile.
 > „Potrivit hotărârii adoptate de Executiv, zilele libere vor fi acordate personalului din instituțiile și autoritățile publice, însă orele nelucrate vor trebui recuperate ulterior.” [3]
-> „Deocamdată însă, este doar un proiect propus de guvern, iar cele trei zile libere suplimentare trebuie recuperate ulterior.” [1]
 > „Programul de recuperare va fi stabilit de fiecare instituție în parte, prin prelungirea corespunzătoare a timpului de lucru.” [3]
+> „Potrivit unui comunicat al Executivului, pentru recuperarea zilelor libere, timpul de lucru va fi prelungit conform planificărilor stabilite prin acte administrative emise la nivelul fiecărei instituții și autorități publice.” [5]
 > „Pentru aceste ore suplimentare nu se va acorda timp liber în schimb.” [3]
 > „Măsura nu se aplică angajaților care își desfășoară activitatea în unități în care procesul de producție sau specificul muncii nu permite întreruperea activității.” [3]
 > „De asemenea, sunt exceptați magistrații și celelalte categorii de personal din instanțele judecătorești care participă la soluționarea dosarelor cu termene stabilite în zilele respective.” [3]
+> „Prevederile actului normativ nu se aplică: personalului încadrat în locurile de muncă în care activitatea nu poate fi întreruptă din cauza caracterului procesului de producție sau a specificului activității; personalului din cadrul Ministerului Finanțelor și al unităților subordonate care desfășoară activități specifice privind evidența veniturilor bugetare încasate prin sistemul electronic de plăți; magistraților și celorlalte categorii de personal din cadrul instanțelor judecătorești implicate în soluționarea proceselor cu termene de judecată în zilele de 8 ianuarie, 31 mai și 29 noiembrie 2027, precum și participanților la aceste procese.” [5]
 
-Publicațiile nu spun la fel cât de departe a ajuns decizia. Digi24 scrie că deocamdată e doar un proiect al Guvernului, iar Gândul, că zilele sunt propuse. Știrile ProTV scrie că Guvernul a aprobat o hotărâre.
+La începutul lui decembrie, publicațiile nu spuneau la fel cât de departe a ajuns decizia. Digi24 scria că deocamdată e doar un proiect al Guvernului, iar Gândul, că zilele sunt propuse. Știrile ProTV scria deja atunci că Guvernul a aprobat zilele. Apoi, într-o vineri din decembrie, Guvernul a stabilit că 8 ianuarie, 31 mai și 29 noiembrie 2027 sunt zile libere pentru angajații din instituțiile statului, potrivit G4Media și unui articol nou al Digi24.
 > „Deocamdată însă, este doar un proiect propus de guvern, iar cele trei zile libere suplimentare trebuie recuperate ulterior.” [1]
 > „În 2027, România are prevăzute 17 zile de sărbătoare legală, din care 9 cad în timpul săptămânii (luni-vineri) și 8 în weekend, iar pentru bugetari se propun și zile libere suplimentare (8 ianuarie, 31 mai și 29 noiembrie).” [2]
+> „Guvernul a stabilit vineri că 8 ianuarie, 31 mai și 29 noiembrie 2027 sunt zile libere pentru salariații din instituțiile și autoritățile publice, având în vedere că acestea sunt situate între sărbătorile legale și zilele de repaus săptămânal, relatează Agerpres.” [4]
+> „Guvernul a stabilit vineri că 8 ianuarie, 31 mai și 29 noiembrie 2027 sunt zile libere pentru salariații din instituțiile și autoritățile publice, având în vedere că acestea sunt situate între sărbătorile legale și zilele de repaus săptămânal.” [5]
 > „Guvernul a aprobat trei noi zile libere pentru angajații din sistemul bugetar în 2027.” [3]
-
-[card: Aprobat sau încă în lucru]
 
 ## Surse
 
 1. Românii vor avea mai puține zile libere în 2027. Câte dintre sărbătorile legale pică în weekend, anul viitor — Digi24. https://www.digi24.ro/stiri/actualitate/social/romanii-vor-avea-mai-putine-zile-libere-in-2027-cate-dintre-sarbatorile-legale-pica-in-weekend-anul-viitor-4064231
 2. Câte zile libere vom avea în 2027. Unde se clasează România în topul țărilor cu cele mai multe zile libere într-un an — Gândul. https://www.gandul.ro/actualitate/zile-libere-2027-sarbatori-legale-calendar-vacante-elevi-21082693
 3. Zile libere 2027. Calendarul sărbătorilor legale și minivacanțele de care vor beneficia românii — Știrile ProTV. https://stirileprotv.ro/divers/zile-libere-2027-calendarul-sarbatorilor-legale-si-minivacantele-de-care-vor-beneficia-romanii.html
+4. Zile libere pentru salariații din instituțiile și autoritățile publice în 2027: 8 ianuarie, 31 mai și 29 noiembrie — G4Media. https://www.g4media.ro/zile-libere-pentru-salariatii-din-institutiile-si-autoritatile-publice-in-2027-8-ianuarie-31-mai-si-29-noiembrie.html
+5. Bugetarii vor avea trei zile libere în plus în 2027, a decis Guvernul — Digi24. https://www.digi24.ro/stiri/actualitate/politica/bugetarii-vor-avea-trei-zile-libere-in-plus-in-2027-a-decis-guvernul-4087223
