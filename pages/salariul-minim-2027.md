@@ -1,6 +1,6 @@
 ---
-title: Salariul minim crește în iulie
-summary: Guvernul a anunțat că salariul minim brut crește de la 4.325 la 4.600 de lei pe 1 iulie 2027. Suma scutită de taxe scade la 100 de lei.
+title: Salariul minim, 4.600 din iulie
+summary: Guvernul a anunțat că salariul minim brut crește de la 4.325 la 4.600 de lei pe 1 iulie 2027. Ce se schimbă și pe cine privește.
 tags: [bani, muncă]
 date: 2026-12-18
 wiki: demografie-munca-diaspora
@@ -25,20 +25,24 @@ Sunt sume brute, adică înainte de taxe. Guvernul a anunțat creșterea vineri.
 > „Guvernul a aprobat vineri creșterea salariului minim brut pe economie la 4.600 de lei, începând de la 1 iulie 2027, a anunțat, la Palatul Victoria, purtătorul de cuvânt la Executivului, Dan Cărbunaru.” [4]
 > „de la 4.325 de lei, cât este în prezent, va crește la 4.600 de lei, începând cu 1 iulie 2027” [4]
 
-### Aprobat sau încă proiect
+### Ce scrie fiecare publicație
 tip: voci
-- Purtătorul de cuvânt al Guvernului: Guvernul a aprobat creșterea
-- Premierul: Guvernul o propune
-- HotNews: e un proiect pus în dezbatere publică
-Publicațiile nu descriu la fel pasul făcut vineri. Un proiect în dezbatere publică poate primi încă păreri înainte să fie adoptat.
+- Digi24 și DC News: Guvernul a aprobat creșterea
+- Premierul, la începutul ședinței: Guvernul o propune
+- HotNews: un proiect publicat de Ministerul Muncii
+Publicațiile nu descriu la fel pasul făcut vineri. Premierul a vorbit înainte de ședința Guvernului.
 > „Guvernul a aprobat vineri creșterea salariului minim brut pe economie la 4.600 de lei, începând de la 1 iulie 2027, a anunțat, la Palatul Victoria, purtătorul de cuvânt la Executivului, Dan Cărbunaru.” [4]
+> „Majorarea salariului minim brut pe economie la 4.600 de lei, începând de la 1 iulie 2027, a primit undă verde de la Guvern.” [5]
 > „Guvernul propune majorarea salariului minim brut pe economie la 4.600 de lei de la 1 iulie 2027, a afirmat vineri prim-ministrul Luca Niculescu.” [6]
+> „a declarat Niculescu, la începutul ședinței de Guvern, potrivit Agerpres.” [6]
 > „De la 1 iulie 2027, salariul minim brut pe economie garantat în plată va crește la 4.600 lei, potrivit unui proiect de Hotărâre pus vineri în transparență de Ministerul Muncii.” [7]
 
 ### Pe cine privește
-tip: cifră
-- 1.928.144
-de angajați vor primi mai mult, după calculul Ministerului Muncii. Sunt cei plătiți cu salariul minim și cei care câștigă puțin peste el.
+tip: comparație
+- Plătiți acum cu salariul minim: 735.567
+- Vor beneficia de creștere: 1.928.144
+de angajați, după nota Ministerului Muncii care explică decizia.
+> „în România beneficiază în prezent de salariul minim brut garantat în plată un număr de 735.567 salariați” [5]
 > „De majorarea salariului de bază minim brut pe țară garantat în plată la 4.600 de lei vor beneficia un număr de 1.928.144 salariați.” [5]
 
 ### Mai puțini lei scutiți de taxe
@@ -50,10 +54,11 @@ din salariul minim brut nu se plătesc taxe. Ministrul Finanțelor spune că scu
 
 ### Ce mai crește odată cu el
 tip: listă
-- Amenzile de circulație
-- Plata firmelor care nu angajează persoane cu handicap
-Amenzile la volan se calculează în puncte, iar un punct depinde de salariul minim. La fel, suma plătită de unele firme care nu angajează persoane cu handicap.
+- Punctul de amendă la circulație
+- Contribuția pentru persoane cu handicap neîncadrate
+Amândouă se calculează după salariul minim, scrie nota Ministerului Muncii, așa că vor crește și ele.
 > „modificarea salariului de baza minim brut pe țară determină creșterea punctului de amendă întrucât acesta se raportează la salariul minim” [5]
+> „Ordonanța de urgență a Guvernului nr.195/2002 privind circulația pe drumurile publice” [5]
 > „modificarea salariului de baza minim brut pe țară determină creșterea contribuției pentru persoane cu handicap neîncadrate întrucât acest calcul se raportează la salariul minim” [5]
 
 ### Ce ceruse fiecare parte
@@ -61,50 +66,57 @@ tip: voci
 - Patronatele, după ministrul Muncii: să nu crească
 - BNS: cel puțin 4.695 lei, de la 1 ianuarie
 - Sindicatele, după ministrul Muncii: 4.800 lei
-BNS, Blocul Național Sindical, este o uniune de sindicate. Premierul spune că Guvernul a căutat un echilibru între salarii mai mari și locurile de muncă.
+BNS, Blocul Național Sindical, este o uniune de sindicate. Articolele nu spun încă ce cred sindicatele și patronatele despre decizia de vineri.
 > „Patronatele au zis să nu crească deloc, sindicatele au zis să crească la 4.800 brut.” [1]
 > „Blocul Național Sindical (BNS) a solicitat miercuri Guvernului ca salariul minim brut pe țară să fie stabilit la cel puțin 4.695 de lei, începând cu 1 ianuarie 2027.” [1]
 > „Aici am căutat un echilibru între nevoia firească a oamenilor de a avea venituri mai mari și capacitatea angajatorilor, mai ales a firmelor mici și mijlocii, de a păstra locurile de muncă.” [6]
 
 ## Articol
 
-Salariul minim brut este acum de 4.325 de lei pe lună. Brut înseamnă suma dinainte de taxe. Vineri, purtătorul de cuvânt al Guvernului, Dan Cărbunaru, a anunțat că Guvernul a aprobat creșterea lui la 4.600 de lei, de la 1 iulie 2027.
+Salariul minim brut este acum de 4.325 de lei pe lună. Brut înseamnă suma dinainte de taxe. Vineri, purtătorul de cuvânt al Guvernului, Dan Cărbunaru, a anunțat că salariul minim va crește la 4.600 de lei, de la 1 iulie 2027.
 > „Guvernul a aprobat vineri creșterea salariului minim brut pe economie la 4.600 de lei, începând de la 1 iulie 2027, a anunțat, la Palatul Victoria, purtătorul de cuvânt la Executivului, Dan Cărbunaru.” [4]
 > „de la 4.325 de lei, cât este în prezent, va crește la 4.600 de lei, începând cu 1 iulie 2027” [4]
 
 [card: De la 4.325 la 4.600 de lei]
 
-Publicațiile descriu diferit pasul făcut vineri. Digi24 și DC News scriu că Guvernul a aprobat creșterea. Știrile ProTV îl citează pe premierul Luca Niculescu, care spune că Guvernul o propune. HotNews scrie că Ministerul Muncii a pus vineri în dezbatere publică un proiect de hotărâre. Dezbaterea publică e perioada în care oricine poate trimite păreri despre un proiect, înainte să fie adoptat.
+Publicațiile descriu diferit pasul făcut vineri. Digi24 și DC News scriu că Guvernul a aprobat creșterea. Știrile ProTV îl citează pe premierul Luca Niculescu, care spunea la începutul ședinței Guvernului că Guvernul o propune. HotNews scrie că Ministerul Muncii a pus vineri în transparență, adică a făcut public, un proiect de hotărâre.
 > „Guvernul a aprobat vineri creșterea salariului minim brut pe economie la 4.600 de lei, începând de la 1 iulie 2027, a anunțat, la Palatul Victoria, purtătorul de cuvânt la Executivului, Dan Cărbunaru.” [4]
-> „De majorarea salariului de bază minim brut pe țară garantat în plată la 4.600 de lei vor beneficia un număr de 1.928.144 salariați.” [5]
+> „Majorarea salariului minim brut pe economie la 4.600 de lei, începând de la 1 iulie 2027, a primit undă verde de la Guvern.” [5]
 > „Guvernul propune majorarea salariului minim brut pe economie la 4.600 de lei de la 1 iulie 2027, a afirmat vineri prim-ministrul Luca Niculescu.” [6]
+> „a declarat Niculescu, la începutul ședinței de Guvern, potrivit Agerpres.” [6]
 > „De la 1 iulie 2027, salariul minim brut pe economie garantat în plată va crește la 4.600 lei, potrivit unui proiect de Hotărâre pus vineri în transparență de Ministerul Muncii.” [7]
 
-[card: Aprobat sau încă proiect]
+[card: Ce scrie fiecare publicație]
 
 ### Pe cine privește
 
-Ministerul Muncii a explicat creșterea într-o notă, citată de DC News. Acum, 735.567 de angajați sunt plătiți cu salariul minim. După calculul ministerului, 1.928.144 de angajați vor primi mai mult, pentru că salariul lor e acum sub 4.600 de lei.
+Ministerul Muncii a explicat creșterea într-o notă, citată de DC News. Acum, 735.567 de angajați sunt plătiți cu salariul minim. După calculul ministerului, de creșterea la 4.600 de lei vor beneficia 1.928.144 de angajați.
 > „în România beneficiază în prezent de salariul minim brut garantat în plată un număr de 735.567 salariați” [5]
 > „De majorarea salariului de bază minim brut pe țară garantat în plată la 4.600 de lei vor beneficia un număr de 1.928.144 salariați.” [5]
 
 [card: Pe cine privește]
 
-Ultima creștere a salariului minim a fost pe 1 iulie 2026, când a ajuns la 4.325 de lei. Pe 24 octombrie, ministrul Muncii spusese că salariul minim rămâne la 4.325 de lei la începutul anului viitor.
+În aceeași notă, ministerul scrie că creșterea va ajuta economia: mai mulți oameni angajați, bani mai mulți de cheltuit și mai puțină muncă la negru. Tot acolo scrie că firmele din comerț, transporturi și firmele mici și mijlocii, unde salariile sunt mai mici, vor avea cheltuieli mai mari cu angajații.
+> „Totodată, majorarea propusă va avea efecte pozitive asupra creșterii economice prin stimularea ocupării, creșterii puterii de cumpărare a salariaților și reducerii muncii la negru.” [5]
+> „Măsura creșterii salariului minim afectează multiple sectoare de activitate cum ar fi comerțul, transporturile și întreprinderile mici și mijlocii unde nivelul salariilor este mai mic față de medie cu influențe asupra creșterii cheltuielilor cu forța de muncă” [5]
+
+Salariul minim a crescut ultima dată pe 1 iulie 2026, când a ajuns la 4.325 de lei. Pe 24 octombrie, ministrul Muncii spusese că salariul minim rămâne la 4.325 de lei la începutul anului viitor.
 > „Amintim că salariul minim brut a fost crescut la 1 iulie 2026 la 4.325 lei lunar.” [5]
 > „Ministrul Muncii, Florin Manole, a declarat pe 24 octombrie, la Alba Iulia, că salariul minim brut va rămâne la 4.325 de lei la începutul anului viitor.” [3]
 
 ### Suma scutită de taxe
 
-Acum, pe 200 de lei din salariul minim brut nu se plătesc taxe. Ministrul Finanțelor, Alexandru Nazare, spune că această sumă rămâne de 200 de lei până în iunie și scade la 100 de lei de la 1 iulie, când crește salariul minim.
+Acum, pe 200 de lei din salariul minim brut nu se plătesc taxe. Ministrul Finanțelor, Alexandru Nazare, spune că această sumă rămâne de 200 de lei până în iunie și scade la 100 de lei de la 1 iulie, când crește salariul minim. HotNews scrie că scutirea de 200 de lei se încheie pe 30 iunie dacă nu e prelungită, iar varianta de 100 de lei este cea pe care o vrea Guvernul.
+> „dacă facilitatea prin care 200 de lei din salariul minim brut scutiți de taxe nu va fi prelungită și după 30 iunie 2027, dacă se va menține și după această dată sau dacă se va reduce la 100 de lei, așa cum ar dori guvernanții.” [7]
 > „Acea sumă este de 200 de lei până în luna iunie inclusiv și de 100 de lei din momentul în care noul salariu minim intră în vigoare, deci de la 1 iulie.” [4]
 
 [card: Mai puțini lei scutiți de taxe]
 
 ### Ce mai depinde de salariul minim
 
-Salariul minim nu schimbă doar salariile. Amenzile de circulație se dau în puncte de amendă, iar valoarea unui punct se calculează din salariul minim. Când crește salariul minim, crește și punctul de amendă. La fel crește și suma pe care o plătesc unele firme pentru că nu angajează persoane cu handicap.
+Salariul minim nu schimbă doar salariile. Nota Ministerului Muncii spune că, odată cu el, crește și punctul de amendă din legea circulației pe drumurile publice, pentru că se calculează după salariul minim. La fel crește și contribuția pentru persoane cu handicap neîncadrate.
 > „modificarea salariului de baza minim brut pe țară determină creșterea punctului de amendă întrucât acesta se raportează la salariul minim” [5]
+> „Ordonanța de urgență a Guvernului nr.195/2002 privind circulația pe drumurile publice” [5]
 > „modificarea salariului de baza minim brut pe țară determină creșterea contribuției pentru persoane cu handicap neîncadrate întrucât acest calcul se raportează la salariul minim” [5]
 
 [card: Ce mai crește odată cu el]
@@ -116,11 +128,12 @@ Ministrul Muncii, Florin Manole, propusese suma de 4.600 de lei ca o cale de mij
 > „Patronatele au zis să nu crească deloc, sindicatele au zis să crească la 4.800 brut.” [1]
 > „Este cumva, nu la mijloc în sensul aritmetic, dar o formulă de consens” [1]
 
-Blocul Național Sindical (BNS), o uniune de sindicate, a cerut cel puțin 4.695 de lei, de la 1 ianuarie 2027. Sindicaliștii spun că o amânare ar fi o nouă pierdere pentru milioane de angajați. BNS a depus și o plângere prealabilă împotriva Guvernului, pentru că salariul minim din 2027 nu fusese stabilit. Președintele BNS, Dumitru Costin, a spus că e un prim pas spre un proces.
+Blocul Național Sindical (BNS), o uniune de sindicate, a cerut cel puțin 4.695 de lei, de la 1 ianuarie 2027. Sindicaliștii spun că o amânare ar fi o nouă pierdere pentru milioane de angajați. BNS a depus și o plângere prealabilă împotriva Guvernului, pentru că salariul minim din 2027 nu fusese stabilit. Președintele BNS, Dumitru Costin, a spus că e un prim pas spre un proces și a anunțat o sesizare la Comisia Europeană.
 > „Blocul Național Sindical (BNS) a solicitat miercuri Guvernului ca salariul minim brut pe țară să fie stabilit la cel puțin 4.695 de lei, începând cu 1 ianuarie 2027.” [1]
 > „Sindicaliștii avertizează că amânarea majorării ar însemna o nouă pierdere pentru milioane de angajați.” [1]
 > „BNS a anunțat, de asemenea, că a depus o plângere prealabilă împotriva Guvernului pentru nestabilirea salariului minim pentru anul 2027.” [1]
 > „Președintele BNS, Dumitru Costin, a explicat că demersul reprezintă un prim pas spre o acțiune în instanță” [2]
+> „i-am informat că luni va pleca o sesizare către Comisia Europeană pentru declanșarea procedurii de infringement” [2]
 
 [card: Ce ceruse fiecare parte]
 
