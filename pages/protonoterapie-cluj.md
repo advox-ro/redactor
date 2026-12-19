@@ -69,10 +69,9 @@ Ministrul spune că cel mai apropiat centru de acest fel este acum la Viena. Dup
 
 ### Alte decizii pentru sănătate
 
-Tot vineri, Guvernul a mărit bugetul Casei Naționale de Asigurări de Sănătate (CNAS), sub formă de credite de angajament. Banii sunt pentru serviciile din spitalele publice și pentru medicamente. Publicațiile scriu sume diferite: Gândul scrie 9,3 miliarde de lei, iar Mediafax și Știri pe surse scriu 3,9 miliarde de lei. Ministrul spune că, după acești bani, Casa începe anul 2027 fără datorii.
+Tot vineri, Guvernul a mărit bugetul Casei Naționale de Asigurări de Sănătate (CNAS), sub formă de credite de angajament. Banii sunt pentru serviciile din spitalele publice și pentru medicamente. Publicațiile scriu sume diferite: Gândul scrie 9,3 miliarde de lei, iar Mediafax scrie 3,9 miliarde de lei. Ministrul spune că, după acești bani, Casa începe anul 2027 fără datorii.
 > „Totodată, acesta a precizat că bugetul pentru Casa de Asigurări de Sănătate a fost suplimentat cu 9,3 miliarde de lei.” [2]
 > „Suplimentarea bugetului CNAS cu 3,9 miliarde de lei sub formă de credite de angajament vizează asigurarea continuității serviciilor medicale în spitalele publice, a disponibilității medicamentelor compensate și a celor incluse în programele naționale de sănătate.” [3]
-> „Suplimentarea bugetului CNAS cu 3,9 miliarde de lei sub formă de credite de angajament vizează asigurarea continuității serviciilor medicale în spitalele publice, a disponibilității medicamentelor compensate și a celor incluse în programele naționale de sănătate.” [4]
 > „Înseamnă că cu această suplimentare pornim în anul 2027 fără datorii în cadrul Casei Naționale de Asigurări de Sănătate pentru serviciile medicale, pentru farmacii și pentru medicamentele și dispozitivele medicale din programele naționale” [3]
 
 Spitalele publice vor putea angaja oameni pentru toate posturile, nu doar medici, cu aprobarea Guvernului. Ministrul spune că, în prima variantă a ordonanței, puteau fi angajați astfel doar medici.
@@ -82,7 +81,6 @@ Spitalele publice vor putea angaja oameni pentru toate posturile, nu doar medici
 Luni, 21 decembrie, are loc o repartiție în plus la rezidențiat, pentru tinerii medici. Sunt 832 de locuri: 410 la medicină de familie și 422 la medicină de urgență.
 > „Ministrul Sănătății a mai anunțat că luni, 21 decembrie, începând cu ora 12:00, va avea loc repartiția suplimentară la rezidențiat pentru cele 832 de locuri aprobate anterior de Guvern.” [3]
 > „Dintre acestea, 410 sunt destinate specialității medicină de familie, iar 422 specialității medicină de urgență.” [3]
-> „Dintre acestea, 410 sunt destinate specialității medicină de familie, iar 422 specialității medicină de urgență.” [4]
 
 Prin aceeași ordonanță, Guvernul a eliminat taxa de solidaritate de 2% plătită de firmele de medicamente. Prețurile medicamentelor ieftine vor putea fi actualizate după inflație și cursul leu-euro. Ministrul spune că prețul nu va crește pentru pacienți, pentru că aceste medicamente sunt compensate de CNAS.
 > „Prin ordonanța privind măsurile fiscal-bugetare, cunoscută drept „ordonanța-trenuleț”, Guvernul a eliminat taxa de solidaritate de 2% aplicată industriei farmaceutice și a introdus posibilitatea actualizării prețurilor medicamentelor ieftine în funcție de inflație și de cursul de schimb leu-euro.” [3]
@@ -93,4 +91,3 @@ Prin aceeași ordonanță, Guvernul a eliminat taxa de solidaritate de 2% plăti
 1. Guvernul a aprobat construirea primului Centru de protonoterapie pentru pacienții oncologici din România — Digi24. https://www.digi24.ro/stiri/actualitate/politica/guvernul-a-aprobat-construirea-primului-centru-de-protonoterapie-pentru-pacientii-oncologici-din-romania-4087109
 2. România construiește primul centru de protonoterapie din Europa de Est pentru bolnavii de cancer. Anunțul ministrului Sănătății, Alexandru Rogobete — Gândul. https://www.gandul.ro/politica/ministrul-sanatatii-alexandru-rogobete-anunta-ca-romania-construieste-primul-centru-de-protonoterapie-din-europa-de-est-pentru-bolnavii-de-cancer-21094686
 3. România va avea primul centru de protonoterapie pentru pacienții oncologici, la Cluj-Napoca. Rogobete anunță și noi măsuri pentru finanțarea sistemului sanitar — Mediafax. https://www.mediafax.ro/sanatate/romania-va-avea-primul-centru-de-protonoterapie-pentru-pacientii-oncologici-la-cluj-napoca-rogobete-anunta-si-noi-masuri-pentru-finantarea-sistemului-sanitar-23862667
-4. Primul centru de protonoterapie din România, la Cluj-Napoca: Noi măsuri pentru finanțarea sănătății — Știri pe surse. https://www.stiripesurse.ro/primul-centru-de-protonoterapie-din-romania-la-cluj-napoca-noi-masuri-pentru-finantarea-sanatatii_3945896
