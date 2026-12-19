@@ -30,7 +30,7 @@ tip: voci
 - Digi24 și DC News: Guvernul a aprobat creșterea
 - Premierul, la începutul ședinței: Guvernul o propune
 - HotNews: un proiect publicat de Ministerul Muncii
-Publicațiile nu descriu la fel pasul făcut vineri. Premierul a vorbit înainte de ședința Guvernului.
+Publicațiile nu descriu la fel pasul făcut vineri. Premierul a vorbit la începutul ședinței Guvernului.
 > „Guvernul a aprobat vineri creșterea salariului minim brut pe economie la 4.600 de lei, începând de la 1 iulie 2027, a anunțat, la Palatul Victoria, purtătorul de cuvânt la Executivului, Dan Cărbunaru.” [4]
 > „Majorarea salariului minim brut pe economie la 4.600 de lei, începând de la 1 iulie 2027, a primit undă verde de la Guvern.” [5]
 > „Guvernul propune majorarea salariului minim brut pe economie la 4.600 de lei de la 1 iulie 2027, a afirmat vineri prim-ministrul Luca Niculescu.” [6]
