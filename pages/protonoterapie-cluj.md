@@ -1,5 +1,5 @@
 ---
-title: Protonoterapie la Cluj
+title: Tratament pentru cancer la Cluj
 summary: Guvernul a aprobat construirea primului centru de protonoterapie pentru bolnavii de cancer, la Institutul Oncologic din Cluj-Napoca.
 tags: [sănătate]
 date: 2026-12-18
