@@ -1,6 +1,6 @@
 ---
 title: Permisul uitat acasă
-summary: De duminică, șoferii care nu au la ei permisul sau talonul nu mai sunt amendați, dacă arată o copie a buletinului, chiar o poză în telefon.
+summary: Din 20 decembrie, șoferii fără permis sau talon la ei nu mai sunt amendați dacă arată o copie a buletinului și au acte românești.
 tags: [transport]
 date: 2026-12-18
 image:
@@ -26,46 +26,45 @@ Pe una dintre acestea o arăți polițistului, iar el caută permisul și talonu
 > „Șoferii vor fi obligați însă să prezinte o copie a actului de identitate, pe hârtie sau pe telefon.” [4]
 
 ### Din 20 decembrie
-tip: cronologie
-- Până sâmbătă: amendă dacă nu ai actele la tine
-- Duminică, 20 decembrie: intră în vigoare legea
-Legea a fost adoptată și publicată în Monitorul Oficial, unde apar legile statului.
+tip: text
+Legea a fost adoptată și publicată în Monitorul Oficial, unde apar legile statului. Intră în vigoare duminică, 20 decembrie. Până atunci, șoferii fără acte la ei mai pot fi amendați.
 > „Șoferii care își uită acasă permisul de conducere, talonul mașinii sau buletinul nu vor mai fi amendați începând de duminică, 20 decembrie.” [2]
 > „Mare atenție însă, până atunci conducătorii auto care nu au la ei permisul sau talonul mașinii încă mai pot fi amendați, iar sancțiunile pot ajunge până la 1730 de lei.” [1]
 > „Conform noii legi publicate în Monitorul Oficial, o simplă copie a cărții de identitate, chiar și o poză în telefon, sunt suficiente în caz că sunteți opriți și controlați în trafic.” [1]
 > „Proiectul de lege care a făcut posibilă această modificare a fost adoptat și de duminică va intra în vigoare.” [1]
 
 ### Amenda de până acum
-tip: comparație
-- Cel puțin: 1.297,50 lei
-- Cel mult: 1.730 lei
-pentru un șofer care nu avea la el actele cerute. Se aplică până la intrarea în vigoare a legii.
+tip: cifră
+- 1.730 lei
+este cea mai mare amendă pentru un șofer care nu are la el actele obligatorii. Cea mai mică este de 1.297,50 lei.
 > „Până la intrarea în vigoare a noilor prevederi, șoferii care nu au asupra lor documentele obligatorii riscă amenzi cuprinse între 1.297,50 și 1.730 de lei.” [2]
 
 ### Doar pentru actele românești
 tip: text
-Regula e valabilă doar pentru buletinul, permisul și talonul emise de statul român. Cu un permis sau un talon din altă țară, amenda rămâne.
+Regula e valabilă doar pentru buletinul, permisul și talonul emise de statul român. Cine are permisul sau talonul din altă țară trebuie să le aibă la el, altfel poate fi amendat.
 > „Prevederea se aplică numai în cazul documentelor emise de autoritățile române.” [2]
 > „Legea se aplică doar actelor emise de statul român. Dacă talonul sau permisul de conducere sunt emise de alte state, șoferul nu va scăpa de amendă.” [5]
 
 ### Fără nicio copie, amenda rămâne
 tip: text
-Cine nu poate arăta nici măcar o copie a buletinului poate fi amendat în continuare. Actele trebuie să fie valabile, iar cine nu are dreptul să conducă răspunde la fel ca înainte.
+Cine nu poate arăta nici măcar o copie a buletinului poate fi amendat în continuare. Actele trebuie să fie valabile. Unul dintre cei care au propus legea spune că cine nu are dreptul să conducă e pedepsit la fel ca înainte.
 > „Eliminarea amenzilor pentru documentele uitate acasă nu înseamnă că șoferii sunt scutiți de obligația de a avea acte valabile. De asemenea, cei care nu pot prezenta nici măcar o copie a actului de identitate riscă în continuare să fie sancționați.” [2]
 > „Regula e valabilă pentru actele emise de statul român. Controalele merg înainte, iar cine n-are drept să conducă răspunde exact ca înainte.” [3]
 
 ## Articol
 
-Din duminică, 20 decembrie, șoferii care își uită acasă permisul de conducere sau talonul mașinii nu mai sunt amendați. Talonul este certificatul de înmatriculare al mașinii. La control, șoferul trebuie să arate buletinul sau o copie a lui, pe hârtie sau în telefon, chiar și o poză.
+Din duminică, 20 decembrie, șoferii care își uită acasă permisul de conducere sau talonul mașinii nu mai sunt amendați, dacă actele sunt valabile și emise de statul român. Talonul este certificatul de înmatriculare al mașinii. La control, șoferul trebuie să arate buletinul sau o copie a lui, pe hârtie sau în telefon, chiar și o poză.
 > „Șoferii care își uită acasă permisul de conducere, talonul mașinii sau buletinul nu vor mai fi amendați începând de duminică, 20 decembrie.” [2]
 > „Aceștia vor trebui însă să prezinte polițiștilor o copie a actului de identitate, inclusiv o fotografie salvată în telefon.” [2]
+> „Prevederea se aplică numai în cazul documentelor emise de autoritățile române.” [2]
+> „Eliminarea amenzilor pentru documentele uitate acasă nu înseamnă că șoferii sunt scutiți de obligația de a avea acte valabile.” [2]
 > „De duminică va fi suficient să aveți cu voi când porniți la drum cu mașina doar buletinul sau copie a buletinului, în format fizic sau electronic și se acceptă chiar și o poză pe telefon cu cartea de identitate.” [1]
 
 [card: Ajunge o poză a buletinului]
 
 ### Ce schimbă legea
 
-Legea schimbă Codul rutier, adică legea care spune regulile de circulație. Până acum, șoferul era obligat să arate polițistului actele cerute. De acum, obligația e considerată îndeplinită dacă polițistul poate găsi datele în bazele de date oficiale. Polițiștii au acces la aceste date pentru că instituțiile statului au trecut la evidențe pe calculator.
+Legea schimbă Codul rutier, adică legea care spune regulile de circulație. Până acum, șoferul era obligat să arate polițistului actele cerute. De acum, nu mai ești amendat dacă polițistul îți găsește permisul și talonul în bazele de date oficiale, pe calculator. Schimbarea vine pe fondul digitalizării instituțiilor statului, care le permite polițiștilor să verifice datele direct în aceste baze de date.
 > „Legea inițiată de USR modifică Ordonanța de urgență a Guvernului nr.195/2002, în sensul eliminării obligației de prezentare a documentelor de către participanții la trafic în situația în care datele pot fi verificate de către polițistul rutier.” [3]
 > „Obligația de prezentare a documentelor va fi considerată îndeplinită dacă datele aferente pot fi verificate de către polițistul rutier prin accesarea bazelor de date oficiale.” [3]
 > „Modificarea Codului rutier vine în contextul digitalizării instituțiilor statului, care le permite polițiștilor să verifice informațiile despre șoferi și autovehicule direct în bazele de date.” [2]
@@ -78,7 +77,7 @@ Textul legii spune că regula e valabilă pentru buletin, permis și talon, dac�
 
 ### Amenda de până acum
 
-Până la intrarea în vigoare a legii, un șofer fără actele obligatorii la el risca o amendă între 1.297,50 și 1.730 de lei. Observator atrage atenția că amenda se poate da până duminică.
+Până la intrarea în vigoare a legii, un șofer fără actele obligatorii la el riscă o amendă între 1.297,50 și 1.730 de lei. Observator atrage atenția că amenda se poate da până duminică.
 > „Până la intrarea în vigoare a noilor prevederi, șoferii care nu au asupra lor documentele obligatorii riscă amenzi cuprinse între 1.297,50 și 1.730 de lei.” [2]
 > „Mare atenție însă, până atunci conducătorii auto care nu au la ei permisul sau talonul mașinii încă mai pot fi amendați, iar sancțiunile pot ajunge până la 1730 de lei.” [1]
 
@@ -86,10 +85,11 @@ Până la intrarea în vigoare a legii, un șofer fără actele obligatorii la e
 
 ### Ce rămâne la fel
 
-Legea nu îi scutește pe șoferi de obligația de a avea acte valabile. Cine nu are la el nici măcar o copie a buletinului poate fi amendat în continuare. Polițiștii pot cere, ca până acum, și celelalte documente prevăzute de lege. Deputatul care a propus legea le recomandă șoferilor să își facă o poză a buletinului și să o păstreze în telefon.
+Legea nu îi scutește pe șoferi de obligația de a avea acte valabile. Cine nu are la el nici măcar o copie a buletinului poate fi amendat în continuare. Cotidianul scrie că legea nu elimină obligația de a prezenta, în cazurile prevăzute de lege, celelalte documente cerute de polițiști. Alexandru Dimitriu, deputat și unul dintre inițiatorii legii, le recomandă șoferilor să își facă o poză a buletinului și să o păstreze în telefon. Mare parte din ce scriu publicațiile vine din anunțul lui; articolele nu citează Poliția Rutieră.
 > „Eliminarea amenzilor pentru documentele uitate acasă nu înseamnă că șoferii sunt scutiți de obligația de a avea acte valabile. De asemenea, cei care nu pot prezenta nici măcar o copie a actului de identitate riscă în continuare să fie sancționați.” [2]
 > „Noua reglementare nu elimină nici obligația de a prezenta celelalte documente solicitate de polițiști, în cazurile prevăzute de lege.” [2]
 > „El le recomandă conducătorilor auto să realizeze o poză a buletinului și să o păstreze în telefon, pentru a nu risca să fie amendați.” [3]
+> „Deputatul USR Alexandru Dimitriu, unul dintre inițiatorii legii, a anunțat că actul normativ a fost publicat în Monitorul Oficial.” [2]
 
 [card: Fără nicio copie, amenda rămâne]
 
