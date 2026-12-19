@@ -1,6 +1,3 @@
-- social-051
-- social-052
-
 ### Cât de mult va conta pentru bugetul casei tale creșterea alocației din ianuarie 2027?
 
 | id | buget-casa |
@@ -10,6 +7,23 @@
 | where | romania |
 | scale | Deloc … Foarte mult |
 | na | Nimeni din casa mea nu primește alocație pentru copii |
+
+### Pe ce cheltuiești în primul rând banii din alocația copilului?
+
+| id | pe-ce-alocatia |
+|---|---|
+| type | single |
+| measures | experience |
+| where | romania |
+| na | Nimeni din casa mea nu primește alocație pentru copii |
+
+1. Mâncare
+2. Haine
+3. Rechizite
+4. Activități și cursuri
+5. Cheltuielile curente ale casei
+6. Îi pun deoparte pentru copil
+7. Altceva
 
 ### Ce părere ai despre creșterea alocațiilor pentru copii cu 7,3% de la 1 ianuarie 2027?
 
@@ -34,17 +48,18 @@
 2. Tichete pentru creșă
 3. Mese gratuite la școală
 4. Burse pentru elevi
-5. Altceva
-6. Nu știu
+5. Concediu pentru creșterea copilului mai bine plătit
+6. Altceva
+7. Nu știu
 
-### În ultimele 12 luni, cât de des ai renunțat la ceva pentru copilul tău din cauza banilor?
+### În ultimele 12 luni, cât de des n-ai putut cumpăra ceva de care avea nevoie un copil din grija ta, din lipsă de bani?
 
-| id | renuntat-12-luni |
+| id | nevoi-copil-12-luni |
 |---|---|
 | type | single |
 | measures | experience |
 | where | romania |
-| na | Nu am copii în grijă |
+| na | Nu am niciun copil în grijă |
 
 1. Niciodată
 2. Rar
