@@ -22,14 +22,12 @@ tip: cifră
 - 30,3 km
 de autostradă, între Bacău Nord și Roman Sud, ar urma să se deschidă miercuri după-amiază, spune Asociația Pro Infrastructură.
 > „Asociația Pro Infrastructură anunță că în după-amiaza zilei de miercuri, 23 decembrie, se va deschide circulația pe cei 30,3 kilometri ai Autostrăzii A7, între nodurile Bacău Nord și Roman Sud, cu 13 luni de întârziere față de termenul contractual.” [7]
-> „Un nou tronson al Autostrăzii Moldovei (A7) se deschide miercuri, 23 decembrie, între Bacău Nord și Roman Sud, cu 30,3 km finalizați.” [10]
 
 ### Cu 13 luni mai târziu decât în contract
 tip: cifră
 - 13 luni
 de întârziere față de termenul din contract are deschiderea acestei porțiuni, după Asociația Pro Infrastructură. Ministerul a pus întârzierile pe seama vremii rele.
 > „Tronsonul, în lungime de 30,3 kilometri, va fi dat în trafic cu o întârziere de 13 luni față de termenul contractual.” [8]
-> „Potrivit Asociației Pro Infrastructură, inaugurarea celor 30,3 kilometri de pe Autostrada Moldovei va avea loc cu 13 luni de întârziere față de termenul contractual.” [10]
 > „„Din păcate, lucrările sunt îngreunate pe autostrada Bacău-Pașcani, din cauza condițiilor meteorologice nefavorabile”, a spus ministrul.” [4]
 
 ### De la București la Roman, pe autostradă
@@ -87,7 +85,6 @@ are bucata Pașcani – Suceava, pentru care poate începe proiectarea, printr-u
 Încă o bucată din Autostrada Moldovei (A7) ar urma să se deschidă miercuri, 23 decembrie, după-amiază: cei 30,3 kilometri dintre Bacău Nord și Roman Sud. Anunțul vine de la Asociația Pro Infrastructură, o organizație care urmărește construcția drumurilor. Tot ea spune că deschiderea vine cu 13 luni mai târziu decât termenul din contract.
 > „Asociația Pro Infrastructură anunță că în după-amiaza zilei de miercuri, 23 decembrie, se va deschide circulația pe cei 30,3 kilometri ai Autostrăzii A7, între nodurile Bacău Nord și Roman Sud, cu 13 luni de întârziere față de termenul contractual.” [7]
 > „Tronsonul, în lungime de 30,3 kilometri, va fi dat în trafic cu o întârziere de 13 luni față de termenul contractual.” [8]
-> „Reprezentanții asociației atrag atenția însă că spațiile de servicii nu vor fi gata prea curând și că rămân multe lucrări de făcut.” [9]
 
 [card: Se deschide pe 23 decembrie]
 
@@ -102,9 +99,8 @@ Nu totul va fi gata. Spațiile de servicii, zonele cu benzinărie, magazin și t
 
 [card: Ce nu e gata încă]
 
-Asociația spune că, cu această porțiune, s-au deschis în 2026 în total 179,9 kilometri noi de autostradă. DC News notează că ministrul Transporturilor a anunțat și deschiderea a 10 kilometri din autostrada A0, de luni, 21 decembrie.
+Asociația spune că, cu această porțiune, s-au deschis în 2026 în total 179,9 kilometri noi de autostradă.
 > „Potrivit Asociației Pro Infrastructură, deschiderea tronsonului Bacău Nord - Roman Sud va încheia inaugurările din acest an. România va termina astfel anul 2026 cu 179,9 kilometri noi de autostradă, lungimea totală a rețelei de autostrăzi și drumuri expres aflate în exploatare urmând să ajungă la 1.596,09 kilometri.” [8]
-> „Totuși, ministrul Transporturilor, Ștefan Ovidiu Popa, a anunțat că vor fi deschiși circulației 10 kilometri din tronsonul Joița-Corbeanca pe A0, în lungime totală de 17,5 kilometri, începând de luni, 21 decembrie.” [10]
 
 ### Ce urmează
 
@@ -168,5 +164,3 @@ Ministrul a anunțat că a pornit SAFE, un program european nou, din care vor fi
 6. Anunț despre A7, Autostrada Moldovei: câți kilometri se vor deschide până la finalul anului — Gândul. https://www.gandul.ro/actualitate/ciprian-serban-fost-ministru-al-transporturilor-anunt-de-ultima-ora-despre-a7-autostrada-moldovei-cati-kilometri-se-vor-deschide-pana-la-finalul-anului-21073141
 7. Autostrada Moldovei, deschisă între Bacău și Roman. Drumul până la București, o călătorie „lejeră, până în 3 ore” — Știrile ProTV. https://stirileprotv.ro/stiri/financiar/autostrada-moldovei-deschisa-intre-bacau-si-roman-drumul-pana-la-bucuresti-o-calatorie-lejera-pana-in-3-ore.html
 8. Un nou tronson din Autostrada A7 se deschide pe 23 decembrie. Șoferii scapă de o nouă porțiune din DN2 — Realitatea. https://www.realitatea.net/stiri/locale/un-nou-tronson-din-autostrada-a7-se-deschide-pe-23-decembrie-soferii-scapa-de-o-noua-portiune-din-dn2-yqvcho
-9. Circulația pe 30 de kilometri din A7, între nodurile Bacău Nord și Roman Sud, deschisă cu 13 luni de întârziere față de termenul contractual — Ziare.com. https://ziare.com/autostrada-a7/noduri-deschidere-kilometri-trafic-2054708
-10. Autostrada Moldovei (A7) se extinde cu încă 30 de kilometri, înainte de Crăciun — DC News. https://www.dcnews.ro/autostrada-moldovei-a7-extinde-30-kilometri-craciun_1103942.html
