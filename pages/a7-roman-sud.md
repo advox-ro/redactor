@@ -1,10 +1,10 @@
 ---
 title: A7 ajunge la Roman Sud
-summary: Pe 23 decembrie ar urma să se deschidă 30,3 km din Autostrada Moldovei, de la Bacău la Roman Sud, iar restul până la Pașcani, în iulie 2027.
+summary: Pe 23 decembrie s-ar deschide 30,3 km din Autostrada Moldovei, de la Bacău la Roman Sud. Pașcani e estimat pentru iulie 2027.
 tags: [transport, județ]
 counties: [BC, NT, IS, SV]
 date: 2026-12-19
-stat: { value: "77 km", label: "are porțiunea Bacău–Pașcani a Autostrăzii Moldovei, împărțită în trei bucăți, în lucru", quote: "A7 de la Bacău la Pașcani are o lungime de 77 de kilometri, împărțiți pe trei loturi.", source: 4 }
+stat: { value: "77 km", label: "are porțiunea Bacău–Pașcani a Autostrăzii Moldovei, construită în trei bucăți", quote: "A7 de la Bacău la Pașcani are o lungime de 77 de kilometri, împărțiți pe trei loturi.", source: 4 }
 image:
   src: /photos/a7-roman-sud.jpg
   alt: Autostrada A7 pe centura Bacăului, privită de pe un pod, printre câmpuri
@@ -27,23 +27,24 @@ de autostradă, între Bacău Nord și Roman Sud, ar urma să se deschidă mierc
 ### Cu 13 luni mai târziu decât în contract
 tip: cifră
 - 13 luni
-de întârziere față de termenul din contract are deschiderea acestei porțiuni, după Asociația Pro Infrastructură.
+de întârziere față de termenul din contract are deschiderea acestei porțiuni, după Asociația Pro Infrastructură. Ministerul a pus întârzierile pe seama vremii rele.
 > „Tronsonul, în lungime de 30,3 kilometri, va fi dat în trafic cu o întârziere de 13 luni față de termenul contractual.” [8]
 > „Potrivit Asociației Pro Infrastructură, inaugurarea celor 30,3 kilometri de pe Autostrada Moldovei va avea loc cu 13 luni de întârziere față de termenul contractual.” [10]
+> „„Din păcate, lucrările sunt îngreunate pe autostrada Bacău-Pașcani, din cauza condițiilor meteorologice nefavorabile”, a spus ministrul.” [4]
 
 ### De la București la Roman, pe autostradă
 tip: cifră
 - 335 km
-se vor putea merge doar pe autostradă, prin A3 și A7, fără DN2. Asociația spune că drumul se face în cel mult 3 ore.
+de drum, de la București la Roman Sud, se vor putea face doar pe autostradă, prin A3 și A7, fără DN2. Asociația Pro Infrastructură spune că drumul durează cel mult 3 ore.
 > „Atenție, spațiile de servicii nu vor fi gata prea curând și rămân multe lucrări de făcut în afara părții carosabile la taluzări, șanțuri și la unele pasaje, dar vestea bună este că șoferii vor scăpa de DN2. Se va putea merge exclusiv pe A7 de la Roman Sud (Horia) până la Ploiești (Dumbrava), 288 km, și mai departe până la București (Petricani), 335 km, o călătorie lejeră până în 3 ore” [7]
 > „Distanța dintre București și Roman Sud va putea fi parcursă integral pe autostradă, prin A3 și A7.” [8]
 
 ### Ce nu e gata încă
 tip: listă
-- Spațiile de servicii, locurile de oprire de pe autostradă
-- Taluzurile și șanțurile de pe margini
+- Spațiile de servicii (zonele cu benzinărie, magazin și toalete)
+- Pantele de pământ (taluzurile) și șanțurile de pe margini
 - Unele pasaje
-Mașinile vor putea circula, dar lucrările de lângă carosabil continuă.
+Mașinile vor putea circula, dar lucrările de pe marginea drumului continuă.
 > „Atenție, spațiile de servicii nu vor fi gata prea curând și rămân multe lucrări de făcut în afara părții carosabile la taluzări, șanțuri și la unele pasaje, dar vestea bună este că șoferii vor scăpa de DN2. Se va putea merge exclusiv pe A7 de la Roman Sud (Horia) până la Ploiești (Dumbrava), 288 km, și mai departe până la București (Petricani), 335 km, o călătorie lejeră până în 3 ore” [7]
 
 ### Ce urmează: Pașcani
@@ -53,14 +54,15 @@ tip: cronologie
 Termenul pentru Pașcani e estimarea Ministerului Transporturilor. Celelalte două bucăți, Trifești – Gherăești și Mircești – Pașcani, sunt încă în lucru.
 > „Asociația Pro Infrastructură anunță că în după-amiaza zilei de miercuri, 23 decembrie, se va deschide circulația pe cei 30,3 kilometri ai Autostrăzii A7, între nodurile Bacău Nord și Roman Sud, cu 13 luni de întârziere față de termenul contractual.” [7]
 > „Întreaga secțiune Bacău-Pașcani însumează 77,4 kilometri, însă celelalte două loturi, Trifești-Gherăești și Mircești-Pașcani, se află încă în construcție, Ministerul Transporturilor indicând luna iulie 2027 drept termen estimat pentru finalizarea secțiunii.” [7]
+> „Celelalte două loturi, Trifești-Gherăești și Mircești-Pașcani, se află încă în construcție, termenul estimat de Ministerul Transporturilor pentru finalizarea secțiunii fiind luna iulie 2027.” [8]
 
 ### Termenul s-a tot mutat
 tip: cronologie
 - Întâi: 31 august 2026, până la Săbăoani
-- Apoi: sfârșitul lui 2026
-- În noiembrie: prima parte a lui 2027
-- Acum: iulie 2027, până la Pașcani
-Ministrul spune că vremea rea încetinește lucrările. Asociația Pro Infrastructura spunea în septembrie că autostrada trebuia să ajungă la Pașcani încă de anul trecut.
+- Apoi: sfârșitul lui 2026, până la Săbăoani
+- În noiembrie: prima parte a lui 2027, până la Săbăoani
+- Acum: iulie 2027, tot drumul până la Pașcani (estimarea ministerului)
+Ministrul spune că vremea rea încetinește lucrările. Asociația Pro Infrastructură spunea în septembrie că lucrările rămase trebuiau să fie gata de aproape un an.
 > „Inițial, fostul ministru Ciprian Șerban a spus că tronsonul va fi deschis până la Săbăoani, la 31 august 2026.” [2]
 > „Ulterior, termenul pentru finalizarea A7 până la Săbăoani a fost mutat până la finele anului 2026, iar acum a fost modificat din nou: doar sectorul până la Roman Sud ar urma să fie dat în circulație până la 31 decembrie. La Săbăoani, Autostrada A7 va ajunge „în prima parte a anului 2027”.” [2]
 > „Întreaga secțiune Bacău-Pașcani însumează 77,4 kilometri, însă celelalte două loturi, Trifești-Gherăești și Mircești-Pașcani, se află încă în construcție, Ministerul Transporturilor indicând luna iulie 2027 drept termen estimat pentru finalizarea secțiunii.” [7]
@@ -82,7 +84,7 @@ are bucata Pașcani – Suceava, pentru care poate începe proiectarea, printr-u
 
 ## Articol
 
-Încă o bucată din Autostrada Moldovei (A7) ar urma să se deschidă miercuri, 23 decembrie, probabil după-amiază: cei 30,3 kilometri dintre Bacău Nord și Roman Sud. Anunțul vine de la Asociația Pro Infrastructură, o organizație care urmărește construcția drumurilor. Tot ea spune că deschiderea vine cu 13 luni mai târziu decât termenul din contract.
+Încă o bucată din Autostrada Moldovei (A7) ar urma să se deschidă miercuri, 23 decembrie, după-amiază: cei 30,3 kilometri dintre Bacău Nord și Roman Sud. Anunțul vine de la Asociația Pro Infrastructură, o organizație care urmărește construcția drumurilor. Tot ea spune că deschiderea vine cu 13 luni mai târziu decât termenul din contract.
 > „Asociația Pro Infrastructură anunță că în după-amiaza zilei de miercuri, 23 decembrie, se va deschide circulația pe cei 30,3 kilometri ai Autostrăzii A7, între nodurile Bacău Nord și Roman Sud, cu 13 luni de întârziere față de termenul contractual.” [7]
 > „Tronsonul, în lungime de 30,3 kilometri, va fi dat în trafic cu o întârziere de 13 luni față de termenul contractual.” [8]
 > „Reprezentanții asociației atrag atenția însă că spațiile de servicii nu vor fi gata prea curând și că rămân multe lucrări de făcut.” [9]
@@ -95,13 +97,14 @@ Cu noua bucată, șoferii vor putea merge doar pe autostradă de la București p
 
 [card: De la București la Roman, pe autostradă]
 
-Nu totul va fi gata. Spațiile de servicii, adică locurile de oprire de pe autostradă, nu vor fi gata prea curând, iar pe margini rămân lucrări la taluzuri, la șanțuri și la unele pasaje.
+Nu totul va fi gata. Spațiile de servicii, zonele cu benzinărie, magazin și toalete, nu vor fi gata prea curând, iar pe margini rămân lucrări la pantele de pământ (taluzuri), la șanțuri și la unele pasaje.
 > „Atenție, spațiile de servicii nu vor fi gata prea curând și rămân multe lucrări de făcut în afara părții carosabile la taluzări, șanțuri și la unele pasaje, dar vestea bună este că șoferii vor scăpa de DN2. Se va putea merge exclusiv pe A7 de la Roman Sud (Horia) până la Ploiești (Dumbrava), 288 km, și mai departe până la București (Petricani), 335 km, o călătorie lejeră până în 3 ore” [7]
 
 [card: Ce nu e gata încă]
 
-Cu această porțiune se încheie deschiderile de autostradă din 2026, spune asociația: 179,9 kilometri noi într-un an.
+Asociația spune că, cu această porțiune, s-au deschis în 2026 în total 179,9 kilometri noi de autostradă. DC News notează că ministrul Transporturilor a anunțat și deschiderea a 10 kilometri din autostrada A0, de luni, 21 decembrie.
 > „Potrivit Asociației Pro Infrastructură, deschiderea tronsonului Bacău Nord - Roman Sud va încheia inaugurările din acest an. România va termina astfel anul 2026 cu 179,9 kilometri noi de autostradă, lungimea totală a rețelei de autostrăzi și drumuri expres aflate în exploatare urmând să ajungă la 1.596,09 kilometri.” [8]
+> „Totuși, ministrul Transporturilor, Ștefan Ovidiu Popa, a anunțat că vor fi deschiși circulației 10 kilometri din tronsonul Joița-Corbeanca pe A0, în lungime totală de 17,5 kilometri, începând de luni, 21 decembrie.” [10]
 
 ### Ce urmează
 
@@ -116,33 +119,32 @@ Bucata de la Bacău la Pașcani are 77,4 kilometri, în trei loturi. Celelalte d
 > „Ministrul Transporturilor, Ștefan Ovidiu Popa, a efectuat marți o vizită pe șantierul Autostrăzii A7, pentru a verifica stadiul lucrărilor pe primele două loturi ale tronsonului Bacău – Pașcani.” [1]
 > „Până la sfârșitul acestui an vom da în circulație 30 de km de la Bacău până la Roman Sud.” [1]
 
-Dacă termenul e respectat, la sfârșitul anului se va putea merge pe autostradă de la Ploiești până la Roman, cam 290 de kilometri, cu tot cu centura ocolitoare a Bacăului. Autostrada ar trebui să ia o mare parte din mașinile de pe DN2 (E85), unul dintre cele mai periculoase drumuri din țară.
+Atunci, ministerul spunea că la sfârșitul anului se va putea merge pe autostradă de la Ploiești până la Roman, cam 290 de kilometri, cu tot cu centura ocolitoare a Bacăului. Autostrada ar trebui să ia o mare parte din mașinile de pe DN2 (E85), unul dintre cele mai periculoase drumuri din țară.
 > „Astfel, autostrada va ajunge la o lungime de aproximativ 290 de kilometri, între Ploiești și Roman, inclusiv Varianta Ocolitoare Bacău.” [5]
 > „Autostrada Moldovei (A7) este unul dintre cele mai importante proiecte de infrastructură rutieră din România, menit să conecteze nord-estul țării cu Bucureștiul, prin intermediul Autostrăzii A3, și să preia o mare parte din traficul de pe DN2 (E85), unul dintre cele mai periculoase drumuri din țară.” [3]
 
-Bucata de la Bacău la Pașcani are 77 de kilometri, împărțiți în trei loturi. După ministru, la începutul anului viitor s-ar deschide încă 19 kilometri, de la Roman Sud la Mircești. Pentru restul, până la Pașcani, ministrul a dat termene diferite: „prima parte a anului 2027” într-o declarație scrisă, iar pe șantier mijlocul anului viitor, „chiar puțin peste”.
-> „A7 de la Bacău la Pașcani are o lungime de 77 de kilometri, împărțiți pe trei loturi.” [4]
+Tot în noiembrie, ministrul spunea că la începutul anului viitor s-ar deschide încă 19 kilometri, de la Roman Sud la Mircești. Articolele din decembrie dau doar termenul din iulie 2027 pentru tot drumul până la Pașcani. Pentru restul, până la Pașcani, ministrul a dat termene diferite: „prima parte a anului 2027” într-o declarație scrisă, iar pe șantier mijlocul anului viitor, „chiar puțin peste”.
 > „La începutul anului viitor vom da încă 19 km până la Mircești. Și diferența până la 49 de km, adică de la Roman Sud până la Pașcani, o vom da în circulație până la jumătatea anului viitor, chiar puțin peste jumătatea anului viitor.” [1]
 > „„În prima parte a anului 2027 lucrările vor fi finalizate până la Pașcani”, a mai spus Popa.” [4]
 
-Compania Națională de Administrare a Infrastructurii Rutiere (CNAIR), care se ocupă de autostrăzi, spune că lucrările au ajuns la 83% pe primul lot, 70% pe al doilea și 62% pe al treilea. Pe toate trei lucrează același constructor, UMB. La vizită au fost și lideri politici, care au lăudat ritmul lucrărilor.
+În noiembrie, Compania Națională de Administrare a Infrastructurii Rutiere (CNAIR), care se ocupă de autostrăzi, spunea că lucrările ajunseseră la 83% pe primul lot, 70% pe al doilea și 62% pe al treilea. Pe toate trei lucrează același constructor, UMB. La vizită au fost și lideri politici, care au lăudat ritmul lucrărilor.
 > „Într-o postare pe Facebook, Cristian Pistol, directorul Companiei Naționale de Administrare a Infrastructurii Rutiere (CNAIR), a afirmat că lucrările pe Autostrada Bacău - Pașcani au ajuns la 83% pe primul lot, la 70% pe lotul 2 și la 62% pe lotul 3.” [2]
 > „„Pe cele trei loturi, în lungime totală de 77 km, constructorul român (UMB) este mobilizat cu peste 1.500 de muncitori și mai mult de 900 de utilaje.” [2]
 
 ### Termene mutate
 
-Nu e prima dată când termenul se schimbă. Constructorul a promis că autostrada va ajunge la Săbăoani pe 31 august 2026 și la Pașcani pe 22 decembrie 2026. Termenul pentru Săbăoani s-a mutat la sfârșitul lui 2026, iar acum, până la 31 decembrie, ar urma să se deschidă porțiunea până la Roman Sud.
+Nu e prima dată când termenul se schimbă. Constructorul a promis că autostrada va ajunge la Săbăoani pe 31 august 2026 și la Pașcani pe 22 decembrie 2026. Termenul pentru Săbăoani s-a mutat la sfârșitul lui 2026, iar în noiembrie s-a anunțat că până la 31 decembrie se deschide doar porțiunea până la Roman Sud.
 > „Inițial, fostul ministru Ciprian Șerban a spus că tronsonul va fi deschis până la Săbăoani, la 31 august 2026.” [2]
 > „Ulterior, termenul pentru finalizarea A7 până la Săbăoani a fost mutat până la finele anului 2026, iar acum a fost modificat din nou: doar sectorul până la Roman Sud ar urma să fie dat în circulație până la 31 decembrie. La Săbăoani, Autostrada A7 va ajunge „în prima parte a anului 2027”.” [2]
 > „Constructorul a anunțat că tronsonul Adjudu Vechi–Săbăoani, de 95 de kilometri, va fi gata până la 31 august 2026, iar ultimii 27 de kilometri (până la Pașcani), vor fi gata la 22 decembrie 2026.” [2]
 
-Ministrul spune că vremea rea îngreunează lucrările. Asociația Pro Infrastructura, care urmărește construcția drumurilor, spunea încă din septembrie că loturile rămase ar fi trebuit să fie gata de aproape un an.
+Ministrul spune că vremea rea îngreunează lucrările. Asociația Pro Infrastructură spunea încă din septembrie că loturile rămase ar fi trebuit să fie gata de aproape un an.
 > „„Din păcate, lucrările sunt îngreunate pe autostrada Bacău-Pașcani, din cauza condițiilor meteorologice nefavorabile”, a spus ministrul.” [4]
 > „Reprezentantul Asociației Pro Infrastructura, Ionuț Ciurea, explica pentru HotNews în luna septembrie că practic toate șantierele în lucru de pe A7 și care au rămas de finalizat ar fi trebuit să fie gata încă de aproape acum un an.” [4]
 
 [card: Termenul s-a tot mutat]
 
-Șeful CNAIR spune că noul calendar depinde de vreme și de bani. Lucrările rămase vor fi plătite de la bugetul statului, după ce se termină Planul Național de Redresare și Reziliență (PNRR), programul cu bani europeni din care s-a finanțat și această autostradă.
+Șeful CNAIR spunea în noiembrie că acest calendar depinde de vreme și de bani. Lucrările rămase vor fi plătite de la bugetul statului, după ce se termină Planul Național de Redresare și Reziliență (PNRR), programul cu bani europeni din care s-a finanțat și această autostradă.
 > „El a precizat că respectarea calendarului depinde de condițiile meteo și de finanțare, lucrările rămase urmând să fie plătite de la bugetul de stat după încheierea PNRR.” [2]
 > „Autostrada A7 este și unul dintre proiectele majore de infrastructură finanțate prin Planul Național de Redresare și Reziliență (PNRR), iar ritmul lucrărilor a fost urmărit îndeaproape în contextul termenelor stricte impuse de program.” [6]
 
