@@ -1,7 +1,6 @@
 - sanatate-080
-- sanatate-086
 
-### În ultimii 3 ani, ai avut tu sau cineva din familie nevoie de internare la terapie intensivă?
+### În ultimii 3 ani, ai fost internat(ă) tu sau cineva din familia apropiată la terapie intensivă?
 
 | id | ati-familie |
 |---|---|
@@ -34,14 +33,16 @@
 | scale | Deloc îngrijorat(ă) … Foarte îngrijorat(ă) |
 | outlook | 1: 1, 2: 0.5, 3: 0, 4: -0.5, 5: -1 |
 
-### Când spitalele de urgență sunt pline, ce ar trebui să facă un spital care nu e de urgență, dar are paturi libere la terapie intensivă?
+### Când spitalele de urgență sunt pline, ce ar trebui să facă un spital care nu primește urgențe, dar are paturi libere la terapie intensivă?
 
 | id | transfer |
 |---|---|
 | type | single |
 | measures | tradeoff |
 
-1. Să primească bolnavi de la alte spitale
+1. Să primească bolnavi de la alte spitale, oricând
 2. Să primească bolnavi de la alte spitale doar dacă are destul personal
-3. Să își păstreze paturile pentru bolnavii lui
-4. Nu știu
+3. Să primească doar bolnavi pe care îi poate trata
+4. Să țină paturile pentru bolnavii lui care s-ar putea agrava
+5. Altceva
+6. Nu știu
