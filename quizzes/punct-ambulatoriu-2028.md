@@ -1,5 +1,3 @@
-- sanatate-074
-
 ### În ultimele 12 luni, ai fost la o consultație gratuită la un medic specialist, cu bilet de trimitere?
 
 | id | consultatie-gratuita |
@@ -11,17 +9,23 @@
 
 1. Da
 2. Nu, am mers doar la privat
-3. Nu, nu am găsit loc și am renunțat
+3. Nu, nu am găsit loc și nu am mai mers deloc
+4. Nu, din alt motiv
 
-### Cât de îngrijorat(ă) ești că în 2027 îți va fi mai greu să ajungi la o consultație gratuită la un medic specialist?
+### Cum crezi că se va schimba în 2027 cât de ușor ajungi la o consultație gratuită la un medic specialist?
 
-| id | ingrijorare-2027 |
+| id | schimbare-2027 |
 |---|---|
-| type | scale |
+| type | single |
 | measures | expectation |
 | where | romania |
-| scale | Deloc îngrijorat(ă) … Foarte îngrijorat(ă) |
-| outlook | 1: 1, 2: 0.5, 3: 0, 4: -0.5, 5: -1 |
+| na | Nu merg la medici specialiști |
+| outlook | a: 1, b: 0, c: -1, d: 0 |
+
+1. Mai ușor
+2. La fel
+3. Mai greu
+4. Nu știu
 
 ### Cât ai fi dispus(ă) să plătești cel mult pentru o consultație la un specialist privat, ca să nu aștepți?
 
@@ -32,7 +36,7 @@
 | where | romania |
 
 1. Nimic
-2. Până la 100 de lei
+2. 1–100 de lei
 3. 101–200 de lei
 4. 201–300 de lei
 5. Peste 300 de lei
@@ -45,9 +49,9 @@
 | type | single |
 | measures | priority |
 
-1. La consultațiile gratuite la specialiști
-2. La spitale
-3. La medicii de familie
-4. La medicamentele compensate
+1. La medicii de familie
+2. La spitale, pentru internări
+3. La medicamentele compensate
+4. La consultațiile gratuite la specialiști, fără internare
 5. Altundeva
 6. Nu știu
