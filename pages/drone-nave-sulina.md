@@ -54,7 +54,7 @@ Președintele spune că dovada e drumul pe care au zburat dronele.
 tip: cifră
 - 50
 de marinari au murit sau au dispărut în Marea Neagră în ultimii doi ani, din cauza atacurilor, după Sindicatul Liber al Navigatorilor.
-> „De asemenea, în urma atacurilor din ultimii doi ani, 50 de marinari au murit sau au fost declarați dispăruți, iar 37 au fost răniți.” [3]
+> „În ultimii doi ani, 50 de marinari au murit sau au fost dați dispăruți, iar alți 37 au fost răniți în urma atacurilor.” [8]
 
 ### Mai multe obiecte periculoase găsite
 tip: comparație
@@ -72,9 +72,9 @@ tip: listă
 - Schimbări ale legilor, încă în discuție
 - 70 de milioane de euro de la UE, anunțate luna trecută, pentru salvare pe mare
 Pe cele mai multe le-a anunțat președintele, după o ședință la Ministerul de Interne.
-> „În ultimele luni, pentru porturile noastre am instalat camere de supraveghere care funcționează pe timp de zi, pe timp de noapte, inclusiv pe detecția dronelor subacvatice.” [5]
-> „El a afirmat că a fost extinsă capacitatea de detecție prin radare, iar în primul semestru din 2027 vor veni primele radare comandate în programul SAFE, care au avantajul de a detecta la înălțimi mult mai mici decât radarele clasice.” [5]
-> „Suntem în curs de a moderniza flota prin achiziția de nave.” [5]
+> „Pentru porturile noastre am instalat camere de supraveghere, care funcționează pe timp de zi, pe timp de noapte, inclusiv pe detecția dronelor subacvatice.” [5]
+> „Am extins capacitatea de detecție prin radare și primul semestru din 2027 vor veni primele radare comandate în programul SAFE.” [5]
+> „Sunt în desfășurare și programe de modernizare a flotei navale, inclusiv prin achiziția de noi nave și îmbunătățirea celor existente.” [3]
 > „Au fost discutate, de asemenea, modalități de îmbunătățire a legislației incidente în domeniu.” [6]
 > „Așa cum am anunțat luna trecută la București, mobilizăm încă 70 de milioane de euro pentru a consolida capacitatea de căutare și salvare în largul coastelor României și Bulgariei și pentru a accelera înființarea Centrului de Securitate Maritimă la Marea Neagră” [7]
 
@@ -84,7 +84,6 @@ Vineri, 18 decembrie, trei nave comerciale străine au fost lovite de drone în 
 > „Unul dintre cele mai recente incidente a avut loc la 18 decembrie 2026, când trei nave comerciale au fost lovite în Marea Neagră, în apropiere de Sulina .” [2]
 > „Este vorba despre petrolierul Oris Sofi, sub pavilion Panama, nava Queen B II, sub pavilion cipriot, și GMA Sultan, sub pavilion Togo.” [1]
 > „La bord se aflau 14 persoane. Treisprezece membri ai echipajului au fost găsiți în siguranță, în timp ce comandantul, cetățean turc, a fost dat dispărut.” [2]
-> „Arafat a confirmat că la bord erau 14 persoane, comandantul fiind dat dispărut.” [5]
 > „În cazul navei GMA SULTAN a izbucnit un incendiu, în timp ce la bordul navei QUEEN B2 nu au fost raportate victime sau incendii.” [2]
 > „Două dintre nave au luat foc, iar un marinar a fost rănit și transportat la spital. O altă dronă a căzut în mare și a explodat în apropierea navei românești de salvare SAR Apollo, chiar în timpul intervenției pentru recuperarea marinarilor.” [1]
 
@@ -111,7 +110,7 @@ Președintele Nicușor Dan a spus sâmbătă, după o ședință la Ministerul d
 > „Fără îndoială, dronele care au lovit navele comerciale ieri sunt drone rusești trimise din Peninsula Crimeea către aceste nave comerciale” [1]
 > „Președintele a explicat că originea dronelor a fost stabilită pe baza traiectoriei acestora, dar și a analizelor efectuate asupra resturilor recuperate în urma incidentelor anterioare.” [1]
 > „Nicușor Dan a atras atenția că frecvența acestor atacuri a crescut semnificativ începând din vara acestui an” [1]
-> „Ministerul Afacerilor Externe (MAE) a calificat incidentele drept ”o nouă escaladare iresponsabilă”.” [5]
+> „Ministerul Afacerilor Externe (MAE) a condamnat atacurile asupra navelor comerciale din Marea Neagră, pe care le califică drept „o nouă escaladare iresponsabilă”, și avertizează că acțiunile Rusiei au consecințe directe asupra securității României.” [3]
 
 Rusia nu a comentat atacurile de vineri. Ministerul de Externe al Rusiei a acuzat Ucraina că agravează tensiunile din Marea Neagră și a spus că Ucraina folosește drumul pe mare al cerealelor ca să transporte încărcături militare. Tot vineri, Rusia a spus că a lovit o navă cu încărcătură militară, fără să dea detalii sau dovezi. Ucraina spune că atacurile ei au vizat transporturile armatei ruse, nu navele civile.
 > „Rusia nu a comentat atacurile asupra navelor comerciale de vineri, dar în aceeași zi a spus că forțele sale au desfășurat o lovitură asupra unei nave cu încărcătură militară de pe Marea Neagră, fără a da vreun detaliu sau dovadă.” [4]
@@ -123,10 +122,10 @@ Rusia nu a comentat atacurile de vineri. Ministerul de Externe al Rusiei a acuza
 
 ### Un an greu pentru marinari
 
-Sindicatul Liber al Navigatorilor, care îi reprezintă pe marinari, a făcut un bilanț. News.ro scrie, după sindicat, că în 2026 au fost avariate 32 de nave în toată Marea Neagră, dintre care 19 în largul României, iar șapte chiar în apele țării. Adevărul scrie tot despre 19 nave avariate în România și șapte în apele ei. În ultimii doi ani, 50 de marinari au murit sau au dispărut, iar 37 au fost răniți; Digi24 scrie că rănile lor au fost ușoare. Echipele de salvare au scos din pericol 365 de navigatori, iar cele mai multe intervenții au fost în România.
-> „Sindicatul Liber al Navigatorilor (SLN) a anunțat că 32 de nave au fost avariate în acest an în Marea Neagră în urma atacurilor cu drone. 19 dintre aceste incidente au avut loc în zona economică exclusivă a României sau în zona contiguă, șapte dintre acestea fiind chiar în apele teritoriale românești.” [3]
+Sindicatul Liber al Navigatorilor, care îi reprezintă pe marinari, a făcut un bilanț. Digi24 scrie, citând sindicatul, că în 2026 au fost avariate 32 de nave în toată Marea Neagră, dintre care 19 în largul României, iar șapte chiar în apele țării. Adevărul scrie tot despre 19 nave avariate în România și șapte în apele ei. În ultimii doi ani, 50 de marinari au murit sau au dispărut, iar 37 au fost răniți; Digi24 scrie că rănile lor au fost ușoare. Echipele de salvare au scos din pericol 365 de navigatori, iar cele mai multe intervenții au fost în România.
+> „32 de nave au fost avariate în acest an în urma atacurilor cu drone din Marea Neagră, potrivit News.ro, care citează Sindicatul Liber al Navigatorilor (SLN). Dintre incidente, 19 s-au produs în zona economică exclusivă sau în zona contiguă a României, iar șapte au avut loc chiar în apele teritoriale românești.” [8]
 > „Separat, în 2026, atacurile cu drone maritime sau aeriene și rachete au provocat avarierea a 19 nave în România, dintre care șapte în apele teritoriale românești.” [2]
-> „De asemenea, în urma atacurilor din ultimii doi ani, 50 de marinari au murit sau au fost declarați dispăruți, iar 37 au fost răniți.” [3]
+> „În ultimii doi ani, 50 de marinari au murit sau au fost dați dispăruți, iar alți 37 au fost răniți în urma atacurilor.” [8]
 > „În ultimii doi ani, 50 de marinari au murit sau au fost dați dispăruți, iar alți 37 au suferit răni ușoare.” [8]
 > „Totodată, 365 de navigatori au fost salvați de echipajele navelor implicate în operațiunile de salvare și de stingere a incendiilor. Cele mai multe intervenții de acest fel au avut loc în România, dar au fost înregistrate și în Bulgaria și Turcia.” [8]
 
@@ -147,10 +146,10 @@ La ședința de sâmbătă de la Ministerul de Interne au participat președinte
 > „Au fost discutate, de asemenea, modalități de îmbunătățire a legislației incidente în domeniu.” [6]
 > „Aliații din NATO și partenerii din Uniunea Europeană au fost informați cu privire la măsurile adoptate de România, în urma atacurilor cu drone din Marea Neagră, informează sâmbătă Ministerul Afacerilor Interne, transmite Mediafax.” [6]
 
-Președintele a spus că în porturi au fost puse camere care merg zi și noapte și care văd inclusiv drone pe sub apă. Primele radare noi, care văd ținte care zboară mai jos decât pot vedea radarele de acum, ar urma să vină în prima jumătate a lui 2027. România cumpără și nave noi. Președinta Comisiei Europene, Ursula von der Leyen, a amintit că Uniunea Europeană a anunțat luna trecută încă 70 de milioane de euro pentru căutarea și salvarea oamenilor pe mare, în largul României și Bulgariei, și pentru un centru de securitate la Marea Neagră. NATO a spus că va continua să sprijine România. Președintele Franței și președinta Comisiei Europene au cerut ca oprirea luptelor din războiul din Ucraina, anunțată de Donald Trump pentru sărbători, să cuprindă și Marea Neagră.
-> „În ultimele luni, pentru porturile noastre am instalat camere de supraveghere care funcționează pe timp de zi, pe timp de noapte, inclusiv pe detecția dronelor subacvatice.” [5]
-> „El a afirmat că a fost extinsă capacitatea de detecție prin radare, iar în primul semestru din 2027 vor veni primele radare comandate în programul SAFE, care au avantajul de a detecta la înălțimi mult mai mici decât radarele clasice.” [5]
-> „Suntem în curs de a moderniza flota prin achiziția de nave.” [5]
+Președintele a spus că în porturi au fost puse camere care merg zi și noapte și care văd inclusiv drone pe sub apă. Primele radare noi, cumpărate printr-un program european numit SAFE, ar urma să vină în prima jumătate a lui 2027. România cumpără și nave noi. Președinta Comisiei Europene, Ursula von der Leyen, a amintit că Uniunea Europeană a anunțat luna trecută încă 70 de milioane de euro pentru căutarea și salvarea oamenilor pe mare, în largul României și Bulgariei, și pentru un centru de securitate la Marea Neagră. NATO a spus că va continua să sprijine România. Președintele Franței și președinta Comisiei Europene au cerut ca oprirea luptelor din războiul din Ucraina, anunțată de Donald Trump pentru sărbători, să cuprindă și Marea Neagră.
+> „Pentru porturile noastre am instalat camere de supraveghere, care funcționează pe timp de zi, pe timp de noapte, inclusiv pe detecția dronelor subacvatice.” [5]
+> „Am extins capacitatea de detecție prin radare și primul semestru din 2027 vor veni primele radare comandate în programul SAFE.” [5]
+> „Sunt în desfășurare și programe de modernizare a flotei navale, inclusiv prin achiziția de noi nave și îmbunătățirea celor existente.” [3]
 > „Așa cum am anunțat luna trecută la București, mobilizăm încă 70 de milioane de euro pentru a consolida capacitatea de căutare și salvare în largul coastelor României și Bulgariei și pentru a accelera înființarea Centrului de Securitate Maritimă la Marea Neagră” [7]
 > „Alianța Nord-Atlantică a transmis sâmbătă, într-un răspuns pentru Digi 24, că va continua să sprijine România și ceilalți aliați din regiunea Mării Negre, după atacurile asupra navelor comerciale din apropierea coastelor românești.” [1]
 > „Macron și-a exprimat solidaritatea cu autoritățile române, a transmis un mesaj de susținere pentru marinarii răniți și familia comandantului dat dispărut și a cerut ca armistițiile anunțate de Donald Trump pentru perioada sărbătorilor de iarnă să fie extinse și în Marea Neagră.” [1]
@@ -162,9 +161,9 @@ Președintele a spus că în porturi au fost puse camere care merg zi și noapte
 
 1. Piloții români de F-16 au doborât o dronă deasupra Mării Negre, la o zi după ce rușii au atacat trei nave comerciale lângă Sulina — Spotmedia. https://spotmedia.ro/stiri/eveniment/pilotii-romani-de-f-16-au-doborat-o-drona-deasupra-marii-negre-la-o-zi-dupa-ce-rusii-au-atacat-trei-nave-comerciale-langa-sulina
 2. Cât de periculoasă a devenit navigația în apropierea litoralului românesc. 19 nave lovite de drone și rachete în largul României, zeci de marinari morți — Adevărul. https://adevarul.ro/securitate-si-aparare/cat-de-periculoasa-a-devenit-navigatia-in-2580405.html
-3. Sindicatul Liber al Navigatorilor: 32 de nave au fost avariate în acest an în Marea Neagră în urma atacurilor cu drone — News.ro. https://www.news.ro/eveniment/sindicatul-liber-navigatorilor-32-nave-au-avariate-acest-an-marea-neagra-urma-atacurilor-drone-cate-incidente-au-avut-loc-apele-teritoriale-romanesti-zona-economica-exclusiva-imediata-apropiere-1922400819242026121423069565
+3. Nicușor Dan spune că, fără îndoială, dronele care au lovit trei nave comerciale în Marea Neagră au fost lansate de Rusia — Spotmedia. https://spotmedia.ro/stiri/eveniment/nicusor-dan-anunta-ca-dronele-care-au-lovit-trei-nave-comerciale-in-marea-neagra-au-fost-lansate-de-rusia
 4. „Ucraina e de vină”. Ce a susținut Rusia înainte ca Nicușor Dan să iasă și să spună ale cui erau dronele care au lovit ieri pe Marea Neagră — HotNews. https://hotnews.ro/ucraina-e-de-vina-ce-a-sustinut-rusia-inainte-ca-nicusor-dan-sa-iasa-si-sa-spuna-ale-cui-erau-dronele-care-au-lovit-ieri-pe-marea-neagra-2437128
-5. Nicușor Dan dă ca sigură originea rusească a dronelor care au lovit trei nave comerciale în Marea Neagră — Profit.ro. https://www.profit.ro/perspective/nicusor-dan-da-ca-sigura-originea-ruseasca-a-dronelor-care-au-lovit-trei-nave-comerciale-in-marea-neagra-in-porturi-au-fost-instalate-camere-de-supraveghere-inclusiv-pentru-drone-subacvatice-23069384
+5. Briefing de securitate la Ministerul Afacerilor Interne, după incidentele din Marea Neagră — Radio Cluj. https://www.radiocluj.ro/2026/12/19/briefing-de-securitate-la-ministerul-afacerilor-interne-dupa-incidentele-din-marea-neagra/
 6. MAI: Ședință după ce trei nave comerciale au fost lovite de drone / Ce măsuri au analizat autoritățile române — Economedia. https://www.economedia.ro/mai-sedinta-dupa-ce-trei-nave-comerciale-au-fost-lovite-de-drone-ce-masuri-au-analizat-autoritatile-romane.html
 7. Ursula von der Leyen: „Securitatea Mării Negre este o chestiune de securitate pentru întreaga Uniune Europeană” — G4Media. https://www.g4media.ro/atacuri-rusesti-marea-neagra-romania-macron-von-der-leyen-germania.html
 8. Peste 30 de nave, avariate după atacurile cu drone din Marea Neagră într-un singur an. Șapte incidente, în apele teritoriale românești — Digi24. https://www.digi24.ro/stiri/actualitate/evenimente/peste-30-de-nave-avariate-dupa-atacurile-cu-drone-din-marea-neagra-intr-un-singur-an-sapte-incidente-in-apele-teritoriale-romanesti-4087633
