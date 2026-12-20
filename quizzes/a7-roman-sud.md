@@ -61,3 +61,14 @@
 1. Terminarea autostrăzilor începute, chiar dacă rămân mai puțini bani pentru altceva
 2. Alte cheltuieli, chiar dacă autostrăzile se termină mai târziu
 3. Nu știu
+
+### Când o porțiune nouă de autostradă e gata de circulat, dar spațiile de servicii (benzinărie, magazin, toalete) nu sunt gata, ce preferi?
+
+| id | deschidere-fara-servicii |
+|---|---|
+| type | single |
+| measures | tradeoff |
+
+1. Să se deschidă imediat, chiar dacă spațiile de servicii vin mai târziu
+2. Să se deschidă după ce sunt gata și spațiile de servicii, chiar dacă durează mai mult
+3. Nu știu
