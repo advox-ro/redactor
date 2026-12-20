@@ -1,9 +1,9 @@
 ---
 title: Drone deasupra Mării Negre
-summary: Pe 18 decembrie, trei nave au fost lovite de drone lângă Sulina. A doua zi, avioane F-16 românești au doborât o dronă deasupra mării.
+summary: Pe 18 decembrie, drone au lovit trei nave lângă Sulina, iar a doua zi avioane F-16 românești au doborât o dronă deasupra mării.
 tags: [securitate]
 date: 2026-12-19
-stat: { value: "19", label: "nave au fost avariate de drone și rachete în 2026, în apele din zona României", quote: "Separat, în 2026, atacurile cu drone maritime sau aeriene și rachete au provocat avarierea a 19 nave în România, dintre care șapte în apele teritoriale românești.", source: 2 }
+stat: { value: "19", label: "nave au fost avariate de drone și rachete în 2026 în largul României, după sindicatul marinarilor", quote: "Separat, în 2026, atacurile cu drone maritime sau aeriene și rachete au provocat avarierea a 19 nave în România, dintre care șapte în apele teritoriale românești.", source: 2 }
 image:
   src: /photos/drone-nave-sulina.jpg
   alt: Orașul Sulina, cu o navă de mărfuri pe canal, sub un cer înnorat
@@ -33,19 +33,22 @@ tip: cronologie
 - 13:55: se încheie prima alertă aeriană a zilei
 - 15:55: mesaj RO-Alert în estul județului Tulcea
 - În jurul orei 16:00: avioane F-16 românești doboară o dronă
-Drona a intrat în spațiul aerian al României și a fost doborâtă deasupra mării. Armata nu a spus ce fel de dronă era și de unde venea.
+Drona a intrat în spațiul aerian al României și a fost doborâtă deasupra mării. Ministerul Apărării nu a spus ce fel de dronă era și de unde venea.
 > „Prima alertă încetase la ora 13:55. Exact două ore mai târziu, la 15:55, populația din estul județului Tulcea a primit un nou mesaj RO-Alert, iar după aproximativ cinci minute drona a fost doborâtă de avioanele F-16.” [1]
 > „Astăzi, în jurul orei 16:00, piloții români, aflați la manșele unor aeronave de luptă F-16 ale Forțelor Aeriene Române, au doborât o dronă intrată în spațiul aerian al României” [1]
 > „Ministerul a precizat că aparatul de zbor fără pilot a fost doborât deasupra Mării Negre. Nu a precizat, deocamdată, tipul sau proveniența acesteia.” [1]
 
-### Cine spune ce despre drone
+### Cine spune ce după atacuri
 tip: voci
 - Președintele României: sunt drone rusești, trimise din Crimeea
-- Rusia: acuză Ucraina că agravează tensiunile pe mare
-Rusia nu a comentat atacurile de vineri.
+- Rusia: nu a comentat atacurile; spune că Ucraina e de vină pentru tensiuni
+- Ucraina: atacurile ei vizează doar transporturi militare rusești
+Președintele spune că dovada e drumul pe care au zburat dronele.
 > „Fără îndoială, dronele care au lovit navele comerciale ieri sunt drone rusești trimise din Peninsula Crimeea către aceste nave comerciale” [1]
 > „Ministerul de externe al Rusiei a acuzat Ucraina că agravează tensiunile din Marea Neagră, aceste afirmații ale Moscovei venind vineri noapte, după trei incidente cu nave lovite pe Marea Neagră, aproape de România, de drone despre care Nicușor Dan a spus că sunt cu siguranță rusești.” [4]
 > „Rusia nu a comentat atacurile asupra navelor comerciale de vineri, dar în aceeași zi a spus că forțele sale au desfășurat o lovitură asupra unei nave cu încărcătură militară de pe Marea Neagră, fără a da vreun detaliu sau dovadă.” [4]
+> „Ucraina a spus că Rusia este cea care alimentează escaladarea și a afirmat că atacurile ucrainene din Marea Azov și Marea Neagră au vizat logistica militară rusă, nu transportul maritim civil.” [4]
+> „Președintele a explicat că originea dronelor a fost stabilită pe baza traiectoriei acestora, dar și a analizelor efectuate asupra resturilor recuperate în urma incidentelor anterioare.” [1]
 
 ### Marinari morți sau dispăruți
 tip: cifră
@@ -53,21 +56,21 @@ tip: cifră
 de marinari au murit sau au dispărut în Marea Neagră în ultimii doi ani, din cauza atacurilor, după Sindicatul Liber al Navigatorilor.
 > „De asemenea, în urma atacurilor din ultimii doi ani, 50 de marinari au murit sau au fost declarați dispăruți, iar 37 au fost răniți.” [3]
 
-### Tot mai multe pericole în mare
+### Mai multe obiecte periculoase găsite
 tip: comparație
 - 2025: 16
 - 2026: 69
-de obiecte periculoase au fost găsite și distruse pe mare, în apele României, Bulgariei și Turciei. Cele din 2026 sunt numărate până pe 19 decembrie.
+cazuri în care au fost găsite și distruse obiecte periculoase pe mare, în apele României, Bulgariei și Turciei. Cele din 2026 sunt numărate până pe 19 decembrie.
 > „Potrivit bilanțului înregistrat până la data de 19 decembrie 2026, în apele din zona Turciei și ale statelor membre UE riverane Mării Negre, România și Bulgaria, au fost înregistrate 16 incidente maritime în 2025 și 69 în 2026.” [2]
 > „Incidentele au vizat identificarea și distrugerea unor obiecte periculoase în mediul maritim.” [2]
 
-### Ce pregătesc autoritățile
+### Ce fac autoritățile
 tip: listă
-- Camere în porturi, care văd și drone pe sub apă
+- Camere deja puse în porturi, care văd și drone pe sub apă
 - Primele radare noi, în prima jumătate a lui 2027
 - Nave noi pentru flotă
 - Schimbări ale legilor, încă în discuție
-- 70 de milioane de euro de la UE, pentru salvare pe mare
+- 70 de milioane de euro de la UE, anunțate luna trecută, pentru salvare pe mare
 Pe cele mai multe le-a anunțat președintele, după o ședință la Ministerul de Interne.
 > „În ultimele luni, pentru porturile noastre am instalat camere de supraveghere care funcționează pe timp de zi, pe timp de noapte, inclusiv pe detecția dronelor subacvatice.” [5]
 > „El a afirmat că a fost extinsă capacitatea de detecție prin radare, iar în primul semestru din 2027 vor veni primele radare comandate în programul SAFE, care au avantajul de a detecta la înălțimi mult mai mici decât radarele clasice.” [5]
@@ -79,6 +82,7 @@ Pe cele mai multe le-a anunțat președintele, după o ședință la Ministerul 
 
 Vineri, 18 decembrie, trei nave comerciale străine au fost lovite de drone în Marea Neagră, aproape de orașul Sulina, în apele României. Petrolierul Oris Sofi a luat foc. La bord erau 14 oameni: treisprezece au fost găsiți în siguranță, iar comandantul, un cetățean turc, a fost dat dispărut. Nava GMA Sultan a luat și ea foc, iar pe Queen B II nu au fost nici incendiu, nici victime. Un marinar a fost rănit și dus la spital. În timp ce salvatorii îi căutau pe marinari, o altă dronă a căzut în mare și a explodat lângă o navă românească de salvare.
 > „Unul dintre cele mai recente incidente a avut loc la 18 decembrie 2026, când trei nave comerciale au fost lovite în Marea Neagră, în apropiere de Sulina .” [2]
+> „Este vorba despre petrolierul Oris Sofi, sub pavilion Panama, nava Queen B II, sub pavilion cipriot, și GMA Sultan, sub pavilion Togo.” [1]
 > „La bord se aflau 14 persoane. Treisprezece membri ai echipajului au fost găsiți în siguranță, în timp ce comandantul, cetățean turc, a fost dat dispărut.” [2]
 > „Arafat a confirmat că la bord erau 14 persoane, comandantul fiind dat dispărut.” [5]
 > „În cazul navei GMA SULTAN a izbucnit un incendiu, în timp ce la bordul navei QUEEN B2 nu au fost raportate victime sau incendii.” [2]
@@ -90,7 +94,7 @@ Vineri, 18 decembrie, trei nave comerciale străine au fost lovite de drone în 
 > „Șapte drone au fost detectate vineri de radarele Armatei Române , dintre care patru au pătruns în spațiul aerian național, potrivit bilanțului prezentat de ministrul Apărării, Radu Oprea.” [1]
 > „Avioane F-16 ale Forțelor Aeriene Române și Turce au fost ridicate de la sol în patru rânduri, în cadrul unor misiuni de poliție aeriană desfășurate sub comandă NATO.” [1]
 
-Sâmbătă, a doua zi, radarele au văzut trei ținte în aer, lângă Insula Șerpilor. Oamenii din estul județului Tulcea au primit două alerte pe telefon, prin RO-Alert, sistemul care trimite mesaje de urgență. Prima alertă s-a încheiat la 13:55. A doua a venit la 15:55, iar în jurul orei 16:00 piloți români, în avioane F-16, au doborât o dronă intrată în spațiul aerian al României, deasupra mării. Ministerul Apărării nu a spus ce fel de dronă era și de unde venea.
+Sâmbătă, a doua zi, radarele au văzut trei obiecte în zbor lângă Insula Șerpilor, o insulă a Ucrainei aflată în larg. Oamenii din estul județului Tulcea au primit două alerte pe telefon, prin RO-Alert, sistemul care trimite mesaje de urgență. Prima alertă s-a încheiat la 13:55. A doua a venit la 15:55, iar în jurul orei 16:00 piloți români, în avioane F-16, au doborât o dronă intrată în spațiul aerian al României, deasupra mării. Ministerul Apărării nu a spus ce fel de dronă era și de unde venea.
 > „Radarele Armatei Române au detectat trei ținte aeriene în apropiere de Insula Șerpilor, iar populația din estul județului Tulcea a fost avertizată printr-un mesaj RO-Alert.” [1]
 > „Prima alertă încetase la ora 13:55. Exact două ore mai târziu, la 15:55, populația din estul județului Tulcea a primit un nou mesaj RO-Alert, iar după aproximativ cinci minute drona a fost doborâtă de avioanele F-16.” [1]
 > „Astăzi, în jurul orei 16:00, piloții români, aflați la manșele unor aeronave de luptă F-16 ale Forțelor Aeriene Române, au doborât o dronă intrată în spațiul aerian al României” [1]
@@ -103,7 +107,7 @@ Nu e prima dată. Pe 17 octombrie, două avioane F-16 românești au doborât do
 
 ### Cine a trimis dronele
 
-Președintele Nicușor Dan a spus sâmbătă, după o ședință la Ministerul de Interne, că dronele care au lovit navele sunt rusești și au fost trimise din Crimeea, o peninsulă din Ucraina pe care o controlează Rusia. Dovada, a spus el, e drumul pe care l-au făcut dronele, iar pentru atacurile mai vechi și analiza bucăților de drone găsite. El a mai spus că atacurile sunt tot mai dese din vara acestui an. Ministerul de Externe al României a numit atacurile „o nouă escaladare iresponsabilă”.
+Președintele Nicușor Dan a spus sâmbătă, după o ședință la Ministerul de Interne, că dronele care au lovit navele sunt rusești și au fost trimise din Crimeea, o peninsulă din Ucraina pe care o controlează Rusia. Ca dovadă, a arătat drumul pe care au zburat dronele. Pentru atacurile mai vechi, specialiștii români au analizat și bucăți de drone. El a mai spus că atacurile sunt tot mai dese din vara acestui an. Ministerul de Externe al României a numit atacurile „o nouă escaladare iresponsabilă”.
 > „Fără îndoială, dronele care au lovit navele comerciale ieri sunt drone rusești trimise din Peninsula Crimeea către aceste nave comerciale” [1]
 > „Președintele a explicat că originea dronelor a fost stabilită pe baza traiectoriei acestora, dar și a analizelor efectuate asupra resturilor recuperate în urma incidentelor anterioare.” [1]
 > „Nicușor Dan a atras atenția că frecvența acestor atacuri a crescut semnificativ începând din vara acestui an” [1]
@@ -115,39 +119,44 @@ Rusia nu a comentat atacurile de vineri. Ministerul de Externe al Rusiei a acuza
 > „Ministerul de externe al Rusiei a acuzat Ucraina că agravează tensiunile din Marea Neagră, aceste afirmații ale Moscovei venind vineri noapte, după trei incidente cu nave lovite pe Marea Neagră, aproape de România, de drone despre care Nicușor Dan a spus că sunt cu siguranță rusești.” [4]
 > „Ucraina a spus că Rusia este cea care alimentează escaladarea și a afirmat că atacurile ucrainene din Marea Azov și Marea Neagră au vizat logistica militară rusă, nu transportul maritim civil.” [4]
 
-[card: Cine spune ce despre drone]
+[card: Cine spune ce după atacuri]
 
 ### Un an greu pentru marinari
 
-Sindicatul Liber al Navigatorilor, care îi reprezintă pe marinari, a făcut un bilanț. În 2026, drone și rachete au avariat 19 nave în zona României din Marea Neagră, iar șapte dintre ele au fost lovite chiar în apele țării. În Bulgaria au fost avariate șase nave, iar în Turcia trei. În ultimii doi ani, 50 de marinari au murit sau au dispărut, iar 37 au fost răniți. Echipele de salvare au scos din pericol 365 de navigatori, cei mai mulți în România.
-> „Separat, în 2026, atacurile cu drone maritime sau aeriene și rachete au provocat avarierea a 19 nave în România, dintre care șapte în apele teritoriale românești. În Bulgaria au fost avariate șase nave, iar în Turcia, alte trei.” [2]
+Sindicatul Liber al Navigatorilor, care îi reprezintă pe marinari, a făcut un bilanț. News.ro scrie, după sindicat, că în 2026 au fost avariate 32 de nave în toată Marea Neagră, dintre care 19 în largul României, iar șapte chiar în apele țării. Adevărul scrie tot despre 19 nave avariate în România și șapte în apele ei. În ultimii doi ani, 50 de marinari au murit sau au dispărut, iar 37 au fost răniți; Digi24 scrie că rănile lor au fost ușoare. Echipele de salvare au scos din pericol 365 de navigatori, iar cele mai multe intervenții au fost în România.
+> „Sindicatul Liber al Navigatorilor (SLN) a anunțat că 32 de nave au fost avariate în acest an în Marea Neagră în urma atacurilor cu drone. 19 dintre aceste incidente au avut loc în zona economică exclusivă a României sau în zona contiguă, șapte dintre acestea fiind chiar în apele teritoriale românești.” [3]
+> „Separat, în 2026, atacurile cu drone maritime sau aeriene și rachete au provocat avarierea a 19 nave în România, dintre care șapte în apele teritoriale românești.” [2]
 > „De asemenea, în urma atacurilor din ultimii doi ani, 50 de marinari au murit sau au fost declarați dispăruți, iar 37 au fost răniți.” [3]
+> „În ultimii doi ani, 50 de marinari au murit sau au fost dați dispăruți, iar alți 37 au suferit răni ușoare.” [8]
 > „Totodată, 365 de navigatori au fost salvați de echipajele navelor implicate în operațiunile de salvare și de stingere a incendiilor. Cele mai multe intervenții de acest fel au avut loc în România, dar au fost înregistrate și în Bulgaria și Turcia.” [8]
 
 [card: Marinari morți sau dispăruți]
 
-Pe mare apar tot mai des și obiecte periculoase, care trebuie găsite și distruse. În apele României, Bulgariei și Turciei au fost 16 astfel de cazuri în 2025 și 69 în 2026, până pe 19 decembrie.
+Pe mare au fost găsite și distruse tot mai multe obiecte periculoase. În apele României, Bulgariei și Turciei au fost 16 astfel de cazuri în 2025 și 69 în 2026, până pe 19 decembrie.
 > „Potrivit bilanțului înregistrat până la data de 19 decembrie 2026, în apele din zona Turciei și ale statelor membre UE riverane Mării Negre, România și Bulgaria, au fost înregistrate 16 incidente maritime în 2025 și 69 în 2026.” [2]
 > „Incidentele au vizat identificarea și distrugerea unor obiecte periculoase în mediul maritim.” [2]
 
-[card: Tot mai multe pericole în mare]
+[card: Mai multe obiecte periculoase găsite]
 
 ### Ce urmează
 
-La ședința de sâmbătă de la Ministerul de Interne au participat președintele, premierul și miniștrii care se ocupă de apărare și siguranță. Ministerul spune că s-a vorbit despre cum pot fi văzute mai din timp dronele și minele care plutesc pe mare și despre schimbarea legilor din acest domeniu. Aliații din NATO și Uniunea Europeană au fost anunțați ce măsuri ia România.
+La ședința de sâmbătă de la Ministerul de Interne au participat președintele, premierul și miniștrii de Interne, de Externe și al Apărării. Ministerul de Interne spune că s-a vorbit despre cum pot fi văzute mai din timp dronele și minele care plutesc pe mare și despre schimbarea legilor din acest domeniu. Aliații din NATO și Uniunea Europeană au fost anunțați ce măsuri ia România.
 > „Președintele Nicușor Dan, prim-ministrul Luca Niculescu și ministrul Afacerilor Interne, Marian Neacșu, au participat sâmbătă, la sediul MAI, la o ședință operativă privind situația de securitate la Marea Neagră, convocată în urma evoluțiilor de vineri, când trei nave comerciale au fost lovite de drone.” [6]
+> „La reuniune au luat parte, de asemenea, ministrul Afacerilor Externe, ministrul Apărării Naționale, șeful Statului Major al Apărării și membri ai conducerii structurilor din Sistemul național de apărare, ordine publică și securitate națională.” [6]
 > „Obiectivul este identificarea din timp a pericolelor – drone, mine marine în derivă sau alte obiecte periculoase – și reducerea riscurilor pentru oameni, nave și infrastructură.” [6]
 > „Au fost discutate, de asemenea, modalități de îmbunătățire a legislației incidente în domeniu.” [6]
 > „Aliații din NATO și partenerii din Uniunea Europeană au fost informați cu privire la măsurile adoptate de România, în urma atacurilor cu drone din Marea Neagră, informează sâmbătă Ministerul Afacerilor Interne, transmite Mediafax.” [6]
 
-Președintele a spus că în porturi au fost puse camere care merg zi și noapte și care văd inclusiv drone pe sub apă. Primele radare noi, care văd ținte care zboară mai jos decât pot vedea radarele de acum, ar urma să vină în prima jumătate a lui 2027. România cumpără și nave noi. Uniunea Europeană a anunțat încă 70 de milioane de euro pentru căutarea și salvarea oamenilor pe mare, în largul României și Bulgariei. Președinta Comisiei Europene, Ursula von der Leyen, a cerut ca oprirea luptelor anunțată pentru Crăciun să cuprindă și Marea Neagră.
+Președintele a spus că în porturi au fost puse camere care merg zi și noapte și care văd inclusiv drone pe sub apă. Primele radare noi, care văd ținte care zboară mai jos decât pot vedea radarele de acum, ar urma să vină în prima jumătate a lui 2027. România cumpără și nave noi. Președinta Comisiei Europene, Ursula von der Leyen, a amintit că Uniunea Europeană a anunțat luna trecută încă 70 de milioane de euro pentru căutarea și salvarea oamenilor pe mare, în largul României și Bulgariei, și pentru un centru de securitate la Marea Neagră. NATO a spus că va continua să sprijine România. Președintele Franței și președinta Comisiei Europene au cerut ca oprirea luptelor din războiul din Ucraina, anunțată de Donald Trump pentru sărbători, să cuprindă și Marea Neagră.
 > „În ultimele luni, pentru porturile noastre am instalat camere de supraveghere care funcționează pe timp de zi, pe timp de noapte, inclusiv pe detecția dronelor subacvatice.” [5]
 > „El a afirmat că a fost extinsă capacitatea de detecție prin radare, iar în primul semestru din 2027 vor veni primele radare comandate în programul SAFE, care au avantajul de a detecta la înălțimi mult mai mici decât radarele clasice.” [5]
 > „Suntem în curs de a moderniza flota prin achiziția de nave.” [5]
 > „Așa cum am anunțat luna trecută la București, mobilizăm încă 70 de milioane de euro pentru a consolida capacitatea de căutare și salvare în largul coastelor României și Bulgariei și pentru a accelera înființarea Centrului de Securitate Maritimă la Marea Neagră” [7]
+> „Alianța Nord-Atlantică a transmis sâmbătă, într-un răspuns pentru Digi 24, că va continua să sprijine România și ceilalți aliați din regiunea Mării Negre, după atacurile asupra navelor comerciale din apropierea coastelor românești.” [1]
+> „Macron și-a exprimat solidaritatea cu autoritățile române, a transmis un mesaj de susținere pentru marinarii răniți și familia comandantului dat dispărut și a cerut ca armistițiile anunțate de Donald Trump pentru perioada sărbătorilor de iarnă să fie extinse și în Marea Neagră.” [1]
 > „Este esențial ca încetarea focului anunțată pentru Crăciun să acopere și apele și țărmurile Mării Negre și să conducă la o pace sustenabilă, justă și durabilă pentru Ucraina” [7]
 
-[card: Ce pregătesc autoritățile]
+[card: Ce fac autoritățile]
 
 ## Surse
 

@@ -7,23 +7,18 @@
 | type | single |
 | measures | experience |
 
-1. Zilnic
-2. De câteva ori
+1. În fiecare zi
+2. De 2–6 ori
 3. O dată
-4. Deloc
+4. Niciodată
 
-### Cum îți schimbă atacurile cu drone din Marea Neagră planurile de a merge pe litoralul românesc în 2027?
+### Cât de îngrijorat(ă) ești că atacurile cu drone din Marea Neagră vor ajunge până la țărmul României în următoarele 12 luni?
 
-| id | litoral-2027 |
+| id | ingrijorare-tarm |
 |---|---|
-| type | single |
+| type | scale |
 | measures | expectation |
-| na | Nu plănuiam să merg pe litoral în 2027 |
-
-1. Nu îmi schimbă planurile
-2. Mă fac să mă mai gândesc
-3. Mă fac să renunț
-4. Nu știu încă
+| scale | Deloc îngrijorat(ă) … Foarte îngrijorat(ă) |
 
 ### Ce ar trebui să facă statul mai întâi pentru siguranța la Marea Neagră?
 
@@ -33,16 +28,10 @@
 | measures | priority |
 
 1. Să vadă dronele mai din timp
-2. Să doboare dronele care intră în țară
+2. Să doboare dronele care intră în spațiul aerian al României
 3. Să salveze mai repede marinarii
 4. Să păzească mai bine porturile
 5. Să ceară mai mult ajutor aliaților
-6. Nu știu
-
-### Câtă încredere ai că aliații din NATO vor ajuta România să-și apere apele din Marea Neagră?
-
-| id | incredere-nato |
-|---|---|
-| type | scale |
-| measures | trust |
-| scale | Deloc … Foarte multă |
+6. Face deja destul
+7. Altceva
+8. Nu știu
