@@ -61,3 +61,14 @@
 1. Terminarea autostrăzilor începute, chiar dacă rămân mai puțini bani pentru altceva
 2. Alte cheltuieli, chiar dacă autostrăzile se termină mai târziu
 3. Nu știu
+
+### Când o porțiune nouă de autostradă se poate folosi, dar locurile de oprire de pe ea nu sunt gata, ce preferi?
+
+| id | deschidere-fara-servicii |
+|---|---|
+| type | single |
+| measures | tradeoff |
+
+1. Să se deschidă imediat, fără locuri de oprire
+2. Să se deschidă doar după ce e gata cu totul
+3. Nu știu
