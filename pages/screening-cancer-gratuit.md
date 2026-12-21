@@ -1,8 +1,10 @@
 ---
 title: Analize gratuite pentru cancer
-summary: Ministerul Sănătății anunță că din ianuarie oamenii vor primi acasă scrisori pentru analize gratuite de depistare a trei tipuri de cancer.
+summary: Ministerul Sănătății pregătește analize gratuite pentru depistarea a trei tipuri de cancer, cu scrisori trimise acasă. Așteaptă aprobarea.
 tags: [sănătate]
 date: 2026-12-20
+wiki: sanatate
+sources: [1, 2]
 image:
   src: /photos/screening-cancer-gratuit.jpg
   alt: Aparat pentru mamografie într-un cabinet medical
@@ -20,23 +22,24 @@ tip: listă
 - Cancerul de sân
 - Cancerul de col uterin
 - Cancerul de colon
-Pentru fiecare va exista un program național de depistare, cu analize gratuite. Depistarea înseamnă analize făcute de oameni care nu au simptome, ca boala să fie găsită devreme.
+Ministrul spune că din ianuarie ar urma să existe pentru fiecare un program național de depistare, cu analize gratuite. Depistarea înseamnă analize făcute de oameni care nu au simptome.
 > „Ministrul Sănătății, Alexandru Rogobete, a anunțat duminică seara, la Antena 3 CNN, că din luna ianuarie România va avea primele programe naționale de screening pentru cancerul mamar, cancerul de col uterin și cancerul de colon, cu gratuitate.” [1]
 > „Vorbesc aici de screeningul pentru cancerul mamar, cancerul de col uterin, cancerul de colon. Cu gratuitate” [3]
 
 ### O scrisoare acasă
 tip: text
-Cine are vârsta potrivită pentru o analiză va primi acasă o scrisoare. Ea îi spune că poate face analiza și îi recomandă s-o facă.
+Cine poate face una dintre analize, de exemplu după vârstă, ar urma să primească acasă o scrisoare. Ea îi spune că poate face analiza și i-o recomandă.
+> „Li se spune, dau un exemplu: «Ați îndeplinit vârsta de 45 de ani. Sunteți eligibil și vă recomandăm screening pentru cancerul de colon».” [3]
 > „Ministrul Sănătății a explicat că oamenii vor primi o scrisoare că sunt eligibili pentru un anumit tip de screening și vor avea o listă de unități publice și private în care se pot programa.” [1]
 > „Potrivit acestuia, una dintre noutățile sistemului va fi informarea directă a persoanelor eligibile prin intermediul unei scrisori la domiciliu.” [1]
 
-### Exemplul dat de ministru
+### Colon: scrisoare la 45 de ani
 tip: cifră
 - 45 de ani
-este vârsta la care oamenii vor primi scrisoarea pentru analiza de cancer de colon. Pentru celelalte două analize, ministrul n-a spus vârstele.
+este vârsta la care oamenii vor primi scrisoarea pentru analiza de cancer de colon. Pentru celelalte două analize, articolele nu spun vârstele.
 > „La împlinirea vârstei de 45 de ani, când se pretează screening-ul pentru cancerul de colon, oamenii vor primi acasă o scrisoare.” [2]
 
-### Te programezi unde vrei
+### Alegi dintr-o listă din județ
 tip: text
 Odată cu scrisoarea vine o listă de spitale și clinici, de stat și private, din județul tău. Analiza se face cu programare, separat de urgențe.
 > „În funcție de județul în care locuiește persoana respectivă, va avea o listă de unități sanitare publice și private, în care ei își vor putea face programare pentru realizarea screening-ului de cancer” [3]
@@ -44,12 +47,12 @@ Odată cu scrisoarea vine o listă de spitale și clinici, de stat și private, 
 
 ### Încă de aprobat
 tip: text
-Programele nu sunt încă aprobate. Ministerul le-a trimis celorlalte ministere, care trebuie să-și dea avizul înainte ca Guvernul să le aprobe.
+Programele nu sunt încă aprobate. Ministerul le-a trimis celorlalte ministere, care trebuie să fie de acord înainte ca ele să fie aprobate.
 > „În mandatul trecut am început aceste programe și acum vor fi aprobate. Le-am trimis la avizare interministerială.” [2]
 
 ## Articol
 
-Ministrul Sănătății, Alexandru Rogobete, a anunțat duminică seara, la Antena 3 CNN, că din ianuarie România va avea primele programe naționale de depistare a cancerului. Ele sunt pentru trei tipuri de cancer: de sân, de col uterin și de colon. Analizele vor fi gratuite.
+Ministrul Sănătății, Alexandru Rogobete, a anunțat duminică seara, la Antena 3 CNN, că din ianuarie România va avea „primele programe naționale” de depistare a cancerului. Ele ar fi pentru trei tipuri de cancer: de sân, de col uterin și de colon. Analizele vor fi gratuite.
 > „Ministrul Sănătății, Alexandru Rogobete, a anunțat duminică seara, la Antena 3 CNN, că din luna ianuarie România va avea primele programe naționale de screening pentru cancerul mamar, cancerul de col uterin și cancerul de colon, cu gratuitate.” [1]
 > „Practic, din ianuarie, România va avea primele programe naționale de screening.” [3]
 
@@ -57,26 +60,26 @@ Ministrul Sănătății, Alexandru Rogobete, a anunțat duminică seara, la Ante
 
 ### Ce înseamnă depistarea
 
-Medicii îi spun „screening”. Înseamnă analize făcute de oameni care se simt bine și nu au simptome, ca o boală să fie găsită devreme, când se tratează mai ușor. Ministrul a spus că oamenii se feresc încă de astfel de analize și de prevenție.
+Medicii îi spun „screening”. Înseamnă analize făcute de oameni care se simt bine și nu au simptome, ca o boală să fie găsită devreme. Ministrul a spus că oamenii se feresc de astfel de analize și de prevenție. Wiki-ul advox arată, după rapoartele OECD, că pentru cancerul de col uterin a mai existat un program național, care a ajuns însă la puține femei, iar pentru cancerul de sân și cel de colon au existat doar programe-pilot în unele regiuni și caravane mobile.
 > „Dar, într-adevăr, există o reticență pentru screening și prevenție” [3]
 
 ### Cum vor funcționa
 
-Cine are vârsta potrivită pentru o analiză va primi acasă o scrisoare. Exemplul dat de ministru: la 45 de ani, oamenii vor primi o scrisoare care le recomandă analiza pentru cancerul de colon. Pentru celelalte două tipuri de cancer, ministrul nu a spus de la ce vârstă se trimit scrisorile.
+Cine poate face una dintre analize ar urma să primească acasă o scrisoare. Exemplul dat de ministru: la 45 de ani, oamenii vor primi o scrisoare care le recomandă analiza pentru cancerul de colon. Pentru celelalte două tipuri de cancer, articolele nu spun de la ce vârstă s-ar trimite scrisorile.
 > „Oamenii vor primi acasă scrisori. La împlinirea vârstei de 45 de ani, când se pretează screening-ul pentru cancerul de colon, oamenii vor primi acasă o scrisoare.” [1]
 > „Potrivit acestuia, una dintre noutățile sistemului va fi informarea directă a persoanelor eligibile prin intermediul unei scrisori la domiciliu.” [1]
 
-[card: Exemplul dat de ministru]
+[card: Colon: scrisoare la 45 de ani]
 
-Fiecare om va primi o listă cu spitale și clinici, de stat și private, din județul în care locuiește. Acolo își poate face programare. Analizele se fac doar cu programare și sunt separate de serviciile de urgență.
+Fiecare om ar urma să primească o listă cu spitale și clinici, de stat și private, din județul în care locuiește. Acolo își poate face programare. Analizele se fac doar cu programare și sunt separate de serviciile de urgență.
 > „În funcție de județul în care locuiește persoana respectivă, va avea o listă de unități sanitare publice și private, în care ei își vor putea face programare pentru realizarea screening-ului de cancer” [3]
 > „Potrivit acestuia, investigații de screening vor fi efectuate pe bază de programare, acestea fiind distincte de serviciile medicale acordate în regim de urgență.” [1]
 
-[card: Te programezi unde vrei]
+[card: Alegi dintr-o listă din județ]
 
 ### Ce urmează
 
-Programele nu sunt încă aprobate. Ministrul a spus că ele au fost începute în mandatul său trecut și că acum au fost trimise la avizare interministerială: celelalte ministere trebuie să-și spună părerea înainte de aprobare. Articolele nu spun când vor fi trimise primele scrisori și nici câți bani au fost puși deoparte pentru analize.
+Programele nu sunt încă aprobate. Ministrul a spus că ele au fost începute în mandatul său trecut și că acum au fost trimise la avizare interministerială: celelalte ministere trebuie să-și spună părerea înainte de aprobare. Data primelor scrisori și bugetul programelor nu au fost anunțate încă.
 > „În mandatul trecut am început aceste programe și acum vor fi aprobate. Le-am trimis la avizare interministerială.” [2]
 
 [card: Încă de aprobat]
