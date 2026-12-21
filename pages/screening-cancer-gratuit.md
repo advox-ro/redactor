@@ -36,7 +36,7 @@ Cine poate face una dintre analize, de exemplu după vârstă, ar urma să prime
 ### Colon: scrisoare la 45 de ani
 tip: cifră
 - 45 de ani
-este vârsta la care oamenii vor primi scrisoarea pentru analiza de cancer de colon. Pentru celelalte două analize, articolele nu spun vârstele.
+este vârsta la care oamenii ar urma să primească scrisoarea pentru analiza de cancer de colon. Pentru celelalte două analize, articolele nu spun vârstele.
 > „La împlinirea vârstei de 45 de ani, când se pretează screening-ul pentru cancerul de colon, oamenii vor primi acasă o scrisoare.” [2]
 
 ### Alegi dintr-o listă din județ
