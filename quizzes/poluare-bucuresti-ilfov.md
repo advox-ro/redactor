@@ -5,6 +5,7 @@
 | type | single |
 | measures | experience |
 | where | romania |
+| na | Nu am ieșit aproape deloc afară |
 | outlook | a: 1, b: 0, c: -0.5, d: -1, e: 0 |
 
 1. În nicio zi
@@ -13,7 +14,7 @@
 4. În mai mult de 3 zile
 5. Nu știu
 
-### Cât de îngrijorat(ă) ești de efectul aerului din localitatea ta asupra sănătății tale?
+### Cât de îngrijorat(ă) ești că aerul din localitatea ta îți poate afecta sănătatea în această iarnă?
 
 | id | ingrijorare-sanatate |
 |---|---|
@@ -31,13 +32,15 @@
 | measures | experience |
 | where | romania |
 | maxSelect | 2 |
+| na | Nu știu când aerul e poluat |
 
 1. Stau mai mult în casă
-2. Aerisesc locuința mai rar
-3. Port mască afară
-4. Folosesc un purificator de aer
-5. Nu fac nimic diferit
-6. Altceva
+2. Evit efortul fizic afară
+3. Aerisesc locuința mai rar
+4. Port mască afară
+5. Folosesc un purificator de aer
+6. Nu fac nimic diferit
+7. Altceva
 
 ### De unde afli cel mai des cât de poluat e aerul în zona ta?
 
@@ -47,8 +50,8 @@
 | measures | experience |
 | where | romania |
 
-1. Dintr-o aplicație sau un site cu măsurători
-2. De la televizor sau din presă
+1. Dintr-o aplicație cu măsurători
+2. Din știri
 3. Din mesajele autorităților
 4. De la cunoscuți
 5. Nu verific
