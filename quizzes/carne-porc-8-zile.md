@@ -67,3 +67,20 @@
 5. Aș cumpăra alt fel de carne
 6. Aș renunța la carnea de porc de sărbători
 7. Altceva
+
+### Când cumperi carne de porc, ce contează cel mai mult pentru tine?
+
+| id | ce-conteaza-carne |
+|---|---|
+| type | single |
+| measures | priority |
+| where | romania |
+| na | Nu cumpăr carne de porc |
+
+1. Prețul
+2. Să fie din România
+3. Să nu fi fost congelată
+4. Să fie tăiată de cât mai puțin timp
+5. Cum arată și cum miroase
+6. Să o cumpăr dintr-un loc în care am încredere
+7. Altceva
