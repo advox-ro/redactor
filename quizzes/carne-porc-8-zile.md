@@ -80,6 +80,7 @@
 1. Prețul
 2. Să fie din România
 3. Să nu fi fost congelată
-4. Să mai fie bună cât mai multe zile
-5. Magazinul de unde o cumpăr
-6. Altceva
+4. Să fie tăiată de cât mai puțin timp
+5. Cum arată și cum miroase
+6. Să o cumpăr dintr-un loc în care am încredere
+7. Altceva
