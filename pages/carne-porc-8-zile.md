@@ -50,7 +50,7 @@ Sunt motivele judecătorilor la o primă analiză, nu la judecarea întregului p
 
 ### Carnea decongelată
 tip: text
-Regula ar fi interzis ca o carne congelată și apoi dezghețată să se vândă la rece. Ea s-ar fi putut vinde în continuare congelată sau folosi la mezeluri. Ministrul Agriculturii spunea că oamenii trebuie să știe ce cumpără. Instanța spune că regulile europene socotesc și carnea congelată tot carne proaspătă și că statul nu a arătat de ce dezghețarea ar strica, singură, carnea.
+Regula ar fi interzis ca o carne congelată și apoi dezghețată să se vândă la rece. Ea s-ar fi putut vinde în continuare congelată sau folosi în fabrici, la produse prelucrate. Ministrul Agriculturii spunea că oamenii trebuie să știe ce cumpără. Instanța spune că regulile europene socotesc și carnea congelată tot carne proaspătă și că statul nu a arătat de ce dezghețarea ar strica, singură, carnea.
 > „De asemenea, ar fi fost interzisă vânzarea în stare refrigerată a cărnii congelate anterior și apoi decongelate.” [5]
 > „Oficialul a subliniat că oamenii trebuie să știe dacă achiziționează carne proaspătă sau carne care a fost anterior congelată și ulterior decongelată.” [4]
 > „Curtea a făcut trimitere la regulamentul european privind igiena produselor alimentare, care include în definiția cărnii proaspete și produsele supuse congelării sau congelării rapide.” [5]
