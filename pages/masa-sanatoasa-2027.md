@@ -63,7 +63,7 @@ tip: text
 ### Mai mulți bani pentru program
 tip: cifră
 - 10%
-mai mulți bani în 2027 decât în 2026, spune Ministerul Educației. Banii în plus merg mai ales spre copiii noi din program.
+mai mulți bani în 2027 decât în 2026, spune Ministerul Educației. Banii sunt pentru copiii noi din program și pentru cei care sunt deja în el.
 > „Reamintim, bugetul programului pentru anul 2027 a fost majorat cu 10% faţă de anul 2026, ceea ce va permite extinderea acestuia cu peste 53.000 de beneficiari” [1]
 > „Sumele sunt destinate atât extinderii programului, cât și acoperirii cheltuielilor pentru beneficiarii existenți.” [3]
 
