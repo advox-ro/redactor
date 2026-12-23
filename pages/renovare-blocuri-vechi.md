@@ -92,7 +92,7 @@ Banii se cer pentru tot blocul, nu pentru un singur apartament. Înscrierea nu g
 Oamenii care locuiesc în blocuri construite acum câteva decenii pot primi bani publici pentru renovarea lor. Banii nu merg doar la izolarea pereților. În anumite condiții, ei pot plăti și lifturi noi, instalații comune noi sau panouri solare. După program și după situația proprietarilor, lucrările pot fi plătite în întregime din bani publici sau proprietarii pot avea de pus și ei o parte.
 > „Românii care locuiesc în blocuri construite în urmă cu câteva decenii pot beneficia de programe prin intermediul cărora imobilele pot fi modernizate cu bani publici.” [1]
 > „Pe lângă izolarea termică a pereților exteriori, finanțarea poate acoperi, în anumite condiții, înlocuirea lifturilor, modernizarea instalațiilor comune și montarea panourilor fotovoltaice.” [1]
-> „În funcție de programul accesat și de situația proprietarilor, lucrările pot fi finanțate integral din fonduri publice sau pot presupune o contribuție financiară din partea acestora.” [1]
+> „În funcție de programul accesat și de situația proprietarilor, lucrările pot fi finanțate integral din fonduri publice sau pot presupune o contribuție financiară din partea acestora, potrivit News.ro.” [1]
 
 ### Programul din șase județe
 
@@ -129,7 +129,7 @@ Astfel, blocul poate consuma mai puțină energie, iar facturile proprietarilor 
 
 ### Cât plătesc proprietarii
 
-Partea proprietarilor nu e aceeași peste tot. Ea depinde de unde vin banii și de ce hotărăsc primăriile. În București, Sectorul 1 are programe pentru izolarea blocurilor și pentru lifturi în care proprietarii plătesc 10% din costul lucrărilor, iar restul vine din bugetul primăriei. Primăria recuperează partea proprietarilor după terminarea lucrărilor, în rate, pe zece ani. Și Sectorul 2 are un program asemănător, în care unii oameni pot fi scutiți. News.ro scrie că partea proprietarilor e acolo de 10%, iar scutirile sunt pentru unii pensionari, pentru oameni cu venituri mici și pentru persoane cu dizabilități. Realitatea scrie că partea poate ajunge la 10%, iar scutirile sunt pentru pensionarii cu venituri mici și persoanele cu dizabilități.
+Partea proprietarilor nu e aceeași peste tot. Ea depinde de unde vin banii și de ce hotărăsc primăriile. În București, Sectorul 1 are programe pentru izolarea blocurilor și pentru lifturi în care proprietarii plătesc 10% din costul lucrărilor, iar restul vine din bugetul primăriei. Primăria recuperează partea proprietarilor după terminarea lucrărilor, în rate, pe zece ani. Și Sectorul 2 are un program asemănător, în care unii oameni pot fi scutiți. Știri pe surse scrie că partea proprietarilor e acolo de 10%, iar scutirile sunt pentru unii pensionari, pentru oameni cu venituri mici și pentru persoane cu dizabilități. Realitatea scrie că partea poate ajunge la 10%, iar scutirile sunt pentru pensionarii cu venituri mici și persoanele cu dizabilități.
 > „Contribuția financiară a proprietarilor diferă în funcție de sursa fondurilor și de hotărârile adoptate de autoritățile locale.” [3]
 > „În Sectorul 1 al Capitalei, spre exemplu, programele locale de reabilitare termică și modernizare a lifturilor prevăd o contribuție a proprietarilor de 10% din valoarea lucrărilor, diferența fiind acoperită din bugetul local.” [3]
 > „Sumele datorate sunt recuperate de primărie după finalizarea lucrărilor, eșalonat, pe parcursul a zece ani.” [3]
@@ -139,7 +139,7 @@ Partea proprietarilor nu e aceeași peste tot. Ea depinde de unde vin banii și 
 
 [card: Cât plătește proprietarul, la București]
 
-News.ro dă un exemplu. Dacă lucrările care îi revin unui apartament costă 40.000 de lei, partea de 10% a proprietarului e de 4.000 de lei. Plătită în rate pe zece ani, înseamnă 400 de lei pe an. Este doar un exemplu, nu un preț pentru toate apartamentele: costul adevărat depinde de lucrări, de partea din bloc a fiecărui proprietar și de regulile programului.
+Iată un exemplu de calcul. Dacă lucrările care îi revin unui apartament costă 40.000 de lei, partea de 10% a proprietarului e de 4.000 de lei. Plătită în rate pe zece ani, înseamnă 400 de lei pe an. Este doar un exemplu, nu un preț pentru toate apartamentele: costul adevărat depinde de lucrări, de partea din bloc a fiecărui proprietar și de regulile programului.
 > „Concret, dacă valoarea lucrărilor aferente cotei de proprietate a unui apartament este de 40.000 de lei, o contribuție de 10% ar însemna 4.000 de lei.” [1]
 > „În cazul eșalonării acestei sume pe o perioadă de zece ani, proprietarul ar avea de achitat 400 de lei anual.” [1]
 > „Este important de reținut că acesta este un exemplu de calcul, nu un tarif aplicabil tuturor apartamentelor.” [2]
@@ -162,6 +162,6 @@ Totul pornește de la asociația de proprietari, pentru că banii se cer de obic
 
 ## Surse
 
-1. Blocurile vechi care pot beneficia de finanțare pentru modernizare. Ce lucrări pot fi realizate și cât trebuie să plătească proprietarii — News.ro. https://www.news.ro/social/blocurile-vechi-care-pot-beneficia-de-finantare-pentru-modernizare-ce-lucrari-pot-fi-realizate-si-cat-trebuie-sa-plateasca-proprietarii-1924403022002026121523078550
+1. Blocurile vechi care pot primi finanțare pentru modernizare. Ce lucrări pot fi făcute și cât vor plăti proprietarii — Știrile ProTV. https://stirileprotv.ro/stiri/actualitate/blocurile-vechi-care-pot-primi-finantare-pentru-modernizare-ce-lucrari-pot-fi-facute-si-cat-vor-plati-proprietarii.html
 2. Veste bună pentru românii care locuiesc la bloc. Finanțare de peste 174 de milioane de euro pentru modernizare — Realitatea. https://www.realitatea.net/stiri/social/veste-buna-pentru-romanii-care-locuiesc-la-bloc-finantare-de-peste-174-de-milioane-de-euro-pentru-modernizare-kmjkrw
 3. Veste importantă pentru românii care locuiesc în blocuri vechi. Ce lucrări de modernizare pot fi finanțate și câți bani trebuie să plătească proprietarii — Știri pe surse. https://www.stiripesurse.ro/veste-importanta-pentru-romanii-care-locuiesc-in-blocuri-vechi-ce-lucrari-de-modernizare-pot-fi-finantate-si-cati-bani-trebuie-sa-plateasca-proprietarii_3946650
