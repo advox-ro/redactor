@@ -19,7 +19,7 @@ quiz: cass-indemnizatie-copil
 ### Legile au fost promulgate
 tip: text
 Președintele a promulgat marți, adică a semnat, cele două legi care scot contribuția la sănătate pentru părinții în concediu de creștere a copilului, pentru veteranii de război și pentru alte câteva grupuri.
-> „Președintele Nicușor Dan a promulgat marți cele două legi care elimină obligația de plată a contribuției de asigurări sociale de sănătate (CASS) pentru persoanele aflate în concediu de creștere a copilului și pentru veteranii de război.” [9]
+> „Persoanele aflate în concediu pentru creșterea copilului sau în concediu de acomodare, foștii deținuți politici, veteranii de război și personalul monahal al cultelor recunoscute nu vor mai plăti contribuția de asigurări sociale de sănătate (CASS), potrivit unor legi promulgate marți de președintele Nicușor Dan, scrie Agerpres.” [9]
 > „Persoanele care se află în concediu de creștere a copilului, foștii deținuți politici, veteranii de război și personalul monahal al cultelor recunoscute sunt scutiți de la plata contribuției la asigurările sociale de sănătate (CASS), potrivit unor legi promulgate marți de către președintele Nicușor Dan, informează Agerpres .” [10]
 
 ### Votul final al deputaților
@@ -68,7 +68,7 @@ tip: cronologie
 - Februarie 2027: prima plată fără reținere
 Președintele a semnat legile marți, la două săptămâni după vot. Scutirea se aplică indemnizației pentru ianuarie, care se plătește în februarie.
 > „Camera Deputaților a adoptat miercuri, 9 decembrie, proiectul de lege care elimină această obligație și în cazul persoanelor care se află în concediu de acomodare, după adopția unui copil.” [5]
-> „Președintele Nicușor Dan a promulgat marți cele două legi care elimină obligația de plată a contribuției de asigurări sociale de sănătate (CASS) pentru persoanele aflate în concediu de creștere a copilului și pentru veteranii de război.” [9]
+> „Persoanele aflate în concediu pentru creșterea copilului sau în concediu de acomodare, foștii deținuți politici, veteranii de război și personalul monahal al cultelor recunoscute nu vor mai plăti contribuția de asigurări sociale de sănătate (CASS), potrivit unor legi promulgate marți de președintele Nicușor Dan, scrie Agerpres.” [9]
 > „Potrivit proiectului adoptat miercuri, legea va intra în vigoare la trei zile de la publicarea în Monitorul Oficial, iar scutirea de la plata CASS se va aplica începând cu indemnizațiile aferente lunii ianuarie 2027.” [5]
 > „Cum indemnizațiile se plătesc pentru luna precedentă, primele plăți fără reținerea contribuției ar urma să ajungă la beneficiari în februarie 2027.” [4]
 
@@ -87,8 +87,7 @@ Sunt estimări pentru două legi diferite. Finanțele spun că nu s-a găsit de 
 ## Articol
 
 Președintele Nicușor Dan a promulgat marți cele două legi care scot contribuția la sănătate, numită CASS, pentru părinții în concediu de creștere a copilului sau în concediu de acomodare după o adopție, pentru veteranii, invalizii și văduvele de război, pentru foștii deținuți politici și alți persecutați, pentru revoluționari și pentru călugări și călugărițe. A promulga o lege înseamnă a o semna, ultimul pas înainte să fie publicată în Monitorul Oficial. Scutirea nu se aplică urmașilor veteranilor și ai celor persecutați politic.
-> „Președintele Nicușor Dan a promulgat marți cele două legi care elimină obligația de plată a contribuției de asigurări sociale de sănătate (CASS) pentru persoanele aflate în concediu de creștere a copilului și pentru veteranii de război.” [9]
-> „Cel de-al doilea act normativ elimină obligativitatea plății contribuției la sănătate pentru persoanele aflate în concediu pentru creșterea copilului, precum și pentru cele aflate în concediu de acomodare în urma adopției.” [9]
+> „Persoanele aflate în concediu pentru creșterea copilului sau în concediu de acomodare, foștii deținuți politici, veteranii de război și personalul monahal al cultelor recunoscute nu vor mai plăti contribuția de asigurări sociale de sănătate (CASS), potrivit unor legi promulgate marți de președintele Nicușor Dan, scrie Agerpres.” [9]
 > „Persoanele care se află în concediu de creștere a copilului, foștii deținuți politici, veteranii de război și personalul monahal al cultelor recunoscute sunt scutiți de la plata contribuției la asigurările sociale de sănătate (CASS), potrivit unor legi promulgate marți de către președintele Nicușor Dan, informează Agerpres .” [10]
 > „Lor li se adaugă persoanele ale căror drepturi sunt stabilite prin Decretul-lege nr. 118/1990 privind acordarea unor drepturi persoanelor persecutate din motive politice de dictatura instaurată cu începere de la 6 martie 1945” [10]
 > „De aceste prevederi nu beneficiază urmașii acestor categorii de persoane.” [10]
@@ -176,7 +175,7 @@ Un deputat care susține proiectele spune că nu e firesc ca mamele cu copii mic
 
 Senatul nu a votat proiectele: ele au trecut de Senat prin adoptare tacită, adică pentru că a expirat termenul în care trebuia să le dezbată. Camera Deputaților a dat votul final, iar președintele a promulgat legile. Legea pentru părinți intră în vigoare la trei zile după ce apare în Monitorul Oficial, iar scutirea se aplică indemnizațiilor pentru luna ianuarie 2027. Indemnizația se plătește pentru luna trecută, așa că prima plată fără reținere ar ajunge la părinți în februarie 2027.
 > „Cele două inițiative au primit anterior aviz favorabil în Comisia pentru muncă și protecție socială și au fost aprobate de Senat prin procedura adoptării tacite.” [6]
-> „Președintele Nicușor Dan a promulgat marți cele două legi care elimină obligația de plată a contribuției de asigurări sociale de sănătate (CASS) pentru persoanele aflate în concediu de creștere a copilului și pentru veteranii de război.” [9]
+> „Persoanele aflate în concediu pentru creșterea copilului sau în concediu de acomodare, foștii deținuți politici, veteranii de război și personalul monahal al cultelor recunoscute nu vor mai plăti contribuția de asigurări sociale de sănătate (CASS), potrivit unor legi promulgate marți de președintele Nicușor Dan, scrie Agerpres.” [9]
 > „Potrivit proiectului adoptat miercuri, legea va intra în vigoare la trei zile de la publicarea în Monitorul Oficial, iar scutirea de la plata CASS se va aplica începând cu indemnizațiile aferente lunii ianuarie 2027.” [5]
 > „Cum indemnizațiile se plătesc pentru luna precedentă, primele plăți fără reținerea contribuției ar urma să ajungă la beneficiari în februarie 2027.” [4]
 
@@ -192,5 +191,5 @@ Senatul nu a votat proiectele: ele au trecut de Senat prin adoptare tacită, adi
 6. Parlamentul a votat: părinții scapă de plata CASS pentru indemnizația de creștere a copilului. Legea va ajunge la promulgare — Realitatea. https://www.realitatea.net/stiri/social/parlamentul-a-votat-parintii-scapa-de-plata-cass-pentru-indemnizatia-de-crestere-a-copilului-legea-va-ajunge-la-promulgare-ecwhpr
 7. Deputații au adoptat eliminarea plății contribuției de sănătate pentru mamele aflate în concediu de creștere a copilului — Știrile ProTV. https://stirileprotv.ro/stiri/politic/deputatii-au-adoptat-eliminarea-platii-contributiei-de-sanatate-pentru-mamele-aflate-in-concediu-de-crestere-a-copilului.html
 8. Mamele nu mai plătesc CASS în concediul de creștere a copilului. Proiectul, adoptat cu 214 voturi pentru — Observator. https://observatornews.ro/politic/mamele-nu-mai-platesc-cass-in-concediul-de-crestere-a-copilului-proiectul-adoptat-cu-214-voturi-pentru-674977.html
-9. Președintele Nicușor Dan a promulgat legile privind eliminarea plății CASS pentru mame și veteranii de război — Digi24. https://www.digi24.ro/stiri/actualitate/politica/presedintele-nicusor-dan-a-promulgat-legile-privind-eliminarea-platii-cass-pentru-mame-si-veteranii-de-razboi-4091663
+9. Persoanele în concediu de creștere a copilului, foștii deținuți politici, monahii, scutiți de plata CASS. Legea a fost promulgată de Nicușor Dan — G4Media. https://www.g4media.ro/persoanele-in-concediu-de-crestere-a-copilului-fostii-detinuti-politici-monahii-scutiti-de-plata-cass-legea-a-fost-promulgata-de-nicusor-dan.html
 10. Nicușor Dan a promulgat eliminarea plății CASS pentru mame și veteranii de război — HotNews. https://hotnews.ro/nicusor-dan-a-promulgat-eliminarea-platii-cass-pentru-mame-si-veteranii-de-razboi-2440237
