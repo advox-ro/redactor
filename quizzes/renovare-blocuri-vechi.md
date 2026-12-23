@@ -37,7 +37,7 @@
 | type | single |
 | measures | tradeoff |
 | where | romania |
-| na | Nu locuiesc la bloc |
+| na | Nu am apartament la bloc |
 
 1. Da
 2. Probabil da
@@ -55,7 +55,7 @@
 | scale | Foarte greu … Foarte ușor |
 | na | Nu locuiesc la bloc |
 
-### În ultimii 5 ani, ai văzut în localitatea ta blocuri renovate cu bani publici?
+### În ultimii 5 ani, ai văzut în localitatea ta blocuri renovate pe dinafară?
 
 | id | blocuri-renovate-zona |
 |---|---|
@@ -69,7 +69,7 @@
 3. Niciunul
 4. Nu știu
 
-### Cât de multă încredere ai că primăria ta ar duce la capăt, fără probleme, renovarea unui bloc?
+### Cât de multă încredere ai că primăria ta ar duce la bun sfârșit renovarea unui bloc?
 
 | id | incredere-primarie |
 |---|---|

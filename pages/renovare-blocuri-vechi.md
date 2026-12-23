@@ -1,6 +1,6 @@
 ---
 title: Bani pentru blocurile vechi
-summary: Blocurile vechi pot fi renovate cu bani publici. În șase județe sunt peste 174 de milioane de euro, cu cereri până la 3 februarie 2027.
+summary: Blocurile vechi pot fi renovate cu bani publici. În șase județe sunt peste 174 de milioane de euro, de cerut până la 3 februarie 2027.
 tags: [locuință, bani, energie]
 date: 2026-12-22
 image:
@@ -23,24 +23,24 @@ tip: listă
 - Galați
 - Prahova
 - Mureș
-Aici sunt peste 174 de milioane de euro pentru renovarea blocurilor, prin programul Dezvoltare Durabilă și Tranziție Justă. Primăriile pot cere banii până la 3 februarie 2027.
+Aici sunt peste 174 de milioane de euro pentru renovarea blocurilor, prin programul Dezvoltare Durabilă și Tranziție Justă. Autoritățile locale pot cere banii până la 3 februarie 2027.
 > „Prin această inițiativă sunt puse la dispoziție peste 174 de milioane de euro pentru renovarea energetică a clădirilor rezidențiale din șase județe: Gorj, Hunedoara, Dolj, Galați, Prahova și Mureș.” [2]
 > „Cererile de finanțare pot fi depuse de autoritățile locale până la 3 februarie 2027, valoarea eligibilă a unui proiect fiind cuprinsă între 200.000 și 15 milioane de euro.” [1]
 
 ### Ce blocuri pot intra
 tip: listă
 - Construite până la sfârșitul anului 2000
-- Nu sunt în clasa I sau II de risc seismic
+- Nu sunt în clasa I sau II de risc la cutremur
 - Cel puțin 20% din apartamente au oameni vulnerabili
 - Îndeplinesc anumite criterii de consum de energie
-Acestea sunt condițiile programului din cele șase județe. Oamenii vulnerabili sunt cei cu greutăți sociale.
+Acestea sunt condițiile programului din cele șase județe. Oamenii vulnerabili sunt cei cu greutăți sociale. Pentru întărirea blocurilor la cutremur sunt alte programe.
 > „Pentru a beneficia de finanțare prin acest program, blocurile trebuie să fi fost construite până la sfârșitul anului 2000 și să nu fie încadrate în clasele I sau II de risc seismic.” [3]
 > „Totodată, printre condițiile de eligibilitate se numără existența unor persoane vulnerabile social în cel puțin 20% dintre apartamentele imobilului, precum și îndeplinirea anumitor criterii de performanță energetică.” [3]
 
-### Aproape tot costul e acoperit
+### Bani care nu se dau înapoi
 tip: parte
 - 98%
-din cheltuielile care intră în program sunt bani care nu trebuie dați înapoi. Restul îl pune primăria care cere banii.
+din cheltuielile acceptate în program sunt bani care nu trebuie dați înapoi. Restul îl pune autoritatea locală care cere banii. Articolele nu spun cât plătesc proprietarii în acest program.
 > „Finanțarea nerambursabilă acoperă 98% din valoarea cheltuielilor eligibile, contribuția minimă de 2% revenind autorității locale care accesează fondurile.” [1]
 
 ### Nu doar pereții
@@ -57,19 +57,20 @@ Renovarea pentru energie nu înseamnă și întărirea blocului la cutremur. Pen
 > „Este important de precizat însă că reabilitarea energetică nu echivalează cu consolidarea seismică, pentru aceasta din urmă existând programe și condiții de finanțare distincte.” [1]
 
 ### Cât plătește proprietarul, la București
-tip: cifră
+tip: parte
 - 10%
-din costul lucrărilor plătesc proprietarii în programele sectoarelor 1 și 2. Restul vine de la primărie, iar proprietarii dau banii înapoi în rate, pe zece ani, după lucrări.
+din costul lucrărilor plătesc proprietarii în programele Sectorului 1, iar restul îl pune primăria. Proprietarii dau partea lor înapoi în rate, pe zece ani, după lucrări. Și în Sectorul 2 partea lor e de până la 10%, iar unii oameni pot fi scutiți.
 > „În Sectorul 1 al Capitalei, spre exemplu, programele locale de reabilitare termică și modernizare a lifturilor prevăd o contribuție a proprietarilor de 10% din valoarea lucrărilor, diferența fiind acoperită din bugetul local.” [3]
 > „Sumele datorate sunt recuperate de primărie după finalizarea lucrărilor, eșalonat, pe parcursul a zece ani.” [3]
-> „O contribuție de 10% este prevăzută și în cadrul programului local din Sectorul 2, unde anumite categorii de pensionari, persoane cu venituri reduse și persoane cu dizabilități pot beneficia de scutiri.” [3]
+> „Un mecanism asemănător este prevăzut și în Sectorul 2, unde contribuția proprietarilor poate ajunge la 10%.” [2]
+> „Există însă posibilitatea acordării unor scutiri pentru anumite categorii de persoane, printre care pensionarii cu venituri reduse și persoanele cu dizabilități, în condițiile stabilite de programul local.” [2]
 
 ### Un exemplu de calcul
 tip: listă
 - Lucrările pentru un apartament: 40.000 de lei
 - Partea proprietarului, 10%: 4.000 de lei
 - Pe an, în rate pe zece ani: 400 de lei
-E doar un exemplu. Costul adevărat depinde de lucrări, de mărimea apartamentului și de regulile primăriei.
+E doar un exemplu. Costul adevărat depinde de lucrări, de partea din bloc a fiecărui proprietar și de regulile programului.
 > „Concret, dacă valoarea lucrărilor aferente cotei de proprietate a unui apartament este de 40.000 de lei, o contribuție de 10% ar însemna 4.000 de lei.” [1]
 > „În cazul eșalonării acestei sume pe o perioadă de zece ani, proprietarul ar avea de achitat 400 de lei anual.” [1]
 > „Este important de reținut că acesta este un exemplu de calcul, nu un tarif aplicabil tuturor apartamentelor.” [2]
@@ -95,22 +96,22 @@ Oamenii care locuiesc în blocuri construite acum câteva decenii pot primi bani
 
 ### Programul din șase județe
 
-Unul dintre programele deschise acum se numește Dezvoltare Durabilă și Tranziție Justă. Prin el sunt peste 174 de milioane de euro pentru renovarea blocurilor din Gorj, Hunedoara, Dolj, Galați, Prahova și Mureș. Banii nu îi cer locatarii, ci primăriile, până la 3 februarie 2027. Un proiect poate avea între 200.000 de euro și 15 milioane de euro.
+Unul dintre programele deschise acum se numește Dezvoltare Durabilă și Tranziție Justă. Prin el sunt peste 174 de milioane de euro pentru renovarea blocurilor din Gorj, Hunedoara, Dolj, Galați, Prahova și Mureș. Banii nu îi cer locatarii, ci autoritățile locale, până la 3 februarie 2027. Banii din acest program merg doar în aceste șase județe. Un proiect poate avea între 200.000 de euro și 15 milioane de euro.
 > „Prin această inițiativă sunt puse la dispoziție peste 174 de milioane de euro pentru renovarea energetică a clădirilor rezidențiale din șase județe: Gorj, Hunedoara, Dolj, Galați, Prahova și Mureș.” [2]
 > „Autoritățile locale pot transmite solicitările de finanțare până la data de 3 februarie 2027. Valoarea proiectelor eligibile trebuie să se situeze între 200.000 de euro și 15 milioane de euro.” [2]
 
 [card: Bani pentru blocuri din șase județe]
 
-Fiecare județ are partea lui. Doljului îi revin aproximativ 34,2 milioane de euro, iar Gorjului aproape 34 de milioane de euro, după Agenția pentru Dezvoltare Regională Sud-Vest Oltenia, instituția care se ocupă de fondurile europene din acea regiune.
+Fiecare județ are partea lui. Doljului îi revin aproximativ 34,2 milioane de euro, iar Gorjului aproape 34 de milioane de euro, după Agenția pentru Dezvoltare Regională Sud-Vest Oltenia.
 > „De exemplu, Doljului îi revin aproximativ 34,2 milioane de euro, în timp ce pentru județul Gorj este prevăzut un buget de aproape 34 de milioane de euro, potrivit informațiilor prezentate de Agenția pentru Dezvoltare Regională Sud-Vest Oltenia.” [2]
 
-Nu orice bloc poate intra. Trebuie să fi fost construit până la sfârșitul anului 2000 și să nu fie în clasele I sau II de risc seismic. În cel puțin 20% dintre apartamente trebuie să locuiască oameni cu greutăți sociale, iar blocul trebuie să îndeplinească anumite criterii legate de consumul de energie.
+Nu orice bloc poate intra. Trebuie să fi fost construit până la sfârșitul anului 2000 și să nu fie în clasele I sau II de risc seismic, adică de risc la cutremur. În cel puțin 20% dintre apartamente trebuie să locuiască oameni cu greutăți sociale, iar blocul trebuie să îndeplinească anumite criterii legate de consumul de energie.
 > „Pentru a beneficia de finanțare prin acest program, blocurile trebuie să fi fost construite până la sfârșitul anului 2000 și să nu fie încadrate în clasele I sau II de risc seismic.” [3]
 > „Totodată, printre condițiile de eligibilitate se numără existența unor persoane vulnerabile social în cel puțin 20% dintre apartamentele imobilului, precum și îndeplinirea anumitor criterii de performanță energetică.” [3]
 
 [card: Ce blocuri pot intra]
 
-Programul plătește 98% din cheltuielile care intră în el, cu bani care nu trebuie dați înapoi. Restul de 2% îl pune primăria care cere banii.
+Programul plătește 98% din cheltuielile care intră în el, cu bani care nu trebuie dați înapoi. Restul, de cel puțin 2%, îl pune autoritatea locală care cere banii. Articolele nu spun cât au de plătit proprietarii în acest program.
 > „Finanțarea nerambursabilă acoperă 98% din valoarea cheltuielilor eligibile, contribuția minimă de 2% revenind autorității locale care accesează fondurile.” [1]
 
 ### Ce se poate face
@@ -122,17 +123,19 @@ Renovarea unui bloc vechi înseamnă mai mult decât un strat de izolație pe pe
 
 [card: Nu doar pereții]
 
-Astfel, blocul consumă mai puțină energie, iar facturile proprietarilor pot scădea. Renovarea pentru energie nu înseamnă însă și întărirea blocului împotriva cutremurelor. Pentru asta există alte programe, cu alte condiții.
+Astfel, blocul poate consuma mai puțină energie, iar facturile proprietarilor pot scădea. Renovarea pentru energie nu înseamnă însă și întărirea blocului împotriva cutremurelor. Pentru asta există alte programe, cu alte condiții.
 > „În plus, reducerea consumului energetic poate avea efecte pozitive asupra facturilor achitate de proprietari.” [2]
 > „Trebuie făcută însă o distincție importantă: reabilitarea energetică nu înseamnă consolidare împotriva cutremurelor. Lucrările de consolidare seismică sunt finanțate prin programe separate, cu alte criterii și proceduri.” [2]
 
 ### Cât plătesc proprietarii
 
-Partea proprietarilor nu e aceeași peste tot. Ea depinde de unde vin banii și de ce hotărăsc primăriile. În București, Sectorul 1 are programe pentru izolarea blocurilor și pentru lifturi în care proprietarii plătesc 10% din costul lucrărilor, iar restul vine din bugetul primăriei. Proprietarii dau înapoi partea lor după terminarea lucrărilor, în rate, pe zece ani. Și Sectorul 2 cere 10%, dar unii pensionari, oameni cu venituri mici și persoane cu dizabilități pot fi scutiți.
+Partea proprietarilor nu e aceeași peste tot. Ea depinde de unde vin banii și de ce hotărăsc primăriile. În București, Sectorul 1 are programe pentru izolarea blocurilor și pentru lifturi în care proprietarii plătesc 10% din costul lucrărilor, iar restul vine din bugetul primăriei. Primăria recuperează partea proprietarilor după terminarea lucrărilor, în rate, pe zece ani. Și Sectorul 2 are un program asemănător, în care unii oameni pot fi scutiți. News.ro scrie că partea proprietarilor e acolo de 10%, iar scutirile sunt pentru unii pensionari, pentru oameni cu venituri mici și pentru persoane cu dizabilități. Realitatea scrie că partea poate ajunge la 10%, iar scutirile sunt pentru pensionarii cu venituri mici și persoanele cu dizabilități.
 > „Contribuția financiară a proprietarilor diferă în funcție de sursa fondurilor și de hotărârile adoptate de autoritățile locale.” [3]
 > „În Sectorul 1 al Capitalei, spre exemplu, programele locale de reabilitare termică și modernizare a lifturilor prevăd o contribuție a proprietarilor de 10% din valoarea lucrărilor, diferența fiind acoperită din bugetul local.” [3]
 > „Sumele datorate sunt recuperate de primărie după finalizarea lucrărilor, eșalonat, pe parcursul a zece ani.” [3]
 > „O contribuție de 10% este prevăzută și în cadrul programului local din Sectorul 2, unde anumite categorii de pensionari, persoane cu venituri reduse și persoane cu dizabilități pot beneficia de scutiri.” [3]
+> „Un mecanism asemănător este prevăzut și în Sectorul 2, unde contribuția proprietarilor poate ajunge la 10%.” [2]
+> „Există însă posibilitatea acordării unor scutiri pentru anumite categorii de persoane, printre care pensionarii cu venituri reduse și persoanele cu dizabilități, în condițiile stabilite de programul local.” [2]
 
 [card: Cât plătește proprietarul, la București]
 
