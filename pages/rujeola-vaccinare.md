@@ -51,7 +51,7 @@ Un copil mai mic de un an e prea mic pentru vaccin.
 ### Mulți medici de familie nu fac vaccinul
 tip: cifră
 - 40%
-dintre medicii de familie din România, aproximativ, nu oferă vaccinul împotriva rujeolei, spune președinta asociației medicilor de familie din București. Motivul principal sunt hârtiile, apoi lipsa de experiență și de sprijin.
+dintre medicii de familie din România nu oferă vaccinul împotriva rujeolei, estimează președinta asociației medicilor de familie din București. Motivul principal sunt hârtiile, apoi lipsa de experiență și de sprijin.
 > „În prezent, aproximativ 40% dintre medicii de familie din România nu oferă vaccinul împotriva rujeolei, în principal din cauza obstacolelor birocratice, dar și a lipsei de experiență și sprijin, potrivit Sandrei Alexiu, președinta Asociației Medicilor de Familie București.” [2]
 
 ### Ce spun ministerul și medicii
