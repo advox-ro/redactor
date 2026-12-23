@@ -1,6 +1,6 @@
 ---
 title: Atacuri informatice în 2026
-summary: Peste 30.000 de incidente informatice au fost înregistrate în primele nouă luni din 2026. Quizul întreabă despre conturile și fișierele tale.
+summary: Peste 30.000 de incidente informatice au fost înregistrate în primele nouă luni din 2026. Quizul întreabă de conturile și fișierele tale.
 tags: [siguranță, tehnologie]
 date: 2026-12-22
 stat: { value: "30.000", label: "de incidente informatice, și peste, a înregistrat autoritatea statului pentru securitate cibernetică (DNSC) până în septembrie 2026", quote: "La nivel național, până în septembrie 2026, DNSC înregistrase peste 30.000 de incidente de securitate cibernetică, față de 13.739 pe parcursul întregului an 2025.", source: 1 }
