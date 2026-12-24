@@ -5,10 +5,10 @@ tags: [siguranță, servicii publice]
 date: 2026-12-23
 image:
   src: /photos/ro-alert-cinci-niveluri.jpg
-  alt: Un mesaj de alertă de probă pe ecranul unui telefon, în Germania
-  credit: Bundesamt für Bevölkerungsschutz und Katastrophenhilfe
-  license: Public domain
-  url: https://commons.wikimedia.org/wiki/File:Cell_broadcast_zum_bundesweiten_Warntag_2022.jpg
+  alt: O antenă de telefonie mobilă, noaptea, deasupra unei păduri
+  credit: Kevin Kandlbinder
+  license: CC BY-SA 4.0
+  url: https://commons.wikimedia.org/wiki/File:Cell_Tower_at_night.jpg
   illustrative: true
 quiz: ro-alert-cinci-niveluri
 ---
