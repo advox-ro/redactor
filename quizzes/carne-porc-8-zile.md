@@ -95,7 +95,7 @@
 | scale | Deloc util … Foarte util |
 | na | Nu cumpăr carne de porc |
 
-### Dacă pe un produs din carne de porc ai vedea o bulină roșie, care arată că e făcut din carne congelată, ce ai face cel mai probabil?
+### Dacă pe carnea de porc pe care vrei s-o cumperi ai vedea o bulină roșie, semn că a fost congelată înainte, ce ai face cel mai probabil?
 
 | id | bulina-rosie |
 |---|---|
@@ -104,8 +104,9 @@
 | where | romania |
 | na | Nu cumpăr carne de porc |
 
-1. L-aș cumpăra la fel
-2. L-aș cumpăra doar dacă e mai ieftin
-3. Aș căuta un produs cu bulină verde
-4. Nu l-aș cumpăra
-5. Nu știu
+1. Aș cumpăra-o la fel
+2. Aș cumpăra-o doar dacă e mai ieftină
+3. Aș alege altă carne, care n-a fost congelată
+4. N-aș mai cumpăra carne de porc atunci
+5. Altceva
+6. Nu știu
