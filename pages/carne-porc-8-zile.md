@@ -20,10 +20,10 @@ tip: cronologie
 - 11 decembrie: instanța suspendă regula celor opt zile
 - 19 decembrie: data la care ar fi intrat în vigoare
 - Acum: un proiect nou, pus în dezbatere
-Regula veche, care limita la opt zile vânzarea cărnii proaspete de porc, a fost oprită de Curtea de Apel București până la o decizie finală. Comercianții avertizaseră că ar putea fi greu de găsit carne de sărbători. Acum Ministerul Agriculturii propune alte reguli.
+Regula veche, care limita la opt zile vânzarea cărnii proaspete de porc, a fost oprită de Curtea de Apel București până la o decizie finală. Asociațiile magazinelor avertizaseră că regula ar putea afecta aprovizionarea în perioada cu cea mai mare cerere. Acum Ministerul Agriculturii propune alte reguli.
 > „Noua reglementare vine după ce Curtea de Apel București a admis, pe 11 decembrie, cererile formulate de Asociația Română a Cărnii și Abatorul Periș privind suspendarea ordinului care introducea reguli mai stricte pentru comercializarea cărnii de porc.” [1]
 > „Actul normativ urma să intre în vigoare pe 19 decembrie, însă aplicarea sa a fost suspendată până la pronunțarea unei soluții pe fond.” [1]
-> „Reprezentanții acestora avertizaseră că aplicarea ordinului ar putea afecta aprovizionarea magazinelor în perioada Sărbătorilor.” [4]
+> „Asociația Națională a Comercianților Mici și Mijlocii din România (ANCMMR) și Asociația Marilor Rețele Comerciale din România (AMRCR) susțin că noua regulă este aproape imposibil de respectat și că ar putea afecta aprovizionarea magazinelor tocmai în perioada cu cea mai mare cerere.” [4]
 > „Ministerul Agriculturii a publicat în transparență decizională noul proiect de ordin privind comercializarea cărnii de porc, după ce reglementarea anterioară a fost suspendată în instanță.” [1]
 
 ### Data tăierii, pe etichetă
@@ -73,12 +73,12 @@ tip: cronologie
 - Până la 15 ianuarie 2027: propuneri
 - Apoi: discuții cu fermierii, fabricile și magazinele
 - Apoi: proiectul merge la Comisia Europeană
-- În cel mult 30 de zile după publicare: regulile ar intra în vigoare
+- La final: publicarea în Monitorul Oficial
 Regulile s-ar aplica doar după ce sunt publicate în Monitorul Oficial, unde apar legile și ordinele.
 > „Ministerul Agriculturii invită organizațiile fermierilor, reprezentanții industriei alimentare, ai comercianților și ai celorlalte părți interesate să transmită observații și propuneri până la data de 15 ianuarie 2027.” [1]
 > „După această dată vor demara consultările tehnice aplicate cu toți actorii implicați pe lanțul de producție, procesare și comercializare, pentru a ne asigura că actul normativ răspunde atât exigențelor de siguranță alimentară, cât și realităților din piață” [1]
 > „După finalizarea consultărilor și integrarea propunerilor agreate, proiectul de ordin va fi transmis Comisiei Europene spre notificare și avizare, în conformitate cu legislația europeană aplicabilă, înainte de publicarea în Monitorul Oficial.” [1]
-> „Prevederile ar urma să intre în vigoare în termen de 30 de zile de la publicarea ordinului în Monitorul Oficial.” [4]
+> „Noile prevederi vor putea intra în vigoare după parcurgerea etapelor legale și publicarea actului normativ în Monitorul Oficial al României.” [3]
 
 ## Articol
 
@@ -86,10 +86,10 @@ Ministerul Agriculturii propune reguli noi pentru vânzarea cărnii de porc. Le-
 > „Proiectul de ordin a fost elaborat în comun de Ministerul Agriculturii și Dezvoltării Rurale (MADR), Autoritatea Națională Sanitară Veterinară și pentru Siguranța Alimentelor (ANSVSA) și Autoritatea Națională pentru Protecția Consumatorilor (ANPC).” [1]
 > „Ministerul Agriculturii a publicat în transparență decizională noul proiect de ordin privind comercializarea cărnii de porc, după ce reglementarea anterioară a fost suspendată în instanță.” [1]
 
-Proiectul vine după ce Curtea de Apel București a suspendat, pe 11 decembrie, regula care limita la opt zile de la tăiere vânzarea cărnii proaspete de porc. Regula ar fi trebuit să se aplice din 19 decembrie, iar comercianții avertizaseră că ar putea fi greu de găsit carne de sărbători. Suspendarea ține până la o decizie finală. Instanța a spus că statul nu a arătat o bază științifică suficientă pentru acest termen și că regula risca să îngrădească fără motiv circulația mărfurilor în Uniunea Europeană.
+Proiectul vine după ce Curtea de Apel București a suspendat, pe 11 decembrie, regula care limita la opt zile de la tăiere vânzarea cărnii proaspete de porc. Regula ar fi trebuit să se aplice din 19 decembrie, iar asociațiile magazinelor avertizaseră că ar putea afecta aprovizionarea tocmai în perioada cu cea mai mare cerere. Suspendarea ține până la o decizie finală. Instanța a spus că statul nu a arătat o bază științifică suficientă pentru acest termen și că regula risca să îngrădească fără motiv circulația mărfurilor în Uniunea Europeană.
 > „Noua reglementare vine după ce Curtea de Apel București a admis, pe 11 decembrie, cererile formulate de Asociația Română a Cărnii și Abatorul Periș privind suspendarea ordinului care introducea reguli mai stricte pentru comercializarea cărnii de porc.” [1]
 > „Actul normativ urma să intre în vigoare pe 19 decembrie, însă aplicarea sa a fost suspendată până la pronunțarea unei soluții pe fond.” [1]
-> „Reprezentanții acestora avertizaseră că aplicarea ordinului ar putea afecta aprovizionarea magazinelor în perioada Sărbătorilor.” [4]
+> „Asociația Națională a Comercianților Mici și Mijlocii din România (ANCMMR) și Asociația Marilor Rețele Comerciale din România (AMRCR) susțin că noua regulă este aproape imposibil de respectat și că ar putea afecta aprovizionarea magazinelor tocmai în perioada cu cea mai mare cerere.” [4]
 > „În motivarea deciziei, instanța a apreciat că limitarea la opt zile a termenului de comercializare a cărnii de porc nu avea o fundamentare științifică obiectivă suficientă și prezenta riscul restrângerii nejustificate a liberei circulații a mărfurilor în Uniunea Europeană.” [1]
 
 [card: Un proiect nou, după instanță]
@@ -120,9 +120,6 @@ Regula suspendată spunea că, la opt zile de la tăiere, carnea proaspătă nu 
 
 [card: Peste opt zile, doar cu analize]
 
-Proiectul mai spune că data până la care e bună carnea nu se poate schimba, iar carnea nu poate fi prezentată ca mai proaspătă decât e.
-> „Autoritățile propun și interzicerea modificării datei-limită de consum, precum și a practicilor prin care carnea ar putea fi prezentată drept mai proaspătă decât este în realitate.” [4]
-
 Carnea n-ar mai putea fi scoasă din ambalajele sigilate ca să fie reambalată sau vândută neambalată, cu excepția firmelor care arată cu documente că produsul rămâne sigur. Carnea s-ar putea dezgheța doar în spații autorizate, cu aparate care urmăresc temperatura, și n-ar mai putea fi congelată din nou.
 > „Documentul prevede interzicerea desfacerii ambalajelor sigilate și a scoaterii produselor din acestea pentru reambalare sau vânzare vrac.” [3]
 > „Există însă o excepție pentru operatorii care pot demonstra, prin documente verificabile, că produsele își păstrează siguranța alimentară și calitatea declarată pe întreaga perioadă de comercializare.” [3]
@@ -145,11 +142,11 @@ Articolele despre proiectul nou nu au încă reacția producătorilor sau a maga
 
 ### Ce urmează
 
-Până la 15 ianuarie 2027, cei interesați pot trimite propuneri. Apoi ministerul discută cu fermierii, cu fabricile și cu magazinele. Proiectul trebuie trimis și Comisiei Europene înainte să fie publicat în Monitorul Oficial. Regulile ar intra în vigoare în cel mult 30 de zile după publicare.
+Până la 15 ianuarie 2027, cei interesați pot trimite propuneri. Apoi ministerul discută cu fermierii, cu fabricile și cu magazinele. Proiectul trebuie trimis și Comisiei Europene înainte să fie publicat în Monitorul Oficial. Regulile ar putea intra în vigoare doar după publicare.
 > „Ministerul Agriculturii invită organizațiile fermierilor, reprezentanții industriei alimentare, ai comercianților și ai celorlalte părți interesate să transmită observații și propuneri până la data de 15 ianuarie 2027.” [1]
 > „După această dată vor demara consultările tehnice aplicate cu toți actorii implicați pe lanțul de producție, procesare și comercializare, pentru a ne asigura că actul normativ răspunde atât exigențelor de siguranță alimentară, cât și realităților din piață” [1]
 > „După finalizarea consultărilor și integrarea propunerilor agreate, proiectul de ordin va fi transmis Comisiei Europene spre notificare și avizare, în conformitate cu legislația europeană aplicabilă, înainte de publicarea în Monitorul Oficial.” [1]
-> „Prevederile ar urma să intre în vigoare în termen de 30 de zile de la publicarea ordinului în Monitorul Oficial.” [4]
+> „Noile prevederi vor putea intra în vigoare după parcurgerea etapelor legale și publicarea actului normativ în Monitorul Oficial al României.” [3]
 
 [card: Nu se aplică încă]
 
@@ -158,5 +155,5 @@ Până la 15 ianuarie 2027, cei interesați pot trimite propuneri. Apoi minister
 1. Noi reguli pentru comercializarea cărnii de porc: buline roșii și verzi pe etichete și afișarea obligatorie a datei sacrificării — Digi24. https://www.digi24.ro/stiri/economie/noi-reguli-pentru-comercializarea-carnii-de-porc-buline-rosii-si-verzi-pe-etichete-si-afisarea-obligatorie-a-datei-sacrificarii-4093119
 2. Ministerul Agriculturii anunță noi reguli pentru vânzarea cărnii de porc: data sacrificării și buline colorate pentru produsele decongelate — Economedia. https://economedia.ro/ministerul-agriculturii-anunta-noi-reguli-pentru-vanzarea-carnii-de-porc-data-sacrificarii-si-buline-colorate-pentru-produsele-decongelate.html
 3. Noi reguli pentru vânzarea cărnii de porc în România: data sacrificării va trebui afișată obligatoriu, iar etichetele vor avea buline roșii și verzi — Realitatea. https://www.realitatea.net/stiri/social/noi-reguli-pentru-vanzarea-carnii-de-porc-in-romania-data-sacrificarii-va-trebui-afisata-obligatoriu-iar-etichetele-vor-avea-buline-rosii-si-verzi-bkblmk
-4. Ministerul Agriculturii schimbă regulile pentru vânzarea cărnii de porc. Buline colorate și data sacrificării pe etichetă — Cotidianul. https://www.cotidianul.ro/ministerul-agriculturii-schimba-regulile-pentru-vanzarea-carnii-de-porc-buline-colorate-si-data-sacrificarii-pe-eticheta/
+4. Carnea de porc ar putea fi mai greu de găsit de Crăciun. Comercianții spun că termenul de 8 zile de la sacrificare, impus de stat, e imposibil de respectat — Spotmedia. https://spotmedia.ro/stiri/social/carnea-de-porc-ar-putea-fi-mai-greu-de-gasit-de-craciun-comerciantii-spun-ca-termenul-de-8-zile-de-la-sacrificare-impus-de-stat-e-imposibil-de-respectat
 5. Curtea de Apel București explică de ce a suspendat ordinul privind comercializarea cărnii de porc: lipsa unei justificări științifice pentru termenul de opt zile — Adevărul. https://adevarul.ro/stiri-interne/evenimente/curtea-de-apel-bucuresti-explica-de-ce-a-2580954.html
