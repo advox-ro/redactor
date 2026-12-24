@@ -1,11 +1,12 @@
-### Cât de mulțumit(ă) ai fost de ultimul ITP pe care l-ai făcut unei mașini?
+### Cât de mulțumit(ă) ai fost de ultimul ITP pe care l-ai făcut unei mașini, în ultimii 2 ani?
 
 | id | ultimul-itp |
 |---|---|
 | type | scale |
 | measures | satisfaction |
 | scale | Deloc mulțumit(ă) … Foarte mulțumit(ă) |
-| na | Nu am făcut niciodată ITP unei mașini |
+| na | Nu am făcut ITP unei mașini în ultimii 2 ani |
+| outlook | 1: -1, 2: -0.5, 3: 0, 4: 0.5, 5: 1 |
 
 ### Câtă încredere ai că ITP-ul arată starea reală a unei mașini?
 
@@ -14,8 +15,9 @@
 | type | scale |
 | measures | trust |
 | scale | Deloc … Foarte multă |
+| outlook | 1: -1, 2: -0.5, 3: 0, 4: 0.5, 5: 1 |
 
-### Ai cumpărat vreodată o mașină la mâna a doua și ai aflat apoi că îi fusese dat înapoi kilometrajul?
+### Ultima mașină la mâna a doua pe care ai cumpărat-o avea kilometrajul dat înapoi?
 
 | id | kilometraj-dat-inapoi |
 |---|---|
@@ -34,6 +36,7 @@
 | type | scale |
 | measures | priority |
 | scale | Deloc important … Foarte important |
+| na | Nu aș cumpăra o mașină la mâna a doua |
 
 ### Cât de mult ești de acord ca toate mașinile mai vechi de 10 ani să facă ITP în fiecare an?
 
