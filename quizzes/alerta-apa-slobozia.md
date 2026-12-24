@@ -36,7 +36,7 @@
 | na | Locuința mea nu e legată la canalizare |
 | outlook | 1: -1, 2: -0.5, 3: 0, 4: 0.5, 5: 1 |
 
-### Câtă încredere ai în firma care îți aduce apa la robinet?
+### Câtă încredere ai în firma sau serviciul care îți aduce apa la robinet?
 
 | id | incredere-operator |
 |---|---|
@@ -57,8 +57,9 @@
 | na | Nu am apă de la rețea |
 
 1. Aș cumpăra apă îmbuteliată
-2. Aș lua apă de la o fântână sau un izvor
+2. Aș lua apă dintr-o fântână
 3. Aș folosi apa pe care o țin deja de rezervă
 4. Aș merge la rude sau prieteni
 5. Aș aștepta apa adusă de autorități
 6. Altceva
+7. Nu știu

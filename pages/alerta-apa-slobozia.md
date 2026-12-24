@@ -1,10 +1,10 @@
 ---
 title: Alertă la apă în Slobozia
-summary: Slobozia și patru comune din jur sunt în stare de alertă 30 de zile, ca apa și canalizarea să meargă în continuare.
+summary: Slobozia și patru comune din județ sunt în stare de alertă 30 de zile, ca apa și canalizarea să meargă în continuare.
 tags: [servicii publice, sănătate, județ]
 counties: [IL]
 date: 2026-12-24
-stat: { value: "30 de zile", label: "durează starea de alertă din Slobozia și din patru comune din jur", quote: "Comitetul Județean pentru Situații de Urgență (CJSU) Ialomița a declarat stare de alertă pentru 30 de zile în municipiul Slobozia și în patru comune din județ", source: 1 }
+stat: { value: "30 de zile", label: "durează starea de alertă din Slobozia și din patru comune din județ", quote: "Comitetul Județean pentru Situații de Urgență (CJSU) Ialomița a declarat stare de alertă pentru 30 de zile în municipiul Slobozia și în patru comune din județ", source: 1 }
 image:
   src: /photos/alerta-apa-slobozia.jpg
   alt: Un pahar umplut cu apă de la robinetul unei chiuvete
@@ -17,7 +17,7 @@ quiz: alerta-apa-slobozia
 
 ## Carduri
 
-### Apa curge în continuare
+### Starea de alertă nu oprește apa
 tip: text
 Starea de alertă nu înseamnă că apa se oprește. Firma care aduce apa și duce apa folosită, Urban SA, trebuie să le țină pe amândouă în funcțiune. Scopul e ca oamenii și natura să nu fie puse în pericol.
 > „SC URBAN SA va asigura continuitatea serviciilor publice de alimentare cu apă potabilă, canalizare și epurare a apelor uzate, exclusiv în scopul prevenirii riscurilor asupra populației și mediului.” [1]
@@ -35,12 +35,13 @@ Se aplică și în satele care țin de aceste comune.
 
 ### Cum s-a ajuns aici
 tip: cronologie
-- August: autorizația de mediu a firmei e suspendată
+- 20 august: primele măsuri, după suspendarea autorizației
 - 22 decembrie: o hotărâre a instanței
 - 23 decembrie: începe starea de alertă
-Autorizația de mediu e actul prin care autoritățile de mediu îi dau voie firmei să lucreze. Prefectura spune că decizia vine după hotărârea instanței din 22 decembrie. Unele publicații scriu că autorizația era suspendată încă din august.
+Autorizația de mediu e actul prin care autoritățile de mediu îi dau voie firmei să lucreze. Prefectura spune că decizia de acum vine după hotărârea instanței din 22 decembrie. G4Media scrie că autorizația era suspendată din august, pentru că firma nu făcuse tot ce i se ceruse după controale.
 > „Decizia a fost adoptată în contextul suspendării autorizației de mediu a operatorului SC URBAN SA, în urma unei hotărâri judecătorești din 22 decembrie 2026, precum și al riscurilor generate de posibila întrerupere a serviciilor publice de alimentare cu apă potabilă, canalizare și epurare a apelor uzate.” [1]
 > „Autorizația de mediu a operatorului Urban SA a fost suspendată în luna august, după ce autoritățile de mediu au constatat că mai multe măsuri impuse în urma controalelor nu fuseseră îndeplinite integral.” [3]
+> „Totodată, prin Hotărârea nr. 32, adoptată miercuri de CJSU Ialomița, s-a decis menținerea măsurilor dispuse pe 20 august 2026, în vederea diminuării efectelor suspendării autorizației de mediu a operatorului.” [2]
 > „Măsura a intrat în vigoare pe 23 decembrie și vizează municipiul Slobozia și comunele Scânteia, Ciulnița, Cosâmbești și Mărculești, inclusiv satele aparținătoare.” [2]
 
 ### Ce trebuie reparat
@@ -52,13 +53,13 @@ Stația de epurare e locul unde se curăță apa folosită înainte să ajungă 
 
 ### Ce urmează
 tip: text
-Starea de alertă ține 30 de zile. În acest timp, firma face reparațiile, iar Consiliul Local Slobozia are un plan ca apa și canalizarea să meargă mai bine.
+Starea de alertă ține 30 de zile. Firma trebuie să aplice un plan de urgență pentru reparații, iar Consiliul Local Slobozia are un plan ca apa și canalizarea să meargă mai bine.
 > „Comitetul Județean pentru Situații de Urgență (CJSU) Ialomița a declarat stare de alertă pentru 30 de zile în municipiul Slobozia și în patru comune din județ” [1]
 > „La rândul său, Consiliul Local Slobozia va pune în aplicare măsurile din planul de intervenție destinat îmbunătățirii indicatorilor de performanță ai serviciului public de alimentare cu apă și canalizare.” [3]
 
 ## Articol
 
-Din 23 decembrie, Slobozia și patru comune din jur sunt în stare de alertă pentru 30 de zile. A hotărât-o Comitetul Județean pentru Situații de Urgență Ialomița, grupul de instituții care conduce județul în situații grele.
+Din 23 decembrie, Slobozia și patru comune din județ sunt în stare de alertă pentru 30 de zile. A hotărât-o Comitetul Județean pentru Situații de Urgență Ialomița, grupul de instituții din județ care coordonează răspunsul în situații de urgență.
 > „Comitetul Județean pentru Situații de Urgență (CJSU) Ialomița a declarat stare de alertă pentru 30 de zile în municipiul Slobozia și în patru comune din județ” [1]
 > „Măsura a intrat în vigoare pe 23 decembrie și vizează municipiul Slobozia și comunele Scânteia, Ciulnița, Cosâmbești și Mărculești, inclusiv satele aparținătoare.” [2]
 
@@ -69,12 +70,13 @@ Starea de alertă privește municipiul Slobozia și comunele Scânteia, Ciulniț
 
 ### De ce
 
-Firma de apă și canalizare a zonei, Urban SA, are probleme cu autorizația de mediu, actul prin care autoritățile de mediu îi dau voie să lucreze. Prefectura Ialomița spune că starea de alertă vine după o hotărâre a instanței din 22 decembrie și după riscul ca apa, canalizarea și curățarea apei folosite să se oprească.
+Firmei de apă și canalizare a zonei, Urban SA, i-a fost suspendată autorizația de mediu, actul prin care autoritățile de mediu îi dau voie să lucreze. Prefectura Ialomița spune că starea de alertă vine după o hotărâre a instanței din 22 decembrie și după riscul ca apa, canalizarea și curățarea apei folosite să se oprească.
 > „Decizia a fost adoptată în contextul suspendării autorizației de mediu a operatorului SC URBAN SA, în urma unei hotărâri judecătorești din 22 decembrie 2026, precum și al riscurilor generate de posibila întrerupere a serviciilor publice de alimentare cu apă potabilă, canalizare și epurare a apelor uzate.” [1]
 
-G4Media scrie că autorizația a fost suspendată în august, după ce autoritățile de mediu au găsit că firma nu făcuse tot ce i se ceruse după controale. Atunci a fost declarată prima dată starea de alertă. Comitetul a păstrat acum și măsurile hotărâte pe 20 august 2026.
+G4Media scrie că autorizația a fost suspendată în august, după ce autoritățile de mediu au găsit că firma nu făcuse tot ce i se ceruse după controale. Tot G4Media scrie că situația a dus la o primă stare de alertă. Comitetul a păstrat acum și măsurile hotărâte pe 20 august 2026, ca să micșoreze efectele suspendării. Articolele nu spun ce a hotărât instanța pe 22 decembrie și nu au o reacție a firmei.
 > „Autorizația de mediu a operatorului Urban SA a fost suspendată în luna august, după ce autoritățile de mediu au constatat că mai multe măsuri impuse în urma controalelor nu fuseseră îndeplinite integral.” [3]
 > „Situația a dus la instituirea inițială a stării de alertă în Slobozia și în cele patru comune.” [3]
+> „Decizia a fost adoptată în contextul suspendării autorizației de mediu a operatorului SC URBAN SA, în urma unei hotărâri judecătorești din 22 decembrie 2026, precum și al riscurilor generate de posibila întrerupere a serviciilor publice de alimentare cu apă potabilă, canalizare și epurare a apelor uzate.” [1]
 > „Totodată, prin Hotărârea nr. 32, adoptată miercuri de CJSU Ialomița, s-a decis menținerea măsurilor dispuse pe 20 august 2026, în vederea diminuării efectelor suspendării autorizației de mediu a operatorului.” [2]
 
 [card: Cum s-a ajuns aici]
