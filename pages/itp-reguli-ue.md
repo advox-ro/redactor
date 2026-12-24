@@ -124,6 +124,6 @@ Acordul trebuie încă adoptat oficial de Parlamentul European și de Consiliul 
 
 ## Surse
 
-1. ITP-ul se va schimba în Uniunea Europeană. Ce verificări suplimentare vor fi efectuate și de ce avantaje vor beneficia șoferii — News.ro. https://www.news.ro/social/itp-ul-se-va-schimba-in-uniunea-europeana-ce-verificari-suplimentare-vor-fi-efectuate-si-de-ce-avantaje-vor-beneficia-soferii-1924403023002026121823082569
+1. ITP-ul se schimbă în UE: inspecții digitale, verificări pentru mașini electrice și protecție contra fraudelor la kilometraj — Digi24. https://www.digi24.ro/stiri/externe/ue/itp-ul-se-schimba-in-ue-inspectii-digitale-verificari-pentru-masini-electrice-si-protectie-contra-fraudelor-la-kilometraj-4092915
 2. Noi reguli pentru ITP. Mașinile electrice și sistemele de asistență pentru șoferi, în atenția Uniunii Europene — Adevărul. https://adevarul.ro/stil-de-viata/auto/noi-reguli-pentru-itp-masinile-electrice-si-2581446.html
 3. Schimbări importante la inspecția tehnică periodică. Ce verificări noi pregătește UE — Realitatea. https://www.realitatea.net/stiri/stiinta-si-tehnologie/schimbari-importante-la-inspectia-tehnica-periodica-ce-verificari-noi-pregateste-ue-lm9i0r
