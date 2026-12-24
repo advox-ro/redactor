@@ -54,16 +54,6 @@ Informarea ar respecta regulile despre informațiile secrete.
 > „Proiectul mai prevede că, în cazul incidentelor aeriene sau maritime, Ministerul Apărării Naționale va furniza informațiile și va recomanda nivelul de alertă, iar Inspectoratul General pentru Situații de Urgență va transmite mesajul în maximum cinci minute de la primirea lor.” [1]
 > „După mesajul de încetare, MApN va avea la dispoziție cel mult 12 ore ca să publice o informare oficială despre incident, cu respectarea legislației privind informațiile clasificate.” [1]
 
-### Sunetele diferite, în lucru din februarie
-tip: cronologie
-- Februarie: un secretar de stat din Ministerul de Interne anunță sunete diferite, după gravitate
-- Miercuri: proiectul de lege e depus la Senat
-În februarie, ministerul spunea că schimbarea sunetelor depinde și de producătorii de telefoane. Inițiatoarea proiectului spune că oamenii nu trebuie să ajungă să ignore alertele.
-> „Senatoarea PNL Nicoleta Pauliuc a depus, miercuri, la Senat, un proiect de modificare a OUG nr. 46/2019 referitoare la sistemul RO-ALERT, care prevede introducerea a cinci categorii de alerte.” [1]
-> „Cel mai periculos lucru care i se poate întâmpla unui sistem de avertizare este ca oamenii să se obișnuiască să îl ignore.” [1]
-> „În luna februarie, scretarul de stat în MAI Raed Arafat anunța că mesajele RO-ALERT vor avea sunete diferite în funcție de tipul mesajului și de gravitatea situației în acest context el precizânmd că doar alerta de risc iminent și alerta extremă vor păstra sunetul original RO-ALERT, utilizat la nivel internațional.” [3]
-> „ci face parte dintr-un proces început în urmă cu câteva luni, derulat împreună cu STS, care nu este încă finalizat, deoarece implementarea tehnică depinde de producătorii de telefoane, atât pentru sistemele Android, cât și iOS” [3]
-
 ### Deocamdată, doar un proiect
 tip: text
 Proiectul a fost depus miercuri la Senat. Regulile din el se vor aplica doar dacă proiectul va fi adoptat.
@@ -116,16 +106,10 @@ Când e vorba de ceva în aer sau pe mare, Ministerul Apărării ar da informaț
 
 [card: La incidente în aer sau pe mare]
 
-### Ce spune fiecare
+### Ce spune inițiatoarea
 
 Inițiatoarea spune că cel mai mare pericol pentru un sistem de avertizare este ca oamenii să se obișnuiască să-l ignore. De aceea, spune ea, fiecare alertă trebuie să fie justificată, pe măsura pericolului și cu instrucțiuni clare.
 > „Cel mai periculos lucru care i se poate întâmpla unui sistem de avertizare este ca oamenii să se obișnuiască să îl ignore. De aceea, fiecare alertă trebuie să fie justificată, proporțională cu gravitatea pericolului și însoțită de instrucțiuni clare.” [1]
-
-Un secretar de stat din Ministerul de Interne anunța încă din februarie că mesajele RO-Alert vor avea sunete diferite, după gravitate. Atunci, doar alerta de risc iminent și cea extremă urmau să păstreze sunetul de acum. El spunea că lucrul la această schimbare începuse cu câteva luni înainte și că depinde și de producătorii de telefoane, pentru Android și iOS.
-> „În luna februarie, scretarul de stat în MAI Raed Arafat anunța că mesajele RO-ALERT vor avea sunete diferite în funcție de tipul mesajului și de gravitatea situației în acest context el precizânmd că doar alerta de risc iminent și alerta extremă vor păstra sunetul original RO-ALERT, utilizat la nivel internațional.” [3]
-> „ci face parte dintr-un proces început în urmă cu câteva luni, derulat împreună cu STS, care nu este încă finalizat, deoarece implementarea tehnică depinde de producătorii de telefoane, atât pentru sistemele Android, cât și iOS” [3]
-
-[card: Sunetele diferite, în lucru din februarie]
 
 ### Ce urmează
 
@@ -136,4 +120,3 @@ Deocamdată e doar un proiect de lege depus la Senat. Regulile din el se vor apl
 
 1. Proiect: RO-ALERT ar putea fi împărțit în cinci categorii de alerte. Unele telefoane nu vor mai suna la fel — Știrile ProTV. https://stirileprotv.ro/stiri/actualitate/proiect-ro-alert-ar-putea-fi-impartit-in-cinci-categorii-de-alerte-unele-telefoane-nu-vor-mai-suna-la-fel.html
 2. Proiect de lege în Parlament pentru modificarea RO-Alert. Cum vor fi afectați cetățenii de noile schimbări din aplicație — Gândul. https://www.gandul.ro/social/proiect-de-lege-in-parlament-pentru-modificarea-ro-alert-cum-vor-fi-afectati-cetatenii-de-noile-schimbari-din-aplicatie-21098057
-3. Schimbare pregătită la RO-ALERT. Mesajele vor avea 5 niveluri de alertă și un mesaj obligatoriu când pericolul a trecut - proiect — Profit.ro. https://www.profit.ro/stiri/social/schimbare-pregatita-la-ro-alert-mesajele-vor-avea-5-niveluri-de-alerta-si-un-mesaj-obligatoriu-cand-pericolul-a-trecut-proiect-23082303
