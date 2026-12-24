@@ -84,3 +84,28 @@
 5. Cum arată și cum miroase
 6. Să o cumpăr dintr-un loc în care am încredere
 7. Altceva
+
+### Cât de util ți-ar fi să vezi pe eticheta cărnii de porc ziua în care a fost tăiat animalul?
+
+| id | util-data-taierii |
+|---|---|
+| type | scale |
+| measures | opinion |
+| where | romania |
+| scale | Deloc util … Foarte util |
+| na | Nu cumpăr carne de porc |
+
+### Dacă pe un produs din carne de porc ai vedea o bulină roșie, care arată că e făcut din carne congelată, ce ai face cel mai probabil?
+
+| id | bulina-rosie |
+|---|---|
+| type | single |
+| measures | tradeoff |
+| where | romania |
+| na | Nu cumpăr carne de porc |
+
+1. L-aș cumpăra la fel
+2. L-aș cumpăra doar dacă e mai ieftin
+3. Aș căuta un produs cu bulină verde
+4. Nu l-aș cumpăra
+5. Nu știu
