@@ -143,9 +143,6 @@ Proiectul privește iarna 2027–2028. Pentru iarna de acum, premierul Luca Nicu
 > „Rezervele de gaz ale României sunt, în clipa de față, aproape de 90%.” [5]
 > „În ceea ce privește securitatea aprovizionării cu energie și cu gaz în această iarnă, nu aș avea emoții prea mari” [5]
 
-Acum, de sărbători, ministrul Energiei spune că nu vede niciun semn de probleme cu aprovizionarea.
-> „Pe partea de securitate energetică, nu avem niciun indiciu că ar putea să apară dezechilibre, probleme legate de aprovizionare.” [6]
-
 ### Ce urmează
 
 Proiectul e în dezbatere publică, iar ministerul încă lucrează la regulile despre prețuri. Ministrul spune că, după weekendul de Crăciun, proiectul trece prin avize și ajunge la vot în Guvern și că schema trebuie explicată și Comisiei Europene. Guvernul ar putea schimba și mai târziu prețul de 120 de lei, printr-o hotărâre, după cum evoluează piețele și situația din lume.
@@ -163,4 +160,3 @@ Proiectul e în dezbatere publică, iar ministerul încă lucrează la regulile 
 3. Ce se întâmplă cu facturile la gaze din aprilie 2027. Anunțul ministrului Energiei în Ajunul Crăciunului — Mediafax. https://www.mediafax.ro/energie/ce-se-intampla-cu-facturile-la-gaze-din-aprilie-2027-anuntul-ministrului-energiei-in-ajunul-craciunului-23865373
 4. Ce se va întâmpla cu facturile la gaze de la 1 aprilie 2027. Ministrul Energiei explică impactul noii scheme de plafonare — Spotmedia. https://spotmedia.ro/stiri/social/ce-se-va-intampla-cu-facturile-la-gaze-de-la-1-aprilie-2027-ministrul-energiei-explica-impactul-noii-scheme-de-plafonare
 5. Luca Niculescu: Nu aș avea emoții prea mari privind aprovizionarea cu energie și cu gaz în această iarnă — Digi24. https://www.digi24.ro/stiri/actualitate/politica/luca-niculescu-nu-as-avea-emotii-prea-mari-privind-aprovizionarea-cu-energie-si-cu-gaz-in-aceasta-iarna-4020469
-6. Facturile la gaze în 2027. Ministrul Energiei explică ce se schimbă și ce se întâmplă cu prețurile — DC News. https://www.dcnews.ro/facturile-gaze-2027-ministrul-energiei-explica-schimba_1104953.html
