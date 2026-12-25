@@ -1,8 +1,8 @@
 ---
-title: Pensiile în 2027
-summary: Ministrul Muncii spune că pensiile vor crește în 2027, după formula din lege. Pensiile mici primesc în decembrie 300–500 de lei.
+title: "Pensiile: 7,3% din ianuarie"
+summary: Pensiile cresc cu 7,3% din ianuarie 2027, dar, potrivit ministrului Muncii, peste 300.000 de pensionari nu primesc nimic în plus.
 tags: [bani]
-date: 2026-10-31
+date: 2026-12-24
 image:
   src: /photos/pensii-2027.jpg
   alt: Clădirea Casei Județene de Pensii Argeș, din Pitești
@@ -15,96 +15,136 @@ quiz: pensii-2027
 
 ## Carduri
 
-### Pensiile vor crește, spune ministrul
-tip: text
-Ministrul Muncii, Florin Manole, spune că pensiile vor fi mărite în 2027, după formula din lege. Legea prevede creșterea la 1 ianuarie. Deocamdată, spune el, nu discută nici înghețare, nici o creștere în tranșe.
-> „Pensiile vor fi indexate în 2027, potrivit ministrului Muncii, Florin Manole, care susține aplicarea formulei prevăzute de lege.” [1]
-> „Florin Manole a respins posibilitatea înghețării pensiilor în 2027 și a precizat că, în acest moment, nu există un scenariu privind împărțirea majorării în două sau mai multe tranșe.” [1]
-> „Conform actualei legi a pensiilor, majorarea ar trebui să intre în vigoare la 1 ianuarie 2027.” [4]
+### Pensiile cresc din ianuarie
+tip: cifră
+- 7,3%
+cresc pensiile de la 1 ianuarie 2027, cât a fost inflația. Creșterea vine după doi ani în care pensiile au fost înghețate. Potrivit ministrului, se aplică pensiilor din contribuții, pensiei minime și, cu unele excepții, pensiilor militare.
+> „Pensiile vor fi indexate cu 7,3% de la 1 ianuarie 2027, iar procesul de tipărire a noilor taloane de pensie a început deja, a anunțat ministrul Muncii, Florin Manole, într-un interviu exclusiv pentru Antena 3 CNN .” [2]
+> „Indexarea de la începutul anului 2027 se va aplica pensiilor contributive, pensiei minime, dar și pensiilor din sistemul militar, potrivit ministrului.” [2]
+> „Deși pensiile vor fi indexate cu rata inflației după doi ani în care au fost înghețate, nu toți pensionarii vor beneficia efectiv de această majorare.” [5]
+> „Majorarea de la 1 ianuarie vizează și indemnizația socială pentru pensionari, cunoscută drept pensia minimă, precum și pensiile militare, în cazul cărora există însă anumite excepții.” [5]
 
-### Cu cât ar crește
-tip: voci
-- G4Media, HotNews, Observator: ministrul citează o estimare de 7,3%, neoficială și nefinală
-- Realitatea: formula din lege ar da 7,7%
-Procentul final nu e stabilit. Ministrul îl va propune premierului și ministrului Finanțelor.
-> „O simulare preliminară indică o majorare de aproximativ 7,3%, cu un impact bugetar estimat la 9,6 miliarde de lei, însă cifrele nu sunt finale.” [1]
-> „Nu o ascund, ultima estimare pe care am avut-o, neoficială și cu siguranță nefinală, ca să nu înțeleagă nimeni nimic greșit, era de undeva la 7,3% și 9,6 miliarde impactul” [2]
-> „Ministrul Muncii, Florin Manole, a anunțat că intenția este aplicarea integrală a formulei de indexare prevăzute de lege, ceea ce ar însemna o creștere de aproximativ 7,7%.” [4]
-> „Ministrul Muncii a declarat sâmbătă seara, la Antena 3 CNN, că va înainta premierului și ministrului Finanțelor propunerea de indexare a pensiilor, în baza formulei legale.” [1]
-
-### Ajutorul din decembrie
+### Pensia minimă crește
 tip: comparație
-- Pensie de până la 1.500 lei: 500 lei
-- Între 1.501 și 2.000 lei: 400 lei
-- Între 2.001 și 3.000 lei: 300 lei
-Banii vin odată cu pensia din decembrie, doar pentru pensiile de până la 3.000 de lei. Sunt a doua jumătate din ajutorul stabilit la începutul anului.
-> „– 500 de lei pentru pensionarii cu venituri de până la 1.500 de lei; – 400 de lei pentru cei cu pensii între 1.501 și 2.000 de lei; – 300 de lei pentru cei cu pensii între 2.001 și 3.000 de lei.” [1]
-> „În ceea ce privește sprijinul acordat pensionarilor în luna decembrie, Manole a precizat că banii vor fi virați odată cu pensia.” [1]
-> „Pensionarii cu venituri de până la 3.000 de lei vor primi în decembrie ajutoare cuprinse între 300 și 500 de lei.” [4]
+- Acum: 1.281 lei
+- Din ianuarie: 1.375 lei
+Pensia minimă se numește oficial indemnizația socială pentru pensionari.
+> „În urma indexării cu 7,3%, pensia minimă va crește de la 1.281 de lei la 1.375 de lei, ceea ce înseamnă un venit suplimentar de 94 de lei pe lună. În același timp, ministrul estimează că pensia medie va ajunge la aproximativ 2.900 de lei.” [2]
+> „Majorarea de la 1 ianuarie vizează și indemnizația socială pentru pensionari, cunoscută drept pensia minimă, precum și pensiile militare, în cazul cărora există însă anumite excepții.” [5]
 
-### Salariul minim și alocațiile, nedecise
+### Unii nu primesc nimic în plus
+tip: cifră
+- Peste 300.000
+de pensionari nu primesc creșterea, spune ministrul Muncii. La recalcularea din 2024, pensia lor calculată după contribuții a ieșit mai mică decât cea pe care o primeau. Au păstrat-o pe cea mare, dar creșterea se aplică doar celei calculate.
+> „Ministrul Muncii a explicat că peste 300.000 de pensionari nu vor beneficia efectiv de majorarea veniturilor. Este vorba despre persoanele în cazul cărora, după marea recalculare, cuantumul pensiei rezultat din calcul a fost mai mic decât suma pe care o primeau deja.” [2]
+> „Practic, românii care, în urma recalculării din anul 2024, au rămas cu pensiile mai mari decât cele rezultate din calculul bazat pe contributivitate, nu vor primi noile pensii indexate de la 1 ianuarie.” [3]
+> „Indexarea se va aplica la suma rezultată din recalculare, nu la cea încasată lunar.” [3]
+
+### Exemplul dat de ministru
+tip: comparație
+- Primește acum: 7.000 lei
+- Pe decizia de recalculare: 5.000 lei
+Creșterea se aplică sumei de pe decizie. Chiar crescută, ea rămâne sub cea primită, așa că pensia în mână nu se schimbă. Ca să afli dacă te privește, te uiți pe decizia ta de recalculare.
+> „De exemplu, o persoană care încasează în prezent o pensie de 7.000 de lei, dar care are în decizia de recalculare un cuantum de 5.000 de lei, nu va primi bani în plus. Chiar și după indexarea cu 7,3%, pensia calculată rămâne sub cea aflată în plată.” [2]
+> „Pensionarii care vor să afle dacă vor beneficia efectiv de indexarea de la 1 ianuarie 2027 pot verifica deciziile primite în urma recalculării pensiilor.” [2]
+
+### Ministrul: „nu este o nedreptate”
 tip: text
-Guvernul, sindicatele și patronatele discută în noiembrie dacă salariul minim crește. Pentru alocațiile copiilor nu s-a luat nicio decizie.
-> „În privința salariului minim, o eventuală majorare urmează să fie discutată în noiembrie, în cadrul consultărilor dintre Guvern, sindicate și patronate, scrie Mediafax.” [3]
-> „Ministrul Muncii, Florin Manole, nu exclude menținerea alocațiilor pentru copii la nivelul actual, dar spune că nu a fost luată nicio decizie în acest sens.” [3]
+Ministrul Muncii, Florin Manole, spune că nu e o nedreptate: acești pensionari primesc deja mai mult decât le dau contribuțiile și rămân cu pensia de acum. Diferența e plătită de la bugetul statului.
+> „Deci nu este o nedreptate care li se face acum. Ei rămân cu pensia în plată. Cresc pensiile tuturor celorlalți care, pe baza contributivității, au de primit 7,3% în plus.” [1]
+> „Conform principiului stabilit prin lege, nicio pensie nu a scăzut în urma recalculării. Diferența dintre pensia calculată și cea aflată în plată este acoperită de la bugetul de stat.” [2]
+
+### Banii, pe card sau prin poștă
+tip: text
+Taloanele noi se tipăresc deja. Ministrul spune că plata pe card merge mult mai repede decât prin poștă, unde durează uneori peste o săptămână. Poștașii ar putea începe pe 4 ianuarie 2027, spune el.
+> „Sunt intervale diferite, pentru că e evident mult mai dificil de transmis taloanele și pensiile prin poștă. Asta durează uneori peste o săptămână. Pe carduri, evident, durează câteva minute.” [1]
+> „Potrivit acestuia, poștașii ar putea începe distribuirea pensiilor majorate pe 4 ianuarie 2027.” [2]
+
+### Banii pentru pensii în 2027
+tip: cifră
+- 165,6 miliarde de lei
+are bugetul pensiilor pentru 2027, după proiectul aprobat de Guvern. O parte din acești bani vine de la bugetul de stat, nu din contribuții.
+> „Bugetul asigurărilor sociale de stat confirmă majorarea drepturilor de pensie cu 7,3% începând din luna ianuarie 2027, fondul total alocat plății pensiilor ajungând la 165,6 miliarde de lei, echivalentul a 7,3% din PIB.” [4]
+> „Din această sumă, 41 de miliarde de lei reprezintă subvenție de la bugetul de stat.” [4]
 
 ## Articol
 
-Ministrul Muncii, Florin Manole, a spus sâmbătă seara, într-un interviu la televiziune, că pensiile vor fi mărite în 2027. El va propune premierului și ministrului Finanțelor o creștere calculată după formula din legea pensiilor. A spus că, deocamdată, nu are pe masă nici înghețarea pensiilor, nici o creștere împărțită în două sau mai multe tranșe.
-> „Ministrul Muncii a declarat sâmbătă seara, la Antena 3 CNN, că va înainta premierului și ministrului Finanțelor propunerea de indexare a pensiilor, în baza formulei legale.” [1]
-> „Florin Manole a respins posibilitatea înghețării pensiilor în 2027 și a precizat că, în acest moment, nu există un scenariu privind împărțirea majorării în două sau mai multe tranșe.” [1]
-> „Nu am avut nicio discuție și nu am nicio simulare despre două tranșe sau trei tranșe sau un mix de one-off cu… Nu. Deocamdată avem un singur scenariu, acela al respectării legii.” [2]
+Pensiile cresc cu 7,3% de la 1 ianuarie 2027, cât a fost inflația, adică creșterea medie a prețurilor. E prima creștere după doi ani în care pensiile au fost înghețate. Guvernul a adoptat ordonanța care ridică valoarea punctului de referință, cifra după care se calculează pensiile, de la 81 la 87 de lei.
+> „Pensiile vor fi indexate cu 7,3% de la 1 ianuarie 2027, iar procesul de tipărire a noilor taloane de pensie a început deja, a anunțat ministrul Muncii, Florin Manole, într-un interviu exclusiv pentru Antena 3 CNN .” [2]
+> „Deși pensiile vor fi indexate cu rata inflației după doi ani în care au fost înghețate, nu toți pensionarii vor beneficia efectiv de această majorare.” [5]
+> „Cu două zile înainte, președinta Casei Naționale de Pensii Publice (CNPP), Valentina Robu, explica, în exclusivitate la Antena 3 CNN, că se lucrează intens la actualizarea sumelor și la tipărirea noilor taloane , după ce Guvernul a adoptat ordonanța care prevede majorarea valorii punctului de referință de la 81 la 87 de lei.” [5]
 
-[card: Pensiile vor crește, spune ministrul]
+Potrivit ministrului, creșterea se aplică pensiilor calculate după contribuții, pensiei minime și, cu unele excepții, pensiilor militare. Pensia minimă urcă de la 1.281 la 1.375 de lei, adică 94 de lei în plus pe lună. Ministrul Muncii, Florin Manole, estimează că pensia medie va ajunge la aproximativ 2.900 de lei. În calculele bugetului, Guvernul folosește o altă estimare: o pensie medie de asigurări sociale de 2.984 de lei.
+> „Indexarea de la începutul anului 2027 se va aplica pensiilor contributive, pensiei minime, dar și pensiilor din sistemul militar, potrivit ministrului.” [2]
+> „Majorarea de la 1 ianuarie vizează și indemnizația socială pentru pensionari, cunoscută drept pensia minimă, precum și pensiile militare, în cazul cărora există însă anumite excepții.” [5]
+> „În urma indexării cu 7,3%, pensia minimă va crește de la 1.281 de lei la 1.375 de lei, ceea ce înseamnă un venit suplimentar de 94 de lei pe lună. În același timp, ministrul estimează că pensia medie va ajunge la aproximativ 2.900 de lei.” [2]
+> „În fundamentarea bugetului, Executivul folosește drept indicator statistic o pensie medie de asigurări sociale estimată la 2.984 de lei.” [4]
 
-### Cât ar putea crește
+[card: Pensiile cresc din ianuarie]
 
-Legea pensiilor spune că, în fiecare ianuarie, pensiile cresc cu inflația medie a anului dinainte (cât s-au scumpit în medie prețurile), plus jumătate din cât au crescut salariile peste inflație. Pentru 2027 contează cifrele pe 2025, date de Institutul Național de Statistică.
-> „Articolul 84 stabilește că valoarea punctului de referință se majorează în fiecare lună ianuarie, în funcție de rata medie anuală a inflației, la care se adaugă jumătate din creșterea reală a câștigului salarial mediu brut.” [4]
-> „Pentru indexarea din 2027 sunt folosiți indicatorii definitivi aferenți anului 2025, comunicați în 2026 de Institutul Național de Statistică.” [4]
+[card: Pensia minimă crește]
 
-Publicațiile nu dau același procent. Potrivit G4Media, HotNews și Observator, ministrul a citat o estimare „neoficială și cu siguranță nefinală” de 7,3%, care ar costa bugetul 9,6 miliarde de lei. Realitatea scrie că ministrul vrea aplicarea întregii formule, care ar da circa 7,7%: după calculul ei, inflația medie din 2025, tot de 7,3%, plus 0,4 puncte din creșterea salariilor. Realitatea adaugă că mărirea depinde de respectarea legii și de lipsa unei noi derogări (o excepție de la lege).
-> „O simulare preliminară indică o majorare de aproximativ 7,3%, cu un impact bugetar estimat la 9,6 miliarde de lei, însă cifrele nu sunt finale.” [1]
-> „Nu o ascund, ultima estimare pe care am avut-o, neoficială și cu siguranță nefinală, ca să nu înțeleagă nimeni nimic greșit, era de undeva la 7,3% și 9,6 miliarde impactul” [2]
-> „Ministrul Muncii, Florin Manole, a anunțat că intenția este aplicarea integrală a formulei de indexare prevăzute de lege, ceea ce ar însemna o creștere de aproximativ 7,7%.” [4]
-> „Procentul estimat este de aproximativ 7,7%, însă aplicarea acestuia depinde de respectarea prevederilor legale și de absența unei noi derogări.” [4]
-> „Procentul estimat pentru pensii în 2027 este calculat pornind de la inflația medie anuală din 2025, care a fost de 7,3%, și evoluția câștigului salarial mediu brut.” [4]
-> „Calculul estimat pentru indexarea din 2027 este, astfel, de 7,3% + 0,4% = 7,7%.” [4]
+### Cine nu primește creșterea
 
-[card: Cu cât ar crește]
+În 2024 a avut loc marea recalculare a pensiilor, după contribuțiile fiecăruia. Unora le-a ieșit o pensie mai mică decât cea pe care o primeau. Legea spune că nicio pensie nu scade, așa că ei au rămas cu suma mai mare, iar diferența e plătită de la bugetul statului.
+> „Practic, românii care, în urma recalculării din anul 2024, au rămas cu pensiile mai mari decât cele rezultate din calculul bazat pe contributivitate, nu vor primi noile pensii indexate de la 1 ianuarie.” [3]
+> „Conform principiului stabilit prin lege, nicio pensie nu a scăzut în urma recalculării. Diferența dintre pensia calculată și cea aflată în plată este acoperită de la bugetul de stat.” [2]
 
-Procentul final nu e stabilit. Ministerul Finanțelor pregătește bugetul pe 2027, pe care vrea să-l adopte înainte de începutul anului. Ministrul Finanțelor, Alexandru Nazare, spune că va fi un buget greu de făcut, pentru că se termină banii europeni din Planul Național de Redresare și Reziliență (PNRR).
-> „Autoritățile și-au propus ca documentul să fie adoptat înainte de începutul lui 2027, însă elaborarea acestuia este complicată de apropierea finalului Planului Național de Redresare și Reziliență (PNRR).” [4]
-> „Va fi un buget complicat de construit, pierdem 1,5 puncte procentuale din PIB PNRR și trebuie să acceptăm că pot fi și astfel de momente când trebuie să ne bazăm și pe noi înșine, nu neapărat pe fonduri europene.” [4]
+Creșterea de 7,3% se aplică însă pensiei calculate, nu sumei primite. Ministrul spune că sunt peste 300.000 de oameni în această situație. Ei vor primi bani în plus abia când pensia calculată, după ce va fi indexată, va depăși suma pe care o primesc acum.
+> „Și un lucru foarte important de spus: va crește doar acea parte din pensie care ține de contributivitate ”, a mai declarat Florin Manole.” [1]
+> „Cresc pensiile tuturor celorlalți care, pe baza contributivității, au de primit 7,3% în plus.” [1]
+> „Ministrul Muncii a explicat că peste 300.000 de pensionari nu vor beneficia efectiv de majorarea veniturilor. Este vorba despre persoanele în cazul cărora, după marea recalculare, cuantumul pensiei rezultat din calcul a fost mai mic decât suma pe care o primeau deja.” [2]
+> „Florin Manole a explicat, într-un interviu la Antena 3 CNN , că statul va continua să acopere diferența dintre pensia aflată în plată și cea rezultată în urma recalculării. Însă pensionarii vor beneficia efectiv de o majorare atunci când pensia calculată pe baza contribuțiilor va depăși suma pe care o încasează în prezent.” [3]
 
-Nazare spune că bugetul trebuie să aibă bani pentru protecția celor vulnerabili și pentru investiții și că nu vrea să crească taxele. Premierul Luca Niculescu a spus și el că Guvernul nu vrea taxe mai mari sau noi în 2027.
-> „Ministrul Finanțelor, Alexandru Nazare, a explicat că bugetul trebuie să acopere atât măsurile de protecție destinate persoanelor vulnerabile, cât și investițiile necesare în economie.” [4]
-> „La rândul său, premierul Luca Niculescu a transmis că Guvernul nu intenționează să majoreze taxele și impozitele și nici să introducă unele noi în 2027.” [4]
+[card: Unii nu primesc nimic în plus]
+
+Antena 3 CNN scrie că, recent, ministrul vorbise de aproximativ 75.000 de oameni care rămân cu aceleași venituri, printre ei foști mineri și siderurgiști. Articolele nu explică de ce cifrele diferă.
+> „Ministrul Muncii a explicat recent, la Antena 3 CNN, că aproximativ 75.000 de români, printre care foști mineri și siderurgiști, vor rămâne cu aceleași venituri.” [5]
+
+Cine vrea să afle dacă primește creșterea se poate uita pe decizia de recalculare. Ministrul a dat un exemplu: cineva primește 7.000 de lei, dar pe decizie scrie 5.000 de lei. Creșterea se aplică celor 5.000, iar suma rămâne tot sub cea primită, așa că pensia în mână nu se schimbă.
+> „Pensionarii care vor să afle dacă vor beneficia efectiv de indexarea de la 1 ianuarie 2027 pot verifica deciziile primite în urma recalculării pensiilor.” [2]
+> „De exemplu, o persoană care încasează în prezent o pensie de 7.000 de lei, dar care are în decizia de recalculare un cuantum de 5.000 de lei, nu va primi bani în plus. Chiar și după indexarea cu 7,3%, pensia calculată rămâne sub cea aflată în plată.” [2]
+
+[card: Exemplul dat de ministru]
+
+Ministrul spune că nu e o nedreptate, pentru că acești oameni primesc deja mai mult decât le-ar da contribuțiile și rămân cu pensia pe care o au. El spune că grija principală trebuie să fie pentru cei peste 2,8 milioane de pensionari cu pensii mai mici de 3.000 de lei, de exemplu prin ajutoare ca tichetul pentru energie.
+> „Deci nu este o nedreptate care li se face acum. Ei rămân cu pensia în plată. Cresc pensiile tuturor celorlalți care, pe baza contributivității, au de primit 7,3% în plus.” [1]
+> „Ministrul Muncii a atras atenția asupra faptului că peste 2,8 milioane de pensionari din România încasează lunar pensii mai mici de 3.000 de lei.” [2]
+> „Ei trebuie să fie principala noastră preocupare și ținta proiectelor noastre care să compenseze faptul că au o pensie mică și mă refer aici la compensații sau la proiecte de intervenție de genul tichetului pentru energie” [2]
+
+[card: Ministrul: „nu este o nedreptate”]
+
+### Când vin banii
+
+Taloanele cu pensiile noi se tipăresc deja, în două schimburi. Ministrul spune că nu vor fi întârzieri și că bugetul are banii necesari. El spune că plata pe card merge mult mai repede, iar prin poștă durează uneori peste o săptămână. Poștașii ar putea începe pe 4 ianuarie 2027.
+> „Procesul a început deja, se lucrează în două schimburi, este un ritm foarte accelerat, sunt zeci de mii de taloane pe oră care se printează. Deci nu va fi nicio problemă, nicio sincopă, nicio întârziere” [2]
+> „Sunt intervale diferite, pentru că e evident mult mai dificil de transmis taloanele și pensiile prin poștă. Asta durează uneori peste o săptămână. Pe carduri, evident, durează câteva minute.” [1]
+> „Potrivit acestuia, poștașii ar putea începe distribuirea pensiilor majorate pe 4 ianuarie 2027.” [2]
+
+[card: Banii, pe card sau prin poștă]
 
 ### Ajutorul din decembrie
 
-Până atunci, pensionarii cu pensii de cel mult 3.000 de lei primesc în decembrie, odată cu pensia, a doua jumătate a ajutorului stabilit la începutul anului. Suma depinde de cât de mare e pensia: 500 de lei pentru pensiile de până la 1.500 de lei, 400 de lei pentru cele între 1.501 și 2.000 de lei și 300 de lei pentru cele între 2.001 și 3.000 de lei.
-> „Până atunci, seniorii cu pensii de cel mult 3.000 de lei vor încasa a doua tranșă a ajutoarelor financiare stabilite la începutul anului.” [4]
-> „În ceea ce privește sprijinul acordat pensionarilor în luna decembrie, Manole a precizat că banii vor fi virați odată cu pensia.” [1]
-> „– 500 de lei pentru pensionarii cu venituri de până la 1.500 de lei; – 400 de lei pentru cei cu pensii între 1.501 și 2.000 de lei; – 300 de lei pentru cei cu pensii între 2.001 și 3.000 de lei.” [1]
+Înainte de creștere, pensionarii cu pensii de cel mult 3.000 de lei au primit în decembrie, odată cu pensia, a doua parte a ajutorului stabilit la începutul anului: 500 de lei pentru pensiile de până la 1.500 de lei, 400 de lei pentru cele între 1.501 și 2.000 de lei și 300 de lei pentru cele între 2.001 și 3.000 de lei.
+> „Până atunci, seniorii cu pensii de cel mult 3.000 de lei vor încasa a doua tranșă a ajutoarelor financiare stabilite la începutul anului.” [7]
+> „În ceea ce privește sprijinul acordat pensionarilor în luna decembrie, Manole a precizat că banii vor fi virați odată cu pensia.” [6]
+> „– 500 de lei pentru pensionarii cu venituri de până la 1.500 de lei; – 400 de lei pentru cei cu pensii între 1.501 și 2.000 de lei; – 300 de lei pentru cei cu pensii între 2.001 și 3.000 de lei.” [6]
 
-[card: Ajutorul din decembrie]
+### Cât costă
 
-### Salariul minim și alocațiile
+Guvernul a aprobat pe 21 decembrie 2026 proiectele bugetului pe 2027. Ele ajung în Parlament prin asumarea răspunderii Guvernului. Pentru pensii sunt prevăzute 165,6 miliarde de lei. Din această sumă, 41 de miliarde de lei sunt o subvenție de la bugetul de stat.
+> „Guvernul a aprobat luni, 21 decembrie 2026, proiectele de lege privind bugetul de stat, bugetul asigurărilor sociale și plafoanele fiscal-bugetare pentru anul 2027, documentele urmând să fie transmise Parlamentului spre adoptare prin procedura de asumare a răspunderii.” [4]
+> „Bugetul asigurărilor sociale de stat confirmă majorarea drepturilor de pensie cu 7,3% începând din luna ianuarie 2027, fondul total alocat plății pensiilor ajungând la 165,6 miliarde de lei, echivalentul a 7,3% din PIB.” [4]
+> „Din această sumă, 41 de miliarde de lei reprezintă subvenție de la bugetul de stat.” [4]
 
-Dacă salariul minim crește se hotărăște în Consiliul Național Tripartit, unde stau la aceeași masă Guvernul, sindicatele și patronatele. Discuțiile sunt programate în noiembrie. Ministrul spune că, teoretic, salariul minim poate crește de la 1 ianuarie 2027, dar programul de guvernare vorbește de o creștere în următoarele 12 luni.
-> „Referitor la salariul minim, ministrul a explicat că decizia privind o eventuală majorare va fi luată în cadrul Consiliului Național Tripartit, la care participă reprezentanții Guvernului, sindicatelor și patronatelor. Discuțiile sunt programate pentru luna noiembrie.” [3]
-> „Manole a arătat că, teoretic, salariul minim poate fi majorat de la 1 ianuarie 2027, însă programul de guvernare prevede o indexare într-un interval de 12 luni.” [3]
-
-Pentru alocațiile copiilor nu s-a luat nicio decizie. Ministrul spune că nu exclude să rămână la nivelul de acum și că ar prefera ca ajutorul să meargă mai ales la copiii și familiile cu greutăți.
-> „Ministrul Muncii, Florin Manole, nu exclude menținerea alocațiilor pentru copii la nivelul actual, dar spune că nu a fost luată nicio decizie în acest sens.” [3]
-> „Oficialul susține că ajutoarele ar trebui direcționate cu prioritate către copiii și familiile aflate în situații sociale dificile.” [3]
-
-[card: Salariul minim și alocațiile, nedecise]
+[card: Banii pentru pensii în 2027]
 
 ## Surse
 
-1. Ministrul Muncii anunță majorarea pensiilor în 2027 și ajutor în decembrie pentru pensionari — G4Media. https://www.g4media.ro/ministrul-muncii-anunta-majorarea-pensiilor-in-2027-si-ajutor-in-decembrie-pentru-pensionari-discutiile-despre-salariul-minim-programate-in-noiembrie.html
-2. Răspunsul dat de ministrul Muncii, când a fost întrebat dacă are pe masă și scenariul unei înghețări a pensiilor în 2027 — HotNews. https://hotnews.ro/raspunsul-dat-de-ministrul-muncii-cand-a-fost-intrebat-daca-are-pe-masa-si-scenariul-unei-inghetari-a-pensiilor-in-2027-2391662
-3. Ministrul Muncii a anunțat cu cât vor crește pensiile în 2027. Ce se întâmplă cu salariile și alocațiile — Observator. https://observatornews.ro/politic/ministrul-muncii-a-anuntat-cu-cat-vor-creste-pensiile-in-2027-ce-se-intampla-cu-salariile-si-alocatiile-670927.html
-4. Bani în plus pentru pensionari înainte de Crăciun. Cine încasează 500 de lei și ce se întâmplă din ianuarie — Realitatea. https://www.realitatea.net/stiri/social/bani-in-plus-pentru-pensionari-inainte-de-craciun-cine-incaseaza-500-de-lei-si-ce-se-intampla-din-ianuarie-te4hus
+1. Pensionarii care nu vor primi majorarea de 7,3% de la 1 ianuarie. Manole: „Nicio pensie nu scade” — Știrile ProTV. https://stirileprotv.ro/stiri/politic/pensionarii-care-nu-vor-primi-majorarea-de-7-3-de-la-1-ianuarie-manole-nicio-pensie-nu-scade.html
+2. Cine sunt pensionarii care nu vor primi niciun leu în plus în ianuarie 2027. Explicațiile ministrului Muncii — Observator. https://observatornews.ro/politic/cine-sunt-pensionarii-care-nu-vor-primi-niciun-leu-in-plus-in-ianuarie-2027-explicatiile-ministrului-muncii-676665.html
+3. 300.000 de pensionari nu vor primi pensii indexate de la 1 ianuarie 2027. Categoria de seniori fără un leu în plus. Manole: „Nu este o nedreptate” — Gândul. https://www.gandul.ro/social/300-000-de-pensionari-nu-vor-primi-pensii-indexate-de-la-1-ianuarie-2027-categoria-de-seniori-fara-un-leu-in-plus-manole-nu-este-o-nedreptate-21098859
+4. Taloanele cu pensiile majorate, tipărite în două schimburi. Ministrul Muncii promite că nu vor exista întârzieri — Adevărul. https://adevarul.ro/stiri-interne/societate/taloanele-cu-pensiile-majorate-tiparite-in-doua-2581546.html
+5. Se tipăresc taloanele cu pensiile majorate cu 7,3%. Ministrul Muncii a mers să verifice personal dacă vor fi gata la timp — Antena 3 CNN. https://www.antena3.ro/actualitate/social/se-tiparesc-taloanele-cu-pensiile-majorate-cu-7-3-ministrul-muncii-a-mers-sa-verifice-personal-daca-vor-fi-gata-la-timp-815993.html
+6. Ministrul Muncii anunță majorarea pensiilor în 2027 și ajutor în decembrie pentru pensionari — G4Media. https://www.g4media.ro/ministrul-muncii-anunta-majorarea-pensiilor-in-2027-si-ajutor-in-decembrie-pentru-pensionari-discutiile-despre-salariul-minim-programate-in-noiembrie.html
+7. Bani în plus pentru pensionari înainte de Crăciun. Cine încasează 500 de lei și ce se întâmplă din ianuarie — Realitatea. https://www.realitatea.net/stiri/social/bani-in-plus-pentru-pensionari-inainte-de-craciun-cine-incaseaza-500-de-lei-si-ce-se-intampla-din-ianuarie-te4hus
