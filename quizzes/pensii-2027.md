@@ -62,10 +62,11 @@
 5. Altceva
 6. Nu știu
 
-### Unii pensionari primesc mai mult decât pensia calculată după contribuțiile lor și nu primesc creșterea din ianuarie. Cât de corectă ți se pare această regulă?
+### Cine a rămas după recalculare cu o pensie mai mare decât cea calculată primește creșterea doar la pensia calculată. Cât de corectă ți se pare această regulă?
 
 | id | regula-fara-crestere |
 |---|---|
 | type | scale |
 | measures | opinion |
 | scale | Deloc corectă … Foarte corectă |
+| na | Nu știu |
