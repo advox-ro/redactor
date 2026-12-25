@@ -1,6 +1,6 @@
 ---
 title: Rovinieta, mai scumpă în 2027
-summary: Un proiect al Ministerului Transporturilor scumpește rovinieta din 2027. Pe un an, pentru o mașină, ar costa între 241 și 350 de lei.
+summary: Un proiect al Ministerului Transporturilor ar scumpi rovinieta din 2027. Pe un an, pentru o mașină, ar costa între 241 și 350 de lei.
 tags: [transport, bani]
 date: 2026-12-24
 image:
@@ -34,9 +34,10 @@ tip: comparație
 - Euro 6: 15 lei
 - Euro 4 și Euro 5: 17 lei
 - Euro 3 și mai vechi: 20 lei
-în plus ar plăti pe un an, față de acum. Cele mai vechi mașini au cea mai mare creștere.
+în plus ar plăti pe un an, față de acum. Toate prețurile cresc cu aproximativ 6%, așa că în lei cresc mai mult cele care costau deja mai mult.
 > „În cazul rovinietei anuale, majorarea va fi de 13 lei pentru mașinile electrice, 15 lei pentru cele Euro 6, 17 lei pentru autoturismele Euro 4 și Euro 5 și 20 de lei pentru mașinile cu normele de poluare cele mai vechi.” [3]
-> „Autoturisme Euro 3, Euro 2, Euro 1 și non-Euro: 30 de lei pentru o zi, 41 de lei pentru 10 zile, 65 de lei pentru 30 de zile, 105 lei pentru 60 de zile și 350 de lei pentru 12 luni.” [3]
+> „Cu 20 de lei pentru autoturismele Euro 1, Euro 2, Euro 3 și non-Euro.” [4]
+> „Tarifele cresc cu aproximativ 6%, iar prețul unei roviniete anuale pentru autoturisme va ajunge la 350 de lei.” [1]
 
 ### De ce crește
 tip: cifră
@@ -58,21 +59,22 @@ Cine iese rar pe drumurile naționale poate lua o rovinietă pe mai puțin timp.
 
 ### Mașinile Euro 7, ca Euro 6
 tip: text
-Mașinile noi care respectă norma europeană Euro 7 intră în tabel. Deși poluează mai puțin, ar plăti cât cele Euro 6.
-> „Deși respectă standarde de mediu mai exigente, autoturismele Euro 7 nu vor beneficia de un tarif inferior celui aplicat mașinilor Euro 6, Ministerul Transporturilor propunând încadrarea celor două categorii la același nivel de tarifare.” [3]
+Mașinile Euro 7, care respectă reguli europene de poluare mai stricte, primesc un preț în listă. Ar plăti la fel ca mașinile Euro 6.
+> „Astfel, autoturismele și vehiculele de transport marfă cu masa totală maximă autorizată de cel mult 3,5 tone care respectă norma EURO VII vor beneficia de aceleași tarife ca vehiculele încadrate în clasa EURO VI.” [1]
+> „Autoturisme Euro 7 și Euro 6: 23 de lei pentru o zi, 31 de lei pentru 10 zile, 50 de lei pentru 30 de zile, 80 de lei pentru 60 de zile și 269 de lei pentru 12 luni.” [3]
 
 ### Încă e un proiect
 tip: cronologie
 - 23 decembrie: proiectul e publicat
 - 29 decembrie: se încheie consultarea
-- 1 ianuarie 2027: noile prețuri
-Până pe 29 decembrie, oricine poate trimite păreri ministerului. Prețurile pot fi altele în forma finală a ordinului.
+- 1 ianuarie 2027: data propusă pentru noile prețuri
+Până pe 29 decembrie, proiectul este în consultare publică. Prețurile pot fi altele în forma finală a ordinului.
 > „Modificările sunt prevăzute într-un proiect de ordin publicat în transparență decizională la 23 decembrie 2026. Documentul se află în consultare publică până la 29 decembrie 2026, iar noile tarife sunt propuse pentru aplicare de la 1 ianuarie 2027.” [4]
 > „Așadar, șoferii trebuie să urmărească adoptarea ordinului în forma finală, întrucât valorile prezentate reprezintă tarife propuse, nu tarife definitive.” [4]
 
 ## Articol
 
-Rovinieta este taxa pe care o plătești ca să circuli cu mașina pe drumurile naționale. Ea ar urma să se scumpească de la 1 ianuarie 2027. Ministerul Transporturilor a publicat pe 23 decembrie un proiect de ordin cu noile prețuri.
+Rovinieta este taxa pe care o plătești ca să circuli cu mașina pe drumurile naționale. Ea ar urma să se scumpească de la 1 ianuarie 2027. Ministerul Transporturilor a publicat pe 23 decembrie un proiect de ordin cu noile prețuri, adică o decizie a ministrului care încă nu e adoptată.
 > „Rovinieta se stabilește în funcție de categoria vehiculului, clasa de emisii poluante și durata de utilizare a rețelei de drumuri naționale din România, fiind luate în calcul atât perioada de parcurs, cât și cea de staționare.” [1]
 > „Șoferii din România vor plăti mai mult pentru utilizarea rețelei de drumuri naționale începând cu 1 ianuarie 2027, potrivit unui proiect de ordin publicat în transparență decizională de Ministerul Transporturilor și Infrastructurii.” [3]
 > „Proiectul de act normativ, publicat pe 23 decembrie 2026, prevede actualizarea tarifelor în funcție de inflație, precum și introducerea în grila de tarifare a autovehiculelor care respectă noua normă europeană de poluare Euro 7.” [3]
@@ -91,9 +93,10 @@ Prețul depinde de norma Euro a mașinii, adică de cât de mult poluează, dup�
 
 [card: Cât ar costa pe un an]
 
-Față de prețurile de acum, rovinieta pe un an ar crește cu 13 lei pentru mașinile electrice, cu 15 lei pentru cele Euro 6, cu 17 lei pentru cele Euro 4 și Euro 5 și cu 20 de lei pentru cele mai vechi. Diferența dintre o mașină Euro 3 sau mai veche și una electrică rămâne mare: 109 lei pe an.
+Față de prețurile de acum, rovinieta pe un an ar crește cu 13 lei pentru mașinile electrice, cu 15 lei pentru cele Euro 6, cu 17 lei pentru cele Euro 4 și Euro 5 și cu 20 de lei pentru cele mai vechi. Toate prețurile cresc cu aproximativ 6%. Diferența dintre o mașină Euro 3 sau mai veche și una electrică ar ajunge la 109 lei pe an.
 > „În cazul rovinietei anuale, majorarea va fi de 13 lei pentru mașinile electrice, 15 lei pentru cele Euro 6, 17 lei pentru autoturismele Euro 4 și Euro 5 și 20 de lei pentru mașinile cu normele de poluare cele mai vechi.” [3]
 > „Pentru o rovinietă anuală, diferența dintre o mașină electrică și una Euro 3 sau mai veche va ajunge la 109 lei.” [4]
+> „Tarifele cresc cu aproximativ 6%, iar prețul unei roviniete anuale pentru autoturisme va ajunge la 350 de lei.” [1]
 > „Autoturisme Euro 3, Euro 2, Euro 1 și non-Euro: 30 de lei pentru o zi, 41 de lei pentru 10 zile, 65 de lei pentru 30 de zile, 105 lei pentru 60 de zile și 350 de lei pentru 12 luni.” [3]
 
 [card: Cu cât se scumpește]
@@ -113,7 +116,7 @@ Prețurile sunt urcate cu cât au crescut prețurile în economie, adică cu inf
 
 [card: De ce crește]
 
-Din 1 octombrie 2026, România are un sistem nou de taxe pentru drumurile naționale, după principiul „poluatorul plătește”: cine poluează mai mult plătește mai mult. Mașinile, microbuzele și camionetele de cel mult 3,5 tone au rămas cu rovinieta. Camioanele mai grele plătesc prin sistemul TollRo, după câți kilometri parcurg.
+Din 1 octombrie 2026, România are un sistem nou de taxe pentru drumurile naționale, după principiul „poluatorul plătește”: cine poluează mai mult plătește mai mult. Mașinile, microbuzele, autobuzele și camionetele de marfă de cel mult 3,5 tone au rămas cu rovinieta. Camioanele mai grele plătesc prin sistemul TollRo, după kilometrii parcurși, greutate, cât poluează și tipul drumului.
 > „România a introdus, începând cu 1 octombrie 2026, un nou sistem de tarifare pentru utilizarea infrastructurii rutiere naționale, în baza Legii nr. 226/2023, prin care a fost transpusă legislația europeană în domeniu.” [3]
 > „Noul sistem are la bază inclusiv principiul „poluatorul plătește”, tarifele fiind diferențiate în funcție de categoria vehiculului, clasa de emisii și perioada de utilizare a infrastructurii rutiere.” [3]
 > „Autoturismele, vehiculele de transport persoane și cele de transport marfă cu masa totală maximă autorizată de cel mult 3,5 tone au rămas în sistemul rovinietei.” [1]
@@ -121,9 +124,10 @@ Din 1 octombrie 2026, România are un sistem nou de taxe pentru drumurile națio
 
 ### Euro 7 și celelalte vehicule
 
-Proiectul adaugă în tabel mașinile Euro 7, norma europeană pentru modelele noi, aplicată de la 29 noiembrie 2026. Deși poluează mai puțin, ele ar plăti la fel ca mașinile Euro 6.
+Proiectul adaugă în listă mașinile Euro 7, norma europeană pentru modelele noi, aplicată de la 29 noiembrie 2026. Mașinile și camionetele de marfă de cel mult 3,5 tone care respectă această normă ar plăti la fel ca cele Euro 6.
 > „Proiectul de ordin introduce și vehiculele încadrate în clasa de emisii EURO VII în grila de tarifare, în contextul aplicării prevederilor Regulamentului (UE) 2024/1257, începând cu 29 noiembrie 2026.” [1]
-> „Deși respectă standarde de mediu mai exigente, autoturismele Euro 7 nu vor beneficia de un tarif inferior celui aplicat mașinilor Euro 6, Ministerul Transporturilor propunând încadrarea celor două categorii la același nivel de tarifare.” [3]
+> „Astfel, autoturismele și vehiculele de transport marfă cu masa totală maximă autorizată de cel mult 3,5 tone care respectă norma EURO VII vor beneficia de aceleași tarife ca vehiculele încadrate în clasa EURO VI.” [1]
+> „Autoturisme Euro 7 și Euro 6: 23 de lei pentru o zi, 31 de lei pentru 10 zile, 50 de lei pentru 30 de zile, 80 de lei pentru 60 de zile și 269 de lei pentru 12 luni.” [3]
 
 [card: Mașinile Euro 7, ca Euro 6]
 
@@ -134,7 +138,7 @@ Se scumpește rovinieta și pentru celelalte vehicule. Pentru camionetele de mar
 
 ### Ce urmează
 
-Deocamdată e un proiect. Până pe 29 decembrie, oricine poate trimite ministerului păreri despre el, în consultarea publică. Noile prețuri sunt propuse de la 1 ianuarie 2027, dar pot fi altele în forma finală a ordinului.
+Deocamdată e un proiect. Până pe 29 decembrie, proiectul este în consultare publică: ministerul poate primi păreri despre el. Noile prețuri sunt propuse de la 1 ianuarie 2027, dar pot fi altele în forma finală a ordinului.
 > „Modificările sunt prevăzute într-un proiect de ordin publicat în transparență decizională la 23 decembrie 2026. Documentul se află în consultare publică până la 29 decembrie 2026, iar noile tarife sunt propuse pentru aplicare de la 1 ianuarie 2027.” [4]
 > „Așadar, șoferii trebuie să urmărească adoptarea ordinului în forma finală, întrucât valorile prezentate reprezintă tarife propuse, nu tarife definitive.” [4]
 

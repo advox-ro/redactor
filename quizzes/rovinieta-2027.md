@@ -14,7 +14,7 @@
 5. 12 luni
 6. Nu știu
 
-### Ce normă Euro are mașina pe care o folosești cel mai des?
+### Ce normă de poluare are mașina pe care o folosești cel mai des?
 
 | id | norma-euro |
 |---|---|
@@ -31,7 +31,7 @@
 6. Euro 3 sau mai veche
 7. Nu știu
 
-### Cât de greu îți este să plătești rovinieta pe un an, la prețul de acum?
+### Cât de greu îți este să plătești rovinieta, la prețul pe care îl plătești acum?
 
 | id | greu-de-platit |
 |---|---|
@@ -59,18 +59,21 @@
 
 1. Cât de mult poluează mașina
 2. Cât de des circulă mașina pe drumurile naționale
-3. Cât au crescut prețurile în economie
-4. Starea drumurilor
-5. Altceva
-6. Nu știu
+3. Mărimea mașinii
+4. Altceva
+5. Nu știu
 
-### Cât de mulțumit(ă) ești de drumurile naționale pe care ai circulat în ultimele 12 luni?
+### Dacă rovinieta se scumpește din ianuarie, ce crezi că vei face?
 
-| id | drumuri-nationale |
+| id | dupa-scumpire |
 |---|---|
-| type | scale |
-| measures | satisfaction |
+| type | single |
+| measures | expectation |
 | where | romania |
-| scale | Deloc mulțumit(ă) … Foarte mulțumit(ă) |
-| na | Nu am circulat pe drumuri naționale |
-| outlook | 1: -1, 2: -0.5, 3: 0, 4: 0.5, 5: 1 |
+| na | Nu plătesc eu rovinieta |
+
+1. O cumpăr la fel ca până acum
+2. O cumpăr pe perioade mai scurte
+3. Circul mai puțin pe drumurile naționale
+4. Altceva
+5. Nu știu
