@@ -5,10 +5,10 @@ tags: [transport]
 date: 2026-12-25
 image:
   src: /photos/parcari-magazine-noaptea.jpg
-  alt: Parcarea mare din fața unui centru comercial de la marginea unui oraș
-  credit: Catinca Ciornei
-  license: CC BY 3.0
-  url: https://commons.wikimedia.org/wiki/File:Jupiter_City_Commercial_Center_Pitesti_-_outside_general_view.jpg
+  alt: O parcare mare și aproape goală, văzută de sus
+  credit: Gabriel Picard
+  license: CC BY-SA 4.0
+  url: https://commons.wikimedia.org/wiki/File:Aerial_view_of_an_empty_car_parking_lot.jpg
   illustrative: true
 quiz: parcari-magazine-noaptea
 ---
