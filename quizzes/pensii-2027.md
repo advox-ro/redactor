@@ -61,3 +61,11 @@
 4. Toate la fel
 5. Altceva
 6. Nu știu
+
+### Unii pensionari primesc mai mult decât pensia calculată după contribuțiile lor și nu primesc creșterea din ianuarie. Cât de corectă ți se pare această regulă?
+
+| id | regula-fara-crestere |
+|---|---|
+| type | scale |
+| measures | opinion |
+| scale | Deloc corectă … Foarte corectă |
