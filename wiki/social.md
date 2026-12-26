@@ -1,7 +1,7 @@
 ---
 title: "Costul vieții, sărăcie și protecție socială"
 summary: "Sărăcia a scăzut până în 2025, dar rămâne printre cele mai ridicate din UE; scumpirile la energie și înghețarea pensiilor și alocațiilor apasă din 2025."
-updated: 2026-12-13
+updated: 2026-12-26
 order: 3
 ---
 
@@ -112,7 +112,7 @@ Cifrele sunt agregate. Rezultatele pentru România pot fi consultate în baza de
 
 ### Alte beneficii
 - **Alocațiile pentru copii** (719 lei sub 2 ani, respectiv sub 3 ani pentru copiii cu dizabilități; 292 lei pentru copiii de 2–18 ani, valori din ianuarie 2024) nu au fost indexate în 2025. *Nu am putut confirma dintr-o sursă primară dacă înghețarea a continuat și în 2026.*
-- **Indemnizația de creștere a copilului** a rămas la 85% din venitul net mediu din ultimele 12 luni. Plafonul maxim este de 8.500 lei, iar minimul este legat de indicatorul social de referință (ISR), de 500 lei, nemodificat din 2008. În discuțiile despre buget au circulat propuneri de reducere a plafonului. Stadiul lor final nu a fost verificat.
+- **Indemnizația de creștere a copilului** a rămas la 85% din venitul net mediu din ultimele 12 luni. Plafonul maxim este de 8.500 lei, iar minimul este legat de indicatorul social de referință (ISR). Valoarea ISR, folosită și la calculul indemnizației de șomaj, este de 660 de lei potrivit ANOFM; prin OUG 54/2026, ea rămâne la nivelul din decembrie 2026 și în 2027 [36]. În discuțiile despre buget au circulat propuneri de reducere a plafonului. Stadiul lor final nu a fost verificat.
 
 ### Prețuri
 - TVA a crescut la 21% din 1 august 2025. Cota redusă (alimente, medicamente etc.) a urcat de la 9% la 11% [17].
@@ -216,3 +216,4 @@ Guvernul Bolojan a fost demis prin moțiune de cenzură pe 5 mai 2026 (281 de vo
 33. România: risc de sărăcie, comparații UE (date Eurostat 2025) — Playtech.ro, 2026. https://playtech.ro/2026/romania-printre-tarile-ue-cu-cel-mai-mare-risc-de-saracie-anul-trecut-datele-eurostat-arata-un-decalaj-ingrijorator/
 34. Casa de Pensii: La finele lunii octombrie erau 4.674.547 de pensionari. Pensia medie a fost de 2.786 de lei — G4Media (preluare AGERPRES), 13 decembrie 2026. https://www.g4media.ro/casa-de-pensii-la-finele-lunii-octombrie-erau-4-674-547-de-pensionari-pensia-medie-a-fost-de-2-786-de-lei.html
 35. Câți pensionari avea România în octombrie 2026. Pensia medie a fost de 2.786 de lei — Știrile ProTV (preluare AGERPRES), 13 decembrie 2026. https://stirileprotv.ro/stiri/financiar/cati-pensionari-avea-romania-in-octombrie-2026-pensia-medie-a-fost-de-2-786-de-lei.html
+36. Indemnizația de șomaj în 2027: Câți bani pot primi românii în funcție de vechimea în muncă — Realitatea, 26 decembrie 2026. https://www.realitatea.net/stiri/social/indemnizatia-de-somaj-in-2027-cati-bani-pot-primi-romanii-in-functie-de-vechimea-in-munca-411vkc
