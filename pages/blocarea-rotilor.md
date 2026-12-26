@@ -19,7 +19,7 @@ quiz: blocarea-rotilor
 tip: text
 Un proiect de lege cere ca roțile unei mașini să nu mai poată fi blocate, nici pe stradă, nici în parcările private în care poate intra oricine. Excepție ar face poliția, în cazurile grave. Odată cu blocarea ar dispărea și taxa plătită ca să scapi de dispozitiv.
 > „Șoferii care își găsesc mașinile cu roțile blocate în parcările publice sau private deschise publicului ar putea scăpa de taxele percepute pentru îndepărtarea dispozitivelor de imobilizare.” [1]
-> „Interdicția nu se va aplica în cazul imobilizării vehiculelor de către polițiștii rutieri, în situațiile prevăzute de articolul 117 din OUG 195/2002.” [1]
+> „Interdicția nu se va aplica în cazul imobilizării vehiculelor de către polițiștii rutieri, în situațiile prevăzute de articolul 117 din OUG 195/2002. Printre acestea se numără conducerea unui vehicul neînmatriculat sau conducerea sub influența băuturilor alcoolice, în condițiile stabilite de lege.” [1]
 > „Blocarea roților mașinilor parcate neregulamentar ar putea fi interzisă atât pe drumurile publice, cât și în parcările deschise publicului, potrivit unei propuneri legislative depuse la Senat pe 23 decembrie.” [2]
 
 ### Cine blochează azi roțile
@@ -48,14 +48,10 @@ Proiectul nu schimbă ridicarea mașinilor parcate greșit și nici amenzile pen
 
 ### Poliția poate imobiliza mașina
 tip: listă
-- Mașină neînmatriculată sau fără numere
-- Șofer băut sau drogat, când nu-l poate înlocui altcineva
-- Frâne sau direcție periculoase
+- Mașină neînmatriculată
+- Șofer care conduce băut
 Polițiștii rutieri pot opri pe loc o mașină, adică o pot imobiliza, în cazurile grave din Codul rutier. Acestea sunt doar câteva exemple. Proiectul nu schimbă asta.
-> „Interdicția nu se va aplica în cazul imobilizării vehiculelor de către polițiștii rutieri, în situațiile prevăzute de articolul 117 din OUG 195/2002.” [1]
-> „conducerea unui vehicul neînmatriculat, cu numere false sau fără plăcuțe de înmatriculare;” [4]
-> „conducerea sub influența alcoolului sau a substanțelor psihoactive, atunci când conducerea vehiculului nu poate fi asigurată de o altă persoană;” [4]
-> „conducerea unui vehicul care deteriorează drumul public, afectează mediul sau prezintă deficiențe periculoase la sistemul de frânare ori de direcție;” [4]
+> „Interdicția nu se va aplica în cazul imobilizării vehiculelor de către polițiștii rutieri, în situațiile prevăzute de articolul 117 din OUG 195/2002. Printre acestea se numără conducerea unui vehicul neînmatriculat sau conducerea sub influența băuturilor alcoolice, în condițiile stabilite de lege.” [1]
 
 ### Încă nu e lege
 tip: cronologie
@@ -88,11 +84,11 @@ Proiectul schimbă Codul rutier, legea care spune cum circulăm și unde avem vo
 
 ### Ce spun autorii
 
-Autorii proiectului spun că legea permite ridicarea mașinilor parcate greșit, dar nu și blocarea roților de către firme sau primării. Mai spun că, până plătește taxa, proprietarul nu-și poate folosi mașina, iar o asemenea limitare n-ar trebui lăsată la decizia unei firme. Autorii amintesc și că, potrivit Constituției, folosirea unui bun poate fi limitată numai prin lege. Articolele nu spun ce cred primăriile sau firmele de parcare despre proiect, cât costă azi deblocarea sau în câte orașe se blochează roțile.
+Autorii proiectului spun că legea permite ridicarea mașinilor parcate greșit, dar nu și blocarea roților de către firme sau primării. Mai spun că, până plătește taxa, proprietarul nu-și poate folosi mașina, iar o asemenea limitare n-ar trebui lăsată la decizia unei firme. Articolele nu spun ce cred primăriile sau firmele de parcare despre proiect, cât costă azi deblocarea sau în câte orașe se blochează roțile.
 > „Parlamentarii USR au explicat că legislația rutieră permite ridicarea vehiculelor staționate neregulamentar, însă nu prevede blocarea roților de către operatorii economici sau autoritățile locale.” [1]
 > „Aceștia au atras atenția că proprietarul nu își poate folosi mașina până când nu achită o taxă către același operator care a dispus blocarea roților.” [1]
 > „„O asemenea restrângere nu poate fi lăsată la aprecierea unui operator economic”, susțin parlamentarii USR în documentul care însoțește propunerea legislativă.” [1]
-> „Constituția permite restrângerea exercițiului unui drept numai prin lege și numai dacă măsura este necesară și proporțională cu situația care a determinat-o.” [4]
+> „Inițiatorul susține că blocarea roților și condiționarea eliberării vehiculului de plata unui tarif reprezintă o restrângere a dreptului de folosință asupra bunului, care nu poate fi lăsată la aprecierea unui operator economic.” [3]
 
 ### Ce ar păți cine blochează roțile
 
@@ -111,11 +107,8 @@ Proiectul nu schimbă ridicarea mașinilor parcate greșit. Mașina poate fi rid
 
 [card: Ridicarea mașinii rămâne]
 
-Nici poliția nu pierde dreptul de a opri o mașină pe loc, adică de a o imobiliza. Polițiștii rutieri pot face asta în cazurile grave scrise în Codul rutier, de exemplu: o mașină fără numere de înmatriculare, un șofer băut sau drogat pe care nu-l poate înlocui altcineva la volan, frâne sau direcție periculoase.
-> „Măsura nu vizează însă imobilizarea vehiculelor dispusă de polițiștii rutieri în cazurile prevăzute de lege.” [4]
-> „conducerea unui vehicul neînmatriculat, cu numere false sau fără plăcuțe de înmatriculare;” [4]
-> „conducerea sub influența alcoolului sau a substanțelor psihoactive, atunci când conducerea vehiculului nu poate fi asigurată de o altă persoană;” [4]
-> „conducerea unui vehicul care deteriorează drumul public, afectează mediul sau prezintă deficiențe periculoase la sistemul de frânare ori de direcție;” [4]
+Nici poliția nu pierde dreptul de a opri o mașină pe loc, adică de a o imobiliza. Polițiștii rutieri pot face asta în cazurile grave scrise în Codul rutier, de exemplu când cineva conduce o mașină neînmatriculată sau conduce băut.
+> „Interdicția nu se va aplica în cazul imobilizării vehiculelor de către polițiștii rutieri, în situațiile prevăzute de articolul 117 din OUG 195/2002. Printre acestea se numără conducerea unui vehicul neînmatriculat sau conducerea sub influența băuturilor alcoolice, în condițiile stabilite de lege.” [1]
 
 [card: Poliția poate imobiliza mașina]
 
@@ -132,4 +125,3 @@ Deocamdată e doar o propunere și nimic nu se schimbă pentru șoferi. Parlamen
 1. Șoferii ar putea scăpa de taxele pentru deblocarea roților mașinilor. Ce prevede proiectul de modificare a Codului rutier — Gândul. https://www.gandul.ro/diverse/blocarea-rotilor-masinilor-interzisa-codul-rutier-21099422
 2. Blocarea roților mașinilor parcate neregulamentar ar putea fi interzisă în România. Amenzi pentru firmele care nu respectă interdicția, dar ridicarea autoturismelor rămâne permisă — Economedia. https://economedia.ro/blocarea-rotilor-masinilor-parcate-neregulamentar-ar-putea-fi-interzisa-in-romania-amenzi-pentru-firmele-care-nu-respecta-interdictia-dar-ridicarea-autoturismelor-ramane-permisa.html
 3. Blocarea roților mașinilor parcate neregulamentar ar putea fi interzisă. Proiect de modificare a Codului rutier — Știrile ProTV. https://stirileprotv.ro/stiri/politic/blocarea-rotilor-masinilor-parcate-neregulamentar-ar-putea-fi-interzisa-proiect-de-modificare-a-codului-rutier.html
-4. Interzisă blocarea roților pentru mașinile aflate în parcările publice, cu unele excepții. Operatorii să nu mai poată percepe taxe de deblocare - proiect — Profit.ro. https://www.profit.ro/povesti-cu-profit/auto-transporturi/interzisa-blocarea-rotilor-pentru-masinile-aflate-in-parcarile-publice-cu-unele-exceptii-operatorii-sa-nu-mai-poata-percepe-taxe-de-deblocare-proiect-23088343
