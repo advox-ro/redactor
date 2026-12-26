@@ -1,5 +1,5 @@
 ---
-title: Resturi de rachetă în Mehedinți
+title: Posibile resturi de rachetă
 summary: În Brăniștea au fost găsite bucăți care ar fi din racheta trasă pe 15 decembrie spre un balon. Prefectura spune că nu e niciun pericol.
 tags: [securitate, județ]
 counties: [MH]
@@ -18,17 +18,18 @@ quiz: resturi-racheta-mehedinti
 
 ### Bucăți de metal, găsite în cimitir
 tip: text
-Un localnic a găsit bucăți metalice în cimitirul din satul Goanța, comuna Brăniștea, și a sunat la 112. Polițiști, militari și ofițeri SRI au venit să verifice zona.
+Localnicii au găsit bucăți metalice în cimitirul din satul Goanța, comuna Brăniștea, și au sunat la 112. Polițiști, militari și ofițeri ai Serviciului Român de Informații (SRI) au venit să verifice zona.
+> „Bucățile au fost găsite într-un cimitir, iar autoritățile verifică zona.” [2]
+> „Localnicii au sunat la 112 și au anunțat că au descoperit mai multe fragmente care par să provină de la o rachetă.” [2]
 > „Resturile de rachetă au fost descoperite de un bărbat de 53 de ani în cimitirul din satul Goanța, comuna Braniștea.” [2]
-> „Acesta a sunat la 112 și a alertat autoritățile.” [2]
 > „Potrivit jurnalistului Digi24 Valentin Stan, la momentul publicării acestei știri, în comuna Brăniștea din județul Mehedinți, sunt mai multe echipaje de polițiști, militari și ofițeri SRI care verifică zona în care au fost găsite noi resturi de rachetă.” [1]
 
 ### De la balon la bucățile găsite
 tip: cronologie
-- 15 decembrie: un avion F-16 doboară cu o rachetă un balon, în Mehedinți
+- 15 decembrie: un avion de luptă F-16 doboară un balon cu o rachetă, în Mehedinți
 - 16 decembrie: o femeie din Brăniștea găsește un tub în curte
-- De Crăciun: alte bucăți, în cimitirul din Goanța
-Bucățile găsite acum ar fi, cel mai probabil, din aceeași rachetă.
+- Acum: alte bucăți, în cimitirul din Goanța
+Surse militare spun că bucățile găsite acum ar fi, cel mai probabil, din aceeași rachetă.
 > „Cel mai probabil este vorba despre rachetă trasă de un F-16 pe 15 decembrie, împotriva unui balon care a traversat țara și a declanșat alerte aeriene în mai multe județe.” [1]
 > „Nu este prima descoperire de acest fel în comuna Brăniștea. Miercuri, 16 decembrie, o localnică a alertat autoritățile după ce a găsit în curtea casei sale un tub care ar putea proveni de la racheta folosită pentru doborârea unuia dintre baloanele care au survolat România în noaptea de marți spre miercuri.” [2]
 > „Potrivit unor surse militare, cel mai probabil, acestea sunt resturi ale rachetei lansate de un avion F-16 pe 15 decembrie, pentru a doborî un balon care a traversat România, provocând alerte aeriene în mai multe județe.” [2]
@@ -36,17 +37,17 @@ Bucățile găsite acum ar fi, cel mai probabil, din aceeași rachetă.
 ### Alerte pe telefon în nouă județe
 tip: cifră
 - 9
-județe au primit mesaje RO-Alert cât timp balonul a zburat deasupra țării, până să fie doborât în Mehedinți.
+În atâtea județe, oamenii au primit pe telefon mesaje de alertă RO-Alert, până la doborârea balonului în Mehedinți.
 > „Altfel, MApN a confirmat că un balon meteorologic care a traversat 9 județe a fost doborât de un avion F-16 în Mehedinți.” [3]
 > „Conform cronologiei transmise de MApN, între momentul emiterii alertei pentru județul Maramureș, ca urmare a detectării țintei aeriene, și cel al doborârii au trecut 2 ore și 26 de minute, fiind vizate nouă județe.” [1]
 
-### Ce spun autoritățile
+### Ce se spune despre balon
 tip: voci
-- Prefectura Mehedinți: nu există niciun pericol pentru populație
-- Ministerul Apărării: a fost un balon meteorologic, doborât de un F-16
-- Surse militare, pentru Digi24: un balon de spionaj, lansat din Belarus
-Instituțiile și sursele citate de presă nu îl descriu la fel. Prefectura le spune oamenilor din județ că nu au motive de îngrijorare.
-> „Precizăm că nu există niciun pericol pentru populație. Locuitorii comunei Braniștea, precum și cetățenii din județul Mehedinți, nu au motive de îngrijorare” , informează Prefectura Mehedinți.” [3]
+- Prefectura (reprezentanța Guvernului în județ): nu există niciun pericol pentru populație
+- Ministerul Apărării: un balon meteorologic, doborât de un F-16
+- Surse militare, citate de Digi24: cel mai probabil un balon de spionaj, lansat din Belarus
+Ministerul și sursele militare nu descriu balonul la fel. Prefectura spune că nu e niciun pericol.
+> „Precizăm că nu există niciun pericol pentru populație.” [3]
 > „Ministerul Apărării Naționale a anunțat, miercuri, că un balon meteorologic care a traversat mai multe județe, marți seară, a fost doborât cu o rachetă de către o aeronavă F-16, în județul Mehedinți.” [1]
 > „Surse militare au confirmat pentru Digi24 că este vorba, cel mai probabil, despre racheta de F-16 trasă acum o săptămână, pentru doborârea unui balon de spionaj, lansat din Belarus.” [1]
 
@@ -71,30 +72,31 @@ Surse din armată spun că bucățile sunt, cel mai probabil, din racheta trasă
 
 ### Noaptea baloanelor
 
-Ministerul Apărării Naționale (MApN) a anunțat că un balon meteorologic, adică un balon care duce în aer aparate pentru vreme, a fost doborât de un avion F-16 în Mehedinți. De la prima alertă, dată pentru județul Maramureș, până la doborârea balonului au trecut 2 ore și 26 de minute. În acest timp, oamenii din nouă județe au primit mesaje de avertizare RO-Alert pe telefon.
+Ministerul Apărării Naționale (MApN) a anunțat că un balon pe care l-a numit meteorologic a fost doborât de un avion F-16 în Mehedinți. De la prima alertă, dată pentru județul Maramureș, până la doborârea balonului au trecut 2 ore și 26 de minute. În acest timp, oamenii din nouă județe au primit mesaje de avertizare RO-Alert pe telefon.
 > „Ministerul Apărării Naționale a anunțat, miercuri, că un balon meteorologic care a traversat mai multe județe, marți seară, a fost doborât cu o rachetă de către o aeronavă F-16, în județul Mehedinți.” [1]
 > „Conform cronologiei transmise de MApN, între momentul emiterii alertei pentru județul Maramureș, ca urmare a detectării țintei aeriene, și cel al doborârii au trecut 2 ore și 26 de minute, fiind vizate nouă județe.” [1]
 
 [card: Alerte pe telefon în nouă județe]
 
-Primele două avioane F-16 au plecat de la baza Câmpia Turzii la două minute după primul mesaj RO-Alert. După puțin peste o oră au decolat încă două, de la baza Borcea. A mai fost și un al doilea balon. Pentru el, primul mesaj RO-Alert a fost trimis la ora 22.09. Balonul a dispărut de pe radar la est de Caracal, la ora 1.52, iar alertele au ajuns în cinci județe.
+Primele două avioane F-16 au plecat de la baza Câmpia Turzii la două minute după primul mesaj RO-Alert. După puțin peste o oră au decolat încă două, de la baza Borcea. A mai fost și un al doilea balon. Pentru el, primul mesaj RO-Alert a fost trimis la ora 22.09. Balonul a dispărut de pe radar la est de Caracal, la ora 1,52, iar alertele au ajuns în cinci județe.
 > „Primele două avioane F-16 au fost ridicate de la Baza Câmpia Turzii la două minute după emiterea primului mesaj RO-Alert, iar la puțin peste o oră au fost ridicate alte două aeronave de la Baza Borcea.” [1]
 > „În cazul celui de-al doilea balon, primul mesaj RO-Alert a fost emis la 22.09, iar acesta a dispărut de pe radar la est de Caracal, la 1,52, fiind emise alerte pentru cinci județe.” [1]
 
 ### Ce spun autoritățile
 
-A doua zi după baloane, Ministerul Apărării spunea că nu primise vești despre incidente sau obiecte căzute în țară. Ministerul a transmis că avioanele de luptă și mesajele RO-Alert au fost măsuri de prevenire și le-a cerut oamenilor să se informeze din surse oficiale.
+A doua zi după trecerea baloanelor, Ministerul Apărării spunea că nu primise vești despre incidente sau obiecte căzute în țară. Ministerul a transmis că supravegherea continuă cu avioane de luptă și mesajele RO-Alert au fost măsuri de prevenire și le-a cerut oamenilor să se informeze din surse oficiale.
 > „Reprezentanții MApN au precizat, miercuri după-amiază, că până la acel moment nu fuseseră raportate incidente sau obiecte căzute pe teritoriul național.” [1]
 > „Structurile MApN au acționat conform procedurilor pentru astfel de situații, iar monitorizarea permanentă de către aviația de vânătoare și transmiterea mesajelor RO-Alert au fost măsuri de prevenție.” [1]
 > „Rugăm populația să se informeze din surse oficiale”, au mai transmis atunci reprezentanții MApN.” [1]
 
-Ce era balonul nu spun toți la fel. Ministerul Apărării l-a numit balon meteorologic. Surse militare citate de Digi24 spun că era un balon de spionaj, lansat din Belarus. Alte publicații scriu că, potrivit unor surse, baloanele ar fi fost lansate din Belarus.
+Nu toți spun același lucru despre ce era balonul. Ministerul Apărării l-a numit balon meteorologic, adică un balon care duce aparate pentru măsurarea vremii. Surse militare citate de Digi24 spun că, cel mai probabil, era un balon de spionaj, lansat din Belarus. Mediafax și Gândul scriu că, potrivit unor surse, baloanele ar fi venit din Belarus.
 > „Surse militare au confirmat pentru Digi24 că este vorba, cel mai probabil, despre racheta de F-16 trasă acum o săptămână, pentru doborârea unui balon de spionaj, lansat din Belarus.” [1]
 > „Potrivit unor surse, și resturile descoperite miercuri ar proveni de la racheta cu care a fost doborât unul dintre baloanele care au traversat România și care ar fi fost lansate din Belarus.” [2]
+> „Surse militare spun că acestea ar putea aparține unei rachete lansate de un avion F-16 pentru interceptarea unui balon suspect , venit din Belarus.” [3]
 
-[card: Ce spun autoritățile]
+[card: Ce se spune despre balon]
 
-Prefectura Mehedinți, adică reprezentantul Guvernului în județ, a anunțat că mai multe instituții ale statului caută și strâng bucățile, cu toate măsurile de siguranță. Prefectura spune că nu există niciun pericol pentru oameni și că locuitorii din Brăniștea și din tot județul nu au motive de îngrijorare.
+Prefectura Mehedinți, instituția prin care Guvernul este reprezentat în județ, a anunțat că mai multe instituții ale statului caută și strâng bucățile, cu toate măsurile de siguranță. Prefectura vorbește despre posibile bucăți din obiectul aerian doborât pe 15 decembrie, fără să spună că sunt din rachetă. Prefectura spune că nu există niciun pericol pentru oameni și că locuitorii din Brăniștea și din tot județul nu au motive de îngrijorare.
 > „În cursul zilei de astăzi, în localitatea Braniștea, județul Mehedinți, în zona cimitirului din localitate, se desfășoară o acțiune la care participă reprezentanți ai mai multor instituții ale statului, în vederea identificării și recuperării unor posibile fragmente provenite de la unul dintre obiectele aeriene care au pătruns în spațiul aerian al României la data de 15 decembrie 2026 și care a fost ulterior neutralizat.” [3]
 > „Intervenția se desfășoară sub coordonarea instituțiilor competente, fiind luate toate măsurile necesare pentru desfășurarea activităților în condiții de siguranță.” [3]
 > „Precizăm că nu există niciun pericol pentru populație. Locuitorii comunei Braniștea, precum și cetățenii din județul Mehedinți, nu au motive de îngrijorare” , informează Prefectura Mehedinți.” [3]

@@ -10,14 +10,14 @@
 | where | romania |
 | scale | Deloc îngrijorat(ă) … Foarte îngrijorat(ă) |
 
-### Dacă ai găsi lângă casă o bucată de metal care pare căzută din aer, cât de sigur(ă) ești că ai ști pe cine să anunți?
+### Cât de pregătit(ă) te simți să reacționezi dacă ai găsi lângă casă o bucată de metal care pare căzută din aer?
 
-| id | stii-pe-cine-anunti |
+| id | pregatit-resturi |
 |---|---|
 | type | scale |
-| measures | experience |
+| measures | expectation |
 | where | romania |
-| scale | Deloc sigur(ă) … Foarte sigur(ă) |
+| scale | Deloc pregătit(ă) … Foarte pregătit(ă) |
 
 ### Când prefectura spune după un astfel de incident că nu există niciun pericol pentru oameni, câtă încredere ai în ce spune?
 
@@ -26,9 +26,9 @@
 | type | scale |
 | measures | trust |
 | where | romania |
-| scale | Deloc … Foarte multă |
+| scale | Nicio încredere … Foarte multă încredere |
 
-### De unde afli cel mai des ce s-a întâmplat după o alertă aeriană în județul tău?
+### În ultimele 12 luni, de unde ai aflat cel mai des ce s-a întâmplat după o alertă aeriană în județul tău?
 
 | id | sursa-dupa-alerta |
 |---|---|
@@ -39,9 +39,9 @@
 
 1. Din mesajele RO-Alert
 2. De la televizor
-3. De pe site-uri de știri
-4. De pe rețelele sociale
-5. De la oameni pe care îi cunosc
-6. De la primărie
-7. De la prefectură
-8. Altundeva
+3. De la radio
+4. De pe site-uri de știri
+5. De pe rețelele sociale
+6. De la oameni pe care îi cunosc
+7. De la autorități locale
+8. Nu am căutat să aflu
