@@ -10,9 +10,9 @@
 
 1. Nu am economii
 2. Mai puțin de o lună
-3. Între 1 și 3 luni
-4. Între 4 și 6 luni
-5. Între 7 și 12 luni
+3. De la o lună până la 3 luni
+4. Peste 3 luni, până la 6
+5. Peste 6 luni, până la 12
 6. Peste 12 luni
 7. Nu știu
 
@@ -24,44 +24,56 @@
 | measures | experience |
 | where | romania |
 
-1. Da, în ultimii trei ani
-2. Da, acum mai mult de trei ani
+1. Da, ultima dată în ultimii trei ani
+2. Da, ultima dată acum mai mult de trei ani
 3. Nu, niciodată
 
-### Cât de bine știi ce trebuie să faci ca să primești indemnizație de șomaj, dacă ți-ai pierde locul de muncă?
+### Înainte să citești această pagină, cât de bine știai ce trebuie să faci ca să primești indemnizație de șomaj?
 
-| id | stii-pasii |
+| id | stiai-pasii |
 |---|---|
 | type | scale |
 | measures | experience |
 | where | romania |
 | scale | Deloc bine … Foarte bine |
-| na | Nu lucrez în prezent |
+| na | Nu am contract de muncă |
 
-### Dacă ți-ai pierde locul de muncă, cât timp crezi că ți-ar lua să găsești altul în zona în care locuiești?
+### Dacă ai căuta acum un loc de muncă, cât timp crezi că ți-ar lua să găsești unul în zona în care locuiești?
 
 | id | timp-job-nou |
 |---|---|
 | type | single |
 | measures | expectation |
 | where | romania |
-| na | Nu lucrez în prezent |
+| na | Nu lucrez și nu aș căuta de lucru |
 | outlook | a: 1, b: 0.5, c: 0, d: -0.5, e: -1, f: 0 |
 
 1. Mai puțin de o lună
-2. Între 1 și 3 luni
-3. Între 4 și 6 luni
-4. Între 7 și 12 luni
+2. De la o lună până la 3 luni
+3. Peste 3 luni, până la 6
+4. Peste 6 luni, până la 12
 5. Peste 12 luni
 6. Nu știu
 
-### Dacă ai putea alege, cum ai vrea să fie plătit ajutorul de șomaj?
+### Pentru aceeași sumă totală, cum ai vrea să fie plătit ajutorul de șomaj?
 
 | id | suma-sau-durata |
 |---|---|
 | type | single |
 | measures | tradeoff |
 
-1. O sumă mai mare, pentru mai puțin timp
-2. O sumă mai mică, pentru mai mult timp
-3. Nu știu
+1. Mai mult pe lună, pentru mai puțin timp
+2. Mai puțin pe lună, pentru mai mult timp
+3. Ca acum
+4. Nu știu
+
+### Cât de mult te-ar ajuta ajutorul de șomaj să-ți plătești cheltuielile lunare, dacă ți-ai pierde locul de muncă în 2027?
+
+| id | cat-ajuta |
+|---|---|
+| type | scale |
+| measures | expectation |
+| where | romania |
+| scale | Deloc … Foarte mult |
+| na | Nu am contract de muncă |
+| outlook | 1: -1, 2: -0.5, 3: 0, 4: 0.5, 5: 1 |
