@@ -3,7 +3,7 @@ title: Gripa se răspândește
 summary: Medicii au găsit 6.118 cazuri de gripă într-o săptămână, față de 2.513 în săptămâna dinainte, în toate județele.
 tags: [sănătate]
 date: 2026-12-27
-stat: { value: "6.118", label: "cazuri de gripă au găsit medicii în țară în săptămâna 14–20 decembrie", quote: "De asemenea, au fost înregistrate 6.118 cazuri de gripă clinică la nivel național, comparativ cu 2.513 raportate în săptămâna anterioară și cu 11.174 de cazuri în aceeași săptămână a sezonului precedent.", source: 1 }
+stat: { value: "6.118", label: "cazuri de gripă au găsit medicii în țară în săptămâna 14–20 decembrie", quote: "De asemenea, au fost înregistrate 6.118 cazuri de gripă clinică la nivel național, comparativ cu 2.513 raportate în săptămâna anterioară.", source: 1 }
 image:
   src: /photos/gripa-decembrie.jpg
   alt: Un termometru medical de sticlă, pe o masă albă
@@ -20,10 +20,9 @@ quiz: gripa-decembrie
 tip: comparație
 - Săptămâna anterioară: 2.513
 - 14–20 decembrie: 6.118
-- Aceeași săptămână, sezonul trecut: 11.174
-Cazuri de gripă găsite de medici după simptome, într-o săptămână, în toată țara. Sunt mai multe decât săptămâna dinainte, dar mai puține decât în aceeași săptămână de anul trecut.
-> „De asemenea, au fost înregistrate 6.118 cazuri de gripă clinică la nivel național, comparativ cu 2.513 raportate în săptămâna anterioară și cu 11.174 de cazuri în aceeași săptămână a sezonului precedent.” [1]
-> „În săptămâna 14–20 decembrie au fost raportate 6.118 cazuri de gripă clinică, față de 2.513 în săptămâna precedentă, potrivit datelor Institutului Național de Sănătate Publică (INSP).” [4]
+Cazuri de gripă găsite de medici după simptome, într-o săptămână, în toată țara. Sunt de peste două ori mai multe decât în săptămâna dinainte.
+> „De asemenea, au fost înregistrate 6.118 cazuri de gripă clinică la nivel național, comparativ cu 2.513 raportate în săptămâna anterioară.” [1]
+> „Cel mai recent raport realizat de Centrul Național de Supraveghere și Control al Bolilor Transmisibile (CNSCBT) din cadrul INSP arată că în săptămâna 14-20 decembrie au fost raportate 108.086 de cazuri de infecții respiratorii.” [1]
 
 ### Cele mai multe, în București și Cluj
 tip: comparație
@@ -38,8 +37,7 @@ Numărul de cazuri din ultima săptămână raportată, nu cât de des apare boa
 tip: cifră
 - 15
 Atâția oameni confirmați cu virusul gripal au murit de la începutul sezonului. Cei mai mulți aveau 65 de ani sau mai mult.
-> „Până în prezent, au fost înregistrate 15 decese confirmate cu virus gripal, din care 12 tip A, subtip H1, și 3 tip A, nesubtipat.” [1]
-> „Cele 15 decese au fost înregistrate la următoarele grupe de vârstă: 30-64 de ani (patru), 65-79 de ani (opt) și ≥80 de ani (trei).” [1]
+> „Până în prezent, au fost înregistrate 15 decese confirmate cu virus gripal, distribuite pe următoarele grupe de vârstă: 30-64 de ani (patru), 65-79 de ani (opt) și peste 80 de ani (trei).” [1]
 
 ### Gripă și COVID la „Victor Babeș”
 tip: comparație
@@ -74,16 +72,18 @@ Managerul spitalului „Victor Babeș” se așteaptă ca numărul bolnavilor s�
 
 ## Articol
 
-Gripa se răspândește în toată țara. Institutul Național de Sănătate Publică (INSP), instituția care strânge datele despre bolile contagioase, spune că în săptămâna 14–20 decembrie medicii au raportat 6.118 cazuri de gripă. Sunt cazuri găsite după simptome; 192 au fost confirmate și prin analize. În săptămâna dinainte fuseseră 2.513. În aceeași săptămână a sezonului trecut fuseseră 11.174. Specialiștii INSP spun că gripa e tot mai activă și a ajuns în tot mai multe zone ale țării.
-> „De asemenea, au fost înregistrate 6.118 cazuri de gripă clinică la nivel național, comparativ cu 2.513 raportate în săptămâna anterioară și cu 11.174 de cazuri în aceeași săptămână a sezonului precedent.” [1]
-> „În săptămâna 14–20 decembrie au fost raportate 6.118 cazuri de gripă clinică, față de 2.513 în săptămâna precedentă, potrivit datelor Institutului Național de Sănătate Publică (INSP).” [4]
-> „În plus, au fost 192 de cazuri de gripă confirmată de laborator.” [1]
+Gripa se răspândește în toată țara. Institutul Național de Sănătate Publică (INSP), instituția care strânge datele despre bolile contagioase, spune că în săptămâna 14–20 decembrie medicii au raportat 6.118 cazuri de gripă. Sunt cazuri găsite după simptome; 192 au fost confirmate și prin analize. În săptămâna dinainte fuseseră 2.513. Specialiștii INSP spun că gripa e tot mai activă și a ajuns în tot mai multe zone ale țării.
+> „De asemenea, au fost înregistrate 6.118 cazuri de gripă clinică la nivel național, comparativ cu 2.513 raportate în săptămâna anterioară.” [1]
+> „Cel mai recent raport realizat de Centrul Național de Supraveghere și Control al Bolilor Transmisibile (CNSCBT) din cadrul INSP arată că în săptămâna 14-20 decembrie au fost raportate 108.086 de cazuri de infecții respiratorii.” [1]
+> „În plus, au fost 192 de cazuri de gripă confirmată de laborator în intervalul menționat.” [1]
 > „Se constată o intensificare a activității gripale, precum și extinderea răspândirii geografice a circulației virusurilor gripale” [1]
 
 [card: Mai multe cazuri de la o săptămână la alta]
 
 În total, cu tot cu gripa, medicii au raportat în aceeași săptămână 108.086 de infecții ale căilor respiratorii, de la răceli la pneumonii. Sunt cu 10,8% mai multe decât săptămâna dinainte și cu 5,3% mai multe decât în aceeași săptămână de anul trecut.
-> „Potrivit celui mai recent raport realizat de Centrul Național de Supraveghere și Control al Bolilor Transmisibile (CNSCBT) din cadrul INSP, în săptămâna 14-20 decembrie au fost raportate 108.086 de cazuri de infecții respiratorii (gripă clinică, IACRS și pneumonii), înregistrându-se cu 10,8% mai multe cazuri față de săptămâna anterioară (97.561) și cu 5,3% mai multe cazuri comparativ cu aceeași săptămână a sezonului precedent (102.655).” [1]
+> „Cel mai recent raport realizat de Centrul Național de Supraveghere și Control al Bolilor Transmisibile (CNSCBT) din cadrul INSP arată că în săptămâna 14-20 decembrie au fost raportate 108.086 de cazuri de infecții respiratorii.” [1]
+> „Acestea includ gripă clinică, infecții acute ale căilor respiratorii superioare (IACRS) și pneumonii.” [1]
+> „Numărul este cu 10,8% mai mare decât în săptămâna anterioară (când s-au înregistrat 97.561 de cazuri) și cu 5,3% peste cel din aceeași săptămână a sezonului precedent (102.655 de cazuri).” [1]
 
 ### Unde sunt cazurile și cine a murit
 
@@ -93,8 +93,7 @@ Toate județele au raportat cazuri de gripă. Cele mai multe au fost în Bucure�
 [card: Cele mai multe, în București și Cluj]
 
 De la începutul sezonului au murit 15 oameni la care analizele au confirmat virusul gripal, nouă dintre ei raportați în ultima săptămână. Opt aveau între 65 și 79 de ani, trei aveau peste 80 de ani, iar patru aveau între 30 și 64 de ani.
-> „Până în prezent, au fost înregistrate 15 decese confirmate cu virus gripal, din care 12 tip A, subtip H1, și 3 tip A, nesubtipat.” [1]
-> „Cele 15 decese au fost înregistrate la următoarele grupe de vârstă: 30-64 de ani (patru), 65-79 de ani (opt) și ≥80 de ani (trei).” [1]
+> „Până în prezent, au fost înregistrate 15 decese confirmate cu virus gripal, distribuite pe următoarele grupe de vârstă: 30-64 de ani (patru), 65-79 de ani (opt) și peste 80 de ani (trei).” [1]
 > „Săptămâna trecută au fost comunicate 9 decese noi confirmate cu virus gripal.” [1]
 
 [card: Morți confirmați cu gripă]
@@ -117,7 +116,8 @@ Managerul spune că cei mai mulți bolnavi ajunși în stare gravă nu erau vacc
 > „În ceea ce privește COVID-ul, spune că România este printre puținele țări care nu au vaccinul actualizat pentru tulpina de COVID care circulă acum.” [3]
 
 Până pe 2 decembrie, cea mai recentă dată din articole, în registrul național al vaccinărilor fuseseră trecute 1.275.826 de vaccinări antigripale, aproape toate (1.247.427) la oamenii care primesc vaccinul compensat de stat.
-> „Până în 2 decembrie au fost înregistrate în Registrul Electronic Național de Vaccinări (RENV) un număr de 1.275.826 de vaccinări antigripale (1.247.427 fiind pentru grupele populaționale care beneficiază de decontare în regim compensat), din care 9.018 vaccinări antigripale în farmaciile comunitare autorizate.” [1]
+> „Până în data de 2 decembrie au fost consemnate în Registrul Electronic Național de Vaccinări (RENV) 1.275.826 de vaccinări antigripale.” [1]
+> „Dintre acestea, 1.247.427 au fost înregistrate la pacienții care beneficiază de decontare în regim compensat” [1]
 
 ### Ce recomandă medicii
 
@@ -147,7 +147,6 @@ La spitalul „Victor Babeș”, primele cazuri de gripă au apărut încă de l
 
 ## Surse
 
-1. INSP: Peste 6.000 de cazuri de gripă și 9 decese noi, raportate săptămâna trecută — News.ro. https://www.news.ro/social/insp-peste-6-000-cazuri-gripa-9-decese-raportate-saptamana-trecuta-constata-intensificare-activitatii-gripale-extinderea-raspandirii-geografice-circulatiei-virusurilor-gripale-1922404324262026121423085492
+1. Gripa a ucis 9 oameni în România, săptămâna trecută. Au apărut peste 6.000 de cazuri noi — Antena 3 CNN. https://www.antena3.ro/actualitate/gripa-a-ucis-9-oameni-in-romania-saptamana-trecuta-au-aparut-peste-6-000-de-cazuri-noi-816017.html
 2. Peste 6.100 de cazuri de gripă într-o singură săptămână — Radio România Actualități. https://www.romania-actualitati.ro/stiri/romania/peste-6-100-de-cazuri-de-gripa-intr-o-singura-saptamana-id239653.html
 3. Aproape 120 de pacienți internați cu gripă și COVID, la Spitalul „Victor Babeș” din București. Manager: Toți sunt nevaccinați — Digi24. https://www.digi24.ro/stiri/actualitate/sanatate/aproape-120-de-pacienti-internati-cu-gripa-si-covid-la-spitalul-victor-babes-din-bucuresti-manager-toti-sunt-nevaccinati-4095917
-4. Gripa se intensifică în România: peste 6.100 de cazuri într-o săptămână — Banatul Azi. https://www.banatulazi.ro/gripa-se-intensifica-in-romania-peste-6-100-de-cazuri-intr-o-saptamana/
