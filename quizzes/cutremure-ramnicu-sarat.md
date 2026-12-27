@@ -5,7 +5,7 @@
 | type | single |
 | measures | experience |
 | where | romania |
-| na | Nu eram în județ în acea seară |
+| na | Nu eram acasă, în zonă, în acea seară |
 
 1. Da, mai multe
 2. Da, unul
@@ -22,26 +22,15 @@
 | scale | Deloc îngrijorat(ă) … Foarte îngrijorat(ă) |
 | outlook | 1: 1, 2: 0.5, 3: 0, 4: -0.5, 5: -1 |
 
-### Ai acasă o trusă pregătită pentru cutremur, cu apă, lanternă și medicamente?
+### Cât de îngrijorat(ă) ești că în următoarele săptămâni vor mai fi cutremure simțite în zona ta?
 
-| id | trusa-urgenta |
-|---|---|
-| type | single |
-| measures | experience |
-| where | romania |
-
-1. Da, completă
-2. Da, dar îi lipsesc lucruri
-3. Nu
-
-### Cât de bine știi ce ai de făcut dacă te prinde un cutremur în casă?
-
-| id | stiu-ce-fac |
+| id | ingrijorare-replici |
 |---|---|
 | type | scale |
-| measures | experience |
+| measures | expectation |
 | where | romania |
-| scale | Deloc bine … Foarte bine |
+| scale | Deloc îngrijorat(ă) … Foarte îngrijorat(ă) |
+| outlook | 1: 1, 2: 0.5, 3: 0, 4: -0.5, 5: -1 |
 
 ### După un cutremur, de unde afli în primul rând cât de puternic a fost?
 
@@ -50,13 +39,13 @@
 | type | single |
 | measures | experience |
 
-1. Dintr-o alertă pe telefon
-2. De pe site-ul institutului care măsoară cutremurele
-3. De pe site-uri de știri
-4. De la televizor
-5. De la radio
-6. De pe rețelele sociale
-7. De la cunoscuți
+1. De la institutul care măsoară cutremurele (site, aplicație sau pagina lui)
+2. De pe site-uri de știri
+3. De la televizor
+4. De la radio
+5. De pe rețelele sociale
+6. De la cunoscuți
+7. Altceva
 8. Nu caut să aflu
 
 ### Cât de multă încredere ai în explicațiile date de specialiștii care măsoară cutremurele?
@@ -65,5 +54,5 @@
 |---|---|
 | type | scale |
 | measures | trust |
-| scale | Deloc … Foarte multă |
-| na | Nu știu |
+| scale | Nicio încredere … Foarte multă încredere |
+| na | Nu le-am auzit explicațiile |
