@@ -17,19 +17,20 @@
 | type | single |
 | measures | expectation |
 
-1. Aș sta acasă până îmi trece febra
-2. Aș ieși din casă doar pentru lucruri urgente
-3. Aș merge la muncă sau la școală ca de obicei
-4. Altceva
-5. Nu știu
+1. Aș sta acasă și nu aș ieși deloc
+2. Aș ieși doar pentru lucruri urgente, ca farmacia sau medicul
+3. Aș vrea să stau acasă, dar nu aș putea lipsi de la muncă
+4. Aș ieși din casă ca de obicei
+5. Altceva
+6. Nu știu
 
-### Când ești răcit(ă) și mergi într-un loc aglomerat, cât de des porți mască?
+### În ultimele 12 luni, când ai fost răcit(ă) și ai mers într-un loc aglomerat, cât de des ai purtat mască?
 
 | id | masca-racit |
 |---|---|
 | type | single |
 | measures | experience |
-| na | Nu merg în locuri aglomerate |
+| na | Nu am mers în locuri aglomerate când am fost răcit(ă) |
 
 1. Întotdeauna
 2. Des
@@ -37,20 +38,7 @@
 4. Rar
 5. Niciodată
 
-### În ultimele 12 luni, ai luat antibiotice fără rețetă de la medic?
-
-| id | antibiotice-fara-reteta |
-|---|---|
-| type | single |
-| measures | experience |
-| na | Prefer să nu spun |
-
-1. Da, de mai multe ori
-2. Da, o dată
-3. Nu
-4. Nu știu
-
-### Dacă vaccinul anti-COVID actualizat ar fi disponibil în România în această iarnă, te-ai vaccina?
+### Dacă în această iarnă te-ai putea vaccina anti-COVID în România, ai face-o?
 
 | id | vaccin-covid-iarna |
 |---|---|
