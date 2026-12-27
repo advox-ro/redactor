@@ -20,11 +20,12 @@
 | type | single |
 | measures | experience |
 | where | romania |
-| na | Nu circul pe drumuri din afara localității mele |
+| na | Nu am circulat deloc pe drumuri în ultimele 12 luni |
 
 1. Da, de mai multe ori
 2. Da, o dată
 3. Nu
+4. Nu știu
 
 ### Cât de sigur(ă) te simți când circuli pe drumurile de munte din județul tău?
 
@@ -45,11 +46,13 @@
 | measures | expectation |
 | where | romania |
 
-1. În câteva zile
-2. În câteva săptămâni
-3. În câteva luni
-4. În peste un an
-5. Nu știu
+1. În mai puțin de o săptămână
+2. Între o săptămână și o lună
+3. Între o lună și șase luni
+4. Între șase luni și un an
+5. În peste un an
+6. Nu este reparat deloc
+7. Nu știu
 
 ### Cât de mulțumit(ă) ești de felul în care sunt întreținute drumurile naționale din județul tău?
 
