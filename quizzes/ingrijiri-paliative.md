@@ -1,4 +1,4 @@
-### În ultimii cinci ani, a avut cineva apropiat de tine o boală gravă, ajunsă într-un stadiu avansat?
+### În ultimii cinci ani, ai avut tu sau cineva apropiat de tine o boală gravă, ajunsă într-un stadiu avansat?
 
 | id | boala-grava-apropiat |
 |---|---|
@@ -6,10 +6,8 @@
 | measures | experience |
 | na | Prefer să nu spun |
 
-1. Da, și a primit îngrijiri paliative
-2. Da, dar nu a primit îngrijiri paliative
-3. Da, dar nu știu dacă a primit îngrijiri paliative
-4. Nu
+1. Da
+2. Nu
 
 ### Înainte de azi, știai ce sunt îngrijirile paliative?
 
@@ -33,7 +31,7 @@
 | na | Nu știu |
 | outlook | 1: 1, 2: 0.5, 3: 0, 4: -0.5, 5: -1 |
 
-### Dacă o rudă de-a ta ar avea o boală gravă în stadiu avansat, unde ai vrea să fie îngrijită în principal?
+### Dacă o rudă a ta ar avea o boală gravă în stadiu avansat, unde ai vrea să fie îngrijită în principal?
 
 | id | unde-ingrijita |
 |---|---|
@@ -46,7 +44,7 @@
 4. Altundeva
 5. Nu știu
 
-### Cât de mult ești de acord ca un spital din județul tău în care multe paturi stau libere să devină centru pentru bolnavii care au nevoie de îngrijiri paliative?
+### Cât de mult ești de acord ca un spital din județul tău să fie transformat în centru pentru bolnavii care au nevoie de îngrijiri paliative?
 
 | id | spital-transformat |
 |---|---|
