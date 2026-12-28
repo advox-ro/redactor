@@ -102,7 +102,7 @@ Ministrul spune că vrea să transforme unele spitale în care multe paturi stau
 
 ## Surse
 
-1. Rogobete: Extindem, de la unu la șapte, numărul centrelor universitare în care medicii se vor putea pregăti în domeniul îngrijirilor paliative — News.ro. https://www.news.ro/edu-news/rogobete-extindem-de-la-unu-la-sapte-numarul-centrelor-universitare-in-care-medicii-se-vor-putea-pregati-in-domeniul-ingrijirilor-paliative-romania-are-un-deficit-major-de-astfel-de-servicii-1922403328332026121023094544
+1. Spitalele cu paturi goale ar putea deveni centre de îngrijiri paliative: Rogobete anunță extinderea pregătirii medicilor — Știri pe surse. https://www.stiripesurse.ro/spitalele-cu-paturi-goale-ar-putea-deveni-centre-de-ingrijiri-paliative-rogobete-anunta-extinderea-pregatirii-medicilor_3947645
 2. Spitalele cu paturi goale ar putea deveni centre de îngrijiri paliative. Anunțul făcut de ministrul Alexandru Rogobete — Digi24. https://www.digi24.ro/stiri/actualitate/sanatate/spitalele-cu-paturi-goale-ar-putea-deveni-centre-de-ingrijiri-paliative-anuntul-facut-de-ministrul-alexandru-rogobete-4097083
 3. Rogobete extinde de la unu la șapte numărul centrelor universitare pentru pregătirea medicilor în îngrijiri paliative — Realitatea. https://www.realitatea.net/stiri/sanatate/rogobete-extinde-de-la-unu-la-sapte-numarul-centrelor-universitare-pentru-pregatirea-medicilor-in-ingrijiri-paliative-bvcbgx
 4. Ministerul Sănătății extinde rețeaua de pregătire a medicilor în îngrijiri paliative: șapte centre universitare, inclusiv la Cluj — Monitorul de Cluj. https://www.monitorulcj.ro/sanatate/142744-ministerul-sanatatii-extinde-reteaua-de-pregatire-a-medicilor-in-ingrijiri-paliative-sapte-centre-universitare-inclusiv-la-cluj-pentru-formarea-specialistilor
