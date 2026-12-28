@@ -23,32 +23,38 @@ tip: listă
 - Operații complicate
 Ministrul Sănătății spune că în aceste zile au crescut mult cazurile de copii ajunși la spital din cauza petardelor și artificiilor. Urmele pot rămâne toată viața.
 > „Numărul copiilor care ajung în spitale în această perioadă cu arsuri și traumatisme provocate de petarde, artificii și alte materiale pirotehnice a crescut semnificativ.” [2]
-> „Vorbim despre arsuri severe, mutilări, pierderea vederii, intervenții chirurgicale complexe și traume fizice și emoționale care pot marca întreaga viață a unui copil.” [1]
+> „Vorbim despre arsuri severe, mutilări, pierderea vederii, intervenții chirurgicale complexe și traume fizice și emoționale care pot marca întreaga viață a unui copil” [2]
 
 ### Vârful unui deget, pierdut
 tip: text
 Un copil de 15 ani din Gorj a ajuns duminică la spitalul din Craiova după ce o petardă i-a rupt vârful unui deget de la mâna stângă.
-> „Copil, 15 ani, internat în Secția Chirurgie Pediatrică a spitalului nostru prin transfer din județul Gorj, azi dimineață, în jurul orelor 3:00, cu amputație traumatică la nivelul falangei distale deget III mâna stângă, prin folosirea petardelor” [3]
+> „Copil, 15 ani, internat în Secția Chirurgie Pediatrică a spitalului nostru prin transfer din județul Gorj, azi-dimineață, în jurul orelor 3:00, cu amputație traumatică la nivelul falangei distale deget III mâna stângă, prin folosirea petardelor” [3]
 
 ### Ce ai voie să folosești
 tip: listă
 - De la 16 ani: doar artificii din categoria F1, cu risc foarte scăzut
-- Toate celelalte categorii: doar persoanele autorizate
-Oamenii obișnuiți nu au voie să le aibă pe celelalte, amintește Poliția din județul Cluj.
-> „În ceea ce privește regimul articolelor pirotehnice, reamintim că, potrivit prevederilor Legii nr. 126/1995 privind regimul materiilor explozive, cu modificările și completările ulterioare, persoanele care au împlinit vârsta de 16 ani pot deține și utiliza numai articole pirotehnice din categoria F1, care prezintă un risc foarte scăzut.” [1]
-> „Persoanele fizice nu au dreptul să dețină sau să utilizeze, în scop personal, articole pirotehnice din categoriile F2, F3, F4, T1, T2, P1 și P2.” [1]
-> „Acestea sunt destinate utilizării în condițiile legii, de către persoane autorizate.” [1]
+- Sub 16 ani: nimic, nici cu părinții de față
+- Toate celelalte categorii: doar cu autorizație
+În F1 intră, de exemplu, artificiile de brad, bețișoarele bengale și pocnitorile de petrecere. Petardele propriu-zise nu sunt în F1.
+> „În 2026, persoanele fizice neautorizate care au împlinit vârsta de 16 ani pot deține și utiliza, în scop recreativ, exclusiv articole pirotehnice din categoria F1.” [1]
+> „Copiii care nu au împlinit 16 ani nu au dreptul să dețină sau să folosească asemenea produse, nici în prezența părinților.” [1]
+> „În România, persoanele fizice neautorizate nu au dreptul să dețină sau să folosească în scop recreativ produse din categoriile F2, F3, F4, T1, T2, P1 și P2.” [1]
+> „Printre exemplele indicate de Poliția Română se numără artificiile de brad, focurile și bețișoarele bengale, pocnitorile pentru petreceri, jerbele, granulele scânteietoare, chibriturile detonante, scânteile, pocnitorile cu confeti și bobițele explozive.” [1]
+> „Potrivit normelor europene de clasificare, categoria F1 nu poate include petarde propriu-zise, baterii de petarde, petarde luminoase sau ansambluri formate din astfel de produse.” [1]
+
+### Ce cauți pe ambalaj
+tip: listă
+- Categoria F1
+- Marcajul CE
+- Instrucțiuni în limba română
+Mărimea sau numele produsului nu spun dacă e permis, atrag atenția autoritățile.
+> „Într-un material informativ publicat pe pagina oficială de Facebook, Ministerul Afacerilor Interne ( MAI ) atrage atenția asupra a trei elemente pe care cumpărătorii trebuie să le identifice înainte de achiziție: c ategoria F1, marcajul european de conformitate CE și instrucțiunile de utilizare în limba română .” [1]
+> „Autoritățile atrag atenția că dimensiunea, aspectul sau denumirea comercială a unui produs nu sunt suficiente pentru a stabili dacă folosirea lui este permisă de lege.” [1]
 
 ### Ce riscă cine încalcă legea
-tip: cifră
-- 1–5 ani
-de închisoare riscă cine are sau folosește, fără autorizație, artificii pe care oamenii obișnuiți nu au voie să le aibă. E infracțiune.
-> „Operațiunile cu articole pirotehnice efectuate fără drept, în cazul categoriilor interzise persoanelor fizice, constituie infracțiune și se pedepsesc cu închisoarea de la 1 la 5 ani.” [1]
-
-### Și animalele se sperie
 tip: text
-Poliția amintește că zgomotul și exploziile pot speria animalele, care intră în panică și suferă.
-> „Pentru acestea, zgomotele puternice și exploziile pot provoca panică, dezorientare și multă suferință.” [1]
+Cine are sau folosește, fără autorizație, artificii din categoriile interzise oamenilor obișnuiți riscă închisoare de la unu la cinci ani. Și doar să le ții în casă e infracțiune.
+> „În cazul celor interzise publicului larg, chiar și simpla deținere fără drept constituie infracțiune, pedepsită cu închisoare de la unu la cinci ani.” [1]
 
 ## Articol
 
@@ -56,49 +62,58 @@ Ministrul Sănătății, Alexandru Rogobete, a avertizat duminică că a crescut
 > „Ministrul Sănătății al transmis duminică o avertizare vizavi de pericolul petardelor, al artificiilor și a altor materiale pirotehnice.” [2]
 > „Numărul copiilor care ajung în spitale în această perioadă cu arsuri și traumatisme provocate de petarde, artificii și alte materiale pirotehnice a crescut semnificativ.” [2]
 
-El spune că rănile pot fi arsuri grave, mutilări, pierderea vederii și operații complicate, iar urmele pot rămâne toată viața. Ministrul a cerut prudență, mai ales când în jur sunt copii.
-> „Vorbim despre arsuri severe, mutilări, pierderea vederii, intervenții chirurgicale complexe și traume fizice și emoționale care pot marca întreaga viață a unui copil.” [1]
-> „El a făcut apel la „responsabilitate, prudență și atenție” în utilizarea materialelor pirotehnice, în special în preajma copiilor.” [2]
+El spune că rănile pot fi arsuri grave, mutilări, pierderea vederii și operații complicate, iar urmele pot rămâne toată viața. Ministrul le cere adulților să fie prudenți, mai ales când copiii sunt aproape de petarde și artificii.
+> „Vorbim despre arsuri severe, mutilări, pierderea vederii, intervenții chirurgicale complexe și traume fizice și emoționale care pot marca întreaga viață a unui copil” [2]
+> „Rogobete subliniază că accidentele de acest fel pot avea consecințe fizice și emoționale de lungă durată și le cere adulților să manifeste prudență, în special atunci când copiii se află în apropierea materialelor pirotehnice.” [4]
 
 [card: Ce răni fac petardele]
 
 ### Un caz de duminică
 
 În aceeași zi, Spitalul Județean Craiova a anunțat că a internat un copil de 15 ani, adus din județul Gorj. O petardă i-a rupt vârful degetului mijlociu de la mâna stângă. A ajuns la secția de chirurgie pentru copii.
-> „Copil, 15 ani, internat în Secția Chirurgie Pediatrică a spitalului nostru prin transfer din județul Gorj, azi dimineață, în jurul orelor 3:00, cu amputație traumatică la nivelul falangei distale deget III mâna stângă, prin folosirea petardelor” [3]
+> „Copil, 15 ani, internat în Secția Chirurgie Pediatrică a spitalului nostru prin transfer din județul Gorj, azi-dimineață, în jurul orelor 3:00, cu amputație traumatică la nivelul falangei distale deget III mâna stângă, prin folosirea petardelor” [3]
 
 [card: Vârful unui deget, pierdut]
 
 ### Ce spune legea
 
-Poliția din județul Cluj a amintit ce spune legea despre materialele pirotehnice. Oamenii obișnuiți pot avea și folosi doar artificii din categoria F1, cele cu risc foarte scăzut, și doar de la 16 ani. Toate celelalte categorii sunt doar pentru persoanele autorizate.
-> „În ceea ce privește regimul articolelor pirotehnice, reamintim că, potrivit prevederilor Legii nr. 126/1995 privind regimul materiilor explozive, cu modificările și completările ulterioare, persoanele care au împlinit vârsta de 16 ani pot deține și utiliza numai articole pirotehnice din categoria F1, care prezintă un risc foarte scăzut.” [1]
-> „Persoanele fizice nu au dreptul să dețină sau să utilizeze, în scop personal, articole pirotehnice din categoriile F2, F3, F4, T1, T2, P1 și P2.” [1]
-> „Acestea sunt destinate utilizării în condițiile legii, de către persoane autorizate.” [1]
+Regulile sunt într-o lege despre explozivi, schimbată în 2025. Din 9 august 2025, oamenii obișnuiți care au împlinit 16 ani pot avea și folosi doar artificii din categoria F1. Sunt cele cu risc foarte scăzut și zgomot foarte mic, făcute pentru spații mici. Copiii sub 16 ani nu au voie să le aibă sau să le folosească, nici dacă părinții sunt de față.
+> „Regimul articolelor pirotehnice este stabilit prin Legea nr. 126/1995 privind regimul materiilor explozive , modificată prin Legea nr. 92/2025.” [5]
+> „Începând cu 9 august 2025, persoanele fizice care au împlinit 16 ani pot deține și utiliza, în scop recreativ, doar produse din categoria F1.” [5]
+> „Acestea prezintă un risc foarte scăzut și generează zgomote de intensitate neglijabilă, fiind concepute pentru spații restrânse.” [1]
+> „Copiii care nu au împlinit 16 ani nu au dreptul să dețină sau să folosească asemenea produse, nici în prezența părinților.” [1]
+
+În F1 intră, după Poliția Română, lucruri ca artificiile de brad, bețișoarele bengale sau pocnitorile pentru petreceri. Petardele propriu-zise și bateriile de petarde nu pot fi în F1. Toate celelalte categorii sunt doar pentru cei autorizați, de exemplu pentru spectacolele de artificii sau pentru filme. Regula e aceeași și în curtea casei sau în fața blocului.
+> „Printre exemplele indicate de Poliția Română se numără artificiile de brad, focurile și bețișoarele bengale, pocnitorile pentru petreceri, jerbele, granulele scânteietoare, chibriturile detonante, scânteile, pocnitorile cu confeti și bobițele explozive.” [1]
+> „Potrivit normelor europene de clasificare, categoria F1 nu poate include petarde propriu-zise, baterii de petarde, petarde luminoase sau ansambluri formate din astfel de produse.” [1]
+> „Acestea sunt rezervate utilizărilor autorizate, precum spectacolele pirotehnice, producțiile cinematografice sau anumite activități tehnice și industriale.” [1]
+> „Restricțiile privind categoriile de produse se aplică indiferent dacă acestea sunt aprinse în curte, pe stradă, în fața blocului sau în alt spațiu.” [5]
 
 [card: Ce ai voie să folosești]
 
-Cine are sau folosește, fără autorizație, artificii din categoriile interzise oamenilor obișnuiți comite o infracțiune și riscă între 1 și 5 ani de închisoare. Poliția spune că face controale împotriva folosirii ilegale.
-> „Operațiunile cu articole pirotehnice efectuate fără drept, în cazul categoriilor interzise persoanelor fizice, constituie infracțiune și se pedepsesc cu închisoarea de la 1 la 5 ani.” [1]
-> „Polițiștii desfășoară acțiuni pentru prevenirea și combaterea operațiunilor ilegale cu articole pirotehnice, precum și pentru verificarea respectării legislației în domeniu.” [1]
+Ministerul Afacerilor Interne spune că, înainte să cumperi, trebuie să găsești pe ambalaj trei lucruri: categoria F1, marcajul european CE și instrucțiunile în limba română. Mărimea, aspectul sau numele produsului nu arată dacă ai voie să-l folosești.
+> „Într-un material informativ publicat pe pagina oficială de Facebook, Ministerul Afacerilor Interne ( MAI ) atrage atenția asupra a trei elemente pe care cumpărătorii trebuie să le identifice înainte de achiziție: c ategoria F1, marcajul european de conformitate CE și instrucțiunile de utilizare în limba română .” [1]
+> „Autoritățile atrag atenția că dimensiunea, aspectul sau denumirea comercială a unui produs nu sunt suficiente pentru a stabili dacă folosirea lui este permisă de lege.” [1]
+
+[card: Ce cauți pe ambalaj]
+
+### Pedepsele
+
+Cine are sau folosește fără autorizație artificii din categoriile interzise riscă închisoare de la unu la cinci ani, chiar dacă nu le-a aprins. Vânzarea de artificii F1 către copii sub 16 ani se pedepsește cu închisoare de la trei luni la un an sau cu amendă. Poliția Română spune că face mai multe controale de sărbători.
+> „În cazul celor interzise publicului larg, chiar și simpla deținere fără drept constituie infracțiune, pedepsită cu închisoare de la unu la cinci ani.” [1]
+> „Vânzarea către persoane care nu au împlinit 16 ani, comercializarea de către persoane fizice sau juridice neautorizate, precum și prepararea ori depozitarea în lipsa autorizațiilor obligatorii se pedepsesc cu închisoare de la trei luni la un an sau cu amendă penală.” [1]
+> „În perioada sărbătorilor de iarnă, Poliția Română intensifică acțiunile de control pentru prevenirea comerțului ilegal cu articole pirotehnice și a accidentelor provocate de utilizarea acestora.” [1]
 
 [card: Ce riscă cine încalcă legea]
 
-Pe 1 decembrie, o explozie a distrus o casă din Șimand, în județul Arad. În pământ era un depozit ilegal de artificii. Un bărbat a murit și alte cinci persoane au fost rănite, iar în jur de 20 de gospodării au fost avariate.
-> „Amintim că pe 1 decembrie, o explozie puternică a distrus o casă din Șimand, Arad , din cauza unui depozit subteran ilegal de articole pirotehnice.” [1]
-> „Un bărbat a murit, alte cinci persoane fiind rănite.” [1]
-> „Suflul a afectat aproximativ 20 de gospodării, în care s-au produs diverse pagube, precum ferestre, uși sau acoperișuri avariate.” [1]
-
-### Și animalele
-
-Poliția mai spune că zgomotele puternice și exploziile sperie animalele: intră în panică, nu se mai orientează și suferă.
-> „Efectele nu se resimt doar asupra oamenilor, ci și asupra animalelor.” [1]
-> „Pentru acestea, zgomotele puternice și exploziile pot provoca panică, dezorientare și multă suferință.” [1]
-
-[card: Și animalele se sperie]
+Și cine folosește artificii permise trebuie să aibă grijă să nu pună în pericol oameni, animale sau bunuri, scrie Realitatea. Polițiștii recomandă ca artificiile să fie ținute în ambalajul lor, departe de copii.
+> „Utilizatorii trebuie să evite punerea în pericol a oamenilor, animalelor sau bunurilor și să respecte regulile privind ordinea și liniștea publică.” [5]
+> „- păstrarea produselor în ambalajul original și departe de copii;” [5]
 
 ## Surse
 
-1. Petardele și artificiile fac tot mai multe victime copii. Rogobete, apel la responsabilitate — DC News. https://www.dcnews.ro/petardele-artificiile-fac-multe-victime-copii-rogobete-apel_1105359.html
+1. Ce petarde și artificii ai voie să folosești de Revelion 2027. Pentru ce produse riști până la cinci ani de închisoare — Digi24. https://www.digi24.ro/stiri/actualitate/social/ce-petarde-si-artificii-ai-voie-sa-folosesti-de-revelion-2027-pentru-ce-produse-risti-pana-la-cinci-ani-de-inchisoare-4089375
 2. Ministrul Sănătății avertizează cu privire la pericolul petardelor: Numărul copiilor care ajung la spital cu arsuri a crescut — Digi24. https://www.digi24.ro/stiri/actualitate/social/ministrul-sanatatii-avertizeaza-cu-privire-la-pericolul-petardelor-numarul-copiilor-care-ajung-la-spital-cu-arsuri-a-crescut-4096261
-3. Copil de 15 ani, la spitalul din Craiova cu parte dintr-un deget amputată după ce s-a jucat cu petarde — News.ro. https://www.news.ro/eveniment/copil-de-15-ani-la-spitalul-din-craiova-cu-parte-dintr-un-deget-amputata-dupa-ce-s-a-jucat-cu-petarde-1922400027002026121723093145
+3. Un adolescent de 15 ani a ajuns la spitalul din Craiova cu un deget parțial amputat, după ce s-a jucat cu petarde — Digi24. https://www.digi24.ro/stiri/actualitate/un-adolescent-de-15-ani-a-ajuns-la-spitalul-din-craiova-cu-un-deget-partial-amputat-dupa-ce-s-a-jucat-cu-petarde-4096675
+4. Ministrul Sănătății avertizează asupra accidentelor provocate de petarde: Tot mai mulți copii ajung la spital — G4Media. https://www.g4media.ro/ministrul-sanatatii-avertizeaza-asupra-accidentelor-provocate-de-petarde-tot-mai-multi-copii-ajung-la-spital.html
+5. Petarde și artificii în curtea proprie sau în fața blocului. Ce au voie românii să folosească de sărbători și când riscă până la 5 ani de închisoare — Realitatea. https://www.realitatea.net/stiri/social/petarde-si-artificii-in-curtea-proprie-sau-in-fata-blocului-ce-au-voie-romanii-sa-foloseasca-de-sarbatori-si-cand-risca-pana-la-5-ani-de-inchisoare-qxq1cb
