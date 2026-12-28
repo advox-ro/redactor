@@ -63,3 +63,16 @@
 | where | romania |
 | scale | Deloc … Foarte mult |
 | na | Nu știu |
+
+### Când cumperi artificii, cât de des te uiți la categoria scrisă pe ambalaj?
+
+| id | verifici-categoria |
+|---|---|
+| type | single |
+| measures | experience |
+| na | Nu cumpăr artificii |
+
+1. De fiecare dată
+2. Uneori
+3. Niciodată
+4. Nu știam că e scrisă
