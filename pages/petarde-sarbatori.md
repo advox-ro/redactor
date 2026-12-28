@@ -17,36 +17,34 @@ quiz: petarde-sarbatori
 ## Carduri
 
 ### Mai mulți copii, la spital
-tip: text
-Ministrul Sănătății spune că, în aceste zile, tot mai mulți copii ajung la spital cu arsuri și răni de la petarde și artificii. Nu a spus câți.
-> „Numărul copiilor care ajung în spitale în această perioadă cu arsuri și traumatisme provocate de petarde, artificii și alte materiale pirotehnice a crescut semnificativ.” [2]
-
-### Ce răni fac petardele
 tip: listă
 - Arsuri grave
 - Mutilări
 - Pierderea vederii
 - Operații complicate
-Rănile despre care vorbește ministrul pot lăsa urme toată viața, pe corp și în minte.
+Ministrul Sănătății spune că în aceste zile tot mai mulți copii ajung la spital răniți de petarde și artificii, fără să spună câți. Urmele pot rămâne toată viața.
+> „Numărul copiilor care ajung în spitale în această perioadă cu arsuri și traumatisme provocate de petarde, artificii și alte materiale pirotehnice a crescut semnificativ.” [2]
 > „Vorbim despre arsuri severe, mutilări, pierderea vederii, intervenții chirurgicale complexe și traume fizice și emoționale care pot marca întreaga viață a unui copil.” [1]
 
 ### Un deget pierdut, la 15 ani
-tip: text
-Un băiat de 15 ani din Gorj a fost dus la spitalul din Craiova după ce o petardă i-a rupt vârful unui deget de la mâna stângă.
+tip: cifră
+- 15 ani
+Atâția ani are un băiat din Gorj care a ajuns duminică la spitalul din Craiova după ce o petardă i-a rupt vârful unui deget de la mâna stângă.
 > „Copil, 15 ani, internat în Secția Chirurgie Pediatrică a spitalului nostru prin transfer din județul Gorj, azi dimineață, în jurul orelor 3:00, cu amputație traumatică la nivelul falangei distale deget III mâna stângă, prin folosirea petardelor” [3]
 
 ### Ce ai voie să folosești
 tip: listă
 - De la 16 ani: doar categoria F1, cu risc foarte scăzut
 - Categoriile F2, F3, F4, T1, T2, P1 și P2: doar persoanele autorizate
-Categoria e scrisă pe ambalaj. Ce e mai puternic decât F1 nu e pentru oamenii obișnuiți, spune Poliția.
+Celelalte categorii nu sunt pentru oamenii obișnuiți, amintește Poliția.
 > „În ceea ce privește regimul articolelor pirotehnice, reamintim că, potrivit prevederilor Legii nr. 126/1995 privind regimul materiilor explozive, cu modificările și completările ulterioare, persoanele care au împlinit vârsta de 16 ani pot deține și utiliza numai articole pirotehnice din categoria F1, care prezintă un risc foarte scăzut.” [1]
 > „Persoanele fizice nu au dreptul să dețină sau să utilizeze, în scop personal, articole pirotehnice din categoriile F2, F3, F4, T1, T2, P1 și P2.” [1]
 > „Acestea sunt destinate utilizării în condițiile legii, de către persoane autorizate.” [1]
 
 ### Ce riscă cine încalcă legea
-tip: text
-Cine folosește fără drept artificiile interzise oamenilor obișnuiți comite o infracțiune. Pedeapsa e închisoarea, de la 1 la 5 ani.
+tip: cifră
+- 1–5 ani
+de închisoare riscă cine folosește fără drept artificiile interzise oamenilor obișnuiți. E infracțiune.
 > „Operațiunile cu articole pirotehnice efectuate fără drept, în cazul categoriilor interzise persoanelor fizice, constituie infracțiune și se pedepsesc cu închisoarea de la 1 la 5 ani.” [1]
 
 ### Și animalele se sperie
@@ -60,18 +58,18 @@ Ministrul Sănătății, Alexandru Rogobete, a avertizat duminică că tot mai m
 > „Ministrul Sănătății al transmis duminică o avertizare vizavi de pericolul petardelor, al artificiilor și a altor materiale pirotehnice.” [2]
 > „Numărul copiilor care ajung în spitale în această perioadă cu arsuri și traumatisme provocate de petarde, artificii și alte materiale pirotehnice a crescut semnificativ.” [2]
 
-[card: Mai mulți copii, la spital]
-
 El spune că rănile pot fi arsuri grave, mutilări, pierderea vederii și operații complicate, iar urmele pot rămâne toată viața. Ministrul a cerut prudență, mai ales când în jur sunt copii.
 > „Vorbim despre arsuri severe, mutilări, pierderea vederii, intervenții chirurgicale complexe și traume fizice și emoționale care pot marca întreaga viață a unui copil.” [1]
 > „El a făcut apel la „responsabilitate, prudență și atenție” în utilizarea materialelor pirotehnice, în special în preajma copiilor.” [2]
 
-[card: Ce răni fac petardele]
+[card: Mai mulți copii, la spital]
 
 ### Un caz de duminică
 
 În aceeași zi, Spitalul Județean Craiova a anunțat că a internat un băiat de 15 ani, adus din județul Gorj. O petardă i-a rupt vârful degetului mijlociu de la mâna stângă. A ajuns la secția de chirurgie pentru copii.
 > „Copil, 15 ani, internat în Secția Chirurgie Pediatrică a spitalului nostru prin transfer din județul Gorj, azi dimineață, în jurul orelor 3:00, cu amputație traumatică la nivelul falangei distale deget III mâna stângă, prin folosirea petardelor” [3]
+
+[card: Un deget pierdut, la 15 ani]
 
 ### Ce spune legea
 
@@ -82,9 +80,11 @@ Poliția din Cluj a amintit regulile, care sunt aceleași în toată țara. Lege
 
 [card: Ce ai voie să folosești]
 
-Cine folosește fără drept artificiile din categoriile interzise comite o infracțiune și riscă între 1 și 5 ani de închisoare. Poliția spune că face controale împotriva vânzării și folosirii ilegale.
+Cine folosește fără drept artificiile din categoriile interzise comite o infracțiune și riscă între 1 și 5 ani de închisoare. Poliția spune că face controale împotriva folosirii ilegale.
 > „Operațiunile cu articole pirotehnice efectuate fără drept, în cazul categoriilor interzise persoanelor fizice, constituie infracțiune și se pedepsesc cu închisoarea de la 1 la 5 ani.” [1]
 > „Polițiștii desfășoară acțiuni pentru prevenirea și combaterea operațiunilor ilegale cu articole pirotehnice, precum și pentru verificarea respectării legislației în domeniu.” [1]
+
+[card: Ce riscă cine încalcă legea]
 
 Pe 1 decembrie, o explozie a distrus o casă din Șimand, în județul Arad. În pământ era un depozit ilegal de artificii. Un bărbat a murit și alte cinci persoane au fost rănite, iar în jur de 20 de gospodării au fost avariate.
 > „Amintim că pe 1 decembrie, o explozie puternică a distrus o casă din Șimand, Arad , din cauza unui depozit subteran ilegal de articole pirotehnice.” [1]
