@@ -1,4 +1,4 @@
-### De Revelion, ai de gând să aprinzi tu artificii?
+### De Revelion, ai de gând să aprinzi tu artificii, chiar și mici, ca steluțele?
 
 | id | artificii-revelion |
 |---|---|
@@ -27,22 +27,21 @@
 | type | scale |
 | measures | experience |
 | scale | Deloc deranjant … Foarte deranjant |
-| na | Nu s-au auzit explozii în jurul casei mele |
+| na | Nu am fost acasă la Revelionul trecut |
 | outlook | 1: 1, 2: 0.5, 3: 0, 4: -0.5, 5: -1 |
 
-### Dacă ai animale de companie, cum reacționează la zgomotul exploziilor de sărbători?
+### Când cumperi artificii, cât de des te uiți la categoria scrisă pe ambalaj?
 
-| id | animale-zgomot |
+| id | verifici-categoria |
 |---|---|
 | type | single |
 | measures | experience |
-| na | Nu am animale de companie |
+| na | Nu cumpăr artificii |
 
-1. Se sperie foarte tare
-2. Se sperie puțin
-3. Nu par deranjate
-4. Fiecare reacționează altfel
-5. Nu știu
+1. De fiecare dată
+2. Uneori
+3. Niciodată
+4. Nu știam că e scrisă
 
 ### Cât de îngrijorat(ă) ești că un copil din familia ta s-ar putea răni cu petarde în aceste sărbători?
 
@@ -54,7 +53,7 @@
 | na | Nu am copii în familie |
 | outlook | 1: 1, 2: 0.5, 3: 0, 4: -0.5, 5: -1 |
 
-### Cât de mult crezi că verifică Poliția vânzarea de petarde din localitatea ta?
+### Cât de mult crezi că verifică Poliția vânzarea de artificii din localitatea ta?
 
 | id | control-politie |
 |---|---|
