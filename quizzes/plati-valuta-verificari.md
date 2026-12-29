@@ -1,39 +1,41 @@
-### În ultimele 12 luni, cât de des ai făcut o plată sau un transfer în valută (de exemplu, în euro)?
+### În ultimele 12 luni, de câte ori ai trimis bani în valută (de exemplu, în euro) dintr-un cont din România?
 
 | id | cat-de-des |
 |---|---|
 | type | single |
 | measures | experience |
+| where | romania |
 
 1. Niciodată
 2. O dată
-3. De câteva ori
-4. Lunar
-5. Mai des decât lunar
+3. De 2–11 ori
+4. De 12 ori sau mai des
 
-### Când faci o plată în valută, prin ce o faci cel mai des?
+### În ultimele 12 luni, prin ce ai trimis cel mai des bani în valută?
 
 | id | prin-ce |
 |---|---|
 | type | single |
 | measures | experience |
-| na | Nu fac plăți în valută |
+| where | romania |
+| na | Nu am trimis bani în valută |
 
 1. Prin banca la care am cont
-2. Printr-o aplicație de plăți care nu e a unei bănci
-3. Cu bani lichizi
-4. Altfel
+2. Printr-o aplicație de plăți, alta decât cea a băncii mele
+3. Altfel
+4. Nu știu
 
-### Dacă banca ți-ar cere un contract sau o factură pentru o plată în valută făcută luna trecută, cât de ușor ți-ar fi să le găsești?
+### Dacă banca ți-ar cere acte care arată de ce ai trimis bani în valută luna trecută, cât de ușor ți-ar fi să le găsești?
 
 | id | acte-plata |
 |---|---|
 | type | scale |
 | measures | expectation |
+| where | romania |
 | scale | Foarte greu … Foarte ușor |
-| na | Nu fac plăți în valută |
+| na | Nu trimit bani în valută |
 
-### Cât de mult ești de acord ca băncile să verifice, prin sondaj, plățile în valută deja făcute de clienți?
+### Cât de mult ești de acord ca băncile să aleagă și să verifice o parte dintre plățile în valută deja făcute de clienți?
 
 | id | acord-verificari |
 |---|---|
@@ -41,14 +43,11 @@
 | measures | opinion |
 | scale | Deloc de acord … Total de acord |
 
-### Ultima dată când ai cumpărat o mașină cu prețul scris în euro, în ce monedă ai plătit?
+### Dacă banca ți-ar cere să explici o plată în valută făcută deja, cât de deranjat(ă) ai fi?
 
-| id | masina-moneda |
+| id | deranj-verificare |
 |---|---|
-| type | single |
-| measures | experience |
-| na | Nu am cumpărat o mașină cu prețul scris în euro |
-
-1. În lei
-2. În euro
-3. Nu-mi amintesc
+| type | scale |
+| measures | expectation |
+| scale | Deloc deranjat(ă) … Foarte deranjat(ă) |
+| na | Nu fac plăți în valută |
