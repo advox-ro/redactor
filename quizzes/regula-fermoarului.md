@@ -1,4 +1,4 @@
-### În ultimele 12 luni, de câte ori ai stat cu mașina la coadă într-un loc unde se închidea o bandă, în România?
+### În ultimele 12 luni, de câte ori ai stat la volan, la coadă, într-un loc unde se închidea o bandă, în România?
 
 | id | coada-banda-inchisa |
 |---|---|
@@ -12,17 +12,17 @@
 3. De 3–10 ori
 4. De mai mult de 10 ori
 
-### Când banda pe care mergi se închide mai în față, ce faci de obicei?
+### În ultimele 12 luni, când banda pe care mergeai se închidea mai în față, ce ai făcut de cele mai multe ori?
 
 | id | ce-faci-banda |
 |---|---|
 | type | single |
 | measures | experience |
-| na | Nu conduc |
+| na | Nu am condus în ultimele 12 luni |
 
-1. Trec din timp pe banda care rămâne liberă
-2. Rămân pe banda mea până aproape de capăt și intru acolo
-3. Depinde de cât de aglomerat e
+1. Am trecut din timp pe banda care rămânea liberă
+2. Am rămas pe banda mea până aproape de capăt și am intrat acolo
+3. Am făcut când una, când alta
 4. Nu știu
 
 ### Cât de mult ești de acord ca șoferii care nu lasă mașinile să intre pe rând, unde se închide o bandă, să poată fi amendați?
@@ -34,7 +34,7 @@
 | scale | Deloc de acord … Total de acord |
 | na | Nu știu |
 
-### Cât de mult crezi că șoferii din localitatea ta vor respecta regula fermoarului?
+### Cât de mult crezi că șoferii din localitatea ta vor lăsa mașinile să intre pe rând acolo unde se închide o bandă, după ce regula devine lege?
 
 | id | respectare-regula |
 |---|---|
@@ -44,7 +44,7 @@
 | scale | Deloc … În totalitate |
 | na | Nu știu |
 
-### Cum crezi că va fi traficul din localitatea ta după ce regula fermoarului devine obligatorie?
+### Cum crezi că va fi traficul din localitatea ta în primul an în care șoferii vor fi obligați să lase mașinile să intre pe rând unde se închide o bandă?
 
 | id | efect-trafic |
 |---|---|
