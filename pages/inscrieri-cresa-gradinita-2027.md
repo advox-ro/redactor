@@ -55,7 +55,7 @@ Toate datele sunt din 2027. După fiecare etapă se afișează și câte locuri 
 > „Rezultatele reînscrierilor și lista locurilor rămase libere vor fi publicate pe 21 mai.” [4]
 > „Rezultatul și numărul de locuri libere după etapa de ajustări vor fi afișate în 31 august 2027.” [1]
 
-### Trei alegeri pe cerere
+### Până la trei alegeri pe cerere
 tip: text
 Pe cerere treci până la trei creșe sau grădinițe, în ordinea în care le preferi. Cererea o depui la prima dintre ele.
 > „Părinții vor putea completa cererea-tip cu trei opțiuni, în ordinea preferințelor.” [2]
@@ -113,7 +113,7 @@ Abia după reînscrieri se știe câte locuri rămân pentru copiii care merg pr
 > „Părinții care solicită înscrierea copiilor la creșă sau grădiniță pot indica maximum trei opțiuni , pe care trebuie să le treacă în ordinea preferințelor.” [3]
 > „Rezultatele primei etape și numărul locurilor disponibile pentru etapa următoare vor fi afișate pe 18 iunie.” [4]
 
-[card: Trei alegeri pe cerere]
+[card: Până la trei alegeri pe cerere]
 
 A doua etapă e pentru copiii care nu au primit loc în prima și pentru cei care nu au participat la ea. Se fac cereri noi, tot cu trei alegeri, între 28 iunie și 2 iulie. Rezultatele se afișează pe 16 iulie.
 > „A doua etapă se adresează copiilor pentru care au rămas solicitări nesoluționate, dar și celor care nu au participat la prima etapă.” [3]
