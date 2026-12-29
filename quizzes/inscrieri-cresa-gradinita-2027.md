@@ -1,7 +1,4 @@
-- educatie-066
-- educatie-065
-
-### Pentru anul școlar 2027-2028, ai de înscris un copil pentru prima dată?
+### În 2027, ai de înscris un copil care nu a mai fost la creșă sau grădiniță?
 
 | id | prima-inscriere |
 |---|---|
@@ -11,22 +8,9 @@
 
 1. Da, la creșă
 2. Da, la grădiniță
-3. Nu
-4. Nu știu încă
-
-### Cât de departe de casa ta este cea mai apropiată grădiniță de stat?
-
-| id | distanta-gradinita |
-|---|---|
-| type | single |
-| measures | experience |
-| where | romania |
-
-1. Sub 1 km
-2. Între 1 și 5 km
-3. Peste 5 km, dar cel mult 10 km
-4. Peste 10 km
-5. Nu știu
+3. Da, doi copii: unul la creșă, altul la grădiniță
+4. Nu
+5. Nu știu încă
 
 ### Când alegi o grădiniță pentru copil, ce contează cel mai mult pentru tine?
 
@@ -38,12 +22,14 @@
 
 1. Să fie aproape de casă
 2. Să fie aproape de locul de muncă
-3. Programul lung
-4. Educatoarele
-5. Clădirea și curtea
-6. Altceva
+3. Programul
+4. Cât de bune sunt educatoarele
+5. Clădirea
+6. Costul
+7. Nu am de unde alege
+8. Altceva
 
-### Dacă ai înscrie acum un copil la grădinița de stat pe care o vrei, cât de sigur(ă) ești că ar primi loc în prima etapă?
+### Dacă vei înscrie un copil la o grădiniță de stat în 2027, cât de sigur(ă) ești că va primi loc la cea pe care o vrei?
 
 | id | sansa-loc |
 |---|---|
@@ -51,5 +37,21 @@
 | measures | expectation |
 | where | romania |
 | scale | Deloc sigur(ă) … Foarte sigur(ă) |
-| na | Nu am de înscris un copil |
+| na | Nu voi înscrie un copil la grădiniță în 2027 |
 | outlook | 1: -1, 2: -0.5, 3: 0, 4: 0.5, 5: 1 |
+
+### De unde ai vrea să afli datele înscrierilor la creșă și grădiniță?
+
+| id | de-unde-afli |
+|---|---|
+| type | single |
+| measures | priority |
+| where | romania |
+
+1. De la creșa sau grădinița din apropiere
+2. De la inspectoratul școlar
+3. De pe site-ul Ministerului Educației
+4. Din presă
+5. De pe rețelele sociale
+6. Altfel
+7. Nu mă interesează
