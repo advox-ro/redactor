@@ -5,8 +5,8 @@
 | type | single |
 | measures | experience |
 
-1. Da, doar la Pilonul 2
-2. Da, doar la Pilonul 3
+1. Da, doar la Pilonul 2 (din contribuțiile din salariu)
+2. Da, doar la Pilonul 3 (pensia facultativă)
 3. Da, la Pilonul 2 și la Pilonul 3
 4. Nu
 5. Nu știu
@@ -24,21 +24,21 @@
 3. Destul de bine
 4. Foarte bine
 
-### Când vei ieși la pensie, cum ai vrea să primești banii de la pensia privată?
+### Cum crezi că ar fi mai bine ca oamenii să primească, la pensie, banii de la pensia privată?
 
-| id | cum-ai-vrea-banii |
+| id | cum-ar-fi-mai-bine |
 |---|---|
 | type | single |
 | measures | opinion |
-| na | Nu am pensie privată |
 
 1. Toți deodată
-2. O parte deodată, restul lunar
-3. Lunar, pe un număr de ani
-4. Lunar, toată viața
-5. Nu știu
+2. O parte deodată, restul lunar, pe un număr de ani
+3. O parte deodată, restul lunar, toată viața
+4. Toți lunar, pe un număr de ani
+5. Toți lunar, toată viața
+6. Nu știu
 
-### Cât de mult ești de acord cu regula ca, la pensie, să poți lua deodată cel mult 30% din banii de la pensia privată, iar restul să vină lunar?
+### Cât de mult ești de acord cu regula nouă: la pensie iei deodată cel mult 30% din banii de la pensia privată, iar restul îl primești lunar?
 
 | id | acord-30-la-suta |
 |---|---|
