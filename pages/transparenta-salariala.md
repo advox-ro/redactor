@@ -19,7 +19,6 @@ quiz: transparenta-salariala
 tip: text
 Angajatorul îți spune salariul de început sau intervalul de salariu pentru post înainte de interviu. Nu te mai poate întreba cât ai câștigat la alte locuri de muncă.
 > „Recrutare transparentă: angajatorii trebuie să comunice candidaților nivelul inițial de remunerare sau intervalul salarial înainte de interviu și nu pot solicita istoricul salarial.” [1]
-> „Angajatorii vor fi obligați să comunice candidaților nivelul inițial de salarizare , iar angajații vor avea dreptul să solicite informații despre salariile medii, defalcate pe criteriul de sex.” [3]
 
 ### Ce poți cere angajatorului
 tip: listă
@@ -29,8 +28,8 @@ tip: listă
 Mediile sunt pentru cei care fac aceeași muncă. Potrivit Adevărul, nu afli salariul fiecărui coleg, ci media.
 > „Drept la informații: lucrătorii pot solicita nivelul propriu și nivelurile medii de remunerare, defalcate pe sexe;” [1]
 > „Politici salariale: angajatorii trebuie să pună la dispoziția lucrătorilor criteriile de stabilire a remunerației, nivelurile de remunerare și evoluția remunerației;” [1]
-> „Dreptul la informare nu înseamnă acces la salariul nominal al fiecărui coleg.” [4]
-> „Angajații vor putea afla nivelurile medii de remunerare pentru categoriile de personal comparabile, astfel încât să poată identifica eventuale diferențe care necesită explicații.” [4]
+> „Dreptul la informare nu înseamnă acces la salariul nominal al fiecărui coleg.” [3]
+> „Angajații vor putea afla nivelurile medii de remunerare pentru categoriile de personal comparabile, astfel încât să poată identifica eventuale diferențe care necesită explicații.” [3]
 
 ### Raportări de la 100 de angajați în sus
 tip: cifră
@@ -49,11 +48,10 @@ tip: listă
 - Poți cere înapoi diferențele de salariu și primele
 - Ministrul Muncii: nu poți fi concediat(ă) pentru că ai reclamat sau ai sprijinit un coleg care a reclamat
 Plata egală pentru aceeași muncă era deja în lege. Noile reguli îți dau mai multe informații ca s-o poți verifica.
-> „În cazul în care consideră că sunt discriminați din punct de vedere salarial, angajații se vor putea adresa instanțelor de judecată pentru a obține despăgubiri.” [3]
-> „Acestea vor putea include recuperarea integrală a diferențelor salariale restante, dar și a primelor de care persoanele respective ar fi trebuit să beneficieze.” [3]
+> „Cei care consideră că sunt discriminați se vor putea adresa instanțelor de judecată pentru a cere despăgubiri. Acestea includ recuperarea integrală a plăților restante si a primelor” [2]
 > „lucrătorii trebuie să mai știe că dacă depun plângere sau dacă sprijină o victimă a discriminării salariale, angajatorii nu vor avea dreptul să îi concedieze” [2]
-> „Principiul remunerării egale pentru muncă egală există deja în legislația europeană și națională.” [4]
-> „Directiva privind transparența salarială introduce instrumente prin care angajații pot verifica mai ușor respectarea acestui principiu și pot contesta diferențele nejustificate.” [4]
+> „Principiul remunerării egale pentru muncă egală există deja în legislația europeană și națională.” [3]
+> „Directiva privind transparența salarială introduce instrumente prin care angajații pot verifica mai ușor respectarea acestui principiu și pot contesta diferențele nejustificate.” [3]
 
 ### Pașii legii
 tip: cronologie
@@ -62,7 +60,7 @@ tip: cronologie
 - 29 decembrie 2026: Camera Deputaților îl adoptă
 Camera Deputaților avea ultimul cuvânt. Articolele nu spun de la ce dată se aplică legea.
 > „Directiva europeană privind transparența salarială trebuia transpusă în legislațiile naționale până la 7 iunie 2026.” [2]
-> „A ajuns la această cameră după ce Senatul l-a respins în octombrie, iar Camera Deputaților este forul decizional.” [4]
+> „A ajuns la această cameră după ce Senatul l-a respins în octombrie, iar Camera Deputaților este forul decizional.” [3]
 > „Camera Deputaților adoptat marți, 29 decembrie 2026, legea privind transparența salarială și egalitatea de remunerare între femei și bărbați.” [1]
 
 ## Articol
@@ -73,14 +71,14 @@ Camera Deputaților a adoptat pe 29 decembrie legea transparenței salariale. Ea
 > „Scopul acesteia este reducerea diferențelor de salarizare dintre femei și bărbați și oferirea unor instrumente mai clare prin care angajații să poată afla dacă sunt plătiți echitabil.” [2]
 
 Plata egală pentru aceeași muncă era deja în lege. Ce aduc regulile noi sunt informațiile prin care angajații pot verifica dacă se respectă.
-> „Principiul remunerării egale pentru muncă egală există deja în legislația europeană și națională.” [4]
-> „Directiva privind transparența salarială introduce instrumente prin care angajații pot verifica mai ușor respectarea acestui principiu și pot contesta diferențele nejustificate.” [4]
+> „Principiul remunerării egale pentru muncă egală există deja în legislația europeană și națională.” [3]
+> „Directiva privind transparența salarială introduce instrumente prin care angajații pot verifica mai ușor respectarea acestui principiu și pot contesta diferențele nejustificate.” [3]
 
 ### Când îți cauți un loc de muncă
 
 Angajatorul trebuie să-ți spună salariul de început sau intervalul de salariu pentru post înainte de interviu. Nu te mai poate întreba cât ai câștigat la alte locuri de muncă. Adevărul, care a scris despre proiect înainte de vot, adaugă că informația poate apărea chiar în anunțul de angajare.
 > „Recrutare transparentă: angajatorii trebuie să comunice candidaților nivelul inițial de remunerare sau intervalul salarial înainte de interviu și nu pot solicita istoricul salarial.” [1]
-> „Informația poate fi inclusă în anunțul de angajare sau transmisă înainte de interviu.” [4]
+> „Informația poate fi inclusă în anunțul de angajare sau transmisă înainte de interviu.” [3]
 
 [card: Afli salariul înainte de interviu]
 
@@ -88,7 +86,7 @@ Angajatorul trebuie să-ți spună salariul de început sau intervalul de salari
 
 Poți cere să afli salariul tău și salariile medii ale celor care fac aceeași muncă, separat pentru femei și bărbați. Nu afli salariul fiecărui coleg, ci media. Angajatorul trebuie să-ți spună și după ce criterii se stabilesc salariile și cum au evoluat.
 > „Drept la informații: lucrătorii pot solicita nivelul propriu și nivelurile medii de remunerare, defalcate pe sexe;” [1]
-> „Dreptul la informare nu înseamnă acces la salariul nominal al fiecărui coleg.” [4]
+> „Dreptul la informare nu înseamnă acces la salariul nominal al fiecărui coleg.” [3]
 > „Politici salariale: angajatorii trebuie să pună la dispoziția lucrătorilor criteriile de stabilire a remunerației, nivelurile de remunerare și evoluția remunerației;” [1]
 
 [card: Ce poți cere angajatorului]
@@ -101,9 +99,9 @@ Angajatorii cu cel puțin 100 de angajați vor raporta diferențele de salariu d
 [card: Raportări de la 100 de angajați în sus]
 
 Cât de des raportează depinde de mărime. Directiva europeană, scria Adevărul înainte de vot, prevede raportări anuale pentru cei cu cel puțin 250 de angajați, cu primul termen pe 7 iunie 2027. Cei cu 150–249 de angajați ar raporta o dată la trei ani, de la același termen, iar cei cu 100–149, de la 7 iunie 2031. Articolele de după vot nu spun dacă legea păstrează aceste termene.
-> „Pentru companiile cu cel puțin 250 de angajați, raportarea va fi anuală, iar primul termen prevăzut de directivă este 7 iunie 2027.” [4]
-> „Firmele cu 150-249 de angajați vor raporta o dată la trei ani, începând cu același termen.” [4]
-> „Pentru cele cu 100-149 de angajați, primul termen este 7 iunie 2031, tot cu raportare o dată la trei ani.” [4]
+> „Pentru companiile cu cel puțin 250 de angajați, raportarea va fi anuală, iar primul termen prevăzut de directivă este 7 iunie 2027.” [3]
+> „Firmele cu 150-249 de angajați vor raporta o dată la trei ani, începând cu același termen.” [3]
+> „Pentru cele cu 100-149 de angajați, primul termen este 7 iunie 2031, tot cu raportare o dată la trei ani.” [3]
 
 Potrivit Economedia, dacă o diferență medie de cel puțin 5% dintr-o categorie nu are un motiv obiectiv și nu e corectată în 6 luni, angajatorul o analizează împreună cu reprezentanții angajaților. Cine nu respectă obligațiile poate primi o amendă de 3–5 salarii minime brute.
 > „Evaluare comună: la diferență medie de remunerare de cel puțin 5%, nejustificată și neremediată în 6 luni, angajatorul face evaluare comună cu reprezentanții lucrătorilor.” [1]
@@ -112,13 +110,12 @@ Potrivit Economedia, dacă o diferență medie de cel puțin 5% dintr-o categori
 [card: La 5% diferență, analiză cu angajații]
 
 Pentru firme, asta înseamnă muncă în plus: departamentele de personal vor pregăti informațiile pentru angajări, pentru cererile angajaților și pentru raportări. Articolele nu dau părerea angajatorilor despre lege.
-> „Departamentele de resurse umane vor trebui să pregătească informațiile necesare atât pentru recrutare, cât și pentru solicitările angajaților și raportările prevăzute de lege.” [4]
+> „Departamentele de resurse umane vor trebui să pregătească informațiile necesare atât pentru recrutare, cât și pentru solicitările angajaților și raportările prevăzute de lege.” [3]
 
 ### Dacă te simți nedreptățit
 
-Cine crede că e plătit mai puțin pe nedrept poate merge în instanță și poate cere înapoi diferențele de salariu și primele pe care ar fi trebuit să le primească. Ministrul Muncii spune că angajatorul nu poate concedia pe cineva pentru că a făcut plângere sau pentru că a sprijinit un coleg care a reclamat.
-> „În cazul în care consideră că sunt discriminați din punct de vedere salarial, angajații se vor putea adresa instanțelor de judecată pentru a obține despăgubiri.” [3]
-> „Acestea vor putea include recuperarea integrală a diferențelor salariale restante, dar și a primelor de care persoanele respective ar fi trebuit să beneficieze.” [3]
+Cine crede că e plătit mai puțin pe nedrept poate merge în instanță și poate cere înapoi diferențele de salariu și primele restante. Ministrul Muncii spune că angajatorul nu poate concedia pe cineva pentru că a făcut plângere sau pentru că a sprijinit un coleg care a reclamat.
+> „Cei care consideră că sunt discriminați se vor putea adresa instanțelor de judecată pentru a cere despăgubiri. Acestea includ recuperarea integrală a plăților restante si a primelor” [2]
 > „lucrătorii trebuie să mai știe că dacă depun plângere sau dacă sprijină o victimă a discriminării salariale, angajatorii nu vor avea dreptul să îi concedieze” [2]
 
 [card: Dacă te simți nedreptățit(ă)]
@@ -132,7 +129,7 @@ Cine crede că e plătit mai puțin pe nedrept poate merge în instanță și po
 > „Alte două țări au implementat doar o parte dintre noile reguli, în timp ce majoritatea statelor încă lucrează la proiecte de lege sau nu au publicat nici măcar un text legislativ oficial.” [2]
 
 În România, Senatul a respins proiectul în octombrie. A decis apoi Camera Deputaților, care avea ultimul cuvânt pentru această lege, și l-a adoptat. Articolele nu spun de la ce dată se aplică.
-> „A ajuns la această cameră după ce Senatul l-a respins în octombrie, iar Camera Deputaților este forul decizional.” [4]
+> „A ajuns la această cameră după ce Senatul l-a respins în octombrie, iar Camera Deputaților este forul decizional.” [3]
 
 [card: Pașii legii]
 
@@ -140,5 +137,4 @@ Cine crede că e plătit mai puțin pe nedrept poate merge în instanță și po
 
 1. Camera Deputaților: Legea privind transparența salarială și egalitatea de remunerare între femei și bărbați a fost adoptată — Economedia. https://economedia.ro/camera-deputatilor-legea-privind-transparenta-salariala-si-egalitatea-de-remunerare-intre-femei-si-barbati-a-fost-adoptata.html
 2. Este lege: Femeile și bărbații vor fi plătiți în România cu același salariu, pentru aceeași muncă. Obligațiile angajatorului — Știrile ProTV. https://stirileprotv.ro/stiri/financiar/este-lege-femeile-si-barbatii-vor-fi-platiti-in-romania-cu-acelasi-salariu-pentru-aceeasi-munca-obligatiile-angajatorului.html
-3. Se schimbă regulile salarizării în România. Angajatorii vor avea noi obligații, iar salariații vor putea cere despăgubiri — Știri pe surse. https://www.stiripesurse.ro/se-schimba-regulile-salarizarii-in-romania-angajatorii-vor-avea-noi-obligatii-iar-salariatii-vor-putea-cere-despagubiri_3947972
-4. Transparența salarială ajunge în Parlament. Ce drepturi vor avea angajații și ce obligații primesc angajatorii — Adevărul. https://adevarul.ro/economie/transparenta-salariala-ajunge-in-parlament-ce-2582602.html
+3. Transparența salarială ajunge în Parlament. Ce drepturi vor avea angajații și ce obligații primesc angajatorii — Adevărul. https://adevarul.ro/economie/transparenta-salariala-ajunge-in-parlament-ce-2582602.html
