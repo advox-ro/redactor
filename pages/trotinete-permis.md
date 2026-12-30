@@ -49,22 +49,14 @@ Trotinetele rapide ar putea merge numai pe partea drumului pentru mașini, nu pe
 tip: text
 Trotinetele care merg cu peste 45 km/h și cele modificate ca să meargă mai repede decât au fost făcute nu ar mai avea voie pe drumurile publice. Magazinele le-ar putea vinde în continuare, dar ar trebui să le spună în scris cumpărătorilor că trotinetele neomologate nu au voie pe drum.
 > „Potrivit propunerii legislative, este interzisă punerea în circulație și conducerea pe drumurile publice a vehiculelor echipate cu motor electric, a căror viteză maximă prin construcție depășește 45 km/h ori a căror putere nominală continuă maximă depășește 4 kW, precum și a vehiculelor modificate astfel încât să depășească valorile pentru care au fost omologate sau, după caz, construite.” [1]
-> „Comercializarea acestor vehicule ar rămâne permisă, însă comercianții ar trebui să informeze cumpărătorii în scris că trotinetele neomologate nu sunt admise în circulația pe drumurile publice din România.” [3]
-
-### Mai multe accidente cu trotinete, de toate felurile
-tip: comparație
-- 2024: 1.210
-- 2025: 1.840
-Sunt accidentele cu toate trotinetele electrice, nu doar cu cele rapide, după datele Ministerului Afacerilor Interne citate într-un alt proiect de lege, al unor deputați.
-> „În anul 2025 au fost înregistrate 1.840 de accidente, față de 1.210 în anul 2024, ceea ce reprezintă o creștere de aproximativ 52%.” [2]
-> „Proiectul, inițiat de mai mulți deputați PSD și câțiva de la AUR, PNL, Minorități și SOS, prevede noi obligații atât pentru utilizatorii de trotinete electrice (inclusiv personale), cât și pentru operatorii care închiriază trotinete electrice în regim self-service, precum Bolt sau Lime.” [2]
+> „Comercializarea acestor vehicule ar rămâne permisă, însă comercianții ar trebui să informeze cumpărătorii în scris că trotinetele neomologate nu sunt admise în circulația pe drumurile publice din România.” [2]
 
 ### Ce urmează
 tip: cronologie
 - Acum: proiect depus la Senat
 - Dacă e adoptat: 6 luni până intră în vigoare
 Deocamdată nu e lege. Cine are deja o astfel de trotinetă ar avea timp, după ce se stabilește cum se face omologarea, s-o omologheze și s-o înregistreze sau să obțină o dovadă că e limitată la 25 km/h.
-> „Deocamdată, este vorba despre un proiect legislativ depus la Senat, nu despre o obligație deja aplicabilă tuturor celor care folosesc trotinete electrice.” [3]
+> „Deocamdată, este vorba despre un proiect legislativ depus la Senat, nu despre o obligație deja aplicabilă tuturor celor care folosesc trotinete electrice.” [2]
 > „Legea prevede un termen de intrare în vigoare de 6 luni, permițând astfel utilizatorilor, deținătorilor și comercianților unor asemenea vehicule să se conformeze noilor dispoziții.” [1]
 > „Proprietarii actuali pot omologa și înregistra vehiculul sau pot obține certificarea limitării lui la 25 km/h și 0,51 kW de la intrarea în vigoare a ordinului privind omologarea și până la intrarea în vigoare a legii, la 6 luni de la publicare.” [1]
 
@@ -94,13 +86,6 @@ Trotineta însăși ar trebui omologată de Registrul Auto Român (RAR), institu
 
 [card: Ce i s-ar cere trotinetei]
 
-O parte din aceste obligații există, de fapt, și azi. Asigurătorii, citați de Profit.ro, spun că o trotinetă care poate trece de 25 km/h e deja, după legea circulației, un moped, pentru care e nevoie de permis AM și de înregistrare. Tot ei spun că, printr-o lege intrată în vigoare în decembrie 2025, RCA e obligatoriu pentru trotinetele mai grele de 25 kg care merg cu peste 14 km/h. Proiectul ar scrie aceste reguli anume pentru trotinete și ar adăuga omologarea la RAR.
-> „ea este, în fapt, conform legislației rutiere, un moped.” [2]
-> „mopedul reprezintă o categorie de vehicul pentru care este necesară atât eliberarea permisului de conducere pentru categoria AM, cât și înregistrarea acestuia” [2]
-> „are o masă proprie mai mare de 25 kg și o viteză maximă constructivă mai mare de 14 km/h.” [2]
-> „obligația de asigurare a fost impusă inclusiv pentru trotinete electrice și biciclete electrice, printr-o lege intrată în vigoare în decembrie 2025” [2]
-> „Totodată, trotinetele ar trebui omologate de Registrul Auto Român (RAR), înregistrate la primării și să aibă asigurare RCA.” [1]
-
 Firmele care închiriază trotinete, inclusiv prin aplicații, ar putea închiria trotinete rapide doar dacă sunt omologate și înregistrate și doar după ce verifică permisul celui care se înscrie.
 > „Proiectul de modificare și completare a OUG 195/2002 privind circulația pe drumurile publice permite închirierea trotinetelor electrice de mare putere, inclusiv în sistem self-service, numai cu vehicule omologate și înregistrate și cu verificarea, la înrolarea utilizatorului, a deținerii unui permis de conducere valabil.” [1]
 
@@ -108,7 +93,7 @@ Firmele care închiriază trotinete, inclusiv prin aplicații, ar putea închiri
 
 Trotinetele care merg cu peste 45 km/h sau au motor de peste 4 kW n-ar avea voie pe drumurile publice. La fel cele modificate ca să meargă mai repede decât au fost făcute. Vânzarea lor ar rămâne permisă, dar magazinul ar trebui să-i spună în scris cumpărătorului că trotinetele neomologate nu pot circula pe drum.
 > „Potrivit propunerii legislative, este interzisă punerea în circulație și conducerea pe drumurile publice a vehiculelor echipate cu motor electric, a căror viteză maximă prin construcție depășește 45 km/h ori a căror putere nominală continuă maximă depășește 4 kW, precum și a vehiculelor modificate astfel încât să depășească valorile pentru care au fost omologate sau, după caz, construite.” [1]
-> „Comercializarea acestor vehicule ar rămâne permisă, însă comercianții ar trebui să informeze cumpărătorii în scris că trotinetele neomologate nu sunt admise în circulația pe drumurile publice din România.” [3]
+> „Comercializarea acestor vehicule ar rămâne permisă, însă comercianții ar trebui să informeze cumpărătorii în scris că trotinetele neomologate nu sunt admise în circulația pe drumurile publice din România.” [2]
 
 [card: Peste 45 km/h, interzise pe drum]
 
@@ -118,17 +103,10 @@ Inițiatorul spune că trotinetele rapide sunt greu de stăpânit, că sunt cond
 > „De multe ori, se circulă cu trotinete de mare putere pe trotuare, conducătorii lor uitând că acestea nu sunt doar o simplă bicicletă pe care o manevrezi ușor, ci sunt foarte greu de stăpânit.” [1]
 > „Se pot întâmpla accidente grave, atât pe trotuar cât și pe carosabil, pentru că, în prezent, mulți dintre cei care le folosesc nu au permis de conducere și nu au noțiuni de bază pentru a circula pe drumurile publice.” [1]
 
-Profit.ro amintește și de un alt proiect, depus de un grup de deputați, care privește toate trotinetele electrice. Potrivit datelor Ministerului Afacerilor Interne citate de el, între 1 ianuarie 2020 și 31 martie 2026 au fost 6.334 de accidente cu trotinete electrice, în care au murit 48 de oameni. În 2025 au fost 1.840 de accidente, față de 1.210 în 2024.
-> „Proiectul, inițiat de mai mulți deputați PSD și câțiva de la AUR, PNL, Minorități și SOS, prevede noi obligații atât pentru utilizatorii de trotinete electrice (inclusiv personale), cât și pentru operatorii care închiriază trotinete electrice în regim self-service, precum Bolt sau Lime.” [2]
-> „în perioada 1 ianuarie 2020-31 martie 2026 au fost înregistrate, la nivel național, 6.334 de accidente rutiere în care au fost implicate trotinete electrice, soldate cu 48 de persoane decedate, 709 persoane rănite grav și 5.854 de persoane rănite ușor.” [2]
-> „În anul 2025 au fost înregistrate 1.840 de accidente, față de 1.210 în anul 2024, ceea ce reprezintă o creștere de aproximativ 52%.” [2]
-
-[card: Mai multe accidente cu trotinete, de toate felurile]
-
 ### Ce urmează
 
 Deocamdată e doar un proiect, care mai trebuie dezbătut și votat. Dacă devine lege, intră în vigoare la 6 luni după ce e publicată. Până atunci, după ce se stabilește cum se face omologarea, cine are deja o trotinetă rapidă o poate omologa și înregistra sau poate obține o dovadă că a fost limitată la 25 km/h și 0,51 kW.
-> „Deocamdată, este vorba despre un proiect legislativ depus la Senat, nu despre o obligație deja aplicabilă tuturor celor care folosesc trotinete electrice.” [3]
+> „Deocamdată, este vorba despre un proiect legislativ depus la Senat, nu despre o obligație deja aplicabilă tuturor celor care folosesc trotinete electrice.” [2]
 > „Proprietarii actuali pot omologa și înregistra vehiculul sau pot obține certificarea limitării lui la 25 km/h și 0,51 kW de la intrarea în vigoare a ordinului privind omologarea și până la intrarea în vigoare a legii, la 6 luni de la publicare.” [1]
 
 [card: Ce urmează]
@@ -136,5 +114,4 @@ Deocamdată e doar un proiect, care mai trebuie dezbătut și votat. Dacă devin
 ## Surse
 
 1. Permis obligatoriu și RCA pentru trotinetele electrice de mare putere: Ce prevede proiectul de lege — Digi24. https://www.digi24.ro/stiri/permis-obligatoriu-si-rca-pentru-trotinetele-electrice-de-mare-putere-ce-prevede-proiectul-de-lege-4098757
-2. Nu toate trotinetele electrice și biciclete electrice trebuie asigurate obligatoriu RCA — Profit.ro. https://www.profit.ro/povesti-cu-profit/auto-transporturi/conducerea-trotinetelor-electrice-de-mare-putere-posibila-doar-cu-permis-proiect-apar-obligatii-privind-omologarea-inregistrarea-si-asigurarea-23098749
-3. Proiect de lege: trotinetele electrice care ating între 25 – 45 km/h, conduse doar cu permis — Obiectiv Brăila. https://obiectivbr.ro/trotinete-electrice-permis-rca-proiect-senat/
+2. Proiect de lege: trotinetele electrice care ating între 25 – 45 km/h, conduse doar cu permis — Obiectiv Brăila. https://obiectivbr.ro/trotinete-electrice-permis-rca-proiect-senat/
