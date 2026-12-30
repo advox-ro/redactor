@@ -1,16 +1,18 @@
-### Ultima dată când ai căutat un loc de muncă, în ultimii 3 ani, când ai aflat ce salariu ți se oferă?
+### Când ai căutat ultima dată un loc de muncă în România, în ultimii 3 ani, când ai aflat ce salariu ți se oferă?
 
 | id | cand-ai-aflat-salariul |
 |---|---|
 | type | single |
 | measures | experience |
+| where | romania |
 | na | Nu am căutat un loc de muncă în ultimii 3 ani |
 
 1. Din anunțul de angajare
-2. Înainte de interviu, de la angajator
-3. La interviu
-4. După interviu, odată cu oferta
-5. Nu mai țin minte
+2. Înainte de primul interviu
+3. La un interviu
+4. După interviuri, odată cu oferta
+5. Nu am aflat salariul
+6. Nu mai țin minte
 
 ### Cât de bine știi cât câștigă, în medie, cei care fac aceeași muncă ca tine la locul tău de muncă?
 
@@ -18,23 +20,26 @@
 |---|---|
 | type | single |
 | measures | experience |
+| where | romania |
 | na | Nu sunt angajat(ă) |
 
 1. Deloc
-2. Aproximativ
+2. Puțin
 3. Destul de bine
-4. Exact
+4. Foarte bine
+5. Nimeni altcineva nu face aceeași muncă la locul meu de muncă
 
-### Dacă legea se aplică, cât de probabil e să îi ceri angajatorului, în scris, salariile medii pentru munca pe care o faci?
+### După ce legea intră în vigoare, cât de probabil e să îi ceri angajatorului salariile medii, separat pentru femei și bărbați, pentru munca pe care o faci?
 
 | id | ai-cere-salariile-medii |
 |---|---|
 | type | scale |
 | measures | expectation |
+| where | romania |
 | scale | Deloc probabil … Foarte probabil |
 | na | Nu sunt angajat(ă) |
 
-### Cât de mult ești de acord ca firmele să fie obligate să spună salariul oferit înainte de interviu?
+### Cât de mult ești de acord ca angajatorii să fie obligați să spună salariul oferit înainte de interviu?
 
 | id | acord-salariu-inainte |
 |---|---|
@@ -43,11 +48,12 @@
 | scale | Deloc de acord … Total de acord |
 | na | Nu știu |
 
-### Cât de în siguranță te-ai simți să îi spui angajatorului că ți se pare nedrept salariul tău față de al unui coleg care face aceeași muncă?
+### Cât de sigur(ă) te-ai simți să îi spui angajatorului tău că salariul tău ți se pare nedrept?
 
 | id | siguranta-reclamatie |
 |---|---|
 | type | scale |
 | measures | trust |
-| scale | Deloc în siguranță … Complet în siguranță |
+| where | romania |
+| scale | Deloc sigur(ă) … Complet sigur(ă) |
 | na | Nu sunt angajat(ă) |
